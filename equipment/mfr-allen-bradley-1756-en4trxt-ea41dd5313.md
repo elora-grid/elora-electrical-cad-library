@@ -7,7 +7,7 @@ Allen-Bradley 1756 EN4TRXT. Retained manufacturer CAD files and drawings for aut
 - Category: Automation & controls
 - Entry type: family
 - Part number: Select exact configuration
-- Formats: STEP
+- Formats: STEP, DXF
 - Discovery markets: Global
 - Access: direct
 - Checked: 2026-11-17T03:15:57.362394+00:00
@@ -22,12 +22,12 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Manufacturer: Allen-Bradley
 - Resource type: Product family
 - Available native formats: STEP
-- Listed file formats: STEP
-- Listed files: 1
+- Listed file formats: STEP, DXF
+- Listed files: 2
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free CAD Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,6 +74,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-1756-en4trxt-ea41dd5313)
 
 - Allen-Bradley-1756-EN4TRXT-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
+- Allen-Bradley-1756-EN4TRXT-2D-views.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
@@ -103,5 +104,24 @@ Public originals and reviewed equivalents need no account. Exclusive conversions
 - 10004446510\_asm.stp
 
 </details>
+
+### Allen-Bradley-1756-EN4TRXT-2D-views.dxf
+
+- Format: DXF
+- Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original 3D model (Allen-Bradley-1756-EN4TRXT-STP-3D-CAD-Block.zip).
+- [Official source](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-EN4TRXT-STP-3D-CAD-Block.zip)
+- Site download: unavailable; use the official source or Request CAD on the equipment page.
+- Redistribution: unknown
+- Original SHA-256: cac7e4691bb7a73653aab3d20b0fdb766a80844de70f4148a921b75c95d8dba6
+- Original bytes: 4794769
+- Revision: Not recorded
+- Retrieved: Not acquired
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
+- Hosting attribution: Allen-Bradley
+- [Hosting evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-EN4TRXT-STP-3D-CAD-Block.zip)
+- Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
+- [Rights evidence](https://www.nhpnz.co.nz/public/assets/pim/Original/10055/Allen-Bradley-1756-EN4TRXT-STP-3D-CAD-Block.zip)
+- Delivery: converted; DXF; 3216932 bytes
+- Delivery SHA-256: 7e058c48d2e27533de167753ad55c09779ba36afd80aff60b544dbe5c8dd15cc
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

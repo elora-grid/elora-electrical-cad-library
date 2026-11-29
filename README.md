@@ -4,7 +4,7 @@ Open catalogue of official manufacturer CAD, BIM and electrical engineering draw
 
 **[Search and download CAD on Elora](https://eloragrid.ai/tools/cad-library)** · [Full JSON (gzip)](data/catalogue.json.gz) · [Equipment directory](equipment/README.md) · [Agent guide](docs/agents.md)
 
-The current snapshot contains **76,512 catalogue entries**, **397 manufacturers**, **19 equipment categories**, and **114,366 public Elora download entries** representing **69,809 distinct hosted originals**. [Snapshot hashes and counts](data/manifest.json)
+The current snapshot contains **77,512 catalogue entries**, **397 manufacturers**, **19 equipment categories**, and **114,399 public Elora download entries** representing **69,819 distinct hosted originals**. [Snapshot hashes and counts](data/manifest.json)
 
 ## Find CAD
 
@@ -15,9 +15,9 @@ The current snapshot contains **76,512 catalogue entries**, **397 manufacturers*
 - [API guide](docs/api.md), [MCP connection guide](docs/mcp.md), [OpenAPI](openapi.json), and [JSON Schema](schema/catalogue.schema.json): machine access and current rollout discovery.
 - [Coverage audit](https://eloragrid.ai/tools/cad-library/coverage): collection gaps and acquisition priorities.
 
-The snapshot includes **1175 individually identified drawing entries** and **49841 entries with preview-image links**. Each equipment page links to its exact live Markdown/JSON exports, manufacturer sources and related drawing references.
+The snapshot includes **1175 individually identified drawing entries** and **49843 entries with preview-image links**. Each equipment page links to its exact live Markdown/JSON exports, manufacturer sources and related drawing references.
 
-The feed lists **131,711 files** in total. Artifact decisions are recorded separately: **127,805 public**, **3,171 requiring a CAD account** and **735 requiring review**. A public classification alone does not mean a hosted attachment is available.
+The feed lists **132,752 files** in total. Artifact decisions are recorded separately: **128,826 public**, **3,183 requiring a CAD account** and **743 requiring review**. A public classification alone does not mean a hosted attachment is available.
 
 Preview images and interactive 3D controls are served by the canonical website. This repository contains metadata, readable explanations and links; no CAD or model binaries.
 
@@ -48,7 +48,7 @@ npm test
 
 [Bulk snapshot format and decompression](docs/snapshot-format.md). `data/catalogue.json.gz` replaces the previous uncompressed file because the complete feed exceeds GitHub’s per-file limit; all metadata fields are retained. The search command reads it directly.
 
-Node.js 22 or newer is required for the scripts. No dependencies or API keys are needed to search, validate or refresh the catalogue. The GitHub workflow checks contributions and refreshes the public metadata daily; unchanged snapshots produce no commit. GitHub may pause scheduled workflows after 60 days without repository activity; maintainers can re-enable or run the workflow manually.
+Node.js 22 or newer is required for the scripts. No dependencies or API keys are needed to search, validate or refresh the catalogue. A GitHub workflow checks contributions. Maintainers refresh the public metadata by running the Refresh public catalogue workflow manually after an equipment release; unchanged snapshots produce no commit.
 
 ## Downloads and drawing requests
 

@@ -75,7 +75,8 @@
       "manufacturer": "Victron Energy",
       "formats": [
         "STEP",
-        "PDF"
+        "PDF",
+        "DXF"
       ],
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/victron-energy-smartshunt",
       "recordPath": "equipment/victron-energy-smartshunt.md",
@@ -121,7 +122,9 @@
       "id": "sungrow-sungrow-inverter-and-storage-official-documents",
       "name": "Sungrow inverter and storage official documents",
       "manufacturer": "Sungrow",
-      "formats": [],
+      "formats": [
+        "PDF"
+      ],
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/sungrow-sungrow-inverter-and-storage-official-documents",
       "recordPath": "equipment/sungrow-sungrow-inverter-and-storage-official-documents.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-sungrow-inverter-and-storage-official-documents.json"

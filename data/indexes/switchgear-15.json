@@ -2223,7 +2223,8 @@
       "manufacturer": "ABB",
       "formats": [
         "DXF",
-        "STEP"
+        "STEP",
+        "DWG"
       ],
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot160-250e04y-9863977e29",
       "recordPath": "equipment/mfr-abb-ot160-250e04y-9863977e29.md",

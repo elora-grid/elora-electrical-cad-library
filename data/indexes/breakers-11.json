@@ -231,7 +231,8 @@
       "drawingNumber": "1SDH002065A1957",
       "formats": [
         "STEP",
-        "DXF"
+        "DXF",
+        "PDF"
       ],
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xt5-3p-fixed-htc-es-bottom-75c24ec093",
       "recordPath": "equipment/abb-xt5-3p-fixed-htc-es-bottom-75c24ec093.md",
@@ -1362,7 +1363,8 @@
       "manufacturer": "ABB",
       "drawingNumber": "1SDH002011A1104",
       "formats": [
-        "DXF"
+        "DXF",
+        "PDF"
       ],
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xt5-iii-iv-fixed-version-extended-spread-terminals-es-with-phase-separators-100mm-top-and-h-e20bc99405",
       "recordPath": "equipment/abb-xt5-iii-iv-fixed-version-extended-spread-terminals-es-with-phase-separators-100mm-top-and-h-e20bc99405.md",

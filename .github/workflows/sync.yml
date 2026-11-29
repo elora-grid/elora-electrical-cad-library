@@ -1,8 +1,7 @@
 name: Refresh public catalogue
+# Manual only: run from the Actions tab (or `gh workflow run sync.yml`) after an
+# equipment release. Nothing reads this mirror at runtime, so it has no schedule.
 on:
-  schedule:
-    - cron: '17 20 * * *'
-    - cron: '7,37 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -19,7 +18,7 @@ jobs:
       - id: compare
         name: Compare live public equipment count with the published GitHub index
         env:
-          FORCE: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '17 20 * * *' }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' }}
         run: |
           python3 - <<'PYTHON'
           import json, os, urllib.request

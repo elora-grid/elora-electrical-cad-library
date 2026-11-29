@@ -7,7 +7,7 @@ ABB OTP16HB3M. Retained manufacturer CAD files and drawings for switchgear desig
 - Category: Switchboards & switchgear
 - Entry type: family
 - Part number: Select exact configuration
-- Formats: IGES
+- Formats: IGES, DXF
 - Discovery markets: Global
 - Access: direct
 - Checked: 2026-11-17T03:15:57.362394+00:00
@@ -22,12 +22,12 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Manufacturer: ABB
 - Resource type: Product family
 - Available native formats: IGES
-- Listed file formats: IGES
-- Listed files: 1
+- Listed file formats: IGES, DXF
+- Listed files: 2
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free CAD Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,6 +75,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-otp16hb3m-c37e452855)
 
 - OTP16HB3M.IGS.igs: public (public\_original); delivered format ZIP, contained formats IGES.
+- OTP16HB3M.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
@@ -97,5 +98,24 @@ Public originals and reviewed equivalents need no account. Exclusive conversions
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTP16HB3M.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 - Delivery: source-bundle; ZIP; 1292613 bytes
 - Delivery SHA-256: a3051c65730e821babc25412e5d3ae8fa150b0b64e98109ea33140eeef7126a2
+
+### OTP16HB3M.dxf
+
+- Format: DXF
+- Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original 3D model (OTP16HB3M.IGS.igs).
+- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=OTP16HB3M.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- Site download: unavailable; use the official source or Request CAD on the equipment page.
+- Redistribution: unknown
+- Original SHA-256: eddedf2ee342a78b8a00b8cbd551e2e2cd580ab472bcd75a109f4ff30a50f0d8
+- Original bytes: 9791866
+- Revision: Not recorded
+- Retrieved: Not acquired
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
+- Hosting attribution: ABB
+- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTP16HB3M.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=OTP16HB3M.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- Delivery: converted; DXF; 299117 bytes
+- Delivery SHA-256: 6d7219c7428a3e043e0fc8a1b19301038c744bd29645462e2a96a60ea3583e2b
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

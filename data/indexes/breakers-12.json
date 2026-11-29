@@ -186,7 +186,8 @@
       "manufacturer": "ABB",
       "drawingNumber": "1SDH002013A1114",
       "formats": [
-        "DXF"
+        "DXF",
+        "STEP"
       ],
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xt7-iii-iv-fixed-version-rear-terminals-hr-adjustable-c99cd5cea0",
       "recordPath": "equipment/abb-xt7-iii-iv-fixed-version-rear-terminals-hr-adjustable-c99cd5cea0.md",
@@ -330,7 +331,8 @@
       "manufacturer": "ABB",
       "drawingNumber": "1SDH002013A1110",
       "formats": [
-        "DXF"
+        "DXF",
+        "STEP"
       ],
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49",
       "recordPath": "equipment/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49.md",

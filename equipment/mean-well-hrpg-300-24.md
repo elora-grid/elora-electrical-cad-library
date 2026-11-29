@@ -1,0 +1,94 @@
+# MEAN WELL — MEAN WELL HRPG-300-24
+
+MEAN WELL HRPG-300-24 power supply: 24V DC output, 14A rated current and 336W rated power. Find its manufacturer datasheet, CAD file availability and equipment manuals, with the HRPG-300 variant comparison.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/mean-well-hrpg-300-24) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/mean-well-hrpg-300-24.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/mean-well-hrpg-300-24.json) · [Official manufacturer source](https://www.meanwell.com/webapp/product/search.aspx?prod=HRPG-300)
+
+- Category: Auxiliary power & UPS
+- Entry type: product
+- Part number: HRPG-300-24
+- Formats: PDF, STEP
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-11-24T00:00:00.000Z
+
+Datasheets and verified manuals are hosted in the equipment documents section.
+Manufacturer documentation. Confirm regional approvals for the selected model.
+
+## Equipment and file summary
+
+- Equipment / resource: MEAN WELL HRPG-300-24
+- Manufacturer: MEAN WELL
+- Resource type: Product
+- Part number: HRPG-300-24
+- Dc Voltage: 24V
+- Rated Current: 14A
+- Rated Power: 336W
+- Listed file formats: PDF, STEP
+- Listed files: 1
+- Available previews: Manufacturer source / drawing request
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-11-24
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Dc Voltage: 24V ([source](https://www.meanwell.com/Upload/PDF/HRPG-300/HRPG-300-SPEC.PDF#page=1))
+- Rated Current: 14A ([source](https://www.meanwell.com/Upload/PDF/HRPG-300/HRPG-300-SPEC.PDF#page=1))
+- Rated Power: 336W ([source](https://www.meanwell.com/Upload/PDF/HRPG-300/HRPG-300-SPEC.PDF#page=1))
+
+## What the equipment does
+
+A power supply turns incoming electrical power into the voltage and form needed by connected equipment.
+
+In a switchgear control panel, an AC-to-DC power supply can provide DC power for relays, controller modules and indication circuits.
+
+Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/HRPG-300/HRPG-300-SPEC.PDF)
+
+## Choosing a file
+
+Start with HRPG-300-24. The files above belong to MEAN WELL's MEAN WELL HRPG-300-24 resource; match any model or option suffix in the filename to your selected unit.
+Available here: ZIP. The original filename is HRPG-300-3D.zip.
+
+## Equipment references and drawing guides
+
+- [DIN-rail AC/DC power supply](https://eloragrid.ai/objects/ga-din-rail-ac-dc-power-supply)
+- [AC UPS cabinet](https://eloragrid.ai/objects/ga-ac-ups-cabinet)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mean-well-hrpg-300-24)
+
+- HRPG-300-3D.zip: public (official\_source); delivered format ZIP, contained formats STEP.
+Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+### HRPG-300-3D.zip
+
+- Format: ZIP
+- Purpose: Manufacturer CAD package for the HRPG-300 family. Confirm the drawing dimensions and selected variant before use.
+- [Official source](https://www.meanwell.com/upload/pdf/HRPG-300/HRPG-300-3D.zip)
+- Site download: unavailable; use the official source or Request CAD on the equipment page.
+- Redistribution: unknown
+- Original SHA-256: 834002bfe5201b215f4dc184604ccd7cd2f8828d76ef6f8d5704a3f4c3981f10
+- Original bytes: 394429
+- Revision: Not recorded
+- Retrieved: 2026-11-24
+
+<details>
+<summary>Archive members</summary>
+
+- HRPG-300.stp
+
+</details>
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

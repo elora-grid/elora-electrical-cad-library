@@ -177,7 +177,8 @@
       "name": "1756 EN4TRXT",
       "manufacturer": "Allen-Bradley",
       "formats": [
-        "STEP"
+        "STEP",
+        "DXF"
       ],
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1756-en4trxt-ea41dd5313",
       "recordPath": "equipment/mfr-allen-bradley-1756-en4trxt-ea41dd5313.md",

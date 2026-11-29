@@ -7,7 +7,7 @@ Official SDR-960 STEP archive for larger SDR control-power bays. The manufacture
 - Category: Auxiliary power & UPS
 - Entry type: family
 - Part number: SDR-960-24, SDR-960-48
-- Formats: STEP, ZIP
+- Formats: STEP, ZIP, DXF
 - Discovery markets: Global
 - Access: direct
 - Checked: 2026-10-29
@@ -23,12 +23,12 @@ The native assembly identifies SDR-960. Plan routing and maintenance access arou
 - Resource type: Product family
 - Part number: SDR-960-24, SDR-960-48
 - Standards: UL 508, IEC 62368-1, AS/NZS 62368.1, IEC 60204-1, EN 55024, IEC 61000-6-2, EN 50082-2, IEC 61204-3, EN 55032, IEC 61000-3-2
-- Listed file formats: STEP, ZIP
-- Listed files: 1
+- Listed file formats: STEP, ZIP, DXF
+- Listed files: 2
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-29
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free CAD Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
@@ -46,7 +46,7 @@ Use an outline or mounting drawing to plan where the equipment fits and where it
 ## Choosing a file
 
 Start with SDR-960-24, SDR-960-48. The files above belong to MEAN WELL's SDR-960 DIN rail power supply resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP. The original filename is SDR-960-3D.zip.
+Available here: ZIP, DXF. The individual filenames above distinguish the supplied variants.
 
 ## Preview
 
@@ -68,6 +68,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mean-well-sdr-960)
 
 - SDR-960-3D.zip: public (public\_original); delivered format ZIP, contained formats STEP.
+- SDR-960-2D-views.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
@@ -97,5 +98,24 @@ Public originals and reviewed equivalents need no account. Exclusive conversions
 - SDR-960.stp
 
 </details>
+
+### SDR-960-2D-views.dxf
+
+- Format: DXF
+- Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original 3D model (SDR-960-3D.zip).
+- [Official source](https://www.meanwell.com.cn/upload/pdf/SDR-960/SDR-960-3D.zip)
+- Site download: unavailable; use the official source or Request CAD on the equipment page.
+- Redistribution: unknown
+- Original SHA-256: 805e5a7c9e08174295601b3039e0c00e2a9ab3488bc005b49f32bb215ed50d88
+- Original bytes: 1638956
+- Revision: Not recorded
+- Retrieved: 2026-10-29
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-04
+- Hosting attribution: MEAN WELL
+- [Hosting evidence](https://www.meanwell.com.cn/upload/pdf/SDR-960/SDR-960-3D.zip)
+- Rights review: Reviewed the available source, embedded drawing text and archive notices. No explicit applicable redistribution prohibition was identified. Rights remain unknown; no licence or manufacturer endorsement is asserted.
+- [Rights evidence](https://www.meanwell.com.cn/upload/pdf/SDR-960/SDR-960-3D.zip)
+- Delivery: converted; DXF; 898921 bytes
+- Delivery SHA-256: 20d5bcd720ae0cec70a4d6de73243093e63635bf13ca698ddf9fbbb1f7f827a1
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

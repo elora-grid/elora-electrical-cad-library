@@ -867,7 +867,8 @@
       "manufacturer": "MEAN WELL",
       "formats": [
         "STEP",
-        "ZIP"
+        "ZIP",
+        "DXF"
       ],
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mean-well-sdr-960",
       "recordPath": "equipment/mean-well-sdr-960.md",

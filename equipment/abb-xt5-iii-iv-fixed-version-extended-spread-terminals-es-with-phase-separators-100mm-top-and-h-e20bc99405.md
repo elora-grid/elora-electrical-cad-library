@@ -8,7 +8,7 @@ ABB XT5 III-IV fixed version extended spread terminals ES with phase separators 
 - Entry type: drawing
 - Part number: Select exact configuration
 - Drawing/document number: 1SDH002011A1104
-- Formats: DXF
+- Formats: DXF, PDF
 - Discovery markets: Global
 - Access: direct
 - Checked: 2026-11-03
@@ -25,12 +25,12 @@ This reference covers the connection or accessory named in “XT5 III-IV fixed v
 - Manufacturer drawing: 1SDH002011A1104
 - Manufacturer reference: 1SDH002011A1104
 - Document revision: A
-- Listed file formats: DXF
-- Listed files: 1
+- Listed file formats: DXF, PDF
+- Listed files: 3
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free CAD Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -82,6 +82,8 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-xt5-iii-iv-fixed-version-extended-spread-terminals-es-with-phase-separators-100mm-top-and-h-e20bc99405)
 
 - 1SDH002011A1104\_XT5\_III\_IV\_fixed\_version\_extended\_spread\_terminals\_ES\_with\_PS\_100mm\_\_top\_\_and\_HTC\_\_bottom\_.dxf: public (public\_original); delivered format DXF, contained formats DXF.
+- 1SDH002011A1001\_deenesfritzh\_H\_Installation instructions XT5 IEC.pdf: public (public\_original); delivered format PDF, contained formats PDF.
+- Tmax XT\_IEC\_TECHNICAL CHARACTERISTICS\_2020\_1SDC210099D0205.pdf: public (public\_original); delivered format PDF, contained formats PDF.
 Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
@@ -104,5 +106,45 @@ Public originals and reviewed equivalents need no account. Exclusive conversions
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002011A1104&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 - Delivery: original; DXF; 3458180 bytes
 - Delivery SHA-256: b33d376f8b824e86fb6ac00011917c10fe6e629be4006098d02bded12b1b6e0d
+
+### 1SDH002011A1001\_deenesfritzh\_H\_Installation instructions XT5 IEC.pdf
+
+- Format: PDF
+- Purpose: Manufacturer XT5 documents (PDF)
+- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002011A1001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt5-iii-iv-fixed-version-extended-spread-terminals-es-with-phase-separators-100mm-top-and-h-e20bc99405/native-e6dddbcfe0bbb997e57a1d7f-pdf)
+- Redistribution: unknown
+- Original SHA-256: e6dddbcfe0bbb997e57a1d7fd1085ed04074db0acf8e5bb4bef459d755392102
+- Original bytes: 14991976
+- Revision: Not recorded
+- Retrieved: 2026-11-25T23:30:39.118Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-25T23:55:48.775Z
+- Hosting attribution: ABB
+- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002011A1104&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002011A1001&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002011A1104&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- Delivery: original; PDF; 14991976 bytes
+- Delivery SHA-256: e6dddbcfe0bbb997e57a1d7fd1085ed04074db0acf8e5bb4bef459d755392102
+
+### Tmax XT\_IEC\_TECHNICAL CHARACTERISTICS\_2020\_1SDC210099D0205.pdf
+
+- Format: PDF
+- Purpose: Manufacturer XT5 documents (PDF)
+- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDC210099D0205&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt5-iii-iv-fixed-version-extended-spread-terminals-es-with-phase-separators-100mm-top-and-h-e20bc99405/native-cb1b4a16f0060877b9c625f0-pdf)
+- Redistribution: unknown
+- Original SHA-256: cb1b4a16f0060877b9c625f0f5f8effef4da7a08f1a6d14f65b16feab66d679e
+- Original bytes: 65966437
+- Revision: Not recorded
+- Retrieved: 2026-11-25T23:30:51.770Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-25T23:55:48.775Z
+- Hosting attribution: ABB
+- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002011A1104&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDC210099D0205&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002011A1104&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+- Delivery: original; PDF; 65966437 bytes
+- Delivery SHA-256: cb1b4a16f0060877b9c625f0f5f8effef4da7a08f1a6d14f65b16feab66d679e
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

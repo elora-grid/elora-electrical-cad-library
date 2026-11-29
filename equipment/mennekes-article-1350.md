@@ -1,0 +1,129 @@
+# MENNEKES — Anbausteckdose mit TwinCONTACT 1350
+
+MENNEKES Anbausteckdose mit TwinCONTACT 1350. Schraubenlose Feder-Klemm-Technik, zum Durchverdrahten geeignet, gerade Steckrichtung. Manufacturer datasheet, equipment manual and CAD files for panel-mounted socket outlet selection and layout, identified by part number 1350.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/mennekes-article-1350) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1350.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1350.json) · [Official manufacturer source](https://www.mennekes.de/industry/produkt-details/1350/)
+
+- Category: Wiring & terminals
+- Entry type: product
+- Part number: 1350
+- Formats: PDF, ZIP
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-11-26T05:13:32.994Z
+
+Manufacturer files for the listed part number. Open the original files in compatible software. Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: Anbausteckdose mit TwinCONTACT 1350
+- Manufacturer: MENNEKES
+- Resource type: Product
+- Part number: 1350
+- Manufacturer reference: 1350
+- Rated current: 16 A
+- Poles: 3 p
+- Voltage: 230 V
+- Clock position: 6 h
+- Frequency: 50–60 Hz
+- Connection technology: Schraubenlos - TwinCONTACT
+- Protection: IP44
+- Flange: 62 × 62 mm
+- Fixing hole spacing: 47 × 47 mm
+- Weight: 100 g
+- Certifications: VDE, EAC, CB
+- Available files: PDF / ZIP
+- Listed file formats: PDF, ZIP
+- Listed files: 1
+- Available previews: 1 interactive model variants
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-11-26
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: 1350 ([source](https://www.mennekes.de/industry/produkt-details/1350/))
+- Rated current: 16 A ([source](https://www.mennekes.de/industry/produkt-details/1350/))
+- Poles: 3 p ([source](https://www.mennekes.de/industry/produkt-details/1350/))
+- Voltage: 230 V ([source](https://www.mennekes.de/industry/produkt-details/1350/))
+- Clock position: 6 h ([source](https://www.mennekes.de/industry/produkt-details/1350/))
+- Frequency: 50–60 Hz ([source](https://www.mennekes.de/industry/produkt-details/1350/))
+- Connection technology: Schraubenlos - TwinCONTACT ([source](https://www.mennekes.de/industry/produkt-details/1350/))
+- Protection: IP44 ([source](https://www.mennekes.de/industry/produkt-details/1350/))
+- Flange: 62 × 62 mm ([source](https://www.mennekes.de/industry/produkt-details/1350/))
+- Fixing hole spacing: 47 × 47 mm ([source](https://www.mennekes.de/industry/produkt-details/1350/))
+- Weight: 100 g ([source](https://www.mennekes.de/industry/produkt-details/1350/))
+- Certifications: VDE, EAC, CB ([source](https://www.mennekes.de/industry/produkt-details/1350/))
+- Available files: PDF / ZIP ([source](https://www.mennekes.de/industry/produkt-details/1350/))
+
+## What the equipment does
+
+A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
+
+In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+
+Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- [MENNEKES official source](https://www.mennekes.de/industry/produkt-details/1350/)
+
+## Choosing a file
+
+Start with 1350. The files above belong to MENNEKES's Anbausteckdose mit TwinCONTACT 1350 resource; match any model or option suffix in the filename to your selected unit.
+Available here: ZIP. The original filename is STEP model 1350.
+
+## Preview
+
+![MENNEKES Anbausteckdose mit TwinCONTACT 1350: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mennekes-article-1350/native-f8f647228e21dc791fe72f27-zip?asset=a8a4b2a149013114340a4c8504385007067f5d49eda0006f67ef13c696a32971&view=thumb&v=996ef7e13ddfecfa)
+
+[View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/mennekes-article-1350). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
+
+## Equipment references and drawing guides
+
+- [Terminal strip assembly](https://eloragrid.ai/objects/terminal-strip)
+- [Cable gland](https://eloragrid.ai/objects/ga-cable-gland)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mennekes-article-1350)
+
+- STEP model 1350: public (public\_original); delivered format ZIP, contained formats STEP.
+Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+### STEP model 1350
+
+- Format: ZIP
+- Purpose: Manufacturer native CAD file
+- [Official source](https://www.mennekes.de/fileadmin/products_media/downloads/cad-daten/stp/1350_stp.zip)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mennekes-article-1350/native-f8f647228e21dc791fe72f27-zip)
+- Redistribution: unknown
+- Original SHA-256: f8f647228e21dc791fe72f27ad5d4bfb9085b9bdd7cac4d329c98a79ba750f1c
+- Original bytes: 1635412
+- Revision: Not recorded
+- Retrieved: 2026-11-26T05:13:33.253Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-26T09:23:33.309Z
+- Hosting attribution: MENNEKES
+- [Hosting evidence](https://www.mennekes.de/industry/produkt-details/1350/)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://www.mennekes.de/fileadmin/products_media/downloads/cad-daten/stp/1350_stp.zip)
+- [Rights evidence](https://www.mennekes.de/industry/produkt-details/1350/)
+- Delivery: original; ZIP; 1635412 bytes
+- Delivery SHA-256: f8f647228e21dc791fe72f27ad5d4bfb9085b9bdd7cac4d329c98a79ba750f1c
+
+<details>
+<summary>Archive members</summary>
+
+- 1350.stp
+
+</details>
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

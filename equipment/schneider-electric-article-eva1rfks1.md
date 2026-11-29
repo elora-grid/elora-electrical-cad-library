@@ -1,0 +1,107 @@
+# Schneider Electric — EVA1RFKS1 — EVlink Pro AC Metal Kit Enclosure for 1 Floor Standing Charging Station Steel
+
+Schneider Electric EVA1RFKS1 — EVlink Pro AC Metal Kit Enclosure for 1 Floor Standing Charging Station Steel. Steel kit enclosure for one floor-standing EVlink Pro AC Metal charging station. Manufacturer datasheet, equipment manual and CAD files for floor-standing charging station enclosure kit selection and layout, identified by part number EVA1RFKS1.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-eva1rfks1) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-eva1rfks1.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-eva1rfks1.json) · [Official manufacturer source](https://www.pdl.co.nz/products/electric-vehicle-chargers/evlink-pro-ac/kit-enclosure-for-1-floor-standing-charging-station-steel-eva1rfks1?itemno=EVA1RFKS1)
+
+- Category: Enclosures & hardware
+- Entry type: product
+- Part number: EVA1RFKS1
+- Formats: PDF, STEP
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-11-26T03:39:07.867Z
+
+Manufacturer files for the listed part number. Open the original files in compatible software. Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: EVA1RFKS1 — EVlink Pro AC Metal Kit Enclosure for 1 Floor Standing Charging Station Steel
+- Manufacturer: Schneider Electric
+- Resource type: Product
+- Part number: EVA1RFKS1
+- Manufacturer reference: EVA1RFKS1
+- Dimensions (H × W × D): 1360 × 390 × 180.3 mm
+- Net weight: 40 kg
+- Material: Steel
+- Available files: PDF / STEP
+- Listed file formats: PDF, STEP
+- Listed files: 1
+- Available previews: 1 interactive model variants
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-11-26
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: EVA1RFKS1 ([source](https://www.pdl.co.nz/products/electric-vehicle-chargers/evlink-pro-ac/kit-enclosure-for-1-floor-standing-charging-station-steel-eva1rfks1?itemno=EVA1RFKS1))
+- Dimensions (H × W × D): 1360 × 390 × 180.3 mm ([source](https://www.pdl.co.nz/products/electric-vehicle-chargers/evlink-pro-ac/kit-enclosure-for-1-floor-standing-charging-station-steel-eva1rfks1?itemno=EVA1RFKS1))
+- Net weight: 40 kg ([source](https://www.pdl.co.nz/products/electric-vehicle-chargers/evlink-pro-ac/kit-enclosure-for-1-floor-standing-charging-station-steel-eva1rfks1?itemno=EVA1RFKS1))
+- Material: Steel ([source](https://www.pdl.co.nz/products/electric-vehicle-chargers/evlink-pro-ac/kit-enclosure-for-1-floor-standing-charging-station-steel-eva1rfks1?itemno=EVA1RFKS1))
+- Available files: PDF / STEP ([source](https://www.pdl.co.nz/products/electric-vehicle-chargers/evlink-pro-ac/kit-enclosure-for-1-floor-standing-charging-station-steel-eva1rfks1?itemno=EVA1RFKS1))
+
+## What the equipment does
+
+An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
+
+In a substation marshalling cabinet, the enclosure houses terminals and interfaces between switchyard cables and control-building wiring.
+
+Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- [Schneider Electric official source](https://www.pdl.co.nz/products/electric-vehicle-chargers/evlink-pro-ac/kit-enclosure-for-1-floor-standing-charging-station-steel-eva1rfks1?itemno=EVA1RFKS1)
+
+## Choosing a file
+
+Start with EVA1RFKS1. The files above belong to Schneider Electric's EVA1RFKS1 — EVlink Pro AC Metal Kit Enclosure for 1 Floor Standing Charging Station Steel resource; match any model or option suffix in the filename to your selected unit.
+Available here: STEP. The original filename is EVlink Pro AC Metal floor-standing enclosure kit, one charge point, simplified 3D CAD.
+
+## Preview
+
+![Schneider Electric EVA1RFKS1 — EVlink Pro AC Metal Kit Enclosure for 1 Floor Standing Charging Station Steel: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/schneider-electric-article-eva1rfks1/native-32b6133a84406cc01a71ee04-step?asset=32b6133a84406cc01a71ee04b69767c94117fb93222f478a1f06286be6ba6df6&view=thumb&v=eae90b50b76bda4a)
+
+[View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-eva1rfks1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
+
+## Equipment references and drawing guides
+
+- [Wall-mounted junction enclosure](https://eloragrid.ai/objects/ga-wall-mounted-junction-enclosure)
+- [Floor-standing enclosure](https://eloragrid.ai/objects/ga-floor-standing-enclosure)
+- [Mounting plate](https://eloragrid.ai/objects/mounting-plate)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/schneider-electric-article-eva1rfks1)
+
+- EVlink Pro AC Metal floor-standing enclosure kit, one charge point, simplified 3D CAD: public (public\_original); delivered format STEP, contained formats STEP.
+Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+### EVlink Pro AC Metal floor-standing enclosure kit, one charge point, simplified 3D CAD
+
+- Format: STEP
+- Purpose: Manufacturer native CAD file
+- [Official source](https://download.se.com/files?p_Doc_Ref=EVA1RFKS1_3D-Simplified)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/schneider-electric-article-eva1rfks1/native-32b6133a84406cc01a71ee04-step)
+- Redistribution: unknown
+- Original SHA-256: 32b6133a84406cc01a71ee04b69767c94117fb93222f478a1f06286be6ba6df6
+- Original bytes: 127478
+- Revision: Not recorded
+- Retrieved: 2026-11-26T03:39:08.301Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-26T09:23:33.270Z
+- Hosting attribution: Schneider Electric
+- [Hosting evidence](https://www.pdl.co.nz/products/electric-vehicle-chargers/evlink-pro-ac/kit-enclosure-for-1-floor-standing-charging-station-steel-eva1rfks1?itemno=EVA1RFKS1)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://download.se.com/files?p_Doc_Ref=EVA1RFKS1_3D-Simplified)
+- [Rights evidence](https://www.pdl.co.nz/products/electric-vehicle-chargers/evlink-pro-ac/kit-enclosure-for-1-floor-standing-charging-station-steel-eva1rfks1?itemno=EVA1RFKS1)
+- Delivery: original; STEP; 127478 bytes
+- Delivery SHA-256: 32b6133a84406cc01a71ee04b69767c94117fb93222f478a1f06286be6ba6df6
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

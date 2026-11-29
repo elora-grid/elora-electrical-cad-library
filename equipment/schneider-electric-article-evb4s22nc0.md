@@ -1,0 +1,87 @@
+# Schneider Electric — EVB4S22NC0 — Charging station, Schneider Charge Pro, 1P-3P, 1xAtt. cable, 7.4-11-22kW, 16-32A
+
+Schneider Electric EVB4S22NC0 — Charging station, Schneider Charge Pro, 1P-3P, 1xAtt. cable, 7.4-11-22kW, 16-32A. Wall- or pedestal-mount charging station with one attached cable and Ethernet and Wi-Fi connectivity. Manufacturer datasheet and equipment manual for AC electric vehicle charging station selection and layout, identified by part number EVB4S22NC0.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evb4s22nc0) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evb4s22nc0.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evb4s22nc0.json) · [Official manufacturer source](https://www.se.com/sa/en/product/EVB4S22NC0/charging-station-schneider-charge-pro-1p3p-1xatt-cable-7-41122kw-1632a/)
+
+- Category: Auxiliary power & UPS
+- Entry type: product
+- Part number: EVB4S22NC0
+- Formats: PDF
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-11-26T03:41:42.767Z
+
+Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: EVB4S22NC0 — Charging station, Schneider Charge Pro, 1P-3P, 1xAtt. cable, 7.4-11-22kW, 16-32A
+- Manufacturer: Schneider Electric
+- Resource type: Product
+- Part number: EVB4S22NC0
+- Manufacturer reference: EVB4S22NC0
+- Charging power: 7.4 / 11 / 22 kW
+- Current: 16–32 A
+- Supply phases: 1P–3P
+- Cable configuration: 1 attached cable
+- Protection ratings: IP55, IK10
+- Standards: IEC 61851 ed. 3, IEC 62955
+- Available files: PDF
+- Listed file formats: PDF
+- Listed files: 0
+- Available previews: Manufacturer source / drawing request
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-11-26
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: EVB4S22NC0 ([source](https://www.se.com/sa/en/product/EVB4S22NC0/charging-station-schneider-charge-pro-1p3p-1xatt-cable-7-41122kw-1632a/))
+- Charging power: 7.4 / 11 / 22 kW ([source](https://www.se.com/sa/en/product/EVB4S22NC0/charging-station-schneider-charge-pro-1p3p-1xatt-cable-7-41122kw-1632a/))
+- Current: 16–32 A ([source](https://www.se.com/sa/en/product/EVB4S22NC0/charging-station-schneider-charge-pro-1p3p-1xatt-cable-7-41122kw-1632a/))
+- Supply phases: 1P–3P ([source](https://www.se.com/sa/en/product/EVB4S22NC0/charging-station-schneider-charge-pro-1p3p-1xatt-cable-7-41122kw-1632a/))
+- Cable configuration: 1 attached cable ([source](https://www.se.com/sa/en/product/EVB4S22NC0/charging-station-schneider-charge-pro-1p3p-1xatt-cable-7-41122kw-1632a/))
+- Protection ratings: IP55, IK10 ([source](https://www.se.com/sa/en/product/EVB4S22NC0/charging-station-schneider-charge-pro-1p3p-1xatt-cable-7-41122kw-1632a/))
+- Standards: IEC 61851 ed. 3, IEC 62955 ([source](https://www.se.com/sa/en/product/EVB4S22NC0/charging-station-schneider-charge-pro-1p3p-1xatt-cable-7-41122kw-1632a/))
+- Available files: PDF ([source](https://www.se.com/sa/en/product/EVB4S22NC0/charging-station-schneider-charge-pro-1p3p-1xatt-cable-7-41122kw-1632a/))
+
+## What the equipment does
+
+Conductors carry electrical power or signals between equipment. The drawing marks show which paths connect and which simply pass one another.
+
+In a substation control panel, the wiring diagram lets a technician trace a trip signal from a relay through terminals to the breaker circuit.
+
+Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- [Schneider Electric official source](https://www.se.com/sa/en/product/EVB4S22NC0/charging-station-schneider-charge-pro-1p3p-1xatt-cable-7-41122kw-1632a/)
+
+## Choosing a file
+
+Start with EVB4S22NC0. The files above belong to Schneider Electric's EVB4S22NC0 — Charging station, Schneider Charge Pro, 1P-3P, 1xAtt. cable, 7.4-11-22kW, 16-32A resource; match any model or option suffix in the filename to your selected unit.
+No individual CAD file is currently listed. Use the source or request drawings for your catalogue number.
+
+## Equipment references and drawing guides
+
+- [DIN-rail AC/DC power supply](https://eloragrid.ai/objects/ga-din-rail-ac-dc-power-supply)
+- [AC UPS cabinet](https://eloragrid.ai/objects/ga-ac-ups-cabinet)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/schneider-electric-article-evb4s22nc0)
+
+Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+No individual file listed. Browse the official source or Request CAD on the equipment page.
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

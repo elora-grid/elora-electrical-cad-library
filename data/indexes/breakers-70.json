@@ -2504,6 +2504,413 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290450",
       "recordPath": "equipment/eaton-article-290450.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290450.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848245",
+      "name": "LV848245 — Circuit breaker frame, MasterPact MTZ2 10H1 drawout for MicroLogic X, 1000A, 66kA/415VAC (Icu), 3P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848245",
+      "recordPath": "equipment/schneider-electric-article-lv848245.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848245.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848273",
+      "name": "LV848273 — Circuit breaker frame, MasterPact MTZ2 16H1 drawout for MicroLogic X, 1600A, 66kA/415VAC (Icu), 3P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848273",
+      "recordPath": "equipment/schneider-electric-article-lv848273.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848273.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848259",
+      "name": "LV848259 — Circuit breaker frame, MasterPact MTZ2 12H1 drawout for MicroLogic X, 1250A, 66kA/415VAC (Icu), 3P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848259",
+      "recordPath": "equipment/schneider-electric-article-lv848259.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848259.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848287",
+      "name": "LV848287 — Circuit breaker frame, MasterPact MTZ2 20H1 drawout for MicroLogic X, 2000A, 66kA/415VAC (Icu), 3P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848287",
+      "recordPath": "equipment/schneider-electric-article-lv848287.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848287.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848300",
+      "name": "LV848300 — Circuit breaker frame, MasterPact MTZ2 25H1 drawout for MicroLogic X, 2500A, 66kA/415VAC (Icu), 3P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848300",
+      "recordPath": "equipment/schneider-electric-article-lv848300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848300.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848312",
+      "name": "LV848312 — Circuit breaker frame, MasterPact MTZ2 32H1 drawout for MicroLogic X, 3200A, 66kA/415VAC (Icu), 3P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848312",
+      "recordPath": "equipment/schneider-electric-article-lv848312.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848312.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848322",
+      "name": "LV848322 — Circuit breaker frame, MasterPact MTZ2 40H1 drawout for MicroLogic X, 4000A, 66kA/415VAC (Icu), 3P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848322",
+      "recordPath": "equipment/schneider-electric-article-lv848322.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848322.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848339",
+      "name": "LV848339 — Circuit breaker frame, MasterPact MTZ3 40H1 drawout for MicroLogic X, 4000A, 100kA/415VAC (Icu), 4P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848339",
+      "recordPath": "equipment/schneider-electric-article-lv848339.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848339.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848261",
+      "name": "LV848261 — Circuit breaker frame, MasterPact MTZ2 12L1 drawout for MicroLogic X, 1250A, 150kA/415VAC (Icu), 3P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848261",
+      "recordPath": "equipment/schneider-electric-article-lv848261.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848261.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848275",
+      "name": "LV848275 — Circuit breaker frame, MasterPact MTZ2 16L1 drawout for MicroLogic X, 1600A, 150kA/415VAC (Icu), 3P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848275",
+      "recordPath": "equipment/schneider-electric-article-lv848275.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848275.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848289",
+      "name": "LV848289 — Circuit breaker frame, MasterPact MTZ2 20H3 drawout for MicroLogic X, 2000A, 150kA/415VAC (Icu), 3P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848289",
+      "recordPath": "equipment/schneider-electric-article-lv848289.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848289.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848314",
+      "name": "LV848314 — Circuit breaker frame, MasterPact MTZ2 32H3 drawout for MicroLogic X, 3200A, 150kA/415VAC (Icu), 3P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848314",
+      "recordPath": "equipment/schneider-electric-article-lv848314.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848314.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432490",
+      "name": "LV432490 — spreaders 45 mm to 52.5 mm pitch, ComPact NSX 400/630, 3 poles, set of 3 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432490",
+      "recordPath": "equipment/schneider-electric-article-lv432490.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432490.json"
+    },
+    {
+      "id": "schneider-electric-article-lv833209sp",
+      "name": "LV833209SP — Mechanical interlocking, MasterPact MTZ, 1 set of 2 interlocking cables, 2.5m, spare part",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv833209sp",
+      "recordPath": "equipment/schneider-electric-article-lv833209sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv833209sp.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847926sp",
+      "name": "LV847926SP — Mechanical interlocking, MasterPact MTZ2/MTZ3 fixed/drawout, cable interlocking, 1 adaptation fixture kit, spare part",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847926sp",
+      "recordPath": "equipment/schneider-electric-article-lv847926sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847926sp.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848121",
+      "name": "LV848121 — Circuit breaker frame, MasterPact MTZ3 63H1 fixed for MicroLogic X, 6300A, 100kA/415VAC (Icu), 4P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848121",
+      "recordPath": "equipment/schneider-electric-article-lv848121.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848121.json"
+    },
+    {
+      "id": "legrand-article-422008",
+      "name": "422008 — Disjoncteur magnétothermique DPX³630 pouvoir de coupure 36kA 400V~ - 4P - 500A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-422008",
+      "recordPath": "equipment/legrand-article-422008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-422008.json"
+    },
+    {
+      "id": "legrand-article-420010",
+      "name": "420010 — Disjoncteur magnétothermique DPX³160 pouvoir de coupure 16kA 400V~ - 4P - 16A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420010",
+      "recordPath": "equipment/legrand-article-420010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420010.json"
+    },
+    {
+      "id": "legrand-article-420002",
+      "name": "420002 — Disjoncteur magnétothermique DPX³160 pouvoir de coupure 16kA 400V~ - 3P - 40A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420002",
+      "recordPath": "equipment/legrand-article-420002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420002.json"
+    },
+    {
+      "id": "legrand-article-420219",
+      "name": "420219 — Disjoncteur magnétothermique DPX³250 pouvoir de coupure 25kA 400V~ - 4P - 250A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420219",
+      "recordPath": "equipment/legrand-article-420219.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420219.json"
+    },
+    {
+      "id": "legrand-article-422032",
+      "name": "422032 — Disjoncteur magnétothermique DPX³630 pouvoir de coupure 70kA 400V~ - 3P - 630A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-422032",
+      "recordPath": "equipment/legrand-article-422032.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-422032.json"
+    },
+    {
+      "id": "legrand-article-420006",
+      "name": "420006 — Disjoncteur magnétothermique DPX³160 pouvoir de coupure 16kA 400V~ - 3P - 125A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420006",
+      "recordPath": "equipment/legrand-article-420006.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420006.json"
+    },
+    {
+      "id": "legrand-article-420005",
+      "name": "420005 — Disjoncteur magnétothermique DPX³160 pouvoir de coupure 16kA 400V~ - 3P - 100A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420005",
+      "recordPath": "equipment/legrand-article-420005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420005.json"
+    },
+    {
+      "id": "legrand-article-420007",
+      "name": "420007 — Disjoncteur magnétothermique DPX³160 pouvoir de coupure 16kA 400V~ - 3P - 160A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420007",
+      "recordPath": "equipment/legrand-article-420007.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420007.json"
+    },
+    {
+      "id": "legrand-article-420044",
+      "name": "420044 — Disjoncteur magnétothermique DPX³160 pouvoir de coupure 25kA 400V~ - 3P - 80A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420044",
+      "recordPath": "equipment/legrand-article-420044.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420044.json"
+    },
+    {
+      "id": "legrand-article-420043",
+      "name": "420043 — Disjoncteur magnétothermique DPX³160 pouvoir de coupure 25kA 400V~ - 3P - 63A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420043",
+      "recordPath": "equipment/legrand-article-420043.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420043.json"
+    },
+    {
+      "id": "legrand-article-420046",
+      "name": "420046 — Disjoncteur magnétothermique DPX³160 pouvoir de coupure 25kA 400V~ - 3P - 125A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420046",
+      "recordPath": "equipment/legrand-article-420046.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420046.json"
+    },
+    {
+      "id": "legrand-article-420042",
+      "name": "420042 — Disjoncteur magnétothermique DPX³160 pouvoir de coupure 25kA 400V~ - 3P - 40A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420042",
+      "recordPath": "equipment/legrand-article-420042.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420042.json"
+    },
+    {
+      "id": "legrand-article-420041",
+      "name": "420041 — Disjoncteur magnétothermique DPX³160 pouvoir de coupure 25kA 400V~ - 3P - 25A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420041",
+      "recordPath": "equipment/legrand-article-420041.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420041.json"
+    },
+    {
+      "id": "legrand-article-420047",
+      "name": "420047 — Disjoncteur magnétothermique DPX³160 pouvoir de coupure 25kA 400V~ - 3P - 160A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420047",
+      "recordPath": "equipment/legrand-article-420047.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420047.json"
+    },
+    {
+      "id": "legrand-article-420011",
+      "name": "420011 — Disjoncteur magnétothermique DPX³160 pouvoir de coupure 16kA 400V~ - 4P - 25A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420011",
+      "recordPath": "equipment/legrand-article-420011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420011.json"
+    },
+    {
+      "id": "legrand-article-420012",
+      "name": "420012 — Disjoncteur magnétothermique DPX³160 pouvoir de coupure 16kA 400V~ - 4P - 40A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420012",
+      "recordPath": "equipment/legrand-article-420012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420012.json"
+    },
+    {
+      "id": "legrand-article-420045",
+      "name": "420045 — Disjoncteur magnétothermique DPX³160 pouvoir de coupure 25kA 400V~ - 3P - 100A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420045",
+      "recordPath": "equipment/legrand-article-420045.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420045.json"
+    },
+    {
+      "id": "legrand-article-420013",
+      "name": "420013 — Disjoncteur magnétothermique DPX³160 pouvoir de coupure 16kA 400V~ - 4P - 63A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420013",
+      "recordPath": "equipment/legrand-article-420013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420013.json"
     }
   ]
 }

@@ -1,0 +1,85 @@
+# GoodWe — DNS G4 Series — GW4.2K-DNS-G40
+
+GoodWe DNS G4 Series — GW4.2K-DNS-G40. Fourth-generation single-phase residential grid-tied inverter with two MPPTs. Manufacturer datasheet and equipment manual for grid-tied solar inverter selection and layout, identified by part number GW4.2K-DNS-G40.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw4-2k-dns-g40) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw4-2k-dns-g40.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw4-2k-dns-g40.json) · [Official manufacturer source](https://en.goodwe.com/dns-g4)
+
+- Category: Solar & inverters
+- Entry type: product
+- Part number: GW4.2K-DNS-G40
+- Formats: PDF
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-11-26T03:53:16.957Z
+
+Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: DNS G4 Series — GW4.2K-DNS-G40
+- Manufacturer: GoodWe
+- Resource type: Product
+- Part number: GW4.2K-DNS-G40
+- Manufacturer reference: GW4.2K-DNS-G40
+- Maximum input voltage: 600 V
+- Maximum input current per MPPT: 20 A
+- MPPTs / strings per MPPT: 2 / 1
+- Weight: 9.2 kg
+- Nominal output voltage: 220 / 230 / 240 V, L/N/PE
+- Available files: PDF
+- Listed file formats: PDF
+- Listed files: 0
+- Available previews: Manufacturer source / drawing request
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-11-26
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: GW4.2K-DNS-G40 ([source](https://en.goodwe.com/dns-g4))
+- Maximum input voltage: 600 V ([source](https://en.goodwe.com/dns-g4))
+- Maximum input current per MPPT: 20 A ([source](https://en.goodwe.com/dns-g4))
+- MPPTs / strings per MPPT: 2 / 1 ([source](https://en.goodwe.com/dns-g4))
+- Weight: 9.2 kg ([source](https://en.goodwe.com/dns-g4))
+- Nominal output voltage: 220 / 230 / 240 V, L/N/PE ([source](https://en.goodwe.com/dns-g4))
+- Available files: PDF ([source](https://en.goodwe.com/dns-g4))
+
+## What the equipment does
+
+Solar photovoltaic equipment turns light into DC electricity. Other equipment controls or converts that electricity for the connected system.
+
+In a microgrid, solar panels can feed an inverter that supplies AC loads and contributes to battery charging through the system's designed arrangement.
+
+Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- [GoodWe official source](https://en.goodwe.com/dns-g4)
+
+## Choosing a file
+
+Start with GW4.2K-DNS-G40. The files above belong to GoodWe's DNS G4 Series — GW4.2K-DNS-G40 resource; match any model or option suffix in the filename to your selected unit.
+No individual CAD file is currently listed. Use the source or request drawings for your catalogue number.
+
+## Equipment references and drawing guides
+
+- [PV inverter cabinet](https://eloragrid.ai/objects/ga-pv-inverter-cabinet)
+- [MPPT solar charge controller](https://eloragrid.ai/objects/ga-mppt-solar-charge-controller)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/goodwe-article-gw4-2k-dns-g40)
+
+Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+No individual file listed. Browse the official source or Request CAD on the equipment page.
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

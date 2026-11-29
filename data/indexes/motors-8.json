@@ -2619,6 +2619,395 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-6b605ec874",
       "recordPath": "equipment/abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-6b605ec874.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-6b605ec874.json"
+    },
+    {
+      "id": "danfoss-article-131b9897",
+      "name": "131B9897 — VLT® HVAC Drive FC-102, (P75K) 75 kW / 100 HP, Three phase, 380–480 VAC, IP21 / Type 1 Backplate, C2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b9897",
+      "recordPath": "equipment/danfoss-article-131b9897.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b9897.json"
+    },
+    {
+      "id": "danfoss-article-131b6731",
+      "name": "131B6731 — VLT® HVAC Drive FC-102, (P3K0) 3.0 kW / 4.0 HP, Three phase, 200–240 VAC, IP55 / Type 12, A5",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b6731",
+      "recordPath": "equipment/danfoss-article-131b6731.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b6731.json"
+    },
+    {
+      "id": "danfoss-article-134g8771",
+      "name": "134G8771 — FC-202N110T7E54H2XGCXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134g8771",
+      "recordPath": "equipment/danfoss-article-134g8771.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134g8771.json"
+    },
+    {
+      "id": "danfoss-article-134n8097",
+      "name": "134N8097 — FC-202N110T7E54H2TGRXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134n8097",
+      "recordPath": "equipment/danfoss-article-134n8097.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134n8097.json"
+    },
+    {
+      "id": "danfoss-article-134f0380",
+      "name": "134F0380 — VLT® HVAC Drive FC- 102, (N110) 110 KW / 150 HP, Three phase, 380 - 480 VAC, (E54) IP54 / Type 12, D1H",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134f0380",
+      "recordPath": "equipment/danfoss-article-134f0380.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134f0380.json"
+    },
+    {
+      "id": "danfoss-article-135x0608",
+      "name": "135X0608 — VLT® AQUA Drive FC-202, (N450) 450 kW / 600 HP, Three phase, 380–480 VAC, (E54) IP54 / Type 12, E1H",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-135x0608",
+      "recordPath": "equipment/danfoss-article-135x0608.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-135x0608.json"
+    },
+    {
+      "id": "danfoss-article-135x0609",
+      "name": "135X0609 — FC-202N450T7E54H2XGC7XXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-135x0609",
+      "recordPath": "equipment/danfoss-article-135x0609.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-135x0609.json"
+    },
+    {
+      "id": "danfoss-article-134g6276",
+      "name": "134G6276 — FC-202N250T7E20H2XGCXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134g6276",
+      "recordPath": "equipment/danfoss-article-134g6276.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134g6276.json"
+    },
+    {
+      "id": "danfoss-article-131f9315",
+      "name": "131F9315 — FC-302P5K5T2E20H1XGXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f9315",
+      "recordPath": "equipment/danfoss-article-131f9315.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f9315.json"
+    },
+    {
+      "id": "danfoss-article-132f0014",
+      "name": "132F0014 — VLT® Micro Drive FC- 51, (P2K2) 2.2 KW / 3.0 HP, Three phase, 200 - 240 VAC, (E20) IP20 / Chassis, M3-FRAME",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0014",
+      "recordPath": "equipment/danfoss-article-132f0014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0014.json"
+    },
+    {
+      "id": "danfoss-article-132f0016",
+      "name": "132F0016 — VLT® Micro Drive FC- 51, (P3K7) 3.7 KW / 5.0 HP, Three phase, 200 - 240 VAC, (E20) IP20 / Chassis, M3-FRAME",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0016",
+      "recordPath": "equipment/danfoss-article-132f0016.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0016.json"
+    },
+    {
+      "id": "danfoss-article-132f0002",
+      "name": "132F0002 — VLT® Micro Drive FC- 51, (PK37) 0.37 KW / 0.50 HP, Single phase, 200 - 240 VAC, (E20) IP20 / Chassis, M1-FRAME",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0002",
+      "recordPath": "equipment/danfoss-article-132f0002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0002.json"
+    },
+    {
+      "id": "danfoss-article-132f0003",
+      "name": "132F0003 — VLT® Micro Drive FC- 51, (PK75) 0.75 KW / 1.0 HP, Single phase, 200 - 240 VAC, (E20) IP20 / Chassis, M1-FRAME",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0003",
+      "recordPath": "equipment/danfoss-article-132f0003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0003.json"
+    },
+    {
+      "id": "danfoss-article-132f0017",
+      "name": "132F0017 — VLT® Micro Drive FC-51",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0017",
+      "recordPath": "equipment/danfoss-article-132f0017.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0017.json"
+    },
+    {
+      "id": "danfoss-article-132f0018",
+      "name": "132F0018 — VLT® Micro Drive FC-51",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0018",
+      "recordPath": "equipment/danfoss-article-132f0018.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0018.json"
+    },
+    {
+      "id": "danfoss-article-132f0024",
+      "name": "132F0024 — VLT® Micro Drive FC-51",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0024",
+      "recordPath": "equipment/danfoss-article-132f0024.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0024.json"
+    },
+    {
+      "id": "danfoss-article-132f0026",
+      "name": "132F0026 — VLT® Micro Drive FC-51",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0026",
+      "recordPath": "equipment/danfoss-article-132f0026.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0026.json"
+    },
+    {
+      "id": "danfoss-article-132f0030",
+      "name": "132F0030 — VLT® Micro Drive FC-51",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0030",
+      "recordPath": "equipment/danfoss-article-132f0030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0030.json"
+    },
+    {
+      "id": "danfoss-article-132f0005",
+      "name": "132F0005 — VLT® Micro Drive FC- 51, (P1K5) 1.5 KW / 2.0 HP, Single phase, 200 - 240 VAC, (E20) IP20 / Chassis, M2-FRAME",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0005",
+      "recordPath": "equipment/danfoss-article-132f0005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0005.json"
+    },
+    {
+      "id": "danfoss-article-132f0020",
+      "name": "132F0020 — VLT® Micro Drive FC-51",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0020",
+      "recordPath": "equipment/danfoss-article-132f0020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0020.json"
+    },
+    {
+      "id": "danfoss-article-132f0022",
+      "name": "132F0022 — VLT® Micro Drive FC-51",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0022",
+      "recordPath": "equipment/danfoss-article-132f0022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0022.json"
+    },
+    {
+      "id": "abb-article-3gbp091323-adb",
+      "name": "IE2 High Efficiency Cast Iron Motors, 2.2 kW, 400 V (3GBP091323-ADB)",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp091323-adb",
+      "recordPath": "equipment/abb-article-3gbp091323-adb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp091323-adb.json"
+    },
+    {
+      "id": "abb-article-3gbp092325-adb",
+      "name": "3GBP092325-ADB — ABB three-phase squirrel cage induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp092325-adb",
+      "recordPath": "equipment/abb-article-3gbp092325-adb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp092325-adb.json"
+    },
+    {
+      "id": "abb-article-3gbp111322-adb",
+      "name": "3GBP111322-ADB — M3BP 112MB 2",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp111322-adb",
+      "recordPath": "equipment/abb-article-3gbp111322-adb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp111322-adb.json"
+    },
+    {
+      "id": "abb-article-3gbp113322-bsb",
+      "name": "3GBP113322-BSB — ABB cast iron induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp113322-bsb",
+      "recordPath": "equipment/abb-article-3gbp113322-bsb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp113322-bsb.json"
+    },
+    {
+      "id": "abb-article-3gbp114101-bsb",
+      "name": "3GBP114101-BSB — ABB cast iron induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp114101-bsb",
+      "recordPath": "equipment/abb-article-3gbp114101-bsb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp114101-bsb.json"
+    },
+    {
+      "id": "abb-article-3gbp229221-bdg",
+      "name": "3GBP229221-BDG — M3BP 225SMB 2/4",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp229221-bdg",
+      "recordPath": "equipment/abb-article-3gbp229221-bdg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp229221-bdg.json"
+    },
+    {
+      "id": "abb-article-3gbp229222-adg",
+      "name": "3GBP229222-ADG — M3BP 225SMB 4/8",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp229222-adg",
+      "recordPath": "equipment/abb-article-3gbp229222-adg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp229222-adg.json"
+    },
+    {
+      "id": "abb-article-3gbp229228-adg",
+      "name": "3GBP229228-ADG — M3BP 225SMB 2-4 B3",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp229228-adg",
+      "recordPath": "equipment/abb-article-3gbp229228-adg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp229228-adg.json"
+    },
+    {
+      "id": "abb-article-3gbp251210-bsk",
+      "name": "3GBP251210-BSK — M3BP 250SMA 2",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp251210-bsk",
+      "recordPath": "equipment/abb-article-3gbp251210-bsk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp251210-bsk.json"
+    },
+    {
+      "id": "abb-article-3gbp283230-adg",
+      "name": "3GBP283230-ADG — ABB cast iron induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp283230-adg",
+      "recordPath": "equipment/abb-article-3gbp283230-adg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp283230-adg.json"
+    },
+    {
+      "id": "abb-article-3gbp183420-adl",
+      "name": "3GBP183420-ADL — M3BP 180MLB 6",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp183420-adl",
+      "recordPath": "equipment/abb-article-3gbp183420-adl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp183420-adl.json"
     }
   ]
 }

@@ -2296,6 +2296,61 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-bbae6552839371c74aedb267",
       "recordPath": "equipment/lovato-order-bbae6552839371c74aedb267.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-bbae6552839371c74aedb267.json"
+    },
+    {
+      "id": "mennekes-article-320011",
+      "name": "320011 — Prüfbox Typ F für Ladesysteme",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-320011",
+      "recordPath": "equipment/mennekes-article-320011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-320011.json"
+    },
+    {
+      "id": "mennekes-article-320014",
+      "name": "320014 — Testbox TwInlet Universal",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-320014",
+      "recordPath": "equipment/mennekes-article-320014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-320014.json"
+    },
+    {
+      "id": "mennekes-article-86004000",
+      "name": "86004000 — Fertigfundament Version 1",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-86004000",
+      "recordPath": "equipment/mennekes-article-86004000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-86004000.json"
+    },
+    {
+      "id": "mennekes-article-86005000",
+      "name": "86005000 — Fertigfundament Version 2",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-86005000",
+      "recordPath": "equipment/mennekes-article-86005000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-86005000.json"
+    },
+    {
+      "id": "mennekes-article-320013",
+      "name": "320013 — Testbox TwInlet type F",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-320013",
+      "recordPath": "equipment/mennekes-article-320013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-320013.json"
     }
   ]
 }

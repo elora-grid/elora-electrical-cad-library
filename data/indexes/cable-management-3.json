@@ -1624,6 +1624,1248 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199468",
       "recordPath": "equipment/eaton-article-199468.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199468.json"
+    },
+    {
+      "id": "obo-bettermann-article-6000062",
+      "name": "6000062 — Mesh cable tray GR-Magic® 35 G",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6000062",
+      "recordPath": "equipment/obo-bettermann-article-6000062.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6000062.json"
+    },
+    {
+      "id": "obo-bettermann-article-6000063",
+      "name": "6000063 — Mesh cable tray GR-Magic® 35 G",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6000063",
+      "recordPath": "equipment/obo-bettermann-article-6000063.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6000063.json"
+    },
+    {
+      "id": "obo-bettermann-article-6000064",
+      "name": "6000064 — Mesh cable tray GR-Magic® 35 G",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6000064",
+      "recordPath": "equipment/obo-bettermann-article-6000064.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6000064.json"
+    },
+    {
+      "id": "obo-bettermann-article-6000060",
+      "name": "6000060 — Mesh cable tray GR-Magic® 35 G",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6000060",
+      "recordPath": "equipment/obo-bettermann-article-6000060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6000060.json"
+    },
+    {
+      "id": "obo-bettermann-article-6001840",
+      "name": "6001840 — Cover for mesh cable tray, latchable FS",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6001840",
+      "recordPath": "equipment/obo-bettermann-article-6001840.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6001840.json"
+    },
+    {
+      "id": "obo-bettermann-article-6000066",
+      "name": "6000066 — Mesh cable tray GR-Magic® 35 G",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6000066",
+      "recordPath": "equipment/obo-bettermann-article-6000066.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6000066.json"
+    },
+    {
+      "id": "obo-bettermann-article-6016715",
+      "name": "6016715 — Corner connector G",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6016715",
+      "recordPath": "equipment/obo-bettermann-article-6016715.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6016715.json"
+    },
+    {
+      "id": "obo-bettermann-article-6036010",
+      "name": "6036010 — 45° bend 35 FT",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6036010",
+      "recordPath": "equipment/obo-bettermann-article-6036010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6036010.json"
+    },
+    {
+      "id": "obo-bettermann-article-6036510",
+      "name": "6036510 — 90° bend 35 FT",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6036510",
+      "recordPath": "equipment/obo-bettermann-article-6036510.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6036510.json"
+    },
+    {
+      "id": "obo-bettermann-article-6038010",
+      "name": "6038010 — T piece 35 FT",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6038010",
+      "recordPath": "equipment/obo-bettermann-article-6038010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6038010.json"
+    },
+    {
+      "id": "obo-bettermann-article-6042201",
+      "name": "6042201 — Add-on tee 35 FT",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6042201",
+      "recordPath": "equipment/obo-bettermann-article-6042201.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6042201.json"
+    },
+    {
+      "id": "obo-bettermann-article-6051340",
+      "name": "6051340 — Cover with turn buckle FT (DRL 100 FT)",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6051340",
+      "recordPath": "equipment/obo-bettermann-article-6051340.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6051340.json"
+    },
+    {
+      "id": "obo-bettermann-article-6053106",
+      "name": "6053106 — Cable tray MKS 35 FT (MKS 310 FT)",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6053106",
+      "recordPath": "equipment/obo-bettermann-article-6053106.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6053106.json"
+    },
+    {
+      "id": "obo-bettermann-article-6053203",
+      "name": "6053203 — Cable tray MKS 35 FT (MKS 320 FT)",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6053203",
+      "recordPath": "equipment/obo-bettermann-article-6053203.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6053203.json"
+    },
+    {
+      "id": "obo-bettermann-article-6053300",
+      "name": "6053300 — Cable tray MKS 35 FT (MKS 330 FT)",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6053300",
+      "recordPath": "equipment/obo-bettermann-article-6053300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6053300.json"
+    },
+    {
+      "id": "schneider-electric-article-eva1fwhs12",
+      "name": "EVA1FWHS12 — EVlink Pro AC Metal Cable Holder Installed on Side of Metal Kit Enclosure",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-eva1fwhs12",
+      "recordPath": "equipment/schneider-electric-article-eva1fwhs12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-eva1fwhs12.json"
+    },
+    {
+      "id": "legrand-article-0-201-23",
+      "name": "0 201 23 — Gaine à câbles externe XL³400 - 600x310x175mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-23",
+      "recordPath": "equipment/legrand-article-0-201-23.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-23.json"
+    },
+    {
+      "id": "legrand-article-0-201-27",
+      "name": "0 201 27 — Gaine à câbles externe XL³400 - 1200x310x175mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-27",
+      "recordPath": "equipment/legrand-article-0-201-27.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-27.json"
+    },
+    {
+      "id": "legrand-article-0-201-28",
+      "name": "0 201 28 — Gaine à câbles externe XL³400 - 1500x310x175mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-28",
+      "recordPath": "equipment/legrand-article-0-201-28.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-28.json"
+    },
+    {
+      "id": "legrand-article-0-201-38",
+      "name": "0 201 38 — Gaine à câbles externe XL³400 - 1600x310x175mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-38",
+      "recordPath": "equipment/legrand-article-0-201-38.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-38.json"
+    },
+    {
+      "id": "legrand-article-0-201-39",
+      "name": "0 201 39 — Gaine à câbles externe XL³400 - 1900x310x175mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-39",
+      "recordPath": "equipment/legrand-article-0-201-39.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-39.json"
+    },
+    {
+      "id": "niedax-article-rlvc-60-100",
+      "name": "RLVC 60.100 — Niedax perforated cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rlvc-60-100",
+      "recordPath": "equipment/niedax-article-rlvc-60-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rlvc-60-100.json"
+    },
+    {
+      "id": "niedax-article-rlvc-60-300",
+      "name": "RLVC 60.300 — Niedax cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rlvc-60-300",
+      "recordPath": "equipment/niedax-article-rlvc-60-300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rlvc-60-300.json"
+    },
+    {
+      "id": "niedax-article-mtc-54-300-f",
+      "name": "MTC 54.300 F — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-54-300-f",
+      "recordPath": "equipment/niedax-article-mtc-54-300-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-54-300-f.json"
+    },
+    {
+      "id": "niedax-article-grmb-50",
+      "name": "GRMB 50 — Mesh Tray Mounting Bracket",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-grmb-50",
+      "recordPath": "equipment/niedax-article-grmb-50.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-grmb-50.json"
+    },
+    {
+      "id": "niedax-article-gtka-50-s",
+      "name": "GTKA 50 S — Niedax wire mesh tray cable outlet plate",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-gtka-50-s",
+      "recordPath": "equipment/niedax-article-gtka-50-s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-gtka-50-s.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08776",
+      "name": "LVS08776 — Cable-tie support, PrismaSeT P, for enclosure W650, Set of 4",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08776",
+      "recordPath": "equipment/schneider-electric-article-lvs08776.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08776.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08778",
+      "name": "LVS08778 — Cable-tie support, PrismaSeT P, for enclosure W800, Set of 4",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08778",
+      "recordPath": "equipment/schneider-electric-article-lvs08778.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08778.json"
+    },
+    {
+      "id": "schneider-electric-article-knb160zfg100",
+      "name": "KNB160ZFG100 — Canalis KN - Kabelverloopsteun - 100mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-knb160zfg100",
+      "recordPath": "equipment/schneider-electric-article-knb160zfg100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-knb160zfg100.json"
+    },
+    {
+      "id": "obo-bettermann-article-6067301",
+      "name": "6067301 — Straight connector FT (RLVK 35 FT)",
+      "manufacturer": "OBO Bettermann",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6067301",
+      "recordPath": "equipment/obo-bettermann-article-6067301.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6067301.json"
+    },
+    {
+      "id": "niedax-article-mtce-54-300-v",
+      "name": "MTCE 54.300 V — Niedax wire mesh cable tray elbow",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtce-54-300-v",
+      "recordPath": "equipment/niedax-article-mtce-54-300-v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtce-54-300-v.json"
+    },
+    {
+      "id": "legrand-article-0-204-26",
+      "name": "0 204 26 — Kit gaine à câbles interne pour coffret XL³800 hauteur 1050mm ou 1095mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-26",
+      "recordPath": "equipment/legrand-article-0-204-26.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-26.json"
+    },
+    {
+      "id": "legrand-article-0-204-27",
+      "name": "0 204 27 — Kit gaine à câbles interne pour coffret XL³800 hauteur 1250mm ou 1295mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-27",
+      "recordPath": "equipment/legrand-article-0-204-27.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-27.json"
+    },
+    {
+      "id": "legrand-article-0-204-28",
+      "name": "0 204 28 — Kit gaine à câbles interne pour armoire XL³800 hauteur 1550mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-28",
+      "recordPath": "equipment/legrand-article-0-204-28.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-28.json"
+    },
+    {
+      "id": "legrand-article-020423",
+      "name": "020423 — Gaine à câbles externe latérale pour XL³800 - largeur 460mm et hauteur 1550mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020423",
+      "recordPath": "equipment/legrand-article-020423.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020423.json"
+    },
+    {
+      "id": "niedax-article-mtc-30-050-e4",
+      "name": "MTC 30.050 E4 — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-30-050-e4",
+      "recordPath": "equipment/niedax-article-mtc-30-050-e4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-30-050-e4.json"
+    },
+    {
+      "id": "niedax-article-mtc-30-050-f",
+      "name": "MTC 30.050 F — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-30-050-f",
+      "recordPath": "equipment/niedax-article-mtc-30-050-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-30-050-f.json"
+    },
+    {
+      "id": "niedax-article-mtc-30-050-v",
+      "name": "MTC 30.050 V — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-30-050-v",
+      "recordPath": "equipment/niedax-article-mtc-30-050-v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-30-050-v.json"
+    },
+    {
+      "id": "niedax-article-mtc-30-100-e3",
+      "name": "MTC 30.100 E3 — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-30-100-e3",
+      "recordPath": "equipment/niedax-article-mtc-30-100-e3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-30-100-e3.json"
+    },
+    {
+      "id": "niedax-article-mtc-30-100-e4",
+      "name": "MTC 30.100 E4 — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-30-100-e4",
+      "recordPath": "equipment/niedax-article-mtc-30-100-e4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-30-100-e4.json"
+    },
+    {
+      "id": "niedax-article-mtc-30-100-f",
+      "name": "MTC 30.100 F — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-30-100-f",
+      "recordPath": "equipment/niedax-article-mtc-30-100-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-30-100-f.json"
+    },
+    {
+      "id": "niedax-article-rl-35-050",
+      "name": "RL 35.050 KABELGOOT +KOPP. L=3",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rl-35-050",
+      "recordPath": "equipment/niedax-article-rl-35-050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rl-35-050.json"
+    },
+    {
+      "id": "niedax-article-mtc-54-600-f",
+      "name": "MTC 54.600 F — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-54-600-f",
+      "recordPath": "equipment/niedax-article-mtc-54-600-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-54-600-f.json"
+    },
+    {
+      "id": "niedax-article-mts-54-100-e3",
+      "name": "MTS 54.100 E3 — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mts-54-100-e3",
+      "recordPath": "equipment/niedax-article-mts-54-100-e3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mts-54-100-e3.json"
+    },
+    {
+      "id": "niedax-article-mts-54-150-f",
+      "name": "MTS 54.150 F — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mts-54-150-f",
+      "recordPath": "equipment/niedax-article-mts-54-150-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mts-54-150-f.json"
+    },
+    {
+      "id": "schneider-electric-article-eva5gh",
+      "name": "EVA5GH — Soporte para cables, Schneider Charge, fijado a la pared con 2 tornillos.",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-eva5gh",
+      "recordPath": "equipment/schneider-electric-article-eva5gh.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-eva5gh.json"
+    },
+    {
+      "id": "schneider-electric-article-evp1ph",
+      "name": "EVP1PH — EVlink parking - accessoire - support de câble",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evp1ph",
+      "recordPath": "equipment/schneider-electric-article-evp1ph.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evp1ph.json"
+    },
+    {
+      "id": "niedax-article-ksl-60-603-3-f",
+      "name": "KSL 60.603/3 F KABELLADDER L=3",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-ksl-60-603-3-f",
+      "recordPath": "equipment/niedax-article-ksl-60-603-3-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-ksl-60-603-3-f.json"
+    },
+    {
+      "id": "niedax-article-wwu-150-8",
+      "name": "WWU 150/8 MONTAGEHOEK",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-wwu-150-8",
+      "recordPath": "equipment/niedax-article-wwu-150-8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-wwu-150-8.json"
+    },
+    {
+      "id": "niedax-article-mtce-54-300-f",
+      "name": "MTCE 54.300 F — Niedax wire mesh cable tray elbow",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtce-54-300-f",
+      "recordPath": "equipment/niedax-article-mtce-54-300-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtce-54-300-f.json"
+    },
+    {
+      "id": "niedax-article-2996z-2-0-3-fl",
+      "name": "2996Z-2.0/3 FL — Niedax strut mounting channel",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-2996z-2-0-3-fl",
+      "recordPath": "equipment/niedax-article-2996z-2-0-3-fl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-2996z-2-0-3-fl.json"
+    },
+    {
+      "id": "niedax-article-2996z-2-0-3-sl",
+      "name": "2996Z-2.0/3 SL — Niedax strut mounting channel",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-2996z-2-0-3-sl",
+      "recordPath": "equipment/niedax-article-2996z-2-0-3-sl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-2996z-2-0-3-sl.json"
+    },
+    {
+      "id": "niedax-article-2996z-2-0-6-sl",
+      "name": "2996Z-2.0/6 SL — Niedax strut mounting channel",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-2996z-2-0-6-sl",
+      "recordPath": "equipment/niedax-article-2996z-2-0-6-sl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-2996z-2-0-6-sl.json"
+    },
+    {
+      "id": "niedax-article-2996z-3-fl",
+      "name": "2996Z/3 FL — Niedax strut mounting channel",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-2996z-3-fl",
+      "recordPath": "equipment/niedax-article-2996z-3-fl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-2996z-3-fl.json"
+    },
+    {
+      "id": "niedax-article-kltb-6",
+      "name": "KLTB 6 PROFIELKLEM",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-kltb-6",
+      "recordPath": "equipment/niedax-article-kltb-6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-kltb-6.json"
+    },
+    {
+      "id": "niedax-article-rbav-60-120",
+      "name": "RBAV 60.120 HOEKSTUK INSTELBAAR",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rbav-60-120",
+      "recordPath": "equipment/niedax-article-rbav-60-120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rbav-60-120.json"
+    },
+    {
+      "id": "niedax-article-rl-35-100",
+      "name": "RL 35.100 KABELGOOT +KOPP. L=3",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rl-35-100",
+      "recordPath": "equipment/niedax-article-rl-35-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rl-35-100.json"
+    },
+    {
+      "id": "niedax-article-rl-35-200",
+      "name": "RL 35.200 — Niedax perforated cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rl-35-200",
+      "recordPath": "equipment/niedax-article-rl-35-200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rl-35-200.json"
+    },
+    {
+      "id": "niedax-article-rl-35-250-f",
+      "name": "RL 35.250 F — Niedax perforated cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rl-35-250-f",
+      "recordPath": "equipment/niedax-article-rl-35-250-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rl-35-250-f.json"
+    },
+    {
+      "id": "niedax-article-rl-35-400",
+      "name": "RL 35.400 — Niedax perforated cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rl-35-400",
+      "recordPath": "equipment/niedax-article-rl-35-400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rl-35-400.json"
+    },
+    {
+      "id": "niedax-article-rl-85-500",
+      "name": "RL 85.500 KABELGOOT +KOPP. L=3",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rl-85-500",
+      "recordPath": "equipment/niedax-article-rl-85-500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rl-85-500.json"
+    },
+    {
+      "id": "niedax-article-rl-110-500",
+      "name": "RL 110.500 KABELGOOT +KOPP. L=3",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rl-110-500",
+      "recordPath": "equipment/niedax-article-rl-110-500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rl-110-500.json"
+    },
+    {
+      "id": "niedax-article-rl-110-550",
+      "name": "RL 110.550 KABELGOOT +KOPP. L=3",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rl-110-550",
+      "recordPath": "equipment/niedax-article-rl-110-550.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rl-110-550.json"
+    },
+    {
+      "id": "niedax-article-mtc-30-050-e3",
+      "name": "MTC 30.050 E3 — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-30-050-e3",
+      "recordPath": "equipment/niedax-article-mtc-30-050-e3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-30-050-e3.json"
+    },
+    {
+      "id": "niedax-article-mtc-30-150-f",
+      "name": "MTC 30.150 F STAALDRAADGOOT +KOPP. L=3",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-30-150-f",
+      "recordPath": "equipment/niedax-article-mtc-30-150-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-30-150-f.json"
+    },
+    {
+      "id": "niedax-article-mtc-30-300-v",
+      "name": "MTC 30.300 V — Niedax wire mesh tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-30-300-v",
+      "recordPath": "equipment/niedax-article-mtc-30-300-v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-30-300-v.json"
+    },
+    {
+      "id": "niedax-article-llk-40-040-c",
+      "name": "LLK 40.040 C KABELKAN.+DEKS L=2",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-llk-40-040-c",
+      "recordPath": "equipment/niedax-article-llk-40-040-c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-llk-40-040-c.json"
+    },
+    {
+      "id": "niedax-article-llk-60-100",
+      "name": "LLK 60.100 KABELKANAAL +DEKSEL L=2",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-llk-60-100",
+      "recordPath": "equipment/niedax-article-llk-60-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-llk-60-100.json"
+    },
+    {
+      "id": "niedax-article-rtsk-50-100",
+      "name": "RTSK 50.100 T-STUK",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rtsk-50-100",
+      "recordPath": "equipment/niedax-article-rtsk-50-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rtsk-50-100.json"
+    },
+    {
+      "id": "niedax-article-mtc-105-200-f",
+      "name": "MTC 105.200 F STAALDRAADGOOT +KOPP. L=3",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-105-200-f",
+      "recordPath": "equipment/niedax-article-mtc-105-200-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-105-200-f.json"
+    },
+    {
+      "id": "niedax-article-mts-105-500-f",
+      "name": "MTS 105.500 F — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mts-105-500-f",
+      "recordPath": "equipment/niedax-article-mts-105-500-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mts-105-500-f.json"
+    },
+    {
+      "id": "niedax-article-mts-105-600-v",
+      "name": "MTS 105.600 V — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mts-105-600-v",
+      "recordPath": "equipment/niedax-article-mts-105-600-v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mts-105-600-v.json"
+    },
+    {
+      "id": "niedax-article-mtsco-6-e3",
+      "name": "MTSCO 6 E3 — Niedax wire mesh cable tray connector",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtsco-6-e3",
+      "recordPath": "equipment/niedax-article-mtsco-6-e3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtsco-6-e3.json"
+    },
+    {
+      "id": "niedax-article-grc-60-200-e3",
+      "name": "GRC 60.200 E3 — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-grc-60-200-e3",
+      "recordPath": "equipment/niedax-article-grc-60-200-e3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-grc-60-200-e3.json"
+    },
+    {
+      "id": "niedax-article-grc-60-300-e3",
+      "name": "GRC 60.300 E3 — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-grc-60-300-e3",
+      "recordPath": "equipment/niedax-article-grc-60-300-e3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-grc-60-300-e3.json"
+    },
+    {
+      "id": "niedax-article-grc-60-500-e3",
+      "name": "GRC 60.500 E3 — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-grc-60-500-e3",
+      "recordPath": "equipment/niedax-article-grc-60-500-e3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-grc-60-500-e3.json"
+    },
+    {
+      "id": "niedax-article-mtc-54-600-v",
+      "name": "MTC 54.600 V — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-54-600-v",
+      "recordPath": "equipment/niedax-article-mtc-54-600-v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-54-600-v.json"
+    },
+    {
+      "id": "niedax-article-mts-54-100-f",
+      "name": "MTS 54.100 F — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mts-54-100-f",
+      "recordPath": "equipment/niedax-article-mts-54-100-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mts-54-100-f.json"
+    },
+    {
+      "id": "niedax-article-mts-54-100-v",
+      "name": "MTS 54.100 V — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mts-54-100-v",
+      "recordPath": "equipment/niedax-article-mts-54-100-v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mts-54-100-v.json"
+    },
+    {
+      "id": "niedax-article-mts-54-150-e3",
+      "name": "MTS 54.150 E3 — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mts-54-150-e3",
+      "recordPath": "equipment/niedax-article-mts-54-150-e3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mts-54-150-e3.json"
+    },
+    {
+      "id": "niedax-article-mts-54-150-v",
+      "name": "MTS 54.150 V — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mts-54-150-v",
+      "recordPath": "equipment/niedax-article-mts-54-150-v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mts-54-150-v.json"
+    },
+    {
+      "id": "niedax-article-grbp-6-f",
+      "name": "GRBP 6 F DRAADGOOTBEVESTIGING",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-grbp-6-f",
+      "recordPath": "equipment/niedax-article-grbp-6-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-grbp-6-f.json"
+    },
+    {
+      "id": "niedax-article-grbp-6-s",
+      "name": "GRBP 6 S DRAADGOOTBEVESTIGING",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-grbp-6-s",
+      "recordPath": "equipment/niedax-article-grbp-6-s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-grbp-6-s.json"
+    },
+    {
+      "id": "niedax-article-grhs-30-200-f",
+      "name": "GRHS 30/200 F OPHANGBEUGEL",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-grhs-30-200-f",
+      "recordPath": "equipment/niedax-article-grhs-30-200-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-grhs-30-200-f.json"
+    },
+    {
+      "id": "niedax-article-grc-60-300",
+      "name": "GRC 60.300 — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-grc-60-300",
+      "recordPath": "equipment/niedax-article-grc-60-300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-grc-60-300.json"
+    },
+    {
+      "id": "niedax-article-grv-6",
+      "name": "GRV 6 KOPPELING UNIVERSEEL",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-grv-6",
+      "recordPath": "equipment/niedax-article-grv-6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-grv-6.json"
+    },
+    {
+      "id": "niedax-article-gtekm-6x25",
+      "name": "GTEKM 6x25 AARDINGSKLEM",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-gtekm-6x25",
+      "recordPath": "equipment/niedax-article-gtekm-6x25.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-gtekm-6x25.json"
+    },
+    {
+      "id": "niedax-article-kslgs-60-203-s",
+      "name": "KSLGS 60.203 S — KSLGS 60.203 STIJG/VERVALSTUK",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-kslgs-60-203-s",
+      "recordPath": "equipment/niedax-article-kslgs-60-203-s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-kslgs-60-203-s.json"
+    },
+    {
+      "id": "niedax-article-klwc-11",
+      "name": "KLWC 11 SCHEIDINGSSCHOTHOUDER",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-klwc-11",
+      "recordPath": "equipment/niedax-article-klwc-11.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-klwc-11.json"
+    },
+    {
+      "id": "niedax-article-rw-35",
+      "name": "RW 35 SCHEIDINGSSCHOT L=3",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rw-35",
+      "recordPath": "equipment/niedax-article-rw-35.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rw-35.json"
+    },
+    {
+      "id": "niedax-article-rl-60-100-f",
+      "name": "RL 60.100 F KABELGOOT +KOPP. L=3",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rl-60-100-f",
+      "recordPath": "equipment/niedax-article-rl-60-100-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rl-60-100-f.json"
+    },
+    {
+      "id": "niedax-article-rl-60-150",
+      "name": "RL 60.150 KABELGOOT +KOPP. L=3",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rl-60-150",
+      "recordPath": "equipment/niedax-article-rl-60-150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rl-60-150.json"
+    },
+    {
+      "id": "niedax-article-llk-60-100-w",
+      "name": "LLK 60.100 W KABELKAN. +DEKSEL L=2",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-llk-60-100-w",
+      "recordPath": "equipment/niedax-article-llk-60-100-w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-llk-60-100-w.json"
+    },
+    {
+      "id": "niedax-article-lst-60",
+      "name": "LST 60 KOPPELING",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-lst-60",
+      "recordPath": "equipment/niedax-article-lst-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-lst-60.json"
+    },
+    {
+      "id": "niedax-article-luk-60-100",
+      "name": "LUK 60.100 KABELKANAAL +DEKSEL L=2",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-luk-60-100",
+      "recordPath": "equipment/niedax-article-luk-60-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-luk-60-100.json"
+    },
+    {
+      "id": "niedax-article-gr-60-100-e3",
+      "name": "GR 60.100 E3 — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-gr-60-100-e3",
+      "recordPath": "equipment/niedax-article-gr-60-100-e3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-gr-60-100-e3.json"
+    },
+    {
+      "id": "niedax-article-gr-60-150-e3",
+      "name": "GR 60.150 E3 — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-gr-60-150-e3",
+      "recordPath": "equipment/niedax-article-gr-60-150-e3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-gr-60-150-e3.json"
+    },
+    {
+      "id": "niedax-article-gr-60-200-e3",
+      "name": "GR 60.200 E3 — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-gr-60-200-e3",
+      "recordPath": "equipment/niedax-article-gr-60-200-e3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-gr-60-200-e3.json"
+    },
+    {
+      "id": "niedax-article-gr-60-300-e3",
+      "name": "GR 60.300 E3 — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-gr-60-300-e3",
+      "recordPath": "equipment/niedax-article-gr-60-300-e3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-gr-60-300-e3.json"
+    },
+    {
+      "id": "niedax-article-gr-60-400-e3",
+      "name": "GR 60.400 E3 — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-gr-60-400-e3",
+      "recordPath": "equipment/niedax-article-gr-60-400-e3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-gr-60-400-e3.json"
+    },
+    {
+      "id": "niedax-article-grc-60-060-e3",
+      "name": "GRC 60.060 E3 — Niedax C-shaped wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-grc-60-060-e3",
+      "recordPath": "equipment/niedax-article-grc-60-060-e3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-grc-60-060-e3.json"
+    },
+    {
+      "id": "niedax-article-grc-60-100",
+      "name": "GRC 60.100 — Niedax C-shaped wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-grc-60-100",
+      "recordPath": "equipment/niedax-article-grc-60-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-grc-60-100.json"
+    },
+    {
+      "id": "niedax-article-mtc-54-050-e4",
+      "name": "MTC 54.050 E4 — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-54-050-e4",
+      "recordPath": "equipment/niedax-article-mtc-54-050-e4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-54-050-e4.json"
+    },
+    {
+      "id": "niedax-article-mtc-54-050-f",
+      "name": "MTC 54.050 F — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-54-050-f",
+      "recordPath": "equipment/niedax-article-mtc-54-050-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-54-050-f.json"
+    },
+    {
+      "id": "niedax-article-mtc-54-050-v",
+      "name": "MTC 54.050 V — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-54-050-v",
+      "recordPath": "equipment/niedax-article-mtc-54-050-v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-54-050-v.json"
+    },
+    {
+      "id": "niedax-article-mtc-54-100-e3",
+      "name": "MTC 54.100 E3 — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-54-100-e3",
+      "recordPath": "equipment/niedax-article-mtc-54-100-e3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-54-100-e3.json"
+    },
+    {
+      "id": "niedax-article-mtc-54-100-f",
+      "name": "MTC 54.100 F — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-54-100-f",
+      "recordPath": "equipment/niedax-article-mtc-54-100-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-54-100-f.json"
+    },
+    {
+      "id": "niedax-article-mtc-54-100-v",
+      "name": "MTC 54.100 V — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-54-100-v",
+      "recordPath": "equipment/niedax-article-mtc-54-100-v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-54-100-v.json"
+    },
+    {
+      "id": "niedax-article-mtc-54-150-e3",
+      "name": "MTC 54.150 E3 — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-54-150-e3",
+      "recordPath": "equipment/niedax-article-mtc-54-150-e3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-54-150-e3.json"
+    },
+    {
+      "id": "niedax-article-mtc-54-150-f",
+      "name": "MTC 54.150 F — Niedax wire mesh cable tray",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-54-150-f",
+      "recordPath": "equipment/niedax-article-mtc-54-150-f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-54-150-f.json"
+    },
+    {
+      "id": "niedax-article-mtce-105-300-v",
+      "name": "MTCE 105.300 V — Niedax wire mesh cable tray elbow",
+      "manufacturer": "Niedax",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtce-105-300-v",
+      "recordPath": "equipment/niedax-article-mtce-105-300-v.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtce-105-300-v.json"
     }
   ]
 }

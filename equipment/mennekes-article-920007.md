@@ -1,0 +1,127 @@
+# MENNEKES — AMAXX® Steckdosenkombination mit FI Typ A 920007
+
+MENNEKES AMAXX® Steckdosenkombination mit FI Typ A 920007. Prewired, side-hinged combination with an AMAPLAST enclosure and insert and a transparent cover over the protective devices. Manufacturer datasheet, equipment manual and CAD files for industrial socket outlet combination selection and layout, identified by part number 920007.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/mennekes-article-920007) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920007.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920007.json) · [Official manufacturer source](https://www.mennekes.de/industry/produkt-details/920007/)
+
+- Category: Wiring & terminals
+- Entry type: product
+- Part number: 920007
+- Formats: PDF, ZIP
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-11-26T06:14:02.752Z
+
+Manufacturer files for the listed part number. Open the original files in compatible software. Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: AMAXX® Steckdosenkombination mit FI Typ A 920007
+- Manufacturer: MENNEKES
+- Resource type: Product
+- Part number: 920007
+- Manufacturer reference: 920007
+- CEE 16 A, 5 p, 400 V: 1
+- SCHUKO® 16 A, 230 V: 2
+- Fusing: 1 RCD 40 A, 4 p, 0.03 A and 2 MCBs 16 A, 1 p, C
+- Maximum pre-fuse: 16 A
+- InA: 16 A
+- RDF: 1
+- Feeder cable: 1 cable up to 5 × 10 mm²
+- Protection type: IP44
+- Height × width: 260 × 225 mm
+- Weight: 3200 g
+- Available files: PDF / ZIP
+- Listed file formats: PDF, ZIP
+- Listed files: 1
+- Available previews: 1 interactive model variants
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-11-26
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: 920007 ([source](https://www.mennekes.de/industry/produkt-details/920007/))
+- CEE 16 A, 5 p, 400 V: 1 ([source](https://www.mennekes.de/industry/produkt-details/920007/))
+- SCHUKO® 16 A, 230 V: 2 ([source](https://www.mennekes.de/industry/produkt-details/920007/))
+- Fusing: 1 RCD 40 A, 4 p, 0.03 A and 2 MCBs 16 A, 1 p, C ([source](https://www.mennekes.de/industry/produkt-details/920007/))
+- Maximum pre-fuse: 16 A ([source](https://www.mennekes.de/industry/produkt-details/920007/))
+- InA: 16 A ([source](https://www.mennekes.de/industry/produkt-details/920007/))
+- RDF: 1 ([source](https://www.mennekes.de/industry/produkt-details/920007/))
+- Feeder cable: 1 cable up to 5 × 10 mm² ([source](https://www.mennekes.de/industry/produkt-details/920007/))
+- Protection type: IP44 ([source](https://www.mennekes.de/industry/produkt-details/920007/))
+- Height × width: 260 × 225 mm ([source](https://www.mennekes.de/industry/produkt-details/920007/))
+- Weight: 3200 g ([source](https://www.mennekes.de/industry/produkt-details/920007/))
+- Available files: PDF / ZIP ([source](https://www.mennekes.de/industry/produkt-details/920007/))
+
+## What the equipment does
+
+A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
+
+In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+
+Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- [MENNEKES official source](https://www.mennekes.de/industry/produkt-details/920007/)
+
+## Choosing a file
+
+Start with 920007. The files above belong to MENNEKES's AMAXX® Steckdosenkombination mit FI Typ A 920007 resource; match any model or option suffix in the filename to your selected unit.
+Available here: ZIP. The original filename is 920007 STEP model.
+
+## Preview
+
+![MENNEKES AMAXX® Steckdosenkombination mit FI Typ A 920007: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mennekes-article-920007/native-e3bbde86a697b2662dfe4456-zip?asset=abc251277bfbedbdf8be87aec4429cf8479cf318ec3b88f9b25b06c0ae7f7ebd&view=thumb&v=bba806ea0faf7256)
+
+[View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/mennekes-article-920007). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
+
+## Equipment references and drawing guides
+
+- [Terminal strip assembly](https://eloragrid.ai/objects/terminal-strip)
+- [Cable gland](https://eloragrid.ai/objects/ga-cable-gland)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mennekes-article-920007)
+
+- 920007 STEP model: public (public\_original); delivered format ZIP, contained formats STEP.
+Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+### 920007 STEP model
+
+- Format: ZIP
+- Purpose: Manufacturer native CAD file
+- [Official source](https://www.mennekes.org/fileadmin/products_media/downloads/cad-daten/stp/920007_stp.zip)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mennekes-article-920007/native-e3bbde86a697b2662dfe4456-zip)
+- Redistribution: unknown
+- Original SHA-256: e3bbde86a697b2662dfe4456418d4d708602c08ad2d51d5ab0a8e4a914aafb42
+- Original bytes: 5940190
+- Revision: Not recorded
+- Retrieved: 2026-11-26T06:14:03.850Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-26T09:23:33.369Z
+- Hosting attribution: MENNEKES
+- [Hosting evidence](https://www.mennekes.de/industry/produkt-details/920007/)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://www.mennekes.org/fileadmin/products_media/downloads/cad-daten/stp/920007_stp.zip)
+- [Rights evidence](https://www.mennekes.de/industry/produkt-details/920007/)
+- Delivery: original; ZIP; 5940190 bytes
+- Delivery SHA-256: e3bbde86a697b2662dfe4456418d4d708602c08ad2d51d5ab0a8e4a914aafb42
+
+<details>
+<summary>Archive members</summary>
+
+- 920007.stp
+
+</details>
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

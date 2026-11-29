@@ -1334,6 +1334,895 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-b48058c8ced1e371675236e6",
       "recordPath": "equipment/eaton-article-b48058c8ced1e371675236e6.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-b48058c8ced1e371675236e6.json"
+    },
+    {
+      "id": "danfoss-article-130b2406",
+      "name": "130B2406 — MCC101A4K5T3E00A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b2406",
+      "recordPath": "equipment/danfoss-article-130b2406.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b2406.json"
+    },
+    {
+      "id": "danfoss-article-130b2819",
+      "name": "130B2819 — AHF-DA-304-380-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b2819",
+      "recordPath": "equipment/danfoss-article-130b2819.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b2819.json"
+    },
+    {
+      "id": "danfoss-article-130b2855",
+      "name": "130B2855 — AHF-DA-381-380-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b2855",
+      "recordPath": "equipment/danfoss-article-130b2855.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b2855.json"
+    },
+    {
+      "id": "danfoss-article-130b1111",
+      "name": "130B1111 — AHF-DA-040-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1111",
+      "recordPath": "equipment/danfoss-article-130b1111.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1111.json"
+    },
+    {
+      "id": "danfoss-article-130b1176",
+      "name": "130B1176 — AHF-DA-055-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1176",
+      "recordPath": "equipment/danfoss-article-130b1176.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1176.json"
+    },
+    {
+      "id": "danfoss-article-130b1180",
+      "name": "130B1180 — AHF-DA-066-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1180",
+      "recordPath": "equipment/danfoss-article-130b1180.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1180.json"
+    },
+    {
+      "id": "danfoss-article-130b1201",
+      "name": "130B1201 — AHF-DA-082-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1201",
+      "recordPath": "equipment/danfoss-article-130b1201.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1201.json"
+    },
+    {
+      "id": "danfoss-article-130b1204",
+      "name": "130B1204 — AHF-DA-096-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1204",
+      "recordPath": "equipment/danfoss-article-130b1204.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1204.json"
+    },
+    {
+      "id": "danfoss-article-130b1207",
+      "name": "130B1207 — AHF-DA-133-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1207",
+      "recordPath": "equipment/danfoss-article-130b1207.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1207.json"
+    },
+    {
+      "id": "danfoss-article-130b1213",
+      "name": "130B1213 — AHF-DA-171-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1213",
+      "recordPath": "equipment/danfoss-article-130b1213.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1213.json"
+    },
+    {
+      "id": "danfoss-article-130b1214",
+      "name": "130B1214 — AHF-DA-204-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1214",
+      "recordPath": "equipment/danfoss-article-130b1214.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1214.json"
+    },
+    {
+      "id": "danfoss-article-130b1228",
+      "name": "130B1228 — AHF-DA-480-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1228",
+      "recordPath": "equipment/danfoss-article-130b1228.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1228.json"
+    },
+    {
+      "id": "danfoss-article-130b1239",
+      "name": "130B1239 — AHF-DB-040-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1239",
+      "recordPath": "equipment/danfoss-article-130b1239.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1239.json"
+    },
+    {
+      "id": "danfoss-article-130b1241",
+      "name": "130B1241 — AHF-DB-066-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1241",
+      "recordPath": "equipment/danfoss-article-130b1241.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1241.json"
+    },
+    {
+      "id": "danfoss-article-130b1247",
+      "name": "130B1247 — AHF-DB-082-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1247",
+      "recordPath": "equipment/danfoss-article-130b1247.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1247.json"
+    },
+    {
+      "id": "danfoss-article-130b1248",
+      "name": "130B1248 — AHF-DB-096-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1248",
+      "recordPath": "equipment/danfoss-article-130b1248.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1248.json"
+    },
+    {
+      "id": "danfoss-article-130b1249",
+      "name": "130B1249 — AHF-DB-133-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1249",
+      "recordPath": "equipment/danfoss-article-130b1249.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1249.json"
+    },
+    {
+      "id": "danfoss-article-130b1484",
+      "name": "130B1484 — AHF-DA-019-460-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1484",
+      "recordPath": "equipment/danfoss-article-130b1484.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1484.json"
+    },
+    {
+      "id": "danfoss-article-130b1753",
+      "name": "130B1753 — AHF-DB-014-460-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1753",
+      "recordPath": "equipment/danfoss-article-130b1753.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1753.json"
+    },
+    {
+      "id": "danfoss-article-130b1756",
+      "name": "130B1756 — AHF-DB-031-460-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1756",
+      "recordPath": "equipment/danfoss-article-130b1756.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1756.json"
+    },
+    {
+      "id": "danfoss-article-130b1757",
+      "name": "130B1757 — AHF-DB-036-460-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1757",
+      "recordPath": "equipment/danfoss-article-130b1757.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1757.json"
+    },
+    {
+      "id": "danfoss-article-130b1758",
+      "name": "130B1758 — AHF-DB-048-460-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1758",
+      "recordPath": "equipment/danfoss-article-130b1758.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1758.json"
+    },
+    {
+      "id": "danfoss-article-130b1759",
+      "name": "130B1759 — AHF-DB-060-460-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1759",
+      "recordPath": "equipment/danfoss-article-130b1759.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1759.json"
+    },
+    {
+      "id": "danfoss-article-130b1760",
+      "name": "130B1760 — AHF-DB-073-460-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1760",
+      "recordPath": "equipment/danfoss-article-130b1760.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1760.json"
+    },
+    {
+      "id": "danfoss-article-130b1761",
+      "name": "130B1761 — AHF-DB-095-460-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1761",
+      "recordPath": "equipment/danfoss-article-130b1761.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1761.json"
+    },
+    {
+      "id": "danfoss-article-130b1762",
+      "name": "130B1762 — AHF-DB-118-460-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1762",
+      "recordPath": "equipment/danfoss-article-130b1762.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1762.json"
+    },
+    {
+      "id": "danfoss-article-130b2445",
+      "name": "130B2445 — AHF-DA-055-380-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b2445",
+      "recordPath": "equipment/danfoss-article-130b2445.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b2445.json"
+    },
+    {
+      "id": "danfoss-article-130b2873",
+      "name": "130B2873 — AHF-DB-480-380-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b2873",
+      "recordPath": "equipment/danfoss-article-130b2873.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b2873.json"
+    },
+    {
+      "id": "danfoss-article-130b3152",
+      "name": "130B3152 — AHF-DB-325-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b3152",
+      "recordPath": "equipment/danfoss-article-130b3152.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b3152.json"
+    },
+    {
+      "id": "danfoss-article-130b3156",
+      "name": "130B3156 — AHF-DB-325-380-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b3156",
+      "recordPath": "equipment/danfoss-article-130b3156.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b3156.json"
+    },
+    {
+      "id": "danfoss-article-130b5088",
+      "name": "130B5088 — AHF-DB-015-690-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5088",
+      "recordPath": "equipment/danfoss-article-130b5088.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5088.json"
+    },
+    {
+      "id": "danfoss-article-130b5089",
+      "name": "130B5089 — AHF-DB-020-690-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5089",
+      "recordPath": "equipment/danfoss-article-130b5089.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5089.json"
+    },
+    {
+      "id": "danfoss-article-130b5090",
+      "name": "130B5090 — AHF-DB-024-690-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5090",
+      "recordPath": "equipment/danfoss-article-130b5090.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5090.json"
+    },
+    {
+      "id": "danfoss-article-130b5125",
+      "name": "130B5125 — AHF-DB-036-690-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5125",
+      "recordPath": "equipment/danfoss-article-130b5125.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5125.json"
+    },
+    {
+      "id": "danfoss-article-130b5144",
+      "name": "130B5144 — AHF-DB-050-690-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5144",
+      "recordPath": "equipment/danfoss-article-130b5144.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5144.json"
+    },
+    {
+      "id": "danfoss-article-130b5169",
+      "name": "130B5169 — AHF-DB-077-690-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5169",
+      "recordPath": "equipment/danfoss-article-130b5169.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5169.json"
+    },
+    {
+      "id": "danfoss-article-130b5246",
+      "name": "130B5246 — AHF-DB-015-600-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5246",
+      "recordPath": "equipment/danfoss-article-130b5246.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5246.json"
+    },
+    {
+      "id": "danfoss-article-130b5247",
+      "name": "130B5247 — AHF-DB-020-600-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5247",
+      "recordPath": "equipment/danfoss-article-130b5247.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5247.json"
+    },
+    {
+      "id": "danfoss-article-130b5248",
+      "name": "130B5248 — AHF-DB-024-600-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5248",
+      "recordPath": "equipment/danfoss-article-130b5248.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5248.json"
+    },
+    {
+      "id": "danfoss-article-130b5249",
+      "name": "130B5249 — AHF-DB-029-600-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5249",
+      "recordPath": "equipment/danfoss-article-130b5249.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5249.json"
+    },
+    {
+      "id": "danfoss-article-130b5250",
+      "name": "130B5250 — AHF-DB-036-600-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5250",
+      "recordPath": "equipment/danfoss-article-130b5250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5250.json"
+    },
+    {
+      "id": "danfoss-article-130b5255",
+      "name": "130B5255 — AHF-DB-109-600-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5255",
+      "recordPath": "equipment/danfoss-article-130b5255.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5255.json"
+    },
+    {
+      "id": "danfoss-article-130b2488",
+      "name": "130B2488 — AHF-DA-082-380-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b2488",
+      "recordPath": "equipment/danfoss-article-130b2488.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b2488.json"
+    },
+    {
+      "id": "abb-article-acs580-04-505a-4",
+      "name": "ACS580-04-505A-4 — ABB variable frequency drive module",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-04-505a-4",
+      "recordPath": "equipment/abb-article-acs580-04-505a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-04-505a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-04-585a-4",
+      "name": "ACS580-04-585A-4 — ABB variable frequency drive module",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-04-585a-4",
+      "recordPath": "equipment/abb-article-acs580-04-585a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-04-585a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-04-650a-4",
+      "name": "ACS580-04-650A-4 — ABB variable frequency drive module",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-04-650a-4",
+      "recordPath": "equipment/abb-article-acs580-04-650a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-04-650a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-04-725a-4",
+      "name": "ACS580-04-725A-4 — ABB variable frequency drive module",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-04-725a-4",
+      "recordPath": "equipment/abb-article-acs580-04-725a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-04-725a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-04-820a-4",
+      "name": "ACS580-04-820A-4 — ABB variable frequency drive module",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-04-820a-4",
+      "recordPath": "equipment/abb-article-acs580-04-820a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-04-820a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-04-880a-4",
+      "name": "ACS580-04-880A-4 — ABB variable frequency drive module",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-04-880a-4",
+      "recordPath": "equipment/abb-article-acs580-04-880a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-04-880a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-07-0145a-4",
+      "name": "ACS580-07-0145A-4 — ABB cabinet-built variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-07-0145a-4",
+      "recordPath": "equipment/abb-article-acs580-07-0145a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-07-0145a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-07-0169a-4",
+      "name": "ACS580-07-0169A-4 — ABB cabinet-built variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-07-0169a-4",
+      "recordPath": "equipment/abb-article-acs580-07-0169a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-07-0169a-4.json"
+    },
+    {
+      "id": "mennekes-article-18626",
+      "name": "18626 — Zähler (Modbus RTU) für Lastmanagement",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18626",
+      "recordPath": "equipment/mennekes-article-18626.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18626.json"
+    },
+    {
+      "id": "danfoss-article-175u3000",
+      "name": "175U3000 — MCE101A1K20P100RE54CAW",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-175u3000",
+      "recordPath": "equipment/danfoss-article-175u3000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-175u3000.json"
+    },
+    {
+      "id": "danfoss-article-130b1027",
+      "name": "130B1027 — AHF-DA-010-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1027",
+      "recordPath": "equipment/danfoss-article-130b1027.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1027.json"
+    },
+    {
+      "id": "danfoss-article-130b1058",
+      "name": "130B1058 — AHF-DA-014-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1058",
+      "recordPath": "equipment/danfoss-article-130b1058.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1058.json"
+    },
+    {
+      "id": "danfoss-article-130b1059",
+      "name": "130B1059 — AHF-DA-022-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1059",
+      "recordPath": "equipment/danfoss-article-130b1059.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1059.json"
+    },
+    {
+      "id": "danfoss-article-130b1089",
+      "name": "130B1089 — AHF-DA-029-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1089",
+      "recordPath": "equipment/danfoss-article-130b1089.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1089.json"
+    },
+    {
+      "id": "danfoss-article-130b1094",
+      "name": "130B1094 — AHF-DA-034-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1094",
+      "recordPath": "equipment/danfoss-article-130b1094.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1094.json"
+    },
+    {
+      "id": "danfoss-article-130b5196",
+      "name": "130B5196 — AHF-DB-155-690-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5196",
+      "recordPath": "equipment/danfoss-article-130b5196.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5196.json"
+    },
+    {
+      "id": "danfoss-article-130b5199",
+      "name": "130B5199 — AHF-DB-296-690-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5199",
+      "recordPath": "equipment/danfoss-article-130b5199.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5199.json"
+    },
+    {
+      "id": "danfoss-article-130b5212",
+      "name": "130B5212 — AHF-DA-015-600-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5212",
+      "recordPath": "equipment/danfoss-article-130b5212.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5212.json"
+    },
+    {
+      "id": "danfoss-article-130b5213",
+      "name": "130B5213 — AHF-DA-020-600-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5213",
+      "recordPath": "equipment/danfoss-article-130b5213.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5213.json"
+    },
+    {
+      "id": "danfoss-article-130b5221",
+      "name": "130B5221 — AHF-DA-109-600-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5221",
+      "recordPath": "equipment/danfoss-article-130b5221.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5221.json"
+    },
+    {
+      "id": "danfoss-article-130b5223",
+      "name": "130B5223 — AHF-DA-155-600-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5223",
+      "recordPath": "equipment/danfoss-article-130b5223.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5223.json"
+    },
+    {
+      "id": "danfoss-article-130b5227",
+      "name": "130B5227 — AHF-DA-366-600-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5227",
+      "recordPath": "equipment/danfoss-article-130b5227.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5227.json"
+    },
+    {
+      "id": "danfoss-article-130b5228",
+      "name": "130B5228 — AHF-DA-395-600-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5228",
+      "recordPath": "equipment/danfoss-article-130b5228.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5228.json"
+    },
+    {
+      "id": "danfoss-article-130b5259",
+      "name": "130B5259 — AHF-DB-240-600-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5259",
+      "recordPath": "equipment/danfoss-article-130b5259.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5259.json"
+    },
+    {
+      "id": "danfoss-article-130b5260",
+      "name": "130B5260 — AHF-DB-296-600-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5260",
+      "recordPath": "equipment/danfoss-article-130b5260.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5260.json"
+    },
+    {
+      "id": "danfoss-article-130b5281",
+      "name": "130B5281 — AHF-DA-020-690-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5281",
+      "recordPath": "equipment/danfoss-article-130b5281.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5281.json"
+    },
+    {
+      "id": "danfoss-article-130b5283",
+      "name": "130B5283 — AHF-DA-029-690-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5283",
+      "recordPath": "equipment/danfoss-article-130b5283.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5283.json"
+    },
+    {
+      "id": "danfoss-article-130b5284",
+      "name": "130B5284 — AHF-DA-036-690-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5284",
+      "recordPath": "equipment/danfoss-article-130b5284.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5284.json"
+    },
+    {
+      "id": "danfoss-article-130b1215",
+      "name": "130B1215 — AHF-DA-251-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1215",
+      "recordPath": "equipment/danfoss-article-130b1215.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1215.json"
+    },
+    {
+      "id": "danfoss-article-130b1216",
+      "name": "130B1216 — AHF-DA-304-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1216",
+      "recordPath": "equipment/danfoss-article-130b1216.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1216.json"
+    },
+    {
+      "id": "danfoss-article-130b1260",
+      "name": "130B1260 — AHF-DB-381-400-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1260",
+      "recordPath": "equipment/danfoss-article-130b1260.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1260.json"
+    },
+    {
+      "id": "danfoss-article-130b1493",
+      "name": "130B1493 — AHF-DA-095-460-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1493",
+      "recordPath": "equipment/danfoss-article-130b1493.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1493.json"
+    },
+    {
+      "id": "danfoss-article-130b1495",
+      "name": "130B1495 — AHF-DA-154-460-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1495",
+      "recordPath": "equipment/danfoss-article-130b1495.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1495.json"
+    },
+    {
+      "id": "danfoss-article-130b1497",
+      "name": "130B1497 — AHF-DA-231-460-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1497",
+      "recordPath": "equipment/danfoss-article-130b1497.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1497.json"
+    },
+    {
+      "id": "danfoss-article-130b1498",
+      "name": "130B1498 — AHF-DA-291-460-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1498",
+      "recordPath": "equipment/danfoss-article-130b1498.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1498.json"
+    },
+    {
+      "id": "danfoss-article-130b1752",
+      "name": "130B1752 — AHF-DB-010-460-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1752",
+      "recordPath": "equipment/danfoss-article-130b1752.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1752.json"
+    },
+    {
+      "id": "danfoss-article-130b5172",
+      "name": "130B5172 — AHF-DB-109-690-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5172",
+      "recordPath": "equipment/danfoss-article-130b5172.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5172.json"
     }
   ]
 }

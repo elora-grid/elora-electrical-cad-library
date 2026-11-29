@@ -1,0 +1,114 @@
+# Hammond Power Solutions — HPS Tribune DM550JC
+
+Hammond Power Solutions HPS Tribune DM550JC. Aluminum-wound, three-phase drive isolation transformer. Manufacturer equipment manual and CAD files for drive isolation transformer selection and layout, identified by part number DM550JC.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm550jc) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm550jc.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm550jc.json) · [Official manufacturer source](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency)
+
+- Category: Transformers & earthing
+- Entry type: product
+- Part number: DM550JC
+- Formats: PDF
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-11-26T02:54:22.669Z
+
+Manufacturer files for the listed part number. Open the original files in compatible software. Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: HPS Tribune DM550JC
+- Manufacturer: Hammond Power Solutions
+- Resource type: Product
+- Part number: DM550JC
+- Manufacturer reference: DM550JC
+- Rated power: 550 kVA
+- Primary voltage: 460 V delta
+- Secondary voltage: 230 V wye
+- Frequency: 60 Hz
+- Case style: NJ2
+- Dimensions (W × D × H): 48.50 × 38.40 × 59.00 in
+- Approximate weight: 2350 lb
+- Available files: PDF
+- Listed file formats: PDF
+- Listed files: 1
+- Available previews: 1 drawing previews
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-11-26
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: DM550JC ([source](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency))
+- Rated power: 550 kVA ([source](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency))
+- Primary voltage: 460 V delta ([source](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency))
+- Secondary voltage: 230 V wye ([source](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency))
+- Frequency: 60 Hz ([source](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency))
+- Case style: NJ2 ([source](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency))
+- Dimensions (W × D × H): 48.50 × 38.40 × 59.00 in ([source](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency))
+- Approximate weight: 2350 lb ([source](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency))
+- Available files: PDF ([source](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency))
+
+## What the equipment does
+
+A transformer transfers electrical energy between coils of wire, commonly to change an AC supply from one voltage to another.
+
+In a microgrid substation, a transformer can connect a lower-voltage generator or inverter system to a higher-voltage distribution network.
+
+Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- [Hammond Power Solutions official source](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency)
+
+## Choosing a file
+
+Start with DM550JC. The files above belong to Hammond Power Solutions's HPS Tribune DM550JC resource; match any model or option suffix in the filename to your selected unit.
+Available here: PDF. The original filename is HPS NJ2-N3R enclosure outline.
+
+## Preview
+
+![Hammond Power Solutions HPS Tribune DM550JC: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/hammond-power-solutions-article-dm550jc/native-bd59e0f8391e72a2e7fea7bb-pdf?asset=bd59e0f8391e72a2e7fea7bb32620b9bdf38afb0f112b052080fb1bf6bd2bc8f-0eb236e50de35c59)
+
+[View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm550jc). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
+
+## Equipment references and drawing guides
+
+- [Transformer envelope](https://eloragrid.ai/objects/transformer-envelope)
+- [Control transformer](https://eloragrid.ai/objects/ga-control-transformer)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/hammond-power-solutions-article-dm550jc)
+
+- HPS NJ2-N3R enclosure outline: public (public\_original); delivered format PDF, contained formats PDF.
+Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+### HPS NJ2-N3R enclosure outline
+
+- Format: PDF
+- Purpose: Manufacturer dimension drawing
+- [Official source](https://engprd01.hammondpowersolutions.com/encl/pn/NJ2-N3R/pdf)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/hammond-power-solutions-article-dm550jc/native-bd59e0f8391e72a2e7fea7bb-pdf)
+- Redistribution: unknown
+- Original SHA-256: bd59e0f8391e72a2e7fea7bb32620b9bdf38afb0f112b052080fb1bf6bd2bc8f
+- Original bytes: 50954
+- Revision: Not recorded
+- Retrieved: 2026-11-26T02:54:23.613Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-26T09:23:33.242Z
+- Hosting attribution: Hammond Power Solutions
+- [Hosting evidence](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://engprd01.hammondpowersolutions.com/encl/pn/NJ2-N3R/pdf)
+- [Rights evidence](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency)
+- Delivery: original; PDF; 50954 bytes
+- Delivery SHA-256: bd59e0f8391e72a2e7fea7bb32620b9bdf38afb0f112b052080fb1bf6bd2bc8f
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

@@ -1,0 +1,106 @@
+# ABB — 3GBP113322-BSB — ABB cast iron induction motor
+
+ABB 3GBP113322-BSB — ABB cast iron induction motor. IE2 High Efficiency Cast Iron Motors, 2.2 kW, 400 V (3GBP113322-BSB). Manufacturer equipment manual and CAD files for cast iron induction motor selection and layout, identified by part number 3GBP113322-BSB.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp113322-bsb) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp113322-bsb.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp113322-bsb.json) · [Official manufacturer source](https://www.abb.com/global/en/products/3gbp113322-bsb)
+
+- Category: Motors & drives
+- Entry type: product
+- Part number: 3GBP113322-BSB
+- Formats: PDF
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-11-25T09:38:21.499Z
+
+Manufacturer files for the listed part number. Open the original files in compatible software. Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: 3GBP113322-BSB — ABB cast iron induction motor
+- Manufacturer: ABB
+- Resource type: Product
+- Part number: 3GBP113322-BSB
+- Manufacturer reference: 3GBP113322-BSB
+- Rated output: 2.2 kW
+- Voltage: 400 V
+- Efficiency class: IE2
+- Available files: PDF
+- Listed file formats: PDF
+- Listed files: 1
+- Available previews: 1 drawing previews
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-11-25
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: 3GBP113322-BSB ([source](https://www.abb.com/global/en/products/3gbp113322-bsb))
+- Rated output: 2.2 kW ([source](https://www.abb.com/global/en/products/3gbp113322-bsb))
+- Voltage: 400 V ([source](https://www.abb.com/global/en/products/3gbp113322-bsb))
+- Efficiency class: IE2 ([source](https://www.abb.com/global/en/products/3gbp113322-bsb))
+- Available files: PDF ([source](https://www.abb.com/global/en/products/3gbp113322-bsb))
+
+## What the equipment does
+
+A motor turns electrical energy into movement, usually rotation of a shaft.
+
+In a switchroom ventilation system, the motor turns the fan that moves cooling air through the room.
+
+Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- [ABB official source](https://www.abb.com/global/en/products/3gbp113322-bsb)
+
+## Choosing a file
+
+Start with 3GBP113322-BSB. The files above belong to ABB's 3GBP113322-BSB — ABB cast iron induction motor resource; match any model or option suffix in the filename to your selected unit.
+Available here: PDF. The original filename is ABB M3BP 112M B5 FF215 Dimension Print.
+
+## Preview
+
+![ABB 3GBP113322-BSB — ABB cast iron induction motor: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-article-3gbp113322-bsb/native-4bbf9a41be163213ff231362-pdf?asset=4bbf9a41be163213ff23136241837131a8bd91acd075b943c50abd9747e920f1-0eb236e50de35c59)
+
+[View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp113322-bsb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
+
+## Equipment references and drawing guides
+
+- [Motor control centre lineup](https://eloragrid.ai/objects/ga-motor-control-centre-lineup)
+- [Withdrawable motor feeder unit](https://eloragrid.ai/objects/ga-withdrawable-motor-feeder-unit)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-article-3gbp113322-bsb)
+
+- ABB M3BP 112M B5 FF215 Dimension Print: public (public\_original); delivered format PDF, contained formats PDF.
+Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+### ABB M3BP 112M B5 FF215 Dimension Print
+
+- Format: PDF
+- Purpose: Manufacturer dimension drawing
+- [Official source](https://library.e.abb.com/public/b1d74d9e347b4088a0e69e417d7881be/G_3GZF500011-40_G.pdf?x-sign=I0lNdNH4oEp5pCEDRpa%2FkjZrcOAp0dy5c6jcG%2Fs%2FnxlA2TWnM%2BhM2HNgC%2FEt6WD%2F)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-article-3gbp113322-bsb/native-4bbf9a41be163213ff231362-pdf)
+- Redistribution: unknown
+- Original SHA-256: 4bbf9a41be163213ff23136241837131a8bd91acd075b943c50abd9747e920f1
+- Original bytes: 105932
+- Revision: Not recorded
+- Retrieved: 2026-11-25T09:38:21.660Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-26T09:23:33.227Z
+- Hosting attribution: ABB
+- [Hosting evidence](https://www.abb.com/global/en/products/3gbp113322-bsb)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://library.e.abb.com/public/b1d74d9e347b4088a0e69e417d7881be/G_3GZF500011-40_G.pdf?x-sign=I0lNdNH4oEp5pCEDRpa%2FkjZrcOAp0dy5c6jcG%2Fs%2FnxlA2TWnM%2BhM2HNgC%2FEt6WD%2F)
+- [Rights evidence](https://www.abb.com/global/en/products/3gbp113322-bsb)
+- Delivery: original; PDF; 105932 bytes
+- Delivery SHA-256: 4bbf9a41be163213ff23136241837131a8bd91acd075b943c50abd9747e920f1
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

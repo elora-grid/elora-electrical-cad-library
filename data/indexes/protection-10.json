@@ -1226,6 +1226,732 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-178779",
       "recordPath": "equipment/eaton-article-178779.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-178779.json"
+    },
+    {
+      "id": "schneider-electric-article-lv431485",
+      "name": "LV431485 — MicroLogic 2.2 G trip unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431485",
+      "recordPath": "equipment/schneider-electric-article-lv431485.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431485.json"
+    },
+    {
+      "id": "schneider-electric-article-lv430506",
+      "name": "LV430506 — trip unit Micrologic 6.2E, Compact NSX 160/250, LSIG distribution protections, electronic, 160 A rating, 3P 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv430506",
+      "recordPath": "equipment/schneider-electric-article-lv430506.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv430506.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847280",
+      "name": "LV847280 — Micrologic 2.0 X control unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847280",
+      "recordPath": "equipment/schneider-electric-article-lv847280.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847280.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848499",
+      "name": "LV848499 — Micrologic 5.0 X control unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848499",
+      "recordPath": "equipment/schneider-electric-article-lv848499.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848499.json"
+    },
+    {
+      "id": "schneider-electric-article-lv850011",
+      "name": "LV850011 — Digital module, MasterPact MTZ, ANSI 32P - reverse active power",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv850011",
+      "recordPath": "equipment/schneider-electric-article-lv850011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv850011.json"
+    },
+    {
+      "id": "schneider-electric-article-lv430496",
+      "name": "LV430496 — Trip unit MicroLogic 5.2 E for ComPact NSX 160/250 circuit breakers, electronic, rating 160A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv430496",
+      "recordPath": "equipment/schneider-electric-article-lv430496.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv430496.json"
+    },
+    {
+      "id": "schneider-electric-article-lv433880",
+      "name": "LV433880 — trip unit MicroLogic 7.2 E for ComPact NSX 100/160/250 circuit breakers, electronic, rating 100A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv433880",
+      "recordPath": "equipment/schneider-electric-article-lv433880.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv433880.json"
+    },
+    {
+      "id": "schneider-electric-article-lv433881",
+      "name": "LV433881 — trip unit MicroLogic 7.2 E for ComPact NSX 160/250 circuit breakers, electronic, rating 160A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv433881",
+      "recordPath": "equipment/schneider-electric-article-lv433881.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv433881.json"
+    },
+    {
+      "id": "schneider-electric-article-lv433901",
+      "name": "LV433901 — MicroLogic 7.2 E AL trip unit for ComPact NSX250",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv433901",
+      "recordPath": "equipment/schneider-electric-article-lv433901.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv433901.json"
+    },
+    {
+      "id": "schneider-electric-article-lv429172",
+      "name": "LV429172 — MicroLogic 2.2 M trip unit for ComPact NSX100/160/250",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429172",
+      "recordPath": "equipment/schneider-electric-article-lv429172.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429172.json"
+    },
+    {
+      "id": "schneider-electric-article-lv431475",
+      "name": "LV431475 — trip unit MicroLogic 2.2 G for ComPact NSX 250 circuit breakers, electronic, rating 250 A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431475",
+      "recordPath": "equipment/schneider-electric-article-lv431475.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431475.json"
+    },
+    {
+      "id": "schneider-electric-article-lv430520",
+      "name": "LV430520 — trip unit Micrologic 2.2M, Compact NSX 160/250, LSoI motor protections, electronic, 150 A rating, 3P 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv430520",
+      "recordPath": "equipment/schneider-electric-article-lv430520.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv430520.json"
+    },
+    {
+      "id": "schneider-electric-article-c60wm",
+      "name": "C60WM — MicroLogic 6.0",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c60wm",
+      "recordPath": "equipment/schneider-electric-article-c60wm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c60wm.json"
+    },
+    {
+      "id": "schneider-electric-article-lv430495",
+      "name": "LV430495 — Trip unit MicroLogic 5.2 A for ComPact NSX 160/250 circuit breakers, electronic, rating 160A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv430495",
+      "recordPath": "equipment/schneider-electric-article-lv430495.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv430495.json"
+    },
+    {
+      "id": "schneider-electric-article-lv431490",
+      "name": "LV431490 — Trip unit Micrologic 5.2A, Compact NSX 250, LSI distribution protections, electronic, 250 A rating, 3P 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431490",
+      "recordPath": "equipment/schneider-electric-article-lv431490.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431490.json"
+    },
+    {
+      "id": "schneider-electric-article-lv431496",
+      "name": "LV431496 — Trip unit MicroLogic 5.2 E for ComPact NSX 250 circuit breakers, electronic, rating 250A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431496",
+      "recordPath": "equipment/schneider-electric-article-lv431496.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431496.json"
+    },
+    {
+      "id": "schneider-electric-article-lv429174",
+      "name": "LV429174 — MicroLogic 2.2 M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429174",
+      "recordPath": "equipment/schneider-electric-article-lv429174.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429174.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432103",
+      "name": "LV432103 — Micrologic 6.3A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432103",
+      "recordPath": "equipment/schneider-electric-article-lv432103.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432103.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432106",
+      "name": "LV432106 — Micrologic 6.3 A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432106",
+      "recordPath": "equipment/schneider-electric-article-lv432106.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432106.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432071",
+      "name": "LV432071 — MicroLogic 2.3 M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432071",
+      "recordPath": "equipment/schneider-electric-article-lv432071.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432071.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432072",
+      "name": "LV432072 — MicroLogic 2.3 M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432072",
+      "recordPath": "equipment/schneider-electric-article-lv432072.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432072.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432080",
+      "name": "LV432080 — MicroLogic 2.3",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432080",
+      "recordPath": "equipment/schneider-electric-article-lv432080.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432080.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432081",
+      "name": "LV432081 — trip unit MicroLogic 2.3 for ComPact NSX 400/630 circuit breakers, electronic, rating 400A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432081",
+      "recordPath": "equipment/schneider-electric-article-lv432081.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432081.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432084",
+      "name": "LV432084 — trip unit MicroLogic 2.3 for ComPact NSX 630 circuit breakers, electronic, rating 630A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432084",
+      "recordPath": "equipment/schneider-electric-article-lv432084.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432084.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432085",
+      "name": "LV432085 — trip unit MicroLogic 2.3 for ComPact NSX 400/630 circuit breakers, electronic, rating 400A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432085",
+      "recordPath": "equipment/schneider-electric-article-lv432085.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432085.json"
+    },
+    {
+      "id": "schneider-electric-article-lv433952",
+      "name": "LV433952 — Compact - trip unit - Micrologic 7.3 E Vigi 4P 400A for NSX400-630",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv433952",
+      "recordPath": "equipment/schneider-electric-article-lv433952.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv433952.json"
+    },
+    {
+      "id": "schneider-electric-article-lv433953",
+      "name": "LV433953 — trip unit MicroLogic 7.3 E for ComPact NSX 630 circuit breakers, electronic, rating 570A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv433953",
+      "recordPath": "equipment/schneider-electric-article-lv433953.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv433953.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432096",
+      "name": "LV432096 — trip unit MicroLogic 5.3 E for ComPact NSX 630 circuit breakers, electronic, rating 630A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432096",
+      "recordPath": "equipment/schneider-electric-article-lv432096.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432096.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432100",
+      "name": "LV432100 — Trip unit MicroLogic 5.3 E for ComPact NSX 400/630 circuit breakers, electronic, rating 400A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432100",
+      "recordPath": "equipment/schneider-electric-article-lv432100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432100.json"
+    },
+    {
+      "id": "schneider-electric-article-lv431430",
+      "name": "LV431430 — Trip unit TM250D for ComPact NSX 250 circuit breakers",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431430",
+      "recordPath": "equipment/schneider-electric-article-lv431430.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431430.json"
+    },
+    {
+      "id": "schneider-electric-article-lv431452",
+      "name": "LV431452 — Trip unit TM160D for ComPact NSX 250 circuit breakers",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431452",
+      "recordPath": "equipment/schneider-electric-article-lv431452.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431452.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432097",
+      "name": "LV432097 — trip unit MicroLogic 5.3 E for ComPact NSX 400/630 circuit breakers, electronic, rating 400A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432097",
+      "recordPath": "equipment/schneider-electric-article-lv432097.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432097.json"
+    },
+    {
+      "id": "schneider-electric-article-lv431491",
+      "name": "LV431491 — trip unit MicroLogic 5.2 E for ComPact NSX 250 circuit breakers, electronic, rating 250A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431491",
+      "recordPath": "equipment/schneider-electric-article-lv431491.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431491.json"
+    },
+    {
+      "id": "schneider-electric-article-lv947281",
+      "name": "LV947281 — MicroLogic Active 2.0E control unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv947281",
+      "recordPath": "equipment/schneider-electric-article-lv947281.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv947281.json"
+    },
+    {
+      "id": "schneider-electric-article-lv947284",
+      "name": "LV947284 — MicroLogic Active 5.0E control unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv947284",
+      "recordPath": "equipment/schneider-electric-article-lv947284.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv947284.json"
+    },
+    {
+      "id": "schneider-electric-article-lv947292",
+      "name": "LV947292 — MicroLogic Active 6.0E control unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv947292",
+      "recordPath": "equipment/schneider-electric-article-lv947292.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv947292.json"
+    },
+    {
+      "id": "schneider-electric-article-lv965304",
+      "name": "LV965304 — MicroLogic Active 2.0A control unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv965304",
+      "recordPath": "equipment/schneider-electric-article-lv965304.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv965304.json"
+    },
+    {
+      "id": "schneider-electric-article-lv965305",
+      "name": "LV965305 — MicroLogic Active 5.0A control unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv965305",
+      "recordPath": "equipment/schneider-electric-article-lv965305.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv965305.json"
+    },
+    {
+      "id": "schneider-electric-article-lv965306",
+      "name": "LV965306 — MicroLogic Active 6.0A control unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv965306",
+      "recordPath": "equipment/schneider-electric-article-lv965306.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv965306.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847600fs",
+      "name": "LV847600FS — MicroLogic 2.0X control unit, MasterPact MTZ, spare part",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847600fs",
+      "recordPath": "equipment/schneider-electric-article-lv847600fs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847600fs.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847602fs",
+      "name": "LV847602FS — MicroLogic 5.0X control unit, MasterPact MTZ, spare part",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847602fs",
+      "recordPath": "equipment/schneider-electric-article-lv847602fs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847602fs.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847603fs",
+      "name": "LV847603FS — MicroLogic 6.0X control unit, MasterPact MTZ, spare part",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847603fs",
+      "recordPath": "equipment/schneider-electric-article-lv847603fs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847603fs.json"
+    },
+    {
+      "id": "schneider-electric-article-lv433898",
+      "name": "LV433898 — Compact - trip unit - Micrologic 7.2 E AL Vigi 4P 40A for NSX100-250",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv433898",
+      "recordPath": "equipment/schneider-electric-article-lv433898.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv433898.json"
+    },
+    {
+      "id": "schneider-electric-article-lv429182",
+      "name": "LV429182 — MicroLogic 6.2 E-M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429182",
+      "recordPath": "equipment/schneider-electric-article-lv429182.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429182.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432111",
+      "name": "LV432111 — MicroLogic 6.3 E",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432111",
+      "recordPath": "equipment/schneider-electric-article-lv432111.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432111.json"
+    },
+    {
+      "id": "schneider-electric-article-lv434557",
+      "name": "LV434557 — trip unit MicroLogic 2.3 AB for ComPact NSX 400/630 circuit breakers, electronic, rating 400 A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434557",
+      "recordPath": "equipment/schneider-electric-article-lv434557.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434557.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432091",
+      "name": "LV432091 — trip unit MicroLogic 5.3 A for ComPact NSX 400/630 A circuit breakers, electronic, rating 400A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432091",
+      "recordPath": "equipment/schneider-electric-article-lv432091.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432091.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847287",
+      "name": "LV847287 — Micrologic 7.0 X control unit, for Masterpact MTZ1/MTZ2 circuit breakers, fixed, LSIV protections",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847287",
+      "recordPath": "equipment/schneider-electric-article-lv847287.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847287.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847604",
+      "name": "LV847604 — MicroLogic 7.0X control unit, MasterPact MTZ",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847604",
+      "recordPath": "equipment/schneider-electric-article-lv847604.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847604.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848362",
+      "name": "LV848362 — Micrologic 7.0 X control unit, for Masterpact MTZ2 circuit breakers, drawout, LSIV protections",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848362",
+      "recordPath": "equipment/schneider-electric-article-lv848362.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848362.json"
+    },
+    {
+      "id": "schneider-electric-article-lv430451",
+      "name": "LV430451 — Trip unit TM125D for ComPact NSX 160/250 circuit breakers",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv430451",
+      "recordPath": "equipment/schneider-electric-article-lv430451.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv430451.json"
+    },
+    {
+      "id": "schneider-electric-article-lv431442",
+      "name": "LV431442 — Trip unit TM160D for ComPact NSX 250 circuit breakers",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431442",
+      "recordPath": "equipment/schneider-electric-article-lv431442.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431442.json"
+    },
+    {
+      "id": "schneider-electric-article-lv430096",
+      "name": "LV430096 — Trip unit TM200G for ComPact NSX 250 circuit breakers, thermal magnetic, rating 200 A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv430096",
+      "recordPath": "equipment/schneider-electric-article-lv430096.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv430096.json"
+    },
+    {
+      "id": "schneider-electric-article-lv431510",
+      "name": "LV431510 — Trip unit MA220 for ComPact NSX 250 circuit breakers, magnetic, rating 220 A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431510",
+      "recordPath": "equipment/schneider-electric-article-lv431510.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431510.json"
+    },
+    {
+      "id": "schneider-electric-article-lv948358",
+      "name": "LV948358 — MicroLogic Active 2.0A control unit, no wireless, MasterPacT MTZ2/MTZ3, drawout circuit breakers, LI protections",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv948358",
+      "recordPath": "equipment/schneider-electric-article-lv948358.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv948358.json"
+    },
+    {
+      "id": "schneider-electric-article-lv948360",
+      "name": "LV948360 — MicroLogic Active 5.0A control unit, no wireless, MasterPacT MTZ2/MTZ3, drawout circuit breakers, LSI protections",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv948360",
+      "recordPath": "equipment/schneider-electric-article-lv948360.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv948360.json"
+    },
+    {
+      "id": "schneider-electric-article-lv948361",
+      "name": "LV948361 — MicroLogic Active 6.0A control unit, no wireless, MasterPacT MTZ2/MTZ3, drawout circuit breakers, LSIG protections",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv948361",
+      "recordPath": "equipment/schneider-electric-article-lv948361.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv948361.json"
+    },
+    {
+      "id": "schneider-electric-article-lv948498",
+      "name": "LV948498 — MicroLogic Active 2.0E control unit, no wireless, MasterPacT MTZ2/MTZ3, drawout circuit breakers, LI protections",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv948498",
+      "recordPath": "equipment/schneider-electric-article-lv948498.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv948498.json"
+    },
+    {
+      "id": "schneider-electric-article-lv948499",
+      "name": "LV948499 — MicroLogic Active 5.0E control unit, no wireless, MasterPacT MTZ2/MTZ3, drawout circuit breakers, LSI protections",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv948499",
+      "recordPath": "equipment/schneider-electric-article-lv948499.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv948499.json"
+    },
+    {
+      "id": "schneider-electric-article-lv948500",
+      "name": "LV948500 — MicroLogic Active 6.0E control unit, no wireless, MasterPacT MTZ2/MTZ3, drawout circuit breakers, LSIG protections",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv948500",
+      "recordPath": "equipment/schneider-electric-article-lv948500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv948500.json"
+    },
+    {
+      "id": "schneider-electric-article-lv850012",
+      "name": "LV850012 — Digital module, MasterPact MTZ, ANSI 27/59 - under/over voltage, MicroLogic X control unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv850012",
+      "recordPath": "equipment/schneider-electric-article-lv850012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv850012.json"
+    },
+    {
+      "id": "schneider-electric-article-lv850037",
+      "name": "LV850037 — Digital module, MasterPact MTZ, ANSI 51 - IDMTL overcurrent protection, MicroLogic X control unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv850037",
+      "recordPath": "equipment/schneider-electric-article-lv850037.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv850037.json"
+    },
+    {
+      "id": "mennekes-article-18635",
+      "name": "18635 — Überspannungsschutz AMTRON® Prof. TC",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18635",
+      "recordPath": "equipment/mennekes-article-18635.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18635.json"
+    },
+    {
+      "id": "mennekes-article-18665",
+      "name": "18665 — ÜSS AMTRON® 4Y/4B 500/700",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18665",
+      "recordPath": "equipment/mennekes-article-18665.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18665.json"
+    },
+    {
+      "id": "mennekes-article-18670",
+      "name": "18670 — Kombiableiter AMTRON® Prof. TC",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18670",
+      "recordPath": "equipment/mennekes-article-18670.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18670.json"
+    },
+    {
+      "id": "mennekes-article-320012",
+      "name": "320012 — Prüfbox Universal für Ladesysteme",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-320012",
+      "recordPath": "equipment/mennekes-article-320012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-320012.json"
     }
   ]
 }

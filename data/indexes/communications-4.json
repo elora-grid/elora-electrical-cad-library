@@ -325,6 +325,241 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-179651",
       "recordPath": "equipment/eaton-article-179651.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-179651.json"
+    },
+    {
+      "id": "victron-energy-article-bpp900450110",
+      "name": "BPP900450110 — Cerbo GX MK2",
+      "manufacturer": "Victron Energy",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-bpp900450110",
+      "recordPath": "equipment/victron-energy-article-bpp900450110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-bpp900450110.json"
+    },
+    {
+      "id": "victron-energy-article-bpp900451130",
+      "name": "BPP900451130 — Cerbo GX MK3",
+      "manufacturer": "Victron Energy",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-bpp900451130",
+      "recordPath": "equipment/victron-energy-article-bpp900451130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-bpp900451130.json"
+    },
+    {
+      "id": "victron-energy-article-bpp900451100",
+      "name": "BPP900451100 — Cerbo GX MK2",
+      "manufacturer": "Victron Energy",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-bpp900451100",
+      "recordPath": "equipment/victron-energy-article-bpp900451100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-bpp900451100.json"
+    },
+    {
+      "id": "victron-energy-article-bpp900450100",
+      "name": "BPP900450100 — Cerbo GX",
+      "manufacturer": "Victron Energy",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-bpp900450100",
+      "recordPath": "equipment/victron-energy-article-bpp900450100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-bpp900450100.json"
+    },
+    {
+      "id": "schneider-electric-article-lv850045",
+      "name": "LV850045 — Digital module, MasterPact MTZ, Modbus legacy dataset, MicroLogic X control unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv850045",
+      "recordPath": "equipment/schneider-electric-article-lv850045.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv850045.json"
+    },
+    {
+      "id": "schneider-electric-article-lv850061sp",
+      "name": "LV850061SP — ULP port module kit, MasterPact MTZ2/MTZ3 fixed, spare part",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv850061sp",
+      "recordPath": "equipment/schneider-electric-article-lv850061sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv850061sp.json"
+    },
+    {
+      "id": "schneider-electric-article-lv434000",
+      "name": "LV434000 — IFM Modbus SL interface module, Enerlin'X",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434000",
+      "recordPath": "equipment/schneider-electric-article-lv434000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434000.json"
+    },
+    {
+      "id": "schneider-electric-article-lv434001",
+      "name": "LV434001 — IFE Ethernet interface, Enerlin'X",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434001",
+      "recordPath": "equipment/schneider-electric-article-lv434001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434001.json"
+    },
+    {
+      "id": "schneider-electric-article-lv434002",
+      "name": "LV434002 — IFE Ethernet switchboard server, Enerlin'X",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434002",
+      "recordPath": "equipment/schneider-electric-article-lv434002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434002.json"
+    },
+    {
+      "id": "schneider-electric-article-lv850062sp",
+      "name": "LV850062SP — ULP port module kit, MasterPact MTZ2/MTZ3 drawout, spare part",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv850062sp",
+      "recordPath": "equipment/schneider-electric-article-lv850062sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv850062sp.json"
+    },
+    {
+      "id": "schneider-electric-article-lv851001",
+      "name": "LV851001 — Embedded ethernet interface (EIFE), Enerlin'X, for MasterPact MTZ drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv851001",
+      "recordPath": "equipment/schneider-electric-article-lv851001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv851001.json"
+    },
+    {
+      "id": "schneider-electric-article-lv851100sp",
+      "name": "LV851100SP — Embedded Ethernet interface EIFE, MasterPact MTZ1 drawout, spare part",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv851100sp",
+      "recordPath": "equipment/schneider-electric-article-lv851100sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv851100sp.json"
+    },
+    {
+      "id": "schneider-electric-article-lv851200sp",
+      "name": "LV851200SP — Embedded Ethernet interface EIFE, MasterPact MTZ2/MTZ3 drawout, spare part",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv851200sp",
+      "recordPath": "equipment/schneider-electric-article-lv851200sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv851200sp.json"
+    },
+    {
+      "id": "danfoss-article-181b0492",
+      "name": "181B0492 — OPT-E9-V:2-port ethernet",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-181b0492",
+      "recordPath": "equipment/danfoss-article-181b0492.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-181b0492.json"
+    },
+    {
+      "id": "mennekes-article-310530",
+      "name": "310530 — eMobility-Gateway Professional+ gs",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-310530",
+      "recordPath": "equipment/mennekes-article-310530.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-310530.json"
+    },
+    {
+      "id": "mennekes-article-310531",
+      "name": "310531 — eMobility-Gateway Professional+ vl",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-310531",
+      "recordPath": "equipment/mennekes-article-310531.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-310531.json"
+    },
+    {
+      "id": "victron-energy-article-ass030140030",
+      "name": "ASS030140030 — Interface MK3-USB-C (VE.Bus to USB-C)",
+      "manufacturer": "Victron Energy",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-ass030140030",
+      "recordPath": "equipment/victron-energy-article-ass030140030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-ass030140030.json"
+    },
+    {
+      "id": "mennekes-article-18625",
+      "name": "18625 — MENNEKES Konfigurationskabel",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18625",
+      "recordPath": "equipment/mennekes-article-18625.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18625.json"
+    },
+    {
+      "id": "mennekes-article-30711",
+      "name": "30711 — AMTRON® RFID Karten 5x Master",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-30711",
+      "recordPath": "equipment/mennekes-article-30711.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-30711.json"
+    },
+    {
+      "id": "mennekes-article-30712",
+      "name": "30712 — AMTRON® RFID Karten 10x User",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-30712",
+      "recordPath": "equipment/mennekes-article-30712.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-30712.json"
+    },
+    {
+      "id": "danfoss-article-130b1100",
+      "name": "130B1100 — VLT® Profibus DP V1 MCA 101",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1100",
+      "recordPath": "equipment/danfoss-article-130b1100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1100.json"
     }
   ]
 }

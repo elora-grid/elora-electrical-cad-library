@@ -1,0 +1,127 @@
+# MENNEKES — Panel mounted receptacle 1264A
+
+MENNEKES Panel mounted receptacle 1264A. Screw terminals, X-CONTACT®, straight, products with pilot contact on request. Manufacturer datasheet and CAD files for panel-mounted industrial socket outlet selection and layout, identified by part number 1264A.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/mennekes-article-1264a) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1264a.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1264a.json) · [Official manufacturer source](https://www.mennekes.in/product-details/1264A/)
+
+- Category: Wiring & terminals
+- Entry type: product
+- Part number: 1264A
+- Formats: PDF, ZIP
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-11-26T05:12:09.869Z
+
+Manufacturer files for the listed part number. Open the original files in compatible software. Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: Panel mounted receptacle 1264A
+- Manufacturer: MENNEKES
+- Resource type: Product
+- Part number: 1264A
+- Manufacturer reference: 1264A
+- Ampere: 63 A
+- Poles: 3 p
+- Voltage: 230 V
+- Clock position: 6 h
+- Hertz: 50-60 Hz
+- Protection type: IP67
+- Flange: 107x100 mm
+- Fixing hole: 85x77 mm
+- Weight: 567 g
+- EAN: 4015394008996
+- Available files: PDF / ZIP
+- Listed file formats: PDF, ZIP
+- Listed files: 1
+- Available previews: 1 interactive model variants
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-11-26
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: 1264A ([source](https://www.mennekes.in/product-details/1264A/))
+- Ampere: 63 A ([source](https://www.mennekes.in/product-details/1264A/))
+- Poles: 3 p ([source](https://www.mennekes.in/product-details/1264A/))
+- Voltage: 230 V ([source](https://www.mennekes.in/product-details/1264A/))
+- Clock position: 6 h ([source](https://www.mennekes.in/product-details/1264A/))
+- Hertz: 50-60 Hz ([source](https://www.mennekes.in/product-details/1264A/))
+- Protection type: IP67 ([source](https://www.mennekes.in/product-details/1264A/))
+- Flange: 107x100 mm ([source](https://www.mennekes.in/product-details/1264A/))
+- Fixing hole: 85x77 mm ([source](https://www.mennekes.in/product-details/1264A/))
+- Weight: 567 g ([source](https://www.mennekes.in/product-details/1264A/))
+- EAN: 4015394008996 ([source](https://www.mennekes.in/product-details/1264A/))
+- Available files: PDF / ZIP ([source](https://www.mennekes.in/product-details/1264A/))
+
+## What the equipment does
+
+A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
+
+In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+
+Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- [MENNEKES official source](https://www.mennekes.in/product-details/1264A/)
+
+## Choosing a file
+
+Start with 1264A. The files above belong to MENNEKES's Panel mounted receptacle 1264A resource; match any model or option suffix in the filename to your selected unit.
+Available here: ZIP. The original filename is STEP model — 1264A.
+
+## Preview
+
+![MENNEKES Panel mounted receptacle 1264A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mennekes-article-1264a/native-f6cccb3d4ab435e22280c7c2-zip?asset=0a6291a1d94c0ba0772ea3994d8b68b860269f5197d7db9137310584740f790f&view=thumb&v=23721d2f77ba6771)
+
+[View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/mennekes-article-1264a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
+
+## Equipment references and drawing guides
+
+- [Terminal strip assembly](https://eloragrid.ai/objects/terminal-strip)
+- [Cable gland](https://eloragrid.ai/objects/ga-cable-gland)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mennekes-article-1264a)
+
+- STEP model — 1264A: public (public\_original); delivered format ZIP, contained formats STEP.
+Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+### STEP model — 1264A
+
+- Format: ZIP
+- Purpose: Manufacturer native CAD file
+- [Official source](https://www.mennekes.in/fileadmin/products_media/downloads/cad-daten/stp/1264a_stp.zip)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mennekes-article-1264a/native-f6cccb3d4ab435e22280c7c2-zip)
+- Redistribution: unknown
+- Original SHA-256: f6cccb3d4ab435e22280c7c261558c26196f3b3ea8217d6a3641462d45a13a37
+- Original bytes: 1186343
+- Revision: Not recorded
+- Retrieved: 2026-11-26T05:12:10.639Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-26T09:23:33.309Z
+- Hosting attribution: MENNEKES
+- [Hosting evidence](https://www.mennekes.in/product-details/1264A/)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://www.mennekes.in/fileadmin/products_media/downloads/cad-daten/stp/1264a_stp.zip)
+- [Rights evidence](https://www.mennekes.in/product-details/1264A/)
+- Delivery: original; ZIP; 1186343 bytes
+- Delivery SHA-256: f6cccb3d4ab435e22280c7c261558c26196f3b3ea8217d6a3641462d45a13a37
+
+<details>
+<summary>Archive members</summary>
+
+- 1264A.stp
+
+</details>
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

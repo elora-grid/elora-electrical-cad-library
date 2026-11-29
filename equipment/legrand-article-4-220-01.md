@@ -1,0 +1,110 @@
+# Legrand — 4 220 01 — Disjoncteur magnétothermique DPX³630 pouvoir de coupure 36kA 400V~ - 3P - 320A
+
+Legrand 4 220 01 — Disjoncteur magnétothermique DPX³630 pouvoir de coupure 36kA 400V~ - 3P - 320A. Disjoncteur de puissance DPX³630 à déclencheur magnétothermique. Manufacturer datasheet, equipment manual and CAD files for moulded case circuit breaker selection and layout, identified by part number 4 220 01.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/legrand-article-4-220-01) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-220-01.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-220-01.json) · [Official manufacturer source](https://www.legrand.fr/pro/catalogue/disjoncteur-magnetothermique-dpx3630-pouvoir-de-coupure-36ka-400v-3p-320a)
+
+- Category: Breakers & accessories
+- Entry type: product
+- Part number: 4 220 01
+- Formats: DWG, PDF
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-11-26T05:44:02.129Z
+
+Manufacturer files for the listed part number. Open the original files in compatible software. Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: 4 220 01 — Disjoncteur magnétothermique DPX³630 pouvoir de coupure 36kA 400V~ - 3P - 320A
+- Manufacturer: Legrand
+- Resource type: Product
+- Part number: 4 220 01
+- Manufacturer reference: 4 220 01
+- Rated current: 320 A
+- Rated operational voltage: 220–690 V
+- Poles: 3
+- Icu at 400 V, 50 Hz: 36 kA
+- Overload trip setting: 256–320 A
+- Instantaneous trip setting: 1600–3200 A
+- Protection rating: IP30
+- Standard: NF IEC 60947-2
+- Available files: DWG / PDF
+- Listed file formats: DWG, PDF
+- Listed files: 1
+- Available previews: No browser preview; original files are downloadable
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-11-26
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: 4 220 01 ([source](https://www.legrand.fr/pro/catalogue/disjoncteur-magnetothermique-dpx3630-pouvoir-de-coupure-36ka-400v-3p-320a))
+- Rated current: 320 A ([source](https://www.legrand.fr/pro/catalogue/disjoncteur-magnetothermique-dpx3630-pouvoir-de-coupure-36ka-400v-3p-320a))
+- Rated operational voltage: 220–690 V ([source](https://www.legrand.fr/pro/catalogue/disjoncteur-magnetothermique-dpx3630-pouvoir-de-coupure-36ka-400v-3p-320a))
+- Poles: 3 ([source](https://www.legrand.fr/pro/catalogue/disjoncteur-magnetothermique-dpx3630-pouvoir-de-coupure-36ka-400v-3p-320a))
+- Icu at 400 V, 50 Hz: 36 kA ([source](https://www.legrand.fr/pro/catalogue/disjoncteur-magnetothermique-dpx3630-pouvoir-de-coupure-36ka-400v-3p-320a))
+- Overload trip setting: 256–320 A ([source](https://www.legrand.fr/pro/catalogue/disjoncteur-magnetothermique-dpx3630-pouvoir-de-coupure-36ka-400v-3p-320a))
+- Instantaneous trip setting: 1600–3200 A ([source](https://www.legrand.fr/pro/catalogue/disjoncteur-magnetothermique-dpx3630-pouvoir-de-coupure-36ka-400v-3p-320a))
+- Protection rating: IP30 ([source](https://www.legrand.fr/pro/catalogue/disjoncteur-magnetothermique-dpx3630-pouvoir-de-coupure-36ka-400v-3p-320a))
+- Standard: NF IEC 60947-2 ([source](https://www.legrand.fr/pro/catalogue/disjoncteur-magnetothermique-dpx3630-pouvoir-de-coupure-36ka-400v-3p-320a))
+- Available files: DWG / PDF ([source](https://www.legrand.fr/pro/catalogue/disjoncteur-magnetothermique-dpx3630-pouvoir-de-coupure-36ka-400v-3p-320a))
+
+## What the equipment does
+
+A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
+
+In a substation, the feeder breaker opens when the protection system detects a fault on the outgoing circuit.
+
+Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- [Legrand official source](https://www.legrand.fr/pro/catalogue/disjoncteur-magnetothermique-dpx3630-pouvoir-de-coupure-36ka-400v-3p-320a)
+
+## Choosing a file
+
+Start with 4 220 01. The files above belong to Legrand's 4 220 01 — Disjoncteur magnétothermique DPX³630 pouvoir de coupure 36kA 400V~ - 3P - 320A resource; match any model or option suffix in the filename to your selected unit.
+Available here: DWG. The original filename is DPX³ 630 3-pole drawing (422004.dwg).
+
+## Equipment references and drawing guides
+
+- [Air circuit breaker](https://eloragrid.ai/objects/ga-air-circuit-breaker)
+- [Moulded-case circuit breaker](https://eloragrid.ai/objects/ga-moulded-case-circuit-breaker)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/legrand-article-4-220-01)
+
+- DPX³ 630 3-pole drawing (422004.dwg): public (public\_original); delivered format DWG, contained formats DWG.
+Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+### DPX³ 630 3-pole drawing (422004.dwg)
+
+- Format: DWG
+- Purpose: Manufacturer native CAD file
+- [Official source](https://assets.legrand.com/pim/AUTRE/422004.dwg)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/legrand-article-4-220-01/native-a450cf77c69242434c75b591-dwg)
+- Redistribution: unknown
+- Original SHA-256: a450cf77c69242434c75b59189144c5841ca5f6277bbdecd76aae17502e1fde7
+- Original bytes: 159168
+- Revision: Not recorded
+- Retrieved: 2026-11-26T05:44:04.697Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-26T09:23:33.339Z
+- Hosting attribution: Legrand
+- [Hosting evidence](https://www.legrand.fr/pro/catalogue/disjoncteur-magnetothermique-dpx3630-pouvoir-de-coupure-36ka-400v-3p-320a)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://assets.legrand.com/pim/AUTRE/422004.dwg)
+- [Rights evidence](https://www.legrand.fr/pro/catalogue/disjoncteur-magnetothermique-dpx3630-pouvoir-de-coupure-36ka-400v-3p-320a)
+- Delivery: original; DWG; 159168 bytes
+- Delivery SHA-256: a450cf77c69242434c75b59189144c5841ca5f6277bbdecd76aae17502e1fde7
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

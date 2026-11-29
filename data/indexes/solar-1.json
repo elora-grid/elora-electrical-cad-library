@@ -754,6 +754,1198 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216880",
       "recordPath": "equipment/eaton-article-216880.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216880.json"
+    },
+    {
+      "id": "victron-energy-article-scc075015060r",
+      "name": "SCC075015060R — SmartSolar MPPT 75/15 Retail",
+      "manufacturer": "Victron Energy",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-scc075015060r",
+      "recordPath": "equipment/victron-energy-article-scc075015060r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-scc075015060r.json"
+    },
+    {
+      "id": "victron-energy-article-scc110030210",
+      "name": "SCC110030210 — SmartSolar MPPT 100/30",
+      "manufacturer": "Victron Energy",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-scc110030210",
+      "recordPath": "equipment/victron-energy-article-scc110030210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-scc110030210.json"
+    },
+    {
+      "id": "victron-energy-article-scc110050210",
+      "name": "SCC110050210 — SmartSolar MPPT 100/50",
+      "manufacturer": "Victron Energy",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-scc110050210",
+      "recordPath": "equipment/victron-energy-article-scc110050210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-scc110050210.json"
+    },
+    {
+      "id": "huawei-article-sun2000-12-15-17-20-25k-mb0",
+      "name": "Smart Energy Controller SUN2000-12/15/17/20/25K-MB0",
+      "manufacturer": "Huawei",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huawei-article-sun2000-12-15-17-20-25k-mb0",
+      "recordPath": "equipment/huawei-article-sun2000-12-15-17-20-25k-mb0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huawei-article-sun2000-12-15-17-20-25k-mb0.json"
+    },
+    {
+      "id": "huawei-article-sun2000-150k-mg0",
+      "name": "Smart PV Controller SUN2000-150K-MG0",
+      "manufacturer": "Huawei",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huawei-article-sun2000-150k-mg0",
+      "recordPath": "equipment/huawei-article-sun2000-150k-mg0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huawei-article-sun2000-150k-mg0.json"
+    },
+    {
+      "id": "huawei-article-sun2000-330ktl-h1-h2",
+      "name": "Smart String Inverter SUN2000-330KTL-H1/H2",
+      "manufacturer": "Huawei",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huawei-article-sun2000-330ktl-h1-h2",
+      "recordPath": "equipment/huawei-article-sun2000-330ktl-h1-h2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huawei-article-sun2000-330ktl-h1-h2.json"
+    },
+    {
+      "id": "huawei-article-sun2000-450w-p2-600w-p",
+      "name": "SUN2000-450W-P2/600W-P — Smart Module Controller SUN2000-450W-P2 / SUN2000-600W-P",
+      "manufacturer": "Huawei",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huawei-article-sun2000-450w-p2-600w-p",
+      "recordPath": "equipment/huawei-article-sun2000-450w-p2-600w-p.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huawei-article-sun2000-450w-p2-600w-p.json"
+    },
+    {
+      "id": "huawei-article-sun2000-5-6-8-10-12k-map0",
+      "name": "Smart Energy Controller SUN2000-5/6/8/10/12K-MAP0",
+      "manufacturer": "Huawei",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huawei-article-sun2000-5-6-8-10-12k-map0",
+      "recordPath": "equipment/huawei-article-sun2000-5-6-8-10-12k-map0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huawei-article-sun2000-5-6-8-10-12k-map0.json"
+    },
+    {
+      "id": "huawei-article-sun2000-600w-pa0",
+      "name": "Smart Module Controller SUN2000-600W-PA0",
+      "manufacturer": "Huawei",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huawei-article-sun2000-600w-pa0",
+      "recordPath": "equipment/huawei-article-sun2000-600w-pa0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huawei-article-sun2000-600w-pa0.json"
+    },
+    {
+      "id": "sungrow-article-mvs4500-lv",
+      "name": "MVS4500-LV — Sungrow medium-voltage turnkey station",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-mvs4500-lv",
+      "recordPath": "equipment/sungrow-article-mvs4500-lv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-mvs4500-lv.json"
+    },
+    {
+      "id": "sungrow-article-mvs6400-lv",
+      "name": "MVS6400-LV — Sungrow medium-voltage turnkey station",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-mvs6400-lv",
+      "recordPath": "equipment/sungrow-article-mvs6400-lv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-mvs6400-lv.json"
+    },
+    {
+      "id": "sungrow-article-mvs7040-lv",
+      "name": "MVS7040-LV — Sungrow medium-voltage turnkey station",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-mvs7040-lv",
+      "recordPath": "equipment/sungrow-article-mvs7040-lv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-mvs7040-lv.json"
+    },
+    {
+      "id": "sungrow-article-mvs7320-lv",
+      "name": "MVS7320-LV — Sungrow medium-voltage turnkey station",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-mvs7320-lv",
+      "recordPath": "equipment/sungrow-article-mvs7320-lv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-mvs7320-lv.json"
+    },
+    {
+      "id": "sungrow-article-mvs8960-lv",
+      "name": "MVS8960-LV — Sungrow medium-voltage turnkey station",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-mvs8960-lv",
+      "recordPath": "equipment/sungrow-article-mvs8960-lv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-mvs8960-lv.json"
+    },
+    {
+      "id": "sungrow-article-mvs9000-lv",
+      "name": "MVS9000-LV — Sungrow medium-voltage turnkey station",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-mvs9000-lv",
+      "recordPath": "equipment/sungrow-article-mvs9000-lv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-mvs9000-lv.json"
+    },
+    {
+      "id": "sungrow-article-sg1100ud-20",
+      "name": "SG1100UD-20 — Sungrow modular photovoltaic inverter",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-sg1100ud-20",
+      "recordPath": "equipment/sungrow-article-sg1100ud-20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-sg1100ud-20.json"
+    },
+    {
+      "id": "sungrow-article-sg1100ud",
+      "name": "SG1100UD — Sungrow modular PV inverter",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-sg1100ud",
+      "recordPath": "equipment/sungrow-article-sg1100ud.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-sg1100ud.json"
+    },
+    {
+      "id": "sungrow-article-sg125cx-p2",
+      "name": "125kW SG125CX-P2",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-sg125cx-p2",
+      "recordPath": "equipment/sungrow-article-sg125cx-p2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-sg125cx-p2.json"
+    },
+    {
+      "id": "sungrow-article-sg125cx-p3",
+      "name": "125kW SG125CX-P3",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-sg125cx-p3",
+      "recordPath": "equipment/sungrow-article-sg125cx-p3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-sg125cx-p3.json"
+    },
+    {
+      "id": "sungrow-article-sg15-17-20rt-p2",
+      "name": "15～20kW SG15/17/20RT-P2",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-sg15-17-20rt-p2",
+      "recordPath": "equipment/sungrow-article-sg15-17-20rt-p2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-sg15-17-20rt-p2.json"
+    },
+    {
+      "id": "sungrow-article-sg150cx",
+      "name": "150kW SG150CX",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-sg150cx",
+      "recordPath": "equipment/sungrow-article-sg150cx.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-sg150cx.json"
+    },
+    {
+      "id": "sungrow-article-sg200hx-us",
+      "name": "SG200HX-US — Sungrow three-phase PV string inverter",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-sg200hx-us",
+      "recordPath": "equipment/sungrow-article-sg200hx-us.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-sg200hx-us.json"
+    },
+    {
+      "id": "sungrow-article-sg25-30-33cx-p2",
+      "name": "25～33kW SG25/30/33CX-P2",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-sg25-30-33cx-p2",
+      "recordPath": "equipment/sungrow-article-sg25-30-33cx-p2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-sg25-30-33cx-p2.json"
+    },
+    {
+      "id": "sungrow-article-sg285hx",
+      "name": "SG285HX — Sungrow three-phase PV string inverter",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-sg285hx",
+      "recordPath": "equipment/sungrow-article-sg285hx.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-sg285hx.json"
+    },
+    {
+      "id": "sungrow-article-sg3-0-3-6-4-0rs",
+      "name": "3~4kW SG3.0/3.6/4.0RS",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-sg3-0-3-6-4-0rs",
+      "recordPath": "equipment/sungrow-article-sg3-0-3-6-4-0rs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-sg3-0-3-6-4-0rs.json"
+    },
+    {
+      "id": "sungrow-article-sg320-350hx",
+      "name": "320/350kW SG320/350HX",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-sg320-350hx",
+      "recordPath": "equipment/sungrow-article-sg320-350hx.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-sg320-350hx.json"
+    },
+    {
+      "id": "sungrow-article-sg3300ud",
+      "name": "SG3300UD — Sungrow modular PV inverter",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-sg3300ud",
+      "recordPath": "equipment/sungrow-article-sg3300ud.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-sg3300ud.json"
+    },
+    {
+      "id": "sungrow-article-sg3300ud-20",
+      "name": "SG3300UD-20 — Sungrow modular PV inverter",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-sg3300ud-20",
+      "recordPath": "equipment/sungrow-article-sg3300ud-20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-sg3300ud-20.json"
+    },
+    {
+      "id": "sungrow-article-sg333hx",
+      "name": "SG333HX — Sungrow string inverter",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-sg333hx",
+      "recordPath": "equipment/sungrow-article-sg333hx.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-sg333hx.json"
+    },
+    {
+      "id": "sungrow-article-sg350hx-us",
+      "name": "SG350HX-US — Sungrow string inverter",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-sg350hx-us",
+      "recordPath": "equipment/sungrow-article-sg350hx-us.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-sg350hx-us.json"
+    },
+    {
+      "id": "sungrow-article-sg36-40-50cx-p2",
+      "name": "36~50kW SG36/40/50CX-P2",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-sg36-40-50cx-p2",
+      "recordPath": "equipment/sungrow-article-sg36-40-50cx-p2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-sg36-40-50cx-p2.json"
+    },
+    {
+      "id": "sungrow-article-sg4400ud",
+      "name": "SG4400UD — Sungrow modular PV inverter",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-sg4400ud",
+      "recordPath": "equipment/sungrow-article-sg4400ud.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-sg4400ud.json"
+    },
+    {
+      "id": "sungrow-article-sg5-0-6-0rs",
+      "name": "5~6kW SG5.0/6.0RS",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-sg5-0-6-0rs",
+      "recordPath": "equipment/sungrow-article-sg5-0-6-0rs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-sg5-0-6-0rs.json"
+    },
+    {
+      "id": "sungrow-article-sg5-6-7-8-10-12rt-p2",
+      "name": "5～12kW SG5/6/7/8/10/12RT-P2",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-sg5-6-7-8-10-12rt-p2",
+      "recordPath": "equipment/sungrow-article-sg5-6-7-8-10-12rt-p2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-sg5-6-7-8-10-12rt-p2.json"
+    },
+    {
+      "id": "sungrow-article-sh80-125cx",
+      "name": "80-125 kW SH80/125CX",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-sh80-125cx",
+      "recordPath": "equipment/sungrow-article-sh80-125cx.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-sh80-125cx.json"
+    },
+    {
+      "id": "victron-energy-article-scc110020160r",
+      "name": "SCC110020160R — SmartSolar MPPT 100/20",
+      "manufacturer": "Victron Energy",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-scc110020160r",
+      "recordPath": "equipment/victron-energy-article-scc110020160r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-scc110020160r.json"
+    },
+    {
+      "id": "goodwe-article-gw100k-et-g10",
+      "name": "ET Series (75–100kW) — GW100K-ET-G10",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw100k-et-g10",
+      "recordPath": "equipment/goodwe-article-gw100k-et-g10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw100k-et-g10.json"
+    },
+    {
+      "id": "goodwe-article-gw10k-et-20",
+      "name": "ET G2 Series — GW10K-ET-20",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw10k-et-20",
+      "recordPath": "equipment/goodwe-article-gw10k-et-20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw10k-et-20.json"
+    },
+    {
+      "id": "goodwe-article-gw10k-et",
+      "name": "ET PLUS+ Series — GW10K-ET",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw10k-et",
+      "recordPath": "equipment/goodwe-article-gw10k-et.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw10k-et.json"
+    },
+    {
+      "id": "goodwe-article-gw10kn-et",
+      "name": "ET PLUS+ Series — GW10KN-ET",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw10kn-et",
+      "recordPath": "equipment/goodwe-article-gw10kn-et.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw10kn-et.json"
+    },
+    {
+      "id": "goodwe-article-gw12k-et-20",
+      "name": "ET G2 Series — GW12K-ET-20",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw12k-et-20",
+      "recordPath": "equipment/goodwe-article-gw12k-et-20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw12k-et-20.json"
+    },
+    {
+      "id": "goodwe-article-gw12klv-mt",
+      "name": "LVSMT Series — GW12KLV-MT",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw12klv-mt",
+      "recordPath": "equipment/goodwe-article-gw12klv-mt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw12klv-mt.json"
+    },
+    {
+      "id": "goodwe-article-gw15k-et",
+      "name": "ET Series (15–30 kW) — GW15K-ET",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw15k-et",
+      "recordPath": "equipment/goodwe-article-gw15k-et.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw15k-et.json"
+    },
+    {
+      "id": "goodwe-article-gw15k-et-20",
+      "name": "ET G2 Series — GW15K-ET-20",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw15k-et-20",
+      "recordPath": "equipment/goodwe-article-gw15k-et-20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw15k-et-20.json"
+    },
+    {
+      "id": "goodwe-article-gw15klv-mt",
+      "name": "LVSMT Series — GW15KLV-MT",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw15klv-mt",
+      "recordPath": "equipment/goodwe-article-gw15klv-mt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw15klv-mt.json"
+    },
+    {
+      "id": "goodwe-article-gw18k-et-l-g30",
+      "name": "ET G3 Series — GW18K-ET-L-G30",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw18k-et-l-g30",
+      "recordPath": "equipment/goodwe-article-gw18k-et-l-g30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw18k-et-l-g30.json"
+    },
+    {
+      "id": "goodwe-article-gw20k-et",
+      "name": "ET Series (15–30 kW) — GW20K-ET",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw20k-et",
+      "recordPath": "equipment/goodwe-article-gw20k-et.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw20k-et.json"
+    },
+    {
+      "id": "goodwe-article-gw20klv-mt",
+      "name": "LVSMT Series — GW20KLV-MT",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw20klv-mt",
+      "recordPath": "equipment/goodwe-article-gw20klv-mt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw20klv-mt.json"
+    },
+    {
+      "id": "goodwe-article-gw25k-et-10",
+      "name": "ET Series (25–50 kW) — GW25K-ET-10",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw25k-et-10",
+      "recordPath": "equipment/goodwe-article-gw25k-et-10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw25k-et-10.json"
+    },
+    {
+      "id": "goodwe-article-gw25k-et",
+      "name": "ET Series (15–30 kW) — GW25K-ET",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw25k-et",
+      "recordPath": "equipment/goodwe-article-gw25k-et.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw25k-et.json"
+    },
+    {
+      "id": "goodwe-article-gw25k-et-g30",
+      "name": "ET G3 25–50 kW — GW25K-ET-G30",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw25k-et-g30",
+      "recordPath": "equipment/goodwe-article-gw25k-et-g30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw25k-et-g30.json"
+    },
+    {
+      "id": "goodwe-article-gw25k-et-l-g30",
+      "name": "ET G3 25–50 kW — GW25K-ET-L-G30",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw25k-et-l-g30",
+      "recordPath": "equipment/goodwe-article-gw25k-et-l-g30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw25k-et-l-g30.json"
+    },
+    {
+      "id": "goodwe-article-gw25k-mt",
+      "name": "SMT Series (25–36 kW) — GW25K-MT",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw25k-mt",
+      "recordPath": "equipment/goodwe-article-gw25k-mt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw25k-mt.json"
+    },
+    {
+      "id": "goodwe-article-gw29-999k-et-g30",
+      "name": "GW29.999K-ET-G30 — GoodWe hybrid solar inverter",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw29-999k-et-g30",
+      "recordPath": "equipment/goodwe-article-gw29-999k-et-g30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw29-999k-et-g30.json"
+    },
+    {
+      "id": "goodwe-article-gw29-9k-et",
+      "name": "GW29.9K-ET — GoodWe hybrid solar inverter",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw29-9k-et",
+      "recordPath": "equipment/goodwe-article-gw29-9k-et.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw29-9k-et.json"
+    },
+    {
+      "id": "goodwe-article-gw29-9k-mt",
+      "name": "GW29.9K-MT — GoodWe three-phase grid-tied solar inverter",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw29-9k-mt",
+      "recordPath": "equipment/goodwe-article-gw29-9k-mt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw29-9k-mt.json"
+    },
+    {
+      "id": "goodwe-article-gw3-6k-dns-g40",
+      "name": "GW3.6K-DNS-G40 — GoodWe single-phase grid-tied solar inverter",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw3-6k-dns-g40",
+      "recordPath": "equipment/goodwe-article-gw3-6k-dns-g40.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw3-6k-dns-g40.json"
+    },
+    {
+      "id": "goodwe-article-gw3000-dns-30",
+      "name": "GW3000-DNS-30 — GoodWe single-phase grid-tied solar inverter",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw3000-dns-30",
+      "recordPath": "equipment/goodwe-article-gw3000-dns-30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw3000-dns-30.json"
+    },
+    {
+      "id": "goodwe-article-gw30k-et-10",
+      "name": "GW30K-ET-10 — GoodWe hybrid solar inverter",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw30k-et-10",
+      "recordPath": "equipment/goodwe-article-gw30k-et-10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw30k-et-10.json"
+    },
+    {
+      "id": "goodwe-article-gw30k-et",
+      "name": "GW30K-ET — GoodWe hybrid solar inverter",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw30k-et",
+      "recordPath": "equipment/goodwe-article-gw30k-et.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw30k-et.json"
+    },
+    {
+      "id": "goodwe-article-gw30k-et-g30",
+      "name": "GW30K-ET-G30 — GoodWe hybrid solar inverter",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw30k-et-g30",
+      "recordPath": "equipment/goodwe-article-gw30k-et-g30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw30k-et-g30.json"
+    },
+    {
+      "id": "goodwe-article-gw30k-et-l-g30",
+      "name": "ET G3 Series — GW30K-ET-L-G30",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw30k-et-l-g30",
+      "recordPath": "equipment/goodwe-article-gw30k-et-l-g30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw30k-et-l-g30.json"
+    },
+    {
+      "id": "goodwe-article-gw30k-mt",
+      "name": "SMT Series — GW30K-MT",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw30k-mt",
+      "recordPath": "equipment/goodwe-article-gw30k-mt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw30k-mt.json"
+    },
+    {
+      "id": "goodwe-article-gw30kls-mt",
+      "name": "LVSMT Series — GW30KLS-MT",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw30kls-mt",
+      "recordPath": "equipment/goodwe-article-gw30kls-mt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw30kls-mt.json"
+    },
+    {
+      "id": "goodwe-article-gw30klv-mt",
+      "name": "LVMT Series — GW30KLV-MT",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw30klv-mt",
+      "recordPath": "equipment/goodwe-article-gw30klv-mt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw30klv-mt.json"
+    },
+    {
+      "id": "goodwe-article-gw35k-smt-l-g20",
+      "name": "SMT G2 Series — GW35K-SMT-L-G20",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw35k-smt-l-g20",
+      "recordPath": "equipment/goodwe-article-gw35k-smt-l-g20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw35k-smt-l-g20.json"
+    },
+    {
+      "id": "goodwe-article-gw35kls-mt",
+      "name": "LVSMT Series — GW35KLS-MT",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw35kls-mt",
+      "recordPath": "equipment/goodwe-article-gw35kls-mt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw35kls-mt.json"
+    },
+    {
+      "id": "goodwe-article-gw35klv-mt",
+      "name": "LVMT Series — GW35KLV-MT",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw35klv-mt",
+      "recordPath": "equipment/goodwe-article-gw35klv-mt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw35klv-mt.json"
+    },
+    {
+      "id": "goodwe-article-gw3600-dns-30",
+      "name": "DNS G3 — GW3600-DNS-30",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw3600-dns-30",
+      "recordPath": "equipment/goodwe-article-gw3600-dns-30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw3600-dns-30.json"
+    },
+    {
+      "id": "goodwe-article-gw3600n-eh",
+      "name": "EH Plus+ Series — GW3600N-EH",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw3600n-eh",
+      "recordPath": "equipment/goodwe-article-gw3600n-eh.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw3600n-eh.json"
+    },
+    {
+      "id": "goodwe-article-gw36k-mt",
+      "name": "SMT Series — GW36K-MT",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw36k-mt",
+      "recordPath": "equipment/goodwe-article-gw36k-mt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw36k-mt.json"
+    },
+    {
+      "id": "goodwe-article-gw37-5k-et-g30",
+      "name": "ET G3 Series — GW37.5K-ET-G30",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw37-5k-et-g30",
+      "recordPath": "equipment/goodwe-article-gw37-5k-et-g30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw37-5k-et-g30.json"
+    },
+    {
+      "id": "goodwe-article-gw37-5k-smt-l-g20",
+      "name": "SMT G2 Series — GW37.5K-SMT-L-G20",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw37-5k-smt-l-g20",
+      "recordPath": "equipment/goodwe-article-gw37-5k-smt-l-g20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw37-5k-smt-l-g20.json"
+    },
+    {
+      "id": "goodwe-article-gw3k-dns-g40",
+      "name": "DNS G4 Series — GW3K-DNS-G40",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw3k-dns-g40",
+      "recordPath": "equipment/goodwe-article-gw3k-dns-g40.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw3k-dns-g40.json"
+    },
+    {
+      "id": "goodwe-article-gw4-2k-dns-g40",
+      "name": "DNS G4 Series — GW4.2K-DNS-G40",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw4-2k-dns-g40",
+      "recordPath": "equipment/goodwe-article-gw4-2k-dns-g40.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw4-2k-dns-g40.json"
+    },
+    {
+      "id": "goodwe-article-gw40k-et-10",
+      "name": "ET Series (25–50 kW) — GW40K-ET-10",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw40k-et-10",
+      "recordPath": "equipment/goodwe-article-gw40k-et-10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw40k-et-10.json"
+    },
+    {
+      "id": "goodwe-article-gw40k-et-g30",
+      "name": "ET G3 Series — GW40K-ET-G30",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw40k-et-g30",
+      "recordPath": "equipment/goodwe-article-gw40k-et-g30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw40k-et-g30.json"
+    },
+    {
+      "id": "goodwe-article-gw4200-dns-30",
+      "name": "DNS G3 — GW4200-DNS-30",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw4200-dns-30",
+      "recordPath": "equipment/goodwe-article-gw4200-dns-30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw4200-dns-30.json"
+    },
+    {
+      "id": "goodwe-article-gw49-999k-et-g30",
+      "name": "ET G3 Series — GW49.999K-ET-G30",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw49-999k-et-g30",
+      "recordPath": "equipment/goodwe-article-gw49-999k-et-g30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw49-999k-et-g30.json"
+    },
+    {
+      "id": "goodwe-article-gw5000-dns-30",
+      "name": "DNS G3 — GW5000-DNS-30",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw5000-dns-30",
+      "recordPath": "equipment/goodwe-article-gw5000-dns-30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw5000-dns-30.json"
+    },
+    {
+      "id": "goodwe-article-gw5000n-eh",
+      "name": "EH Plus+ Series — GW5000N-EH",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw5000n-eh",
+      "recordPath": "equipment/goodwe-article-gw5000n-eh.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw5000n-eh.json"
+    },
+    {
+      "id": "goodwe-article-gw50k-et-10",
+      "name": "ET Series — GW50K-ET-10",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw50k-et-10",
+      "recordPath": "equipment/goodwe-article-gw50k-et-10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw50k-et-10.json"
+    },
+    {
+      "id": "goodwe-article-gw50k-et-g30",
+      "name": "ET G3 Series — GW50K-ET-G30",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw50k-et-g30",
+      "recordPath": "equipment/goodwe-article-gw50k-et-g30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw50k-et-g30.json"
+    },
+    {
+      "id": "goodwe-article-gw50k-smt-l-g10",
+      "name": "SMT G2 Series — GW50K-SMT-L-G10",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw50k-smt-l-g10",
+      "recordPath": "equipment/goodwe-article-gw50k-smt-l-g10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw50k-smt-l-g10.json"
+    },
+    {
+      "id": "goodwe-article-gw50klv-mt",
+      "name": "LVMT Series — GW50KLV-MT",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw50klv-mt",
+      "recordPath": "equipment/goodwe-article-gw50klv-mt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw50klv-mt.json"
+    },
+    {
+      "id": "goodwe-article-gw50ks-mt",
+      "name": "SMT Series — GW50KS-MT",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw50ks-mt",
+      "recordPath": "equipment/goodwe-article-gw50ks-mt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw50ks-mt.json"
+    },
+    {
+      "id": "goodwe-article-gw5k-dns-g40",
+      "name": "DNS G4 Series — GW5K-DNS-G40",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw5k-dns-g40",
+      "recordPath": "equipment/goodwe-article-gw5k-dns-g40.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw5k-dns-g40.json"
+    },
+    {
+      "id": "goodwe-article-gw5k-et",
+      "name": "ET PLUS+ Series — GW5K-ET",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw5k-et",
+      "recordPath": "equipment/goodwe-article-gw5k-et.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw5k-et.json"
+    },
+    {
+      "id": "goodwe-article-gw5kn-et",
+      "name": "ET PLUS+ Series — GW5KN-ET",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw5kn-et",
+      "recordPath": "equipment/goodwe-article-gw5kn-et.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw5kn-et.json"
+    },
+    {
+      "id": "goodwe-article-gw6-5k-et",
+      "name": "ET PLUS+ Series — GW6.5K-ET",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw6-5k-et",
+      "recordPath": "equipment/goodwe-article-gw6-5k-et.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw6-5k-et.json"
+    },
+    {
+      "id": "goodwe-article-gw6-5kn-et",
+      "name": "ET PLUS+ Series — GW6.5KN-ET",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw6-5kn-et",
+      "recordPath": "equipment/goodwe-article-gw6-5kn-et.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw6-5kn-et.json"
+    },
+    {
+      "id": "goodwe-article-gw6000-dns-30",
+      "name": "DNS G3 — GW6000-DNS-30",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw6000-dns-30",
+      "recordPath": "equipment/goodwe-article-gw6000-dns-30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw6000-dns-30.json"
+    },
+    {
+      "id": "goodwe-article-gw6000-et-20",
+      "name": "ET G2 Series — GW6000-ET-20",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw6000-et-20",
+      "recordPath": "equipment/goodwe-article-gw6000-et-20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw6000-et-20.json"
+    },
+    {
+      "id": "goodwe-article-gw6000n-eh",
+      "name": "EH Plus+ Series — GW6000N-EH",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw6000n-eh",
+      "recordPath": "equipment/goodwe-article-gw6000n-eh.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw6000n-eh.json"
+    },
+    {
+      "id": "goodwe-article-gw60k-smt-g20",
+      "name": "SMT G2 Series — GW60K-SMT-G20",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw60k-smt-g20",
+      "recordPath": "equipment/goodwe-article-gw60k-smt-g20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw60k-smt-g20.json"
+    },
+    {
+      "id": "goodwe-article-gw60ks-mt",
+      "name": "SMT Series (50–60 kW) — GW60KS-MT",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw60ks-mt",
+      "recordPath": "equipment/goodwe-article-gw60ks-mt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw60ks-mt.json"
+    },
+    {
+      "id": "goodwe-article-gw6k-dns-g40",
+      "name": "DNS G4 Series — GW6K-DNS-G40",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw6k-dns-g40",
+      "recordPath": "equipment/goodwe-article-gw6k-dns-g40.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw6k-dns-g40.json"
+    },
+    {
+      "id": "goodwe-article-gw75k-et-g10",
+      "name": "ET Series (75–100 kW) — GW75K-ET-G10",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw75k-et-g10",
+      "recordPath": "equipment/goodwe-article-gw75k-et-g10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw75k-et-g10.json"
+    },
+    {
+      "id": "goodwe-article-gw75k-smt",
+      "name": "SMT G2 Series — GW75K-SMT",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw75k-smt",
+      "recordPath": "equipment/goodwe-article-gw75k-smt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw75k-smt.json"
+    },
+    {
+      "id": "goodwe-article-gw8000-et-20",
+      "name": "ET G2 Series — GW8000-ET-20",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw8000-et-20",
+      "recordPath": "equipment/goodwe-article-gw8000-et-20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw8000-et-20.json"
+    },
+    {
+      "id": "goodwe-article-gw80k-et-g10",
+      "name": "ET Series — GW80K-ET-G10",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw80k-et-g10",
+      "recordPath": "equipment/goodwe-article-gw80k-et-g10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw80k-et-g10.json"
+    },
+    {
+      "id": "goodwe-article-gw80k-smt",
+      "name": "SMT G2 Series — GW80K-SMT",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw80k-smt",
+      "recordPath": "equipment/goodwe-article-gw80k-smt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw80k-smt.json"
+    },
+    {
+      "id": "goodwe-article-gw8k-et",
+      "name": "ET PLUS+ Series — GW8K-ET",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw8k-et",
+      "recordPath": "equipment/goodwe-article-gw8k-et.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw8k-et.json"
+    },
+    {
+      "id": "goodwe-article-gw8kn-et",
+      "name": "ET PLUS+ Series — GW8KN-ET",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw8kn-et",
+      "recordPath": "equipment/goodwe-article-gw8kn-et.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw8kn-et.json"
+    },
+    {
+      "id": "goodwe-article-gw99-99k-et-g10",
+      "name": "ET Series — GW99.99K-ET-G10",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw99-99k-et-g10",
+      "recordPath": "equipment/goodwe-article-gw99-99k-et-g10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw99-99k-et-g10.json"
+    },
+    {
+      "id": "huawei-article-sun2000-506ktl-h1-h3",
+      "name": "Smart PV Controller SUN2000-506KTL-H1/H3",
+      "manufacturer": "Huawei",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huawei-article-sun2000-506ktl-h1-h3",
+      "recordPath": "equipment/huawei-article-sun2000-506ktl-h1-h3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huawei-article-sun2000-506ktl-h1-h3.json"
+    },
+    {
+      "id": "sungrow-article-mvs4480-us",
+      "name": "MVS4480-US — Sungrow medium-voltage turnkey station",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-mvs4480-us",
+      "recordPath": "equipment/sungrow-article-mvs4480-us.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-mvs4480-us.json"
+    },
+    {
+      "id": "sungrow-article-sg305hx",
+      "name": "SG305HX — Sungrow three-phase string inverter",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-sg305hx",
+      "recordPath": "equipment/sungrow-article-sg305hx.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-sg305hx.json"
     }
   ]
 }

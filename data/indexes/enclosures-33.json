@@ -1,0 +1,2551 @@
+{
+  "schemaVersion": 1,
+  "category": "enclosures",
+  "page": 33,
+  "entries": [
+    {
+      "id": "schneider-electric-article-lvs08306",
+      "name": "LVS08306 — Enclosure, PrismaSeT G, wall mounted/floor standing, without plinth, 23M, W600mm, H1250mm, IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08306",
+      "recordPath": "equipment/schneider-electric-article-lvs08306.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08306.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08105",
+      "name": "LVS08105 — Wall mounted enclosure, PrismaSeT G, W 600mm, H 780mm (15M), IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08105",
+      "recordPath": "equipment/schneider-electric-article-lvs08105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08105.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08106",
+      "name": "LVS08106 — Wall mounted enclosure, PrismaSeT G, W 600mm, H 930mm (18M), IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08106",
+      "recordPath": "equipment/schneider-electric-article-lvs08106.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08106.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08107",
+      "name": "LVS08107 — Wall mounted enclosure, PrismaSeT G, W 600mm, H 1080mm (21M), IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08107",
+      "recordPath": "equipment/schneider-electric-article-lvs08107.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08107.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08108",
+      "name": "LVS08108 — Wall mounted enclosure, PrismaSeT G, W 600mm, H 1230mm (24M), IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08108",
+      "recordPath": "equipment/schneider-electric-article-lvs08108.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08108.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08109",
+      "name": "LVS08109 — Wall mounted enclosure, PrismaSeT G, W 600mm, H 1380mm (27M), IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08109",
+      "recordPath": "equipment/schneider-electric-article-lvs08109.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08109.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08115",
+      "name": "LVS08115 — Wall mounted extension enclosure, PrismaSeT G, W 600mm, H 780mm (15M), IP30, without side plates",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08115",
+      "recordPath": "equipment/schneider-electric-article-lvs08115.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08115.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08116",
+      "name": "LVS08116 — Wall mounted extension enclosure, PrismaSeT G, W 600mm, H 930mm (18M), IP30, without side plates",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08116",
+      "recordPath": "equipment/schneider-electric-article-lvs08116.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08116.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08117",
+      "name": "LVS08117 — Wall mounted extension enclosure, PrismaSeT G, W 600mm, H 1080mm (21M), IP30, without side plates",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08117",
+      "recordPath": "equipment/schneider-electric-article-lvs08117.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08117.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08119",
+      "name": "LVS08119 — Enclosure extension, PrismaSeT G, wall mounted, without side plates, 27M, W600mm, H1380mm, IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08119",
+      "recordPath": "equipment/schneider-electric-article-lvs08119.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08119.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08003",
+      "name": "LVS08003 — Wall mounted enclosure, PrismaSeT G Pack 160, W 555mm, H 630mm (3R), IP30, with front plates, for modular devices",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08003",
+      "recordPath": "equipment/schneider-electric-article-lvs08003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08003.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08404",
+      "name": "LVS08404 — PrismaSet P Framework, W = 400 mm, D = 400 mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08404",
+      "recordPath": "equipment/schneider-electric-article-lvs08404.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08404.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08408",
+      "name": "LVS08408 — PrismaSet P Framework, W = 800 mm, D = 400 mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08408",
+      "recordPath": "equipment/schneider-electric-article-lvs08408.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08408.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08608",
+      "name": "LVS08608 — PrismaSet P Framework, W = 800 mm, D = 600 mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08608",
+      "recordPath": "equipment/schneider-electric-article-lvs08608.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08608.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08724",
+      "name": "LVS08724 — Plinth, PrismaSeT P, Plinth of H100mm for enclosure W400mm, D400mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08724",
+      "recordPath": "equipment/schneider-electric-article-lvs08724.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08724.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08726",
+      "name": "LVS08726 — Plinth, PrismaSeT P, Plinth of H100mm for enclosure W650mm, D400mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08726",
+      "recordPath": "equipment/schneider-electric-article-lvs08726.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08726.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08845",
+      "name": "LVS08845 — PrismaSeT G - Auvent coffret/armoire connecté + gaine - IP41 - L1200",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08845",
+      "recordPath": "equipment/schneider-electric-article-lvs08845.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08845.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08847",
+      "name": "LVS08847 — PrismaSeT G - Auvent armoire connectée - IP41 - L850",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08847",
+      "recordPath": "equipment/schneider-electric-article-lvs08847.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08847.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08848",
+      "name": "LVS08848 — Nojume, PrismaSeT G, korpusam W850+300, zaļais jumts, IP41",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08848",
+      "recordPath": "equipment/schneider-electric-article-lvs08848.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08848.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08880d",
+      "name": "LVS08880D — PrismaSeT G Active - Toit connecté pour coffret - L600 - IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08880d",
+      "recordPath": "equipment/schneider-electric-article-lvs08880d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08880d.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08456",
+      "name": "LVS08456 — Roof plate, PrismaSeT P, for enclosure, W650mm, D400mm, IP55, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08456",
+      "recordPath": "equipment/schneider-electric-article-lvs08456.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08456.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08476",
+      "name": "LVS08476 — Roof plate, PrismaSeT P, for enclosure W 650mm D 400mm, IP31, with cut-out for top hood",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08476",
+      "recordPath": "equipment/schneider-electric-article-lvs08476.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08476.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08746",
+      "name": "LVS08746 — Rear panel, PrismaSeT P, for enclosure W 650mm, IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08746",
+      "recordPath": "equipment/schneider-electric-article-lvs08746.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08746.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08755",
+      "name": "LVS08755 — Side panel, PrismaSeT P, for enclosure D 400mm, IP55, set of 2 (left/right)",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08755",
+      "recordPath": "equipment/schneider-electric-article-lvs08755.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08755.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08760",
+      "name": "LVS08760 — Side panel, PrismaSeT P, for enclosure, D600mm, IP31, set of 2 (left/right), white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08760",
+      "recordPath": "equipment/schneider-electric-article-lvs08760.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08760.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08765",
+      "name": "LVS08765 — Side panel, PrismaSeT P, for enclosure D 600mm, IP55, set of 2 (left/right)",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08765",
+      "recordPath": "equipment/schneider-electric-article-lvs08765.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08765.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03406",
+      "name": "LVS03406 — Mounting plate, PrismaSeT P, for 4 Vigi NSXm 3P/4P, vertical fixed, toggle, 5M, W650mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03406",
+      "recordPath": "equipment/schneider-electric-article-lvs03406.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03406.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03453",
+      "name": "LVS03453 — Mounting plate, PrismaSeT P, for Vigi NSX/CVS 3P 630A, horizontal plugin toggle/rot handle/mot mech, W650mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03453",
+      "recordPath": "equipment/schneider-electric-article-lvs03453.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03453.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03902",
+      "name": "LVS03902 — Mounting Plate, PrismaSeT P, for 72X72 Cut-out for metering Dev/P-Button for Front Plate 03904/VISOR 03928",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03902",
+      "recordPath": "equipment/schneider-electric-article-lvs03902.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03902.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08693",
+      "name": "LVS08693 — Two-part gland plate, PrismaSeT P, IP31, for enclosure W 300mm D 600mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08693",
+      "recordPath": "equipment/schneider-electric-article-lvs08693.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08693.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848601sp",
+      "name": "LV848601SP — Escutcheon - for Masterpact MTZ2/MTZ3 fixed - spare part",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848601sp",
+      "recordPath": "equipment/schneider-electric-article-lv848601sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848601sp.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848603sp",
+      "name": "LV848603SP — Door escutcheon, MasterPact MTZ2/MTZ3 drawout, IP40, spare part",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848603sp",
+      "recordPath": "equipment/schneider-electric-article-lv848603sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848603sp.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08242",
+      "name": "LVS08242 — Floor standing enclosure, PrismaSeT G, W 850mm, H 1580mm (27M), IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08242",
+      "recordPath": "equipment/schneider-electric-article-lvs08242.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08242.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08244",
+      "name": "LVS08244 — Floor standing enclosure, PrismaSeT G, W 850mm, H 1880mm (33M), IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08244",
+      "recordPath": "equipment/schneider-electric-article-lvs08244.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08244.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08245",
+      "name": "LVS08245 — Enclosure, PrismaSeT G, floor standing, 36M, W850mm, H2030mm, IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08245",
+      "recordPath": "equipment/schneider-electric-article-lvs08245.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08245.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08205",
+      "name": "LVS08205 — Enclosure, PrismaSeT G, floor standing, 36M, W600mm, H2030mm, IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08205",
+      "recordPath": "equipment/schneider-electric-article-lvs08205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08205.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08205d",
+      "name": "LVS08205D — Enclosure, PrismaSeT G, floor standing, 36M, W600mm, H2030mm, IP30, with Wireless Panel Server",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08205d",
+      "recordPath": "equipment/schneider-electric-article-lvs08205d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08205d.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08304",
+      "name": "LVS08304 — Enclosure, PrismaSeT G, wall mounted/floor standing, without plinth, 15M, W600mm, H850mm, IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08304",
+      "recordPath": "equipment/schneider-electric-article-lvs08304.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08304.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08604",
+      "name": "LVS08604 — Framework, PrismaSet P, for Enclosures W400mm, D600mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08604",
+      "recordPath": "equipment/schneider-electric-article-lvs08604.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08604.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08607",
+      "name": "LVS08607 — Framework, PrismaSet P, for Enclosures W650+150mm, D600mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08607",
+      "recordPath": "equipment/schneider-electric-article-lvs08607.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08607.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08174",
+      "name": "LVS08174 — Wall mounted duct, PrismaSeT G, W 300mm, H 630mm (12M), IP30, without side plates",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08174",
+      "recordPath": "equipment/schneider-electric-article-lvs08174.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08174.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08176",
+      "name": "LVS08176 — Duct, PrismaSeT G, wall mounted, without side plates, 18M, W300mm, H930mm, IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08176",
+      "recordPath": "equipment/schneider-electric-article-lvs08176.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08176.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08179",
+      "name": "LVS08179 — Duct, PrismaSeT G, wall mounted, without side plates, 27M, W300mm, H1380mm, IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08179",
+      "recordPath": "equipment/schneider-electric-article-lvs08179.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08179.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08274",
+      "name": "LVS08274 — Floor standing duct, PrismaSeT G, W 300mm, H 1880mm (33M), IP30, without side plates",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08274",
+      "recordPath": "equipment/schneider-electric-article-lvs08274.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08274.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08275",
+      "name": "LVS08275 — Floor standing duct, PrismaSeT G, W 300mm, H 2030mm (36M), IP30, without side plates",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08275",
+      "recordPath": "equipment/schneider-electric-article-lvs08275.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08275.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08723",
+      "name": "LVS08723 — Plinth, PrismaSeT P, Plinth of H100mm for enclosure W300mm, D400mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08723",
+      "recordPath": "equipment/schneider-electric-article-lvs08723.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08723.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08728",
+      "name": "LVS08728 — PLINTH H100 W800 D400",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08728",
+      "recordPath": "equipment/schneider-electric-article-lvs08728.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08728.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08065",
+      "name": "LVS08065 — Wall mounted enclosure, PrismaSeT G Pack 250, W 600mm, H 780mm (3R + incomer), IP30, with front plates, for modular devices",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08065",
+      "recordPath": "equipment/schneider-electric-article-lvs08065.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08065.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08067",
+      "name": "LVS08067 — Enclosure, PrismaSeT G, for modular devices, wall mounted, W600mm, H1080mm (5R + incomer), IP30, with front plates, Pack 250",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08067",
+      "recordPath": "equipment/schneider-electric-article-lvs08067.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08067.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03483",
+      "name": "LVS03483 — Mounting plate, PrismaSeT P, for MTZ1/NS/NT 1600A 3P/4P, vertical withdrawable, W650mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03483",
+      "recordPath": "equipment/schneider-electric-article-lvs03483.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03483.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03697",
+      "name": "LVS03697 — FR.PL.V.FIX.NS1600 3 4P W400",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03697",
+      "recordPath": "equipment/schneider-electric-article-lvs03697.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03697.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08721",
+      "name": "LVS08721 — Plinth side panel, PrismaSeT P, Side Plates For Plinth D600, set of 2",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08721",
+      "recordPath": "equipment/schneider-electric-article-lvs08721.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08721.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08514",
+      "name": "LVS08514 — IP30 PLAIN DOOR W400",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08514",
+      "recordPath": "equipment/schneider-electric-article-lvs08514.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08514.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08516",
+      "name": "LVS08516 — IP30 PLAIN DOOR W650",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08516",
+      "recordPath": "equipment/schneider-electric-article-lvs08516.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08516.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08528",
+      "name": "LVS08528 — IP55 PLAIN DOOR W800",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08528",
+      "recordPath": "equipment/schneider-electric-article-lvs08528.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08528.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08534",
+      "name": "LVS08534 — Door, PrismaSeT P, Floor-standing, transparent, reversible opening, 36M, W400, 2 locks, IP30, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08534",
+      "recordPath": "equipment/schneider-electric-article-lvs08534.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08534.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08548",
+      "name": "LVS08548 — IP55 TRANSPARENT DOOR W800",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08548",
+      "recordPath": "equipment/schneider-electric-article-lvs08548.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08548.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08733",
+      "name": "LVS08733 — Rear panel, PrismaSeT P, for enclosure W 300mm, IP31",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08733",
+      "recordPath": "equipment/schneider-electric-article-lvs08733.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08733.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08734",
+      "name": "LVS08734 — Rear panel, PrismaSeT P, for enclosure W 400mm, IP31",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08734",
+      "recordPath": "equipment/schneider-electric-article-lvs08734.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08734.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08738",
+      "name": "LVS08738 — Rear panel, PrismaSeT P, for enclosure W 800mm, IP31",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08738",
+      "recordPath": "equipment/schneider-electric-article-lvs08738.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08738.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08744",
+      "name": "LVS08744 — Rear panel, PrismaSeT P, for enclosure W 400mm, IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08744",
+      "recordPath": "equipment/schneider-electric-article-lvs08744.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08744.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08748",
+      "name": "LVS08748 — Rear panel, PrismaSeT P, for enclosure W 800mm, IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08748",
+      "recordPath": "equipment/schneider-electric-article-lvs08748.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08748.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08434",
+      "name": "LVS08434 — Roof plate, PrismaSeT P, for enclosure W 400mm D 400mm, IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08434",
+      "recordPath": "equipment/schneider-electric-article-lvs08434.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08434.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08436",
+      "name": "LVS08436 — Roof plate, PrismaSeT P, for enclosure, W650mm, D400mm, IP30, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08436",
+      "recordPath": "equipment/schneider-electric-article-lvs08436.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08436.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08438",
+      "name": "LVS08438 — Roof plate, PrismaSeT P, for enclosure, W800mm, D400mm, IP30, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08438",
+      "recordPath": "equipment/schneider-electric-article-lvs08438.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08438.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08454",
+      "name": "LVS08454 — Roof plate, PrismaSeT P, for enclosure, W400mm, D400mm, IP55, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08454",
+      "recordPath": "equipment/schneider-electric-article-lvs08454.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08454.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08633",
+      "name": "LVS08633 — Roof plate, PrismaSeT P, for enclosure, W300mm, D600mm, IP30, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08633",
+      "recordPath": "equipment/schneider-electric-article-lvs08633.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08633.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08634",
+      "name": "LVS08634 — Roof plate, PrismaSeT P, for enclosure W 400mm D 600mm, IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08634",
+      "recordPath": "equipment/schneider-electric-article-lvs08634.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08634.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08636",
+      "name": "LVS08636 — Roof plate, PrismaSeT P, for enclosure W 650mm D 600mm, IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08636",
+      "recordPath": "equipment/schneider-electric-article-lvs08636.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08636.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08638",
+      "name": "LVS08638 — Roof plate, PrismaSeT P, for enclosure, W800mm, D600mm, IP30, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08638",
+      "recordPath": "equipment/schneider-electric-article-lvs08638.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08638.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08656",
+      "name": "LVS08656 — Roof plate, PrismaSeT P, for enclosure, W650mm, D600mm, IP55, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08656",
+      "recordPath": "equipment/schneider-electric-article-lvs08656.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08656.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08346",
+      "name": "LVS08346 — Pasillo lat + Puerta G IP55, 23 modulos",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08346",
+      "recordPath": "equipment/schneider-electric-article-lvs08346.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08346.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08743",
+      "name": "LVS08743 — Rear panel, PrismaSeT P, for enclosure W 300mm, IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08743",
+      "recordPath": "equipment/schneider-electric-article-lvs08743.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08743.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08683",
+      "name": "LVS08683 — Gland plate, PrismaSeT P, Plain type, for enclosure W300mm, D600mm, IP55, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08683",
+      "recordPath": "equipment/schneider-electric-article-lvs08683.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08683.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs04926",
+      "name": "LVS04926 — PARTITION OF PREFABRICATED CONNECTION DEVICES >800A W650 D600",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs04926",
+      "recordPath": "equipment/schneider-electric-article-lvs04926.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs04926.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs04954",
+      "name": "LVS04954 — Form 4b cover for connection transfer assembly in duct for 4 to 6 modules",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs04954",
+      "recordPath": "equipment/schneider-electric-article-lvs04954.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs04954.json"
+    },
+    {
+      "id": "schneider-electric-article-eva1pcs2",
+      "name": "EVA1PCS2 — EVlink Pro AC Conversion kit for pedestal to support 2 charging stations instead of 1",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-eva1pcs2",
+      "recordPath": "equipment/schneider-electric-article-eva1pcs2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-eva1pcs2.json"
+    },
+    {
+      "id": "schneider-electric-article-eva1rfks2",
+      "name": "EVA1RFKS2 — Kit enclosure, EVlink Pro AC Metal, for 2 floor-standing charging stations, steel",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-eva1rfks2",
+      "recordPath": "equipment/schneider-electric-article-eva1rfks2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-eva1rfks2.json"
+    },
+    {
+      "id": "schneider-electric-article-evp2pbssg1",
+      "name": "EVP2PBSSG1 — Thin pole, EVlink, for 1 EVlink Wallbox, Wallbox Plus or Smart Wallbox charging station",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evp2pbssg1",
+      "recordPath": "equipment/schneider-electric-article-evp2pbssg1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evp2pbssg1.json"
+    },
+    {
+      "id": "schneider-electric-article-evp2pbssg2",
+      "name": "EVP2PBSSG2 — Thin pole, EVlink, for 2 EVlink Wallbox, Wallbox Plus or Smart Wallbox charging stations",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evp2pbssg2",
+      "recordPath": "equipment/schneider-electric-article-evp2pbssg2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evp2pbssg2.json"
+    },
+    {
+      "id": "legrand-article-0-204-58",
+      "name": "0 204 58 — Armoire de distribution à équiper XL³800 IP55 - 1595x950x225mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-58",
+      "recordPath": "equipment/legrand-article-0-204-58.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-58.json"
+    },
+    {
+      "id": "legrand-article-337202",
+      "name": "337202 — Quadro saliente XL3 S 160 - 2x24M",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337202",
+      "recordPath": "equipment/legrand-article-337202.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337202.json"
+    },
+    {
+      "id": "legrand-article-337203",
+      "name": "337203 — Quadro saliente XL3 S 160 - 3x24M",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337203",
+      "recordPath": "equipment/legrand-article-337203.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337203.json"
+    },
+    {
+      "id": "legrand-article-337227",
+      "name": "337227 — Coffret XL3 S 160 - 7x24 modules - métal",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337227",
+      "recordPath": "equipment/legrand-article-337227.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337227.json"
+    },
+    {
+      "id": "legrand-article-337228",
+      "name": "337228 — Coffret XL3 S 160 - 8x24 modules - métal",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337228",
+      "recordPath": "equipment/legrand-article-337228.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337228.json"
+    },
+    {
+      "id": "legrand-article-337234",
+      "name": "337234 — Coffret XL3 S 160 - 4x36 modules - métal",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337234",
+      "recordPath": "equipment/legrand-article-337234.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337234.json"
+    },
+    {
+      "id": "legrand-article-337235",
+      "name": "337235 — Coffret XL3 S 160 - 5x36 modules - métal",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337235",
+      "recordPath": "equipment/legrand-article-337235.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337235.json"
+    },
+    {
+      "id": "legrand-article-337236",
+      "name": "337236 — Coffret XL3 S 160 - 6x36 modules - métal",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337236",
+      "recordPath": "equipment/legrand-article-337236.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337236.json"
+    },
+    {
+      "id": "legrand-article-337237",
+      "name": "337237 — Coffret XL3 S 160 - 7x36 modules - métal",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337237",
+      "recordPath": "equipment/legrand-article-337237.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337237.json"
+    },
+    {
+      "id": "mennekes-article-18555",
+      "name": "18555 — Schutzdach AMTRON® f. Wandmontage",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18555",
+      "recordPath": "equipment/mennekes-article-18555.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18555.json"
+    },
+    {
+      "id": "mennekes-article-18667",
+      "name": "18667 — Schutzdach AMTRON® 4Y/4B C2",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18667",
+      "recordPath": "equipment/mennekes-article-18667.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18667.json"
+    },
+    {
+      "id": "legrand-article-0-204-01",
+      "name": "0 204 01 — Coffret de distribution à équiper XL³800 - 1050x660x230mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-01",
+      "recordPath": "equipment/legrand-article-0-204-01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-01.json"
+    },
+    {
+      "id": "legrand-article-0-204-02",
+      "name": "0 204 02 — Coffret de distribution à équiper XL³800 - 1250x660x230mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-02",
+      "recordPath": "equipment/legrand-article-0-204-02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-02.json"
+    },
+    {
+      "id": "legrand-article-0-204-03",
+      "name": "0 204 03 — Armoire de distribution XL³800 - 1550x660x230mm - livrée avec socle hauteur 100mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-03",
+      "recordPath": "equipment/legrand-article-0-204-03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-03.json"
+    },
+    {
+      "id": "legrand-article-0-204-04",
+      "name": "0 204 04 — Armoire de distribution XL³800 - 1950x660x230mm - livrée avec socle hauteur 100mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-04",
+      "recordPath": "equipment/legrand-article-0-204-04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-04.json"
+    },
+    {
+      "id": "legrand-article-0-204-06",
+      "name": "0 204 06 — Coffret de distribution à équiper XL³800 - 1050x910x230mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-06",
+      "recordPath": "equipment/legrand-article-0-204-06.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-06.json"
+    },
+    {
+      "id": "legrand-article-0-204-07",
+      "name": "0 204 07 — Coffret de distribution à équiper XL³800 - 1250x910x230mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-07",
+      "recordPath": "equipment/legrand-article-0-204-07.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-07.json"
+    },
+    {
+      "id": "legrand-article-0-204-08",
+      "name": "0 204 08 — Armoire de distribution XL³800 - 1550x910x230mm - livrée avec socle hauteur 100mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-08",
+      "recordPath": "equipment/legrand-article-0-204-08.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-08.json"
+    },
+    {
+      "id": "legrand-article-0-204-09",
+      "name": "0 204 09 — Armoire de distribution XL³800 - 1950x910x230mm - livrée avec socle hauteur 100mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-09",
+      "recordPath": "equipment/legrand-article-0-204-09.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-09.json"
+    },
+    {
+      "id": "legrand-article-0-204-51",
+      "name": "0 204 51 — Coffret de distribution à équiper XL³800 IP55 - 1095x700x225mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-51",
+      "recordPath": "equipment/legrand-article-0-204-51.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-51.json"
+    },
+    {
+      "id": "legrand-article-0-204-52",
+      "name": "0 204 52 — Coffret de distribution à équiper XL³800 IP55 - 1295x700x225mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-52",
+      "recordPath": "equipment/legrand-article-0-204-52.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-52.json"
+    },
+    {
+      "id": "legrand-article-0-204-53",
+      "name": "0 204 53 — Armoire de distribution à équiper XL³800 IP55 - 1595x700x225mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-53",
+      "recordPath": "equipment/legrand-article-0-204-53.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-53.json"
+    },
+    {
+      "id": "legrand-article-0-204-54",
+      "name": "0 204 54 — Armoire de distribution à équiper XL³800 IP55 - 1995x700x225mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-54",
+      "recordPath": "equipment/legrand-article-0-204-54.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-54.json"
+    },
+    {
+      "id": "legrand-article-0-204-56",
+      "name": "0 204 56 — Coffret de distribution à équiper XL³800 IP55 - 1095x950x225mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-56",
+      "recordPath": "equipment/legrand-article-0-204-56.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-56.json"
+    },
+    {
+      "id": "legrand-article-0-204-57",
+      "name": "0 204 57 — Coffret de distribution à équiper XL³800 IP55 - 1295x950x225mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-57",
+      "recordPath": "equipment/legrand-article-0-204-57.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-57.json"
+    },
+    {
+      "id": "legrand-article-0-204-59",
+      "name": "0 204 59 — Armoire de distribution à équiper XL³800 IP55 - 1995x950x225mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-59",
+      "recordPath": "equipment/legrand-article-0-204-59.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-59.json"
+    },
+    {
+      "id": "legrand-article-0-204-33",
+      "name": "0 204 33 — Porte pour gaine à câbles externe XL³800 hauteur 1550mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-33",
+      "recordPath": "equipment/legrand-article-0-204-33.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-33.json"
+    },
+    {
+      "id": "legrand-article-0-204-84",
+      "name": "0 204 84 — Porte pour gaines à câbles externe XL³800 hauteur 1995mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-84",
+      "recordPath": "equipment/legrand-article-0-204-84.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-84.json"
+    },
+    {
+      "id": "legrand-article-020424",
+      "name": "020424 — Gaine à câbles externe latérale pour XL³800 - largeur 460mm et hauteur 1950mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020424",
+      "recordPath": "equipment/legrand-article-020424.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020424.json"
+    },
+    {
+      "id": "legrand-article-020585",
+      "name": "020585 — Kit d'étanchéité IP55 longueur 2x10m en cas de jumelage pour armoire XL³4000 ou coffret XL³800",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020585",
+      "recordPath": "equipment/legrand-article-020585.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020585.json"
+    },
+    {
+      "id": "legrand-article-020602",
+      "name": "020602 — Dispositif de fixation universel réglable pour coffrets et armoires XL³4000 et XL³800 - 24 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020602",
+      "recordPath": "equipment/legrand-article-020602.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020602.json"
+    },
+    {
+      "id": "legrand-article-020959",
+      "name": "020959 — Jeu de 2 charnières pour XL³4000 et XL³800 - à fixer sur les plastrons à vis",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020959",
+      "recordPath": "equipment/legrand-article-020959.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020959.json"
+    },
+    {
+      "id": "legrand-article-020512",
+      "name": "020512 — Jeu de 2 montants fonctionnels pour armoire XL³4000 profondeur 475mm - hauteur extérieure 2000mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020512",
+      "recordPath": "equipment/legrand-article-020512.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020512.json"
+    },
+    {
+      "id": "mennekes-article-18503ag",
+      "name": "Energiepoller Leergehäuse 18503AG",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18503ag",
+      "recordPath": "equipment/mennekes-article-18503ag.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18503ag.json"
+    },
+    {
+      "id": "legrand-article-0-200-52",
+      "name": "0 200 52 — Xl3 160 complet isolant 2 rangees",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-200-52",
+      "recordPath": "equipment/legrand-article-0-200-52.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-200-52.json"
+    },
+    {
+      "id": "legrand-article-1co5r24spl",
+      "name": "1CO5R24SPL — Coffret de distribution plastique pour montage en saillie 5 rangées 24 modules hauteur 900mm - XL³ HP 160",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-1co5r24spl",
+      "recordPath": "equipment/legrand-article-1co5r24spl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-1co5r24spl.json"
+    },
+    {
+      "id": "legrand-article-1co6e24s",
+      "name": "1CO6E24S — Coffret de distribution métal pour montage en saillie à équiper 6 rangées 24 modules hauteur 1050mm - XL³ HP 160",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-1co6e24s",
+      "recordPath": "equipment/legrand-article-1co6e24s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-1co6e24s.json"
+    },
+    {
+      "id": "legrand-article-1co6r24s",
+      "name": "1CO6R24S — Coffret de distribution métallique pour montage en saillie 6 rangées 24 modules hauteur 1050mm - XL³ HP 160",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-1co6r24s",
+      "recordPath": "equipment/legrand-article-1co6r24s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-1co6r24s.json"
+    },
+    {
+      "id": "legrand-article-1co6r24spl",
+      "name": "1CO6R24SPL — Coffret de distribution plastique pour montage en saillie 6 rangées 24 modules hauteur 1050mm - XL³ HP 160",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-1co6r24spl",
+      "recordPath": "equipment/legrand-article-1co6r24spl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-1co6r24spl.json"
+    },
+    {
+      "id": "legrand-article-1co7e24s",
+      "name": "1CO7E24S — Coffret de distribution métal pour montage en saillie à équiper 7 rangées 24 modules hauteur 1200mm - XL³ HP 160",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-1co7e24s",
+      "recordPath": "equipment/legrand-article-1co7e24s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-1co7e24s.json"
+    },
+    {
+      "id": "legrand-article-1co7r24s",
+      "name": "1CO7R24S — Coffret de distribution métallique pour montage en saillie 7 rangées 24 modules hauteur 1200mm - XL³ HP 160",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-1co7r24s",
+      "recordPath": "equipment/legrand-article-1co7r24s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-1co7r24s.json"
+    },
+    {
+      "id": "legrand-article-1co8e24s",
+      "name": "1CO8E24S — Coffret de distribution métal pour montage en saillie à équiper 8 rangées 24 modules hauteur 1350mm - XL³ HP 160",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-1co8e24s",
+      "recordPath": "equipment/legrand-article-1co8e24s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-1co8e24s.json"
+    },
+    {
+      "id": "legrand-article-1co8r24s",
+      "name": "1CO8R24S — Coffret de distribution métallique pour montage en saillie 8 rangées 24 modules hauteur 1350mm - XL³ HP 160",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-1co8r24s",
+      "recordPath": "equipment/legrand-article-1co8r24s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-1co8r24s.json"
+    },
+    {
+      "id": "legrand-article-0-201-24",
+      "name": "0 201 24 — Gaine à câbles externe XL³400 - 750x310x175mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-24",
+      "recordPath": "equipment/legrand-article-0-201-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-24.json"
+    },
+    {
+      "id": "legrand-article-0-201-25",
+      "name": "0 201 25 — Gaine à câbles externe XL³400 - 900x310x175mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-25",
+      "recordPath": "equipment/legrand-article-0-201-25.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-25.json"
+    },
+    {
+      "id": "legrand-article-0-201-26",
+      "name": "0 201 26 — Gaine à câbles externe XL³400 - 1050x310x175mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-26",
+      "recordPath": "equipment/legrand-article-0-201-26.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-26.json"
+    },
+    {
+      "id": "legrand-article-0-201-82",
+      "name": "0 201 82 — Coffret de distribution à équiper XL³400 IP55 - 515x655x215mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-82",
+      "recordPath": "equipment/legrand-article-0-201-82.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-82.json"
+    },
+    {
+      "id": "legrand-article-0-201-83",
+      "name": "0 201 83 — Coffret de distribution à équiper XL³400 IP55 - 715x655x215mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-83",
+      "recordPath": "equipment/legrand-article-0-201-83.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-83.json"
+    },
+    {
+      "id": "legrand-article-0-201-84",
+      "name": "0 201 84 — Coffret de distribution à équiper XL³400 IP55 - 915x655x215mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-84",
+      "recordPath": "equipment/legrand-article-0-201-84.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-84.json"
+    },
+    {
+      "id": "legrand-article-0-201-85",
+      "name": "0 201 85 — Coffret de distribution à équiper XL³400 IP55 - 1115x655x215mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-85",
+      "recordPath": "equipment/legrand-article-0-201-85.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-85.json"
+    },
+    {
+      "id": "legrand-article-0-202-86",
+      "name": "0 202 86 — Porte plate vitrée pour coffret et armoire XL³400 et XL³160 hauteur 1050mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-86",
+      "recordPath": "equipment/legrand-article-0-202-86.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-86.json"
+    },
+    {
+      "id": "legrand-article-0-203-50",
+      "name": "0 203 50 — Plastron isolant 1/4 tour pour appareils modulaires dans XL³400 - hauteur 150mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-203-50",
+      "recordPath": "equipment/legrand-article-0-203-50.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-203-50.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08069",
+      "name": "LVS08069 — Wall mounted enclosure, PrismaSeT G Pack 250, W 600mm, H 1380mm (7R + incomer), IP30, with front plates, for modular devices",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08069",
+      "recordPath": "equipment/schneider-electric-article-lvs08069.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08069.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08203",
+      "name": "LVS08203 — Floor standing enclosure, PrismaSeT G, W 600mm, H 1720mm (30M), IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08203",
+      "recordPath": "equipment/schneider-electric-article-lvs08203.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08203.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08311",
+      "name": "LVS08311 — Wall mounted/floor standing enclosure, PrismaSeT G, W 850mm, H 1750mm (33M), IP55, without plinth",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08311",
+      "recordPath": "equipment/schneider-electric-article-lvs08311.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08311.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08104",
+      "name": "LVS08104 — Wall mounted enclosure, PrismaSeT G, W 600mm, H 630mm (12M), IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08104",
+      "recordPath": "equipment/schneider-electric-article-lvs08104.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08104.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08118",
+      "name": "LVS08118 — Enclosure extension, PrismaSeT G, wall mounted, without side plates, 24M, W600mm, H1230mm, IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08118",
+      "recordPath": "equipment/schneider-electric-article-lvs08118.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08118.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08002",
+      "name": "LVS08002 — Wall mounted enclosure, PrismaSeT G Pack 160, W 555mm, H 480mm (2R), IP30, with front plates, for modular devices",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08002",
+      "recordPath": "equipment/schneider-electric-article-lvs08002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08002.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08004",
+      "name": "LVS08004 — Wall mounted enclosure, PrismaSeT G Pack 160, W 555mm, H 780mm (4R), IP30, with front plates, for modular devices",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08004",
+      "recordPath": "equipment/schneider-electric-article-lvs08004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08004.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08005",
+      "name": "LVS08005 — Wall mounted enclosure, PrismaSeT G Pack 160, W 555mm, H 930mm (5R), IP30, with front plates, for modular devices",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08005",
+      "recordPath": "equipment/schneider-electric-article-lvs08005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08005.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08006",
+      "name": "LVS08006 — Wall mounted enclosure, PrismaSeT G Pack 160, W 555mm, H 1080mm (6R), IP30, with front plates, for modular devices",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08006",
+      "recordPath": "equipment/schneider-electric-article-lvs08006.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08006.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08403",
+      "name": "LVS08403 — PrismaSet P Framework, W = 300 mm, D = 400 mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08403",
+      "recordPath": "equipment/schneider-electric-article-lvs08403.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08403.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08406",
+      "name": "LVS08406 — PrismaSet P Framework, W = 650 mm, D = 400 mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08406",
+      "recordPath": "equipment/schneider-electric-article-lvs08406.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08406.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08884d",
+      "name": "LVS08884D — PrismaSeT G Active - Toit connecté pour coffret - L300 - IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08884d",
+      "recordPath": "equipment/schneider-electric-article-lvs08884d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08884d.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08736",
+      "name": "LVS08736 — Rear panel, PrismaSeT P, for enclosure W 650mm, IP31",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08736",
+      "recordPath": "equipment/schneider-electric-article-lvs08736.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08736.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08750",
+      "name": "LVS08750 — Side panel, PrismaSeT P, for enclosure D 400mm, IP31, set of 2 (left/right)",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08750",
+      "recordPath": "equipment/schneider-electric-article-lvs08750.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08750.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03214",
+      "name": "LVS03214 — Front plate, PrismaSeT P and G, for modular device, 4M, W300, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03214",
+      "recordPath": "equipment/schneider-electric-article-lvs03214.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03214.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs04951",
+      "name": "LVS04951 — Gland plate, PrismaSeT P, H200mm, W325mm, lateral or rear mounting in form 4 partitioning",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs04951",
+      "recordPath": "equipment/schneider-electric-article-lvs04951.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs04951.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08204",
+      "name": "LVS08204 — Enclosure, PrismaSeT G, floor standing, 33M, W600mm, H1880mm, IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08204",
+      "recordPath": "equipment/schneider-electric-article-lvs08204.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08204.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08603",
+      "name": "LVS08603 — Framework, PrismaSet P, for Enclosures W300mm, D600mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08603",
+      "recordPath": "equipment/schneider-electric-article-lvs08603.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08603.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08606",
+      "name": "LVS08606 — PrismaSet P Framework, W = 650 mm, D = 600 mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08606",
+      "recordPath": "equipment/schneider-electric-article-lvs08606.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08606.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03487",
+      "name": "LVS03487 — Mounting plate, PrismaSeT P, for NS 1600A 3P/4P, vertical fixed, 37M, W400mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03487",
+      "recordPath": "equipment/schneider-electric-article-lvs03487.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03487.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08756",
+      "name": "LVS08756 — Side panel, PrismaSeT P, for enclosure D 400mm, IP55, set of 2 (left/right), for rear side in L combination",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08756",
+      "recordPath": "equipment/schneider-electric-article-lvs08756.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08756.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08433",
+      "name": "LVS08433 — Roof plate, PrismaSeT P, for enclosure W 300mm D 400mm, IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08433",
+      "recordPath": "equipment/schneider-electric-article-lvs08433.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08433.json"
+    },
+    {
+      "id": "schneider-electric-article-08345",
+      "name": "08345 — DUCT (REAR ENCLOSURE+PLAIN DOOR) W300 19M PRISMA G IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-08345",
+      "recordPath": "equipment/schneider-electric-article-08345.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-08345.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs04988",
+      "name": "LVS04988 — Form 2 cover for horizontal busbars LGYE 2500A or BS 3200A, W800 mm, D600 mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs04988",
+      "recordPath": "equipment/schneider-electric-article-lvs04988.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs04988.json"
+    },
+    {
+      "id": "schneider-electric-article-eva2pcs2",
+      "name": "EVA2PCS2 — Conversion kit, Schneider Charge Pro, for pedestal to support 2 Schneider Charge Pro charging stations instead of 1",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-eva2pcs2",
+      "recordPath": "equipment/schneider-electric-article-eva2pcs2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-eva2pcs2.json"
+    },
+    {
+      "id": "legrand-article-020587",
+      "name": "020587 — Porte vitrée réversible plate pour armoire XL³4000 largeur 975mm et hauteur extérieure 2000mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020587",
+      "recordPath": "equipment/legrand-article-020587.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020587.json"
+    },
+    {
+      "id": "legrand-article-020750",
+      "name": "020750 — Rehausse de montants fonctionnels pour armoire XL³4000 pour montage des DPX³",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020750",
+      "recordPath": "equipment/legrand-article-020750.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020750.json"
+    },
+    {
+      "id": "legrand-article-9-802-94",
+      "name": "9 802 94 — Kit de 4 angles pour maintenance de XL³400",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-9-802-94",
+      "recordPath": "equipment/legrand-article-9-802-94.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-9-802-94.json"
+    },
+    {
+      "id": "mennekes-article-18514",
+      "name": "18514 — Fundamentplatte Basic/Premium/Smart",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18514",
+      "recordPath": "equipment/mennekes-article-18514.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18514.json"
+    },
+    {
+      "id": "mennekes-article-18515",
+      "name": "18515 — Fundamentplatte Smart (S)N",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18515",
+      "recordPath": "equipment/mennekes-article-18515.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18515.json"
+    },
+    {
+      "id": "mennekes-article-18516",
+      "name": "18516 — Fundament-Bef.-Set Basic/Premium/Smart",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18516",
+      "recordPath": "equipment/mennekes-article-18516.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18516.json"
+    },
+    {
+      "id": "mennekes-article-18517",
+      "name": "18517 — Fundament-Bef.-Set",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18517",
+      "recordPath": "equipment/mennekes-article-18517.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18517.json"
+    },
+    {
+      "id": "mennekes-article-18567",
+      "name": "18567 — Fundamentplatte Smart T",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18567",
+      "recordPath": "equipment/mennekes-article-18567.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18567.json"
+    },
+    {
+      "id": "mennekes-article-18590",
+      "name": "18590 — Fundamentplatte AMEDIO/Standfuß/Hecpay",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18590",
+      "recordPath": "equipment/mennekes-article-18590.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18590.json"
+    },
+    {
+      "id": "mennekes-article-18591",
+      "name": "18591 — Adapterplatte Edelstahlsäule",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18591",
+      "recordPath": "equipment/mennekes-article-18591.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18591.json"
+    },
+    {
+      "id": "mennekes-article-18641",
+      "name": "18641 — Front Cover 4Y/4B stone grey",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18641",
+      "recordPath": "equipment/mennekes-article-18641.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18641.json"
+    },
+    {
+      "id": "mennekes-article-18646",
+      "name": "18646 — Front Cover 4Y/4B lemon green",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18646",
+      "recordPath": "equipment/mennekes-article-18646.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18646.json"
+    },
+    {
+      "id": "mennekes-article-18647",
+      "name": "18647 — Front Cover 4Y/4B ocean blue",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18647",
+      "recordPath": "equipment/mennekes-article-18647.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18647.json"
+    },
+    {
+      "id": "mennekes-article-18648",
+      "name": "18648 — Front Cover 4Y/4B sapphire blue",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18648",
+      "recordPath": "equipment/mennekes-article-18648.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18648.json"
+    },
+    {
+      "id": "mennekes-article-18649",
+      "name": "18649 — Front Cover 4Y/4B cherry red",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18649",
+      "recordPath": "equipment/mennekes-article-18649.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18649.json"
+    },
+    {
+      "id": "mennekes-article-18650",
+      "name": "18650 — Front Cover 4Y/4B ice blue",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18650",
+      "recordPath": "equipment/mennekes-article-18650.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18650.json"
+    },
+    {
+      "id": "mennekes-article-18666",
+      "name": "18666 — Schutzdach AMTRON® 4Y/4B T2",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18666",
+      "recordPath": "equipment/mennekes-article-18666.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18666.json"
+    },
+    {
+      "id": "legrand-article-020541",
+      "name": "020541 — Panneau arrière et latéral pour armoire XL³4000 - hauteur extérieure 2000mm et largeur 475mm - fixation par vis",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020541",
+      "recordPath": "equipment/legrand-article-020541.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020541.json"
+    },
+    {
+      "id": "legrand-article-020554",
+      "name": "020554 — Porte métal réversible galbée pour armoire XL³4000 largeur 725mm et hauteur extérieure 2000mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020554",
+      "recordPath": "equipment/legrand-article-020554.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020554.json"
+    },
+    {
+      "id": "legrand-article-020557",
+      "name": "020557 — Porte métal réversible galbée pour armoire XL³4000 largeur 975mm et hauteur extérieure 2000mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020557",
+      "recordPath": "equipment/legrand-article-020557.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020557.json"
+    },
+    {
+      "id": "legrand-article-020564",
+      "name": "020564 — Porte vitrée réversible galbée pour armoire XL³4000 largeur 725mm et hauteur extérieure 2000mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020564",
+      "recordPath": "equipment/legrand-article-020564.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020564.json"
+    },
+    {
+      "id": "legrand-article-020567",
+      "name": "020567 — Reversible curved glass door XL³ 4000 - width 975 mm - Height 2000 mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020567",
+      "recordPath": "equipment/legrand-article-020567.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020567.json"
+    },
+    {
+      "id": "legrand-article-020571",
+      "name": "020571 — Porte métal réversible plate pour armoire XL³4000 largeur 475mm et hauteur extérieure 2000mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020571",
+      "recordPath": "equipment/legrand-article-020571.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020571.json"
+    },
+    {
+      "id": "legrand-article-020574",
+      "name": "020574 — Porte métal réversible plate pour armoire XL³4000 largeur 725mm et hauteur extérieure 2000mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020574",
+      "recordPath": "equipment/legrand-article-020574.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020574.json"
+    },
+    {
+      "id": "legrand-article-020577",
+      "name": "020577 — Porte métal réversible plate pour armoire XL³4000 largeur 975mm et hauteur extérieure 2000mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020577",
+      "recordPath": "equipment/legrand-article-020577.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020577.json"
+    },
+    {
+      "id": "legrand-article-020584",
+      "name": "020584 — Porte vitrée réversible plate pour armoire XL³4000 largeur 725mm et hauteur extérieure 2000mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020584",
+      "recordPath": "equipment/legrand-article-020584.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020584.json"
+    },
+    {
+      "id": "legrand-article-020861",
+      "name": "020861 — Porte métal réversible galbée pour armoire XL³4000 largeur 725mm et hauteur extérieure 2200mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020861",
+      "recordPath": "equipment/legrand-article-020861.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020861.json"
+    },
+    {
+      "id": "legrand-article-020862",
+      "name": "020862 — Porte métal réversible galbée pour armoire XL³4000 largeur 975mm et hauteur extérieure 2200mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020862",
+      "recordPath": "equipment/legrand-article-020862.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020862.json"
+    },
+    {
+      "id": "legrand-article-020434",
+      "name": "020434 — Porte pour gaine à câbles externe XL³800 hauteur 1950mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020434",
+      "recordPath": "equipment/legrand-article-020434.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020434.json"
+    },
+    {
+      "id": "legrand-article-020442",
+      "name": "020442 — Plastron hauteur 1950mm prédécoupé pour DPX-IS630 dans gaine à câbles externe XL³800",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020442",
+      "recordPath": "equipment/legrand-article-020442.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020442.json"
+    },
+    {
+      "id": "legrand-article-020444",
+      "name": "020444 — Plastron hauteur 1950mm prédécoupé pour DPX³630 avec ou sans différentiel dans gaine à câbles externe XL³800",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020444",
+      "recordPath": "equipment/legrand-article-020444.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020444.json"
+    },
+    {
+      "id": "legrand-article-020615",
+      "name": "020615 — Platine pour 1 DPX³160 en position horizontale dans XL³4000 et XL³800 - 24 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020615",
+      "recordPath": "equipment/legrand-article-020615.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020615.json"
+    },
+    {
+      "id": "legrand-article-020943",
+      "name": "020943 — Plastron plein métal à vis pour XL³4000 et XL³800 - hauteur 200mm - 24 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020943",
+      "recordPath": "equipment/legrand-article-020943.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020943.json"
+    },
+    {
+      "id": "legrand-article-020993",
+      "name": "020993 — Plastron plein métal à vis pour XL³4000 et XL³800 - hauteur 200mm - 36 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020993",
+      "recordPath": "equipment/legrand-article-020993.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020993.json"
+    },
+    {
+      "id": "legrand-article-020500",
+      "name": "020500 — Jeu de 4 montants de structure pour armoire XL³4000 - hauteur extérieure 2000mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020500",
+      "recordPath": "equipment/legrand-article-020500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020500.json"
+    },
+    {
+      "id": "legrand-article-020511",
+      "name": "020511 — Socle juxtaposable pour armoire XL³4000 - hauteur extérieure 100mm , largeur 475mm et profondeur 475mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020511",
+      "recordPath": "equipment/legrand-article-020511.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020511.json"
+    },
+    {
+      "id": "legrand-article-020513",
+      "name": "020513 — Jeu de 2 montants fonctionnels pour armoire XL³4000 sans gaine à câbles - hauteur extérieure 2000mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020513",
+      "recordPath": "equipment/legrand-article-020513.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020513.json"
+    },
+    {
+      "id": "legrand-article-020516",
+      "name": "020516 — Jeu de 2 montants fonctionnels pour armoire XL³4000 avec gaine à câbles - hauteur extérieure 2000mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020516",
+      "recordPath": "equipment/legrand-article-020516.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020516.json"
+    },
+    {
+      "id": "legrand-article-020520",
+      "name": "020520 — Montant de structure intermédiaire pour armoire XL³4000 - hauteur extérieure 2000mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020520",
+      "recordPath": "equipment/legrand-article-020520.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020520.json"
+    },
+    {
+      "id": "legrand-article-020521",
+      "name": "020521 — Jeu de 2 traverses fixes pour armoire XL³4000 - longueur 350mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020521",
+      "recordPath": "equipment/legrand-article-020521.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020521.json"
+    },
+    {
+      "id": "legrand-article-020522",
+      "name": "020522 — Jeu de 2 traverses fixes pour armoire XL³4000 - longueur 600mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020522",
+      "recordPath": "equipment/legrand-article-020522.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020522.json"
+    },
+    {
+      "id": "legrand-article-020523",
+      "name": "020523 — Jeu de 2 traverses fixes pour armoire XL³4000 - longueur 850mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020523",
+      "recordPath": "equipment/legrand-article-020523.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020523.json"
+    },
+    {
+      "id": "legrand-article-020530",
+      "name": "020530 — Kit de 4 équerres pour armoire XL³4000 pour réalisation double châssis partiel",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020530",
+      "recordPath": "equipment/legrand-article-020530.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020530.json"
+    },
+    {
+      "id": "legrand-article-020546",
+      "name": "020546 — Entretoise pour surélévation du toit XL³4000",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020546",
+      "recordPath": "equipment/legrand-article-020546.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020546.json"
+    },
+    {
+      "id": "legrand-article-020558",
+      "name": "020558 — Cadre support plastron fixe pour armoire XL³4000 largeur 725 ou 975mm - hauteur extérieure 2000mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020558",
+      "recordPath": "equipment/legrand-article-020558.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020558.json"
+    },
+    {
+      "id": "legrand-article-020559",
+      "name": "020559 — Cadre support plastron fixe pour armoire XL³4000 largeur 975mm avec gaine à câbles - hauteur extérieure 2000mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020559",
+      "recordPath": "equipment/legrand-article-020559.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020559.json"
+    },
+    {
+      "id": "legrand-article-0-201-40",
+      "name": "0 201 40 — Plastron plein métal 1/4 tour pour gaines à câbles XL³400 - hauteur 200mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-40",
+      "recordPath": "equipment/legrand-article-0-201-40.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-40.json"
+    },
+    {
+      "id": "legrand-article-0-201-44",
+      "name": "0 201 44 — Plastron plein métal 1/4 tour pour gaines à câbles XL³400 - hauteur 700mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-44",
+      "recordPath": "equipment/legrand-article-0-201-44.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-44.json"
+    },
+    {
+      "id": "legrand-article-0-201-64",
+      "name": "0 201 64 — Porte plate métal pour gaine à câbles XL³400 hauteur 750mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-64",
+      "recordPath": "equipment/legrand-article-0-201-64.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-64.json"
+    },
+    {
+      "id": "legrand-article-0-201-67",
+      "name": "0 201 67 — Porte plate métal pour gaine à câbles XL³400 hauteur 1200mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-67",
+      "recordPath": "equipment/legrand-article-0-201-67.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-67.json"
+    },
+    {
+      "id": "legrand-article-0-201-68",
+      "name": "0 201 68 — Porte plate métal pour gaine à câbles XL³400 hauteur 1500mm ou 1600mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-68",
+      "recordPath": "equipment/legrand-article-0-201-68.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-68.json"
+    },
+    {
+      "id": "legrand-article-0-201-97",
+      "name": "0 201 97 — Plastron plein isolant 1/4 tour pour gaines à câbles XL³400 - hauteur 300mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-97",
+      "recordPath": "equipment/legrand-article-0-201-97.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-97.json"
+    },
+    {
+      "id": "legrand-article-0-201-98",
+      "name": "0 201 98 — Plastron plein isolant 1/4 tour pour gaines à câbles XL³400 - hauteur 400mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-98",
+      "recordPath": "equipment/legrand-article-0-201-98.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-98.json"
+    },
+    {
+      "id": "legrand-article-0-202-78",
+      "name": "0 202 78 — Porte plate métal pour coffret et armoire XL³400 hauteur 1500 ou 1600mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-78",
+      "recordPath": "equipment/legrand-article-0-202-78.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-78.json"
+    },
+    {
+      "id": "legrand-article-0-202-79",
+      "name": "0 202 79 — Porte plate métal pour coffret et armoire XL³400 hauteur 1900mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-79",
+      "recordPath": "equipment/legrand-article-0-202-79.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-79.json"
+    },
+    {
+      "id": "legrand-article-0-202-84",
+      "name": "0 202 84 — Porte plate vitrée pour coffret et armoire XL³400 et XL³160 hauteur 750mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-84",
+      "recordPath": "equipment/legrand-article-0-202-84.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-84.json"
+    },
+    {
+      "id": "legrand-article-0-202-87",
+      "name": "0 202 87 — Porte plate vitrée pour coffret et armoire XL³400 hauteur 1200mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-87",
+      "recordPath": "equipment/legrand-article-0-202-87.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-87.json"
+    },
+    {
+      "id": "legrand-article-0-202-88",
+      "name": "0 202 88 — Porte plate vitrée pour coffret et armoire XL³400 hauteur 1500mm ou 1600mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-88",
+      "recordPath": "equipment/legrand-article-0-202-88.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-88.json"
+    },
+    {
+      "id": "legrand-article-0-203-28",
+      "name": "0 203 28 — Plastron 1/4 tour pour DPX250 et DPX³630 sur platine dans XL³400 - hauteur 400mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-203-28",
+      "recordPath": "equipment/legrand-article-0-203-28.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-203-28.json"
+    },
+    {
+      "id": "legrand-article-0-203-40",
+      "name": "0 203 40 — Plastron plein métal 1/4 tour pour coffrets et armoires XL³400 - hauteur 50mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-203-40",
+      "recordPath": "equipment/legrand-article-0-203-40.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-203-40.json"
+    },
+    {
+      "id": "legrand-article-0-203-92",
+      "name": "0 203 92 — Plastron plein isolant 1/4 tour pour coffrets et armoires XL³400 - hauteur 150mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-203-92",
+      "recordPath": "equipment/legrand-article-0-203-92.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-203-92.json"
+    },
+    {
+      "id": "legrand-article-0-203-94",
+      "name": "0 203 94 — Plastron plein isolant 1/4 tour pour coffrets et armoires XL³400 - hauteur 300mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-203-94",
+      "recordPath": "equipment/legrand-article-0-203-94.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-203-94.json"
+    },
+    {
+      "id": "danfoss-article-176f3631",
+      "name": "176F3631 — Pedestal Kit, 400mm, D1h",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-176f3631",
+      "recordPath": "equipment/danfoss-article-176f3631.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-176f3631.json"
+    },
+    {
+      "id": "danfoss-article-130b1122",
+      "name": "130B1122 — IP 21/Type 1 conversion kit, A2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1122",
+      "recordPath": "equipment/danfoss-article-130b1122.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1122.json"
+    },
+    {
+      "id": "legrand-article-337256",
+      "name": "337256 — Porte blanc pour XL3 S 160 - 6x24 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337256",
+      "recordPath": "equipment/legrand-article-337256.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337256.json"
+    },
+    {
+      "id": "legrand-article-337258",
+      "name": "337258 — Porte blanc pour XL3 S 160 - 8x24 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337258",
+      "recordPath": "equipment/legrand-article-337258.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337258.json"
+    },
+    {
+      "id": "legrand-article-337266",
+      "name": "337266 — Porte blanc pour XL3 S 160 - 6x36 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337266",
+      "recordPath": "equipment/legrand-article-337266.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337266.json"
+    },
+    {
+      "id": "legrand-article-337208",
+      "name": "337208 — Coffret XL3 S 160 - 8x24 modules - métal",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337208",
+      "recordPath": "equipment/legrand-article-337208.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337208.json"
+    },
+    {
+      "id": "danfoss-article-132b0103",
+      "name": "132B0103 — Nema 1 Conversion Kit, M1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0103",
+      "recordPath": "equipment/danfoss-article-132b0103.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0103.json"
+    },
+    {
+      "id": "danfoss-article-132b0104",
+      "name": "132B0104 — Nema 1 Conversion Kit, M2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0104",
+      "recordPath": "equipment/danfoss-article-132b0104.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0104.json"
+    },
+    {
+      "id": "danfoss-article-132b0105",
+      "name": "132B0105 — Nema 1 Conversion Kit, M3",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0105",
+      "recordPath": "equipment/danfoss-article-132b0105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0105.json"
+    },
+    {
+      "id": "danfoss-article-132b0106",
+      "name": "132B0106 — Decoupling Plate Mounting Kit, M1, M2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0106",
+      "recordPath": "equipment/danfoss-article-132b0106.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0106.json"
+    },
+    {
+      "id": "danfoss-article-132b0107",
+      "name": "132B0107 — Decoupling Plate Mounting Kit, M3",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0107",
+      "recordPath": "equipment/danfoss-article-132b0107.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0107.json"
+    },
+    {
+      "id": "danfoss-article-132b0108",
+      "name": "132B0108 — IP21/Type1 conversion kit, M1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0108",
+      "recordPath": "equipment/danfoss-article-132b0108.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0108.json"
+    }
+  ]
+}

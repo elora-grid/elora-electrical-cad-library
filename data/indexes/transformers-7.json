@@ -1,0 +1,766 @@
+{
+  "schemaVersion": 1,
+  "category": "transformers",
+  "page": 7,
+  "entries": [
+    {
+      "id": "hammond-power-solutions-article-dm034kkcn",
+      "name": "HPS Tribune Drive Isolation Transformer DM034KKCN",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm034kkcn",
+      "recordPath": "equipment/hammond-power-solutions-article-dm034kkcn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm034kkcn.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm034nj",
+      "name": "HPS Tribune Drive Isolation Transformer DM034NJ",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm034nj",
+      "recordPath": "equipment/hammond-power-solutions-article-dm034nj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm034nj.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm034njcn",
+      "name": "HPS Tribune Drive Isolation Transformer DM034NJCN",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm034njcn",
+      "recordPath": "equipment/hammond-power-solutions-article-dm034njcn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm034njcn.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm040bk",
+      "name": "HPS Tribune Drive Isolation Transformer DM040BK",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm040bk",
+      "recordPath": "equipment/hammond-power-solutions-article-dm040bk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm040bk.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm040bkc",
+      "name": "HPS Tribune Drive Isolation Transformer DM040BKC",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm040bkc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm040bkc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm040bkc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm051nn",
+      "name": "HPS Tribune DM051NN",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm051nn",
+      "recordPath": "equipment/hammond-power-solutions-article-dm051nn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm051nn.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm051nnc",
+      "name": "HPS Tribune DM051NNC",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm051nnc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm051nnc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm051nnc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm063nn",
+      "name": "HPS Tribune DM063NN",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm063nn",
+      "recordPath": "equipment/hammond-power-solutions-article-dm063nn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm063nn.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm063nnc",
+      "name": "HPS Tribune DM063NNC",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm063nnc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm063nnc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm063nnc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm075nn",
+      "name": "HPS Tribune DM075NN",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm075nn",
+      "recordPath": "equipment/hammond-power-solutions-article-dm075nn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm075nn.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm075nnc",
+      "name": "HPS Tribune DM075NNC",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm075nnc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm075nnc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm075nnc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm093nn",
+      "name": "HPS Tribune DM093NN",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm093nn",
+      "recordPath": "equipment/hammond-power-solutions-article-dm093nn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm093nn.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm093nnc",
+      "name": "HPS Tribune DM093NNC",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm093nnc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm093nnc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm093nnc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm118nn",
+      "name": "DM118NN — HPS Tribune Drive Isolation Transformer",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm118nn",
+      "recordPath": "equipment/hammond-power-solutions-article-dm118nn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm118nn.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm118nnc",
+      "name": "DM118NNC — HPS Tribune Drive Isolation Transformer",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm118nnc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm118nnc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm118nnc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm145nn",
+      "name": "DM145NN — HPS Tribune Drive Isolation Transformer",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm145nn",
+      "recordPath": "equipment/hammond-power-solutions-article-dm145nn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm145nn.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm145nnc",
+      "name": "DM145NNC — HPS Tribune Drive Isolation Transformer",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm145nnc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm145nnc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm145nnc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm175nn",
+      "name": "HPS Tribune DM175NN",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm175nn",
+      "recordPath": "equipment/hammond-power-solutions-article-dm175nn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm175nn.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm175nnc",
+      "name": "HPS Tribune DM175NNC",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm175nnc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm175nnc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm175nnc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm220nn",
+      "name": "HPS Tribune DM220NN",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm220nn",
+      "recordPath": "equipment/hammond-power-solutions-article-dm220nn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm220nn.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm220nnc",
+      "name": "HPS Tribune DM220NNC",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm220nnc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm220nnc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm220nnc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm275nn",
+      "name": "HPS Tribune DM275NN",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm275nn",
+      "recordPath": "equipment/hammond-power-solutions-article-dm275nn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm275nn.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm275nnc",
+      "name": "HPS Tribune DM275NNC",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm275nnc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm275nnc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm275nnc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm330nn",
+      "name": "HPS Tribune DM330NN",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm330nn",
+      "recordPath": "equipment/hammond-power-solutions-article-dm330nn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm330nn.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm330nnc",
+      "name": "HPS Tribune DM330NNC",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm330nnc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm330nnc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm330nnc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm440nn",
+      "name": "DM440NN — Drive Isolation Transformers - Low Efficiency",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm440nn",
+      "recordPath": "equipment/hammond-power-solutions-article-dm440nn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm440nn.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm440nnc",
+      "name": "DM440NNC — Drive Isolation Transformers - Low Efficiency",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm440nnc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm440nnc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm440nnc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm550nn",
+      "name": "DM550NN — Drive Isolation Transformers - Low Efficiency",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm550nn",
+      "recordPath": "equipment/hammond-power-solutions-article-dm550nn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm550nn.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm550nnc",
+      "name": "DM550NNC — Drive Isolation Transformers - Low Efficiency",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm550nnc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm550nnc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm550nnc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm660nn",
+      "name": "DM660NN — Drive Isolation Transformers - Low Efficiency",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm660nn",
+      "recordPath": "equipment/hammond-power-solutions-article-dm660nn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm660nn.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm660nnc",
+      "name": "DM660NNC — Drive Isolation Transformers - Low Efficiency",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm660nnc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm660nnc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm660nnc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-q007xekf",
+      "name": "HPS Titan N Q007XEKF",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-q007xekf",
+      "recordPath": "equipment/hammond-power-solutions-article-q007xekf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-q007xekf.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-q007yekf",
+      "name": "HPS Titan N Q007YEKF",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-q007yekf",
+      "recordPath": "equipment/hammond-power-solutions-article-q007yekf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-q007yekf.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-q010fekf",
+      "name": "HPS Titan N Q010FEKF",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-q010fekf",
+      "recordPath": "equipment/hammond-power-solutions-article-q010fekf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-q010fekf.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-q010lekf",
+      "name": "HPS Titan N Q010LEKF",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-q010lekf",
+      "recordPath": "equipment/hammond-power-solutions-article-q010lekf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-q010lekf.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-q010pekf",
+      "name": "HPS Titan N Q010PEKF",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-q010pekf",
+      "recordPath": "equipment/hammond-power-solutions-article-q010pekf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-q010pekf.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-q010xekf",
+      "name": "HPS Titan N Q010XEKF",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-q010xekf",
+      "recordPath": "equipment/hammond-power-solutions-article-q010xekf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-q010xekf.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm063njc",
+      "name": "HPS Tribune Drive Isolation Transformer — DM063NJC",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm063njc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm063njc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm063njc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm075bkc",
+      "name": "HPS Tribune Drive Isolation Transformer — DM075BKC",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm075bkc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm075bkc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm075bkc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm075jcc",
+      "name": "HPS Tribune Drive Isolation Transformer — DM075JCC",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm075jcc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm075jcc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm075jcc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm075jjc",
+      "name": "HPS Tribune Drive Isolation Transformer — DM075JJC",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm075jjc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm075jjc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm075jjc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm075kdc",
+      "name": "HPS Tribune Drive Isolation Transformer — DM075KDC",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm075kdc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm075kdc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm075kdc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm075kkc",
+      "name": "HPS Tribune Drive Isolation Transformer — DM075KKC",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm075kkc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm075kkc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm075kkc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm075njc",
+      "name": "HPS Tribune Drive Isolation Transformer — DM075NJC",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm075njc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm075njc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm075njc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm093bkc",
+      "name": "HPS Tribune Drive Isolation Transformer — DM093BKC",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm093bkc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm093bkc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm093bkc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm093jjc",
+      "name": "HPS Tribune DM093JJC",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm093jjc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm093jjc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm093jjc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm118jjc",
+      "name": "HPS Tribune DM118JJC",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm118jjc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm118jjc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm118jjc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm175bkc",
+      "name": "DM175BKC — Drive Isolation Transformers - Low Efficiency",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm175bkc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm175bkc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm175bkc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-sk3a0750kk9s",
+      "name": "HPS Sentinel K SK3A0750KK9S",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a0750kk9s",
+      "recordPath": "equipment/hammond-power-solutions-article-sk3a0750kk9s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sk3a0750kk9s.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-sk3a0750pb9k",
+      "name": "HPS Sentinel K SK3A0750PB9K",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a0750pb9k",
+      "recordPath": "equipment/hammond-power-solutions-article-sk3a0750pb9k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sk3a0750pb9k.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-sk3a0750pb9s",
+      "name": "HPS Sentinel K SK3A0750PB9S",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a0750pb9s",
+      "recordPath": "equipment/hammond-power-solutions-article-sk3a0750pb9s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sk3a0750pb9s.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-sk3a0750pk9k",
+      "name": "HPS Sentinel K SK3A0750PK9K",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a0750pk9k",
+      "recordPath": "equipment/hammond-power-solutions-article-sk3a0750pk9k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sk3a0750pk9k.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-sk3a0750pk9s",
+      "name": "HPS Sentinel K SK3A0750PK9S",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a0750pk9s",
+      "recordPath": "equipment/hammond-power-solutions-article-sk3a0750pk9s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sk3a0750pk9s.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-sk3a1000kb4k",
+      "name": "HPS Sentinel K SK3A1000KB4K",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a1000kb4k",
+      "recordPath": "equipment/hammond-power-solutions-article-sk3a1000kb4k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sk3a1000kb4k.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-sk3a1000kb4s",
+      "name": "HPS Sentinel K SK3A1000KB4S",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a1000kb4s",
+      "recordPath": "equipment/hammond-power-solutions-article-sk3a1000kb4s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sk3a1000kb4s.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-sk3a1000kk4k",
+      "name": "HPS Sentinel K SK3A1000KK4K",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a1000kk4k",
+      "recordPath": "equipment/hammond-power-solutions-article-sk3a1000kk4k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sk3a1000kk4k.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-sk3a1000pb9k",
+      "name": "SK3A1000PB9K — HPS Sentinel K",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a1000pb9k",
+      "recordPath": "equipment/hammond-power-solutions-article-sk3a1000pb9k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sk3a1000pb9k.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-sk3a1000pb9s",
+      "name": "SK3A1000PB9S — HPS Sentinel K",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a1000pb9s",
+      "recordPath": "equipment/hammond-power-solutions-article-sk3a1000pb9s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sk3a1000pb9s.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-sk3a1000pk9k",
+      "name": "SK3A1000PK9K — HPS Sentinel K",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a1000pk9k",
+      "recordPath": "equipment/hammond-power-solutions-article-sk3a1000pk9k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sk3a1000pk9k.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-sg3a1000py",
+      "name": "HPS Sentinel G SG3A1000PY",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sg3a1000py",
+      "recordPath": "equipment/hammond-power-solutions-article-sg3a1000py.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sg3a1000py.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm220ccc",
+      "name": "HPS Tribune DM220CCC",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm220ccc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm220ccc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm220ccc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-sg3a0150kb0ab",
+      "name": "HPS Sentinel G SG3A0150KB0AB",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sg3a0150kb0ab",
+      "recordPath": "equipment/hammond-power-solutions-article-sg3a0150kb0ab.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sg3a0150kb0ab.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-sg3a0150kb0abc3",
+      "name": "HPS Sentinel G SG3A0150KB0ABC3",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sg3a0150kb0abc3",
+      "recordPath": "equipment/hammond-power-solutions-article-sg3a0150kb0abc3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sg3a0150kb0abc3.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm063bk",
+      "name": "HPS Tribune Drive Isolation Transformer DM063BK",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm063bk",
+      "recordPath": "equipment/hammond-power-solutions-article-dm063bk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm063bk.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm075bk",
+      "name": "HPS Tribune Drive Isolation Transformer DM075BK",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm075bk",
+      "recordPath": "equipment/hammond-power-solutions-article-dm075bk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm075bk.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm175ccc",
+      "name": "HPS Tribune Drive Isolation Transformer DM175CCC",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm175ccc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm175ccc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm175ccc.json"
+    },
+    {
+      "id": "hammond-power-solutions-article-dm330ccc",
+      "name": "HPS Tribune Drive Isolation Transformer DM330CCC",
+      "manufacturer": "Hammond Power Solutions",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm330ccc",
+      "recordPath": "equipment/hammond-power-solutions-article-dm330ccc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm330ccc.json"
+    },
+    {
+      "id": "sungrow-article-mvs3200-us",
+      "name": "MVS3200-US — Sungrow medium-voltage turnkey transformer station",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-mvs3200-us",
+      "recordPath": "equipment/sungrow-article-mvs3200-us.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-mvs3200-us.json"
+    },
+    {
+      "id": "sungrow-article-mvs3520-lv",
+      "name": "MVS3520-LV — Sungrow medium-voltage turnkey transformer station",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-mvs3520-lv",
+      "recordPath": "equipment/sungrow-article-mvs3520-lv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-mvs3520-lv.json"
+    }
+  ]
+}

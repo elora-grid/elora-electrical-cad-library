@@ -140,3 +140,7 @@
 - [Eaton: RASP5-8424PNT-412R001S1 — Speed controllers, 8.5 A, 4 kW, Sensor input 4, Actuator output 2, 400/480 V AC, PROFINET, HAN Q4/2, with manual override switch, with fan](eaton-article-199047.md)
 - [Eaton: RASP5-8424PNT-4120111S1 — Speed controller, 8.5 A, 4 kW, Sensor input 4, Actuator output 2, 400/480 V AC, PROFINET, HAN Q4/2, with braking resistance, STO, fan](eaton-article-199043.md)
 - [Eaton: RASP5-8424PNT-412R011S1 — Speed controller, 8.5 A, 4 kW, Sensor input 4, Actuator output 2, 400/480 V AC, PROFINET, HAN Q4/2, with manual override switch, STO, fan](eaton-article-199055.md)
+- [Victron Energy: ASS000001000 — Temperature sensor Quattro, MultiPlus and GX Device](victron-energy-article-ass000001000.md)
+- [Danfoss: 141F4232 — Vacon100 MM4 Auxiliary Frame Heater](danfoss-article-141f4232.md)
+- [Danfoss: 141F4233 — Vacon100 MM5 Auxiliary Frame Heater](danfoss-article-141f4233.md)
+- [Danfoss: 141F4234 — Vacon100 MM6 Auxiliary Frame Heater](danfoss-article-141f4234.md)

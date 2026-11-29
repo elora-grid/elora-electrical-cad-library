@@ -1,0 +1,114 @@
+# MENNEKES — Panel mounted socket 1278
+
+MENNEKES Panel mounted socket 1278. Socket with screw terminals for horizontal installation, with a 15° inclination. Manufacturer datasheet, equipment manual and CAD files for panel-mounted industrial socket selection and layout, identified by part number 1278.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/mennekes-article-1278) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1278.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1278.json) · [Official manufacturer source](https://www.mennekes.co.uk/product-details/1278/)
+
+- Category: Wiring & terminals
+- Entry type: product
+- Part number: 1278
+- Formats: PDF, ZIP
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-11-26T05:32:35.353Z
+
+Manufacturer files for the listed part number. Open the original files in compatible software. Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: Panel mounted socket 1278
+- Manufacturer: MENNEKES
+- Resource type: Product
+- Part number: 1278
+- Manufacturer reference: 1278
+- Rated current: 16 A
+- Poles: 3
+- Voltage: 230 V
+- Clock position: 6 h
+- Frequency: 50–60 Hz
+- Protection type: IP44
+- Flange: 85 × 85 mm
+- Fixing-hole spacing: 70 × 70 mm
+- Inclination: 15°
+- Weight: 138 g
+- Available files: PDF / ZIP
+- Listed file formats: PDF, ZIP
+- Listed files: 1
+- Available previews: No browser preview; original files are downloadable
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-11-26
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: 1278 ([source](https://www.mennekes.co.uk/product-details/1278/))
+- Rated current: 16 A ([source](https://www.mennekes.co.uk/product-details/1278/))
+- Poles: 3 ([source](https://www.mennekes.co.uk/product-details/1278/))
+- Voltage: 230 V ([source](https://www.mennekes.co.uk/product-details/1278/))
+- Clock position: 6 h ([source](https://www.mennekes.co.uk/product-details/1278/))
+- Frequency: 50–60 Hz ([source](https://www.mennekes.co.uk/product-details/1278/))
+- Protection type: IP44 ([source](https://www.mennekes.co.uk/product-details/1278/))
+- Flange: 85 × 85 mm ([source](https://www.mennekes.co.uk/product-details/1278/))
+- Fixing-hole spacing: 70 × 70 mm ([source](https://www.mennekes.co.uk/product-details/1278/))
+- Inclination: 15° ([source](https://www.mennekes.co.uk/product-details/1278/))
+- Weight: 138 g ([source](https://www.mennekes.co.uk/product-details/1278/))
+- Available files: PDF / ZIP ([source](https://www.mennekes.co.uk/product-details/1278/))
+
+## What the equipment does
+
+A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
+
+In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+
+Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- [MENNEKES official source](https://www.mennekes.co.uk/product-details/1278/)
+
+## Choosing a file
+
+Start with 1278. The files above belong to MENNEKES's Panel mounted socket 1278 resource; match any model or option suffix in the filename to your selected unit.
+Available here: ZIP. The original filename is 3D STEP CAD data 1278.
+
+## Equipment references and drawing guides
+
+- [Terminal strip assembly](https://eloragrid.ai/objects/terminal-strip)
+- [Cable gland](https://eloragrid.ai/objects/ga-cable-gland)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mennekes-article-1278)
+
+- 3D STEP CAD data 1278: public (public\_original); delivered format ZIP, contained formats not recorded.
+Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+### 3D STEP CAD data 1278
+
+- Format: ZIP
+- Purpose: Manufacturer native CAD file
+- [Official source](https://www.mennekes.co.uk/fileadmin/products_media/downloads/cad-daten/stp/1278_stp.zip)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mennekes-article-1278/native-f5ccb857dafb504b189b8c0f-zip)
+- Redistribution: unknown
+- Original SHA-256: f5ccb857dafb504b189b8c0f723fd45e8ad3d6f0aeea3ed063f0ebce46a8a90c
+- Original bytes: 398514
+- Revision: Not recorded
+- Retrieved: 2026-11-26T05:32:36.226Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-26T09:23:33.309Z
+- Hosting attribution: MENNEKES
+- [Hosting evidence](https://www.mennekes.co.uk/product-details/1278/)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://www.mennekes.co.uk/fileadmin/products_media/downloads/cad-daten/stp/1278_stp.zip)
+- [Rights evidence](https://www.mennekes.co.uk/product-details/1278/)
+- Delivery: original; ZIP; 398514 bytes
+- Delivery SHA-256: f5ccb857dafb504b189b8c0f723fd45e8ad3d6f0aeea3ed063f0ebce46a8a90c
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

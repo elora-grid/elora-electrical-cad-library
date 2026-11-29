@@ -1,0 +1,97 @@
+# Danfoss — 130B5228 — AHF-DA-395-600-60-20-A
+
+Danfoss 130B5228 — AHF-DA-395-600-60-20-A. VLT® Advanced Harmonic Filter - AHF 010. Compact passive harmonic filter for Danfoss VLT® frequency converters. Manufacturer datasheet for passive harmonic filter selection and layout, identified by part number 130B5228.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5228) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5228.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5228.json) · [Official manufacturer source](https://store.danfoss.com/en/p/130B5228)
+
+- Category: Power quality & drives
+- Entry type: product
+- Part number: 130B5228
+- Formats: PDF
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-11-26T07:41:38.162Z
+
+Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: 130B5228 — AHF-DA-395-600-60-20-A
+- Manufacturer: Danfoss
+- Resource type: Product
+- Part number: 130B5228
+- Manufacturer reference: 130B5228
+- Line voltage: 600 V
+- Line frequency: 60 Hz
+- Nominal current: 395 A
+- THDi: Less than 10%
+- Cooling: Integrated fan with variable speed
+- Efficiency: \>98%
+- Ambient temperature: 5–45 °C
+- Enclosure type: X8-V3 IP20 ef
+- Enclosure rating: IP20 (IP21 / NEMA 1 optional)
+- Dimensions (H × W × D): 957 × 468 × 515 mm
+- Net weight: 260 kg
+- Available files: PDF
+- Listed file formats: PDF
+- Listed files: 0
+- Available previews: Manufacturer source / drawing request
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-11-26
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: 130B5228 ([source](https://store.danfoss.com/en/p/130B5228))
+- Line voltage: 600 V ([source](https://store.danfoss.com/en/p/130B5228))
+- Line frequency: 60 Hz ([source](https://store.danfoss.com/en/p/130B5228))
+- Nominal current: 395 A ([source](https://store.danfoss.com/en/p/130B5228))
+- THDi: Less than 10% ([source](https://store.danfoss.com/en/p/130B5228))
+- Cooling: Integrated fan with variable speed ([source](https://store.danfoss.com/en/p/130B5228))
+- Efficiency: \>98% ([source](https://store.danfoss.com/en/p/130B5228))
+- Ambient temperature: 5–45 °C ([source](https://store.danfoss.com/en/p/130B5228))
+- Enclosure type: X8-V3 IP20 ef ([source](https://store.danfoss.com/en/p/130B5228))
+- Enclosure rating: IP20 (IP21 / NEMA 1 optional) ([source](https://store.danfoss.com/en/p/130B5228))
+- Dimensions (H × W × D): 957 × 468 × 515 mm ([source](https://store.danfoss.com/en/p/130B5228))
+- Net weight: 260 kg ([source](https://store.danfoss.com/en/p/130B5228))
+- Available files: PDF ([source](https://store.danfoss.com/en/p/130B5228))
+
+## What the equipment does
+
+A harmonic filter reduces unwanted current or voltage components at multiples of the normal supply frequency. An active filter uses controlled electronics to compensate for selected components.
+
+In a microgrid switchroom, a filter can help manage the waveform distortion associated with several electronic power converters.
+
+Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- [Danfoss official source](https://store.danfoss.com/en/p/130B5228)
+
+## Choosing a file
+
+Start with 130B5228. The files above belong to Danfoss's 130B5228 — AHF-DA-395-600-60-20-A resource; match any model or option suffix in the filename to your selected unit.
+No individual CAD file is currently listed. Use the source or request drawings for your catalogue number.
+
+## Equipment references and drawing guides
+
+- [Variable-frequency drive](https://eloragrid.ai/objects/ga-variable-frequency-drive)
+- [AC line reactor](https://eloragrid.ai/objects/ga-ac-line-reactor)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/danfoss-article-130b5228)
+
+Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+No individual file listed. Browse the official source or Request CAD on the equipment page.
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

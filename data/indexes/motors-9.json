@@ -1,0 +1,2174 @@
+{
+  "schemaVersion": 1,
+  "category": "motors",
+  "page": 9,
+  "entries": [
+    {
+      "id": "abb-article-3gaa092520-bsj",
+      "name": "3GAA092520-BSJ — M3AA 90LB 4",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gaa092520-bsj",
+      "recordPath": "equipment/abb-article-3gaa092520-bsj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gaa092520-bsj.json"
+    },
+    {
+      "id": "abb-article-3gaa071312-ase",
+      "name": "3GAA071312-ASE — M3AA 71B 2",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gaa071312-ase",
+      "recordPath": "equipment/abb-article-3gaa071312-ase.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gaa071312-ase.json"
+    },
+    {
+      "id": "abb-article-3gaa072311-ase",
+      "name": "3GAA072311-ASE — M3AA 71A 4",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gaa072311-ase",
+      "recordPath": "equipment/abb-article-3gaa072311-ase.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gaa072311-ase.json"
+    },
+    {
+      "id": "abb-article-3gbp101810-ask",
+      "name": "3GBP101810-ASK — M3BP 100LKA 2",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp101810-ask",
+      "recordPath": "equipment/abb-article-3gbp101810-ask.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp101810-ask.json"
+    },
+    {
+      "id": "abb-article-3gbp133280-bpk",
+      "name": "3GBP133280-BPK — EMVM13556D-PP",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp133280-bpk",
+      "recordPath": "equipment/abb-article-3gbp133280-bpk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp133280-bpk.json"
+    },
+    {
+      "id": "abb-article-acs580-01-206a-4",
+      "name": "ACS580-01-206A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-206a-4",
+      "recordPath": "equipment/abb-article-acs580-01-206a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-206a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-01-246a-4",
+      "name": "ACS580-01-246A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-246a-4",
+      "recordPath": "equipment/abb-article-acs580-01-246a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-246a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-01-363a-4",
+      "name": "ACS580-01-363A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-363a-4",
+      "recordPath": "equipment/abb-article-acs580-01-363a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-363a-4.json"
+    },
+    {
+      "id": "abb-article-acs880-01-025a-3",
+      "name": "ACS880-01-025A-3 — ABB variable-frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-025a-3",
+      "recordPath": "equipment/abb-article-acs880-01-025a-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-025a-3.json"
+    },
+    {
+      "id": "abb-article-acs880-01-09a4-3",
+      "name": "ACS880-01-09A4-3 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-09a4-3",
+      "recordPath": "equipment/abb-article-acs880-01-09a4-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-09a4-3.json"
+    },
+    {
+      "id": "abb-article-acs880-01-11a0-5",
+      "name": "ACS880-01-11A0-5 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-11a0-5",
+      "recordPath": "equipment/abb-article-acs880-01-11a0-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-11a0-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-124a-5",
+      "name": "ACS880-01-124A-5 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-124a-5",
+      "recordPath": "equipment/abb-article-acs880-01-124a-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-124a-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-12a6-3",
+      "name": "ACS880-01-12A6-3 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-12a6-3",
+      "recordPath": "equipment/abb-article-acs880-01-12a6-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-12a6-3.json"
+    },
+    {
+      "id": "abb-article-acs880-01-145a-3",
+      "name": "ACS880-01-145A-3 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-145a-3",
+      "recordPath": "equipment/abb-article-acs880-01-145a-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-145a-3.json"
+    },
+    {
+      "id": "abb-article-acs880-01-156a-5",
+      "name": "ACS880-01-156A-5 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-156a-5",
+      "recordPath": "equipment/abb-article-acs880-01-156a-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-156a-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-169a-3",
+      "name": "ACS880-01-169A-3 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-169a-3",
+      "recordPath": "equipment/abb-article-acs880-01-169a-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-169a-3.json"
+    },
+    {
+      "id": "abb-article-acs880-01-180a-5",
+      "name": "ACS880-01-180A-5 — ABB variable-frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-180a-5",
+      "recordPath": "equipment/abb-article-acs880-01-180a-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-180a-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-206a-3",
+      "name": "ACS880-01-206A-3 — ABB variable-frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-206a-3",
+      "recordPath": "equipment/abb-article-acs880-01-206a-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-206a-3.json"
+    },
+    {
+      "id": "abb-article-acs880-01-240a-5",
+      "name": "ACS880-01-240A-5 — ABB variable-frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-240a-5",
+      "recordPath": "equipment/abb-article-acs880-01-240a-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-240a-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-246a-3",
+      "name": "ACS880-01-246A-3 — ABB variable-frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-246a-3",
+      "recordPath": "equipment/abb-article-acs880-01-246a-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-246a-3.json"
+    },
+    {
+      "id": "abb-article-acs880-01-260a-5",
+      "name": "ACS880-01-260A-5 — ABB variable-frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-260a-5",
+      "recordPath": "equipment/abb-article-acs880-01-260a-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-260a-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-361a-5",
+      "name": "ACS880-01-361A-5 — ABB variable-frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-361a-5",
+      "recordPath": "equipment/abb-article-acs880-01-361a-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-361a-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-363a-3",
+      "name": "ACS880-01-363A-3 — ABB variable-frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-363a-3",
+      "recordPath": "equipment/abb-article-acs880-01-363a-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-363a-3.json"
+    },
+    {
+      "id": "abb-article-acs580-07-0206a-4",
+      "name": "ACS580-07-0206A-4 — ABB cabinet-built AC variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-07-0206a-4",
+      "recordPath": "equipment/abb-article-acs580-07-0206a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-07-0206a-4.json"
+    },
+    {
+      "id": "danfoss-article-131b1274",
+      "name": "131B1274 — VLT® HVAC Drive FC- 102, (P11K) 11kW / 15HP, Triphasé, 380 - 480VCA, IP55 / Type 12 + Plaque, B1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1274",
+      "recordPath": "equipment/danfoss-article-131b1274.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1274.json"
+    },
+    {
+      "id": "danfoss-article-131b1275",
+      "name": "131B1275 — VLT® HVAC Drive FC- 102, (P11K) 11kW / 15HP, Triphasé, 380 - 480VCA, IP55 / Type 12, B1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1275",
+      "recordPath": "equipment/danfoss-article-131b1275.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1275.json"
+    },
+    {
+      "id": "danfoss-article-131b1276",
+      "name": "131B1276 — VLT® HVAC Drive FC- 102, (P11K) 11kW / 15HP, Triphasé, 380 - 480VCA, IP55 / Type 12, B1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1276",
+      "recordPath": "equipment/danfoss-article-131b1276.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1276.json"
+    },
+    {
+      "id": "danfoss-article-131b1277",
+      "name": "131B1277 — VLT® HVAC Drive FC- 102, (P11K) 11kW / 15HP, Triphasé, 380 - 480VCA, IP55 / Type 12, B1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1277",
+      "recordPath": "equipment/danfoss-article-131b1277.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1277.json"
+    },
+    {
+      "id": "danfoss-article-131b1280",
+      "name": "131B1280 — VLT® HVAC Drive FC- 102, (P11K) 11kW / 15HP, Triphasé, 380 - 480VCA, IP55 / Type 12, B1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1280",
+      "recordPath": "equipment/danfoss-article-131b1280.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1280.json"
+    },
+    {
+      "id": "danfoss-article-131f0698",
+      "name": "131F0698 — VLT® HVAC Drive FC-102",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f0698",
+      "recordPath": "equipment/danfoss-article-131f0698.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f0698.json"
+    },
+    {
+      "id": "danfoss-article-131f0700",
+      "name": "131F0700 — VLT® HVAC Drive FC-102",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f0700",
+      "recordPath": "equipment/danfoss-article-131f0700.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f0700.json"
+    },
+    {
+      "id": "danfoss-article-131f0719",
+      "name": "131F0719 — FC-102P3K7T2E21H2XGX3XXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f0719",
+      "recordPath": "equipment/danfoss-article-131f0719.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f0719.json"
+    },
+    {
+      "id": "danfoss-article-131b7376",
+      "name": "131B7376 — FC-102P3K7T2E20H2XGXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b7376",
+      "recordPath": "equipment/danfoss-article-131b7376.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b7376.json"
+    },
+    {
+      "id": "danfoss-article-131b4651",
+      "name": "131B4651 — FC-102P1K1T2E55H1XGX1XXSXXXXAXBXCXXXXD0",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b4651",
+      "recordPath": "equipment/danfoss-article-131b4651.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b4651.json"
+    },
+    {
+      "id": "danfoss-article-131b6732",
+      "name": "131B6732 — VLT® HVAC Drive FC-102",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b6732",
+      "recordPath": "equipment/danfoss-article-131b6732.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b6732.json"
+    },
+    {
+      "id": "danfoss-article-131f5460",
+      "name": "131F5460 — VLT® HVAC Drive FC-102",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f5460",
+      "recordPath": "equipment/danfoss-article-131f5460.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f5460.json"
+    },
+    {
+      "id": "danfoss-article-131h3897",
+      "name": "131H3897 — FC-102P15KT2E20H2XGXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131h3897",
+      "recordPath": "equipment/danfoss-article-131h3897.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131h3897.json"
+    },
+    {
+      "id": "danfoss-article-131g3938",
+      "name": "131G3938 — FC-102P22KT2E20H2XGCXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131g3938",
+      "recordPath": "equipment/danfoss-article-131g3938.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131g3938.json"
+    },
+    {
+      "id": "danfoss-article-131b4207",
+      "name": "131B4207 — VLT® HVAC Drive FC- 102",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b4207",
+      "recordPath": "equipment/danfoss-article-131b4207.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b4207.json"
+    },
+    {
+      "id": "danfoss-article-131b9877",
+      "name": "131B9877 — FC-102P5K5T2P21H2XGXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b9877",
+      "recordPath": "equipment/danfoss-article-131b9877.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b9877.json"
+    },
+    {
+      "id": "danfoss-article-131f5448",
+      "name": "131F5448 — VLT® HVAC Drive FC-102, (P90K) 90 KW / 125 HP, Three phase, 380 - 480 VAC, (E20) IP20 / Chassis, C4",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f5448",
+      "recordPath": "equipment/danfoss-article-131f5448.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f5448.json"
+    },
+    {
+      "id": "danfoss-article-131b3730",
+      "name": "131B3730 — VLT® HVAC Drive FC- 102, (P2K2) 2.2 KW / 3.0 HP, Three phase, 380 - 480 VAC, IP55 / Type 12, A5",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b3730",
+      "recordPath": "equipment/danfoss-article-131b3730.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b3730.json"
+    },
+    {
+      "id": "danfoss-article-131b4221",
+      "name": "131B4221 — VLT® HVAC Drive FC- 102, (P1K1) 1.1 KW / 1.5 HP, Three phase, 380 - 480 VAC, IP55 / Type 12, A5",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b4221",
+      "recordPath": "equipment/danfoss-article-131b4221.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b4221.json"
+    },
+    {
+      "id": "danfoss-article-131b4226",
+      "name": "131B4226 — VLT® HVAC Drive FC- 102, (P1K5) 1.5 KW / 2.0 HP, Three phase, 380 - 480 VAC, IP55 / Type 12, A5",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b4226",
+      "recordPath": "equipment/danfoss-article-131b4226.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b4226.json"
+    },
+    {
+      "id": "danfoss-article-131z8292",
+      "name": "131Z8292 — FC-102P7K5T4P55H1XGX1OXSXXXXA0BXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131z8292",
+      "recordPath": "equipment/danfoss-article-131z8292.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131z8292.json"
+    },
+    {
+      "id": "danfoss-article-131b6662",
+      "name": "131B6662 — FC-102P37KT4P55H1XGXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b6662",
+      "recordPath": "equipment/danfoss-article-131b6662.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b6662.json"
+    },
+    {
+      "id": "danfoss-article-131b7064",
+      "name": "131B7064 — FC-102P45KT4E55H1XNXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b7064",
+      "recordPath": "equipment/danfoss-article-131b7064.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b7064.json"
+    },
+    {
+      "id": "danfoss-article-136g6158",
+      "name": "136G6158 — VLT® HVAC Drive FC- 102, (N250) 250 KW / 350 HP, Trifásica, 380-480V CA, IP54/NEMA12, D2H",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-136g6158",
+      "recordPath": "equipment/danfoss-article-136g6158.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-136g6158.json"
+    },
+    {
+      "id": "danfoss-article-136l0048",
+      "name": "136L0048 — VLT® HVAC Drive FC- 102, (N250) 250 KW / 350 HP, Three phase, 380 - 480 VAC, IP54/Type 12+main shield, D2H",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-136l0048",
+      "recordPath": "equipment/danfoss-article-136l0048.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-136l0048.json"
+    },
+    {
+      "id": "danfoss-article-135u2886",
+      "name": "135U2886 — VLT® HVAC Drive FC- 102, (N450) 450 KW / 600 HP, Three phase, 380 - 480 VAC, (E20) IP20 / Chassis, E3H",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-135u2886",
+      "recordPath": "equipment/danfoss-article-135u2886.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-135u2886.json"
+    },
+    {
+      "id": "danfoss-article-134u7792",
+      "name": "134U7792 — FC-102N110T4E21H2XGC7XXSXXXXAJBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7792",
+      "recordPath": "equipment/danfoss-article-134u7792.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7792.json"
+    },
+    {
+      "id": "danfoss-article-131b9158",
+      "name": "131B9158 — FC-202PK75T2E66H2XGXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b9158",
+      "recordPath": "equipment/danfoss-article-131b9158.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b9158.json"
+    },
+    {
+      "id": "danfoss-article-135u3589",
+      "name": "135U3589 — VLT® AQUA Drive FC- 202, (N400) 400 KW / 550 HP, Three phase, 380 - 480 VAC, (E20) IP20 / Chassis, E3H",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-135u3589",
+      "recordPath": "equipment/danfoss-article-135u3589.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-135u3589.json"
+    },
+    {
+      "id": "danfoss-article-132x0414",
+      "name": "132X0414 — FC-202N450T4E2MH2TLC3XQSXXXXAXBKCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132x0414",
+      "recordPath": "equipment/danfoss-article-132x0414.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132x0414.json"
+    },
+    {
+      "id": "danfoss-article-135u3667",
+      "name": "135U3667 — FC-202N450T4E20H2XGCXXXSXXXXAXBKCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-135u3667",
+      "recordPath": "equipment/danfoss-article-135u3667.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-135u3667.json"
+    },
+    {
+      "id": "danfoss-article-137n7567",
+      "name": "137N7567 — FC-202N500T4E54H4XGC7XXSXXXXA0BXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-137n7567",
+      "recordPath": "equipment/danfoss-article-137n7567.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-137n7567.json"
+    },
+    {
+      "id": "danfoss-article-136u7751",
+      "name": "136U7751 — FC-202N710T7E54H2XGC7XXSXXXXAXB0CXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-136u7751",
+      "recordPath": "equipment/danfoss-article-136u7751.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-136u7751.json"
+    },
+    {
+      "id": "danfoss-article-137g2245",
+      "name": "137G2245 — FC-202N560T7E54H2TGC3XXSXXXXA0BKCXXXXD0",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-137g2245",
+      "recordPath": "equipment/danfoss-article-137g2245.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-137g2245.json"
+    },
+    {
+      "id": "danfoss-article-137g3429",
+      "name": "137G3429 — FC-202N250T7E20H2XGRXXXSXXXXALBXCXXXXD0",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-137g3429",
+      "recordPath": "equipment/danfoss-article-137g3429.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-137g3429.json"
+    },
+    {
+      "id": "danfoss-article-167g1471",
+      "name": "167G1471 — FC-202N132T7E54H2XGCXXXSXXXXANBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-167g1471",
+      "recordPath": "equipment/danfoss-article-167g1471.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-167g1471.json"
+    },
+    {
+      "id": "danfoss-article-132f0007",
+      "name": "132F0007 — VLT® Micro Drive FC-51",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0007",
+      "recordPath": "equipment/danfoss-article-132f0007.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0007.json"
+    },
+    {
+      "id": "danfoss-article-134u3001",
+      "name": "134U3001 — VLT® Midi Drive FC- 280, 7.5 kW / 10 HP, Three phase 380-480 VAC, IP20 / Chassis, K3",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u3001",
+      "recordPath": "equipment/danfoss-article-134u3001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u3001.json"
+    },
+    {
+      "id": "danfoss-article-131n0205",
+      "name": "131N0205 — VLT® HVAC Basic Drive FC 101",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0205",
+      "recordPath": "equipment/danfoss-article-131n0205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0205.json"
+    },
+    {
+      "id": "danfoss-article-131n0206",
+      "name": "131N0206 — VLT® HVAC Basic Drive FC 101",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0206",
+      "recordPath": "equipment/danfoss-article-131n0206.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0206.json"
+    },
+    {
+      "id": "danfoss-article-131n0207",
+      "name": "131N0207 — VLT® HVAC Basic Drive FC 101",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0207",
+      "recordPath": "equipment/danfoss-article-131n0207.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0207.json"
+    },
+    {
+      "id": "danfoss-article-131n0208",
+      "name": "131N0208 — VLT® HVAC Basic Drive FC 101",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0208",
+      "recordPath": "equipment/danfoss-article-131n0208.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0208.json"
+    },
+    {
+      "id": "danfoss-article-131n0209",
+      "name": "131N0209 — VLT® HVAC Basic Drive FC 101",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0209",
+      "recordPath": "equipment/danfoss-article-131n0209.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0209.json"
+    },
+    {
+      "id": "danfoss-article-131n0210",
+      "name": "131N0210 — VLT® HVAC Basic Drive FC 101",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0210",
+      "recordPath": "equipment/danfoss-article-131n0210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0210.json"
+    },
+    {
+      "id": "danfoss-article-131n0211",
+      "name": "131N0211 — VLT® HVAC Basic Drive FC 101",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0211",
+      "recordPath": "equipment/danfoss-article-131n0211.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0211.json"
+    },
+    {
+      "id": "danfoss-article-131n0212",
+      "name": "131N0212 — VLT® HVAC Basic Drive FC 101",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0212",
+      "recordPath": "equipment/danfoss-article-131n0212.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0212.json"
+    },
+    {
+      "id": "danfoss-article-131n0215",
+      "name": "131N0215 — FC-101P55KT4P5AH2XAXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0215",
+      "recordPath": "equipment/danfoss-article-131n0215.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0215.json"
+    },
+    {
+      "id": "danfoss-article-131n0225",
+      "name": "131N0225 — VLT® HVAC Drive FC-101",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0225",
+      "recordPath": "equipment/danfoss-article-131n0225.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0225.json"
+    },
+    {
+      "id": "danfoss-article-131g5604",
+      "name": "131G5604 — VLT® AQUA Drive FC-202",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131g5604",
+      "recordPath": "equipment/danfoss-article-131g5604.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131g5604.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847891sp",
+      "name": "LV847891SP — Electric motor MCH, MasterPact MTZ2/MTZ3",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847891sp",
+      "recordPath": "equipment/schneider-electric-article-lv847891sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847891sp.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847895sp",
+      "name": "LV847895SP — Electric motor MCH, MasterPact MTZ2/MTZ3",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847895sp",
+      "recordPath": "equipment/schneider-electric-article-lv847895sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847895sp.json"
+    },
+    {
+      "id": "abb-article-3gbp101322-bsb",
+      "name": "3GBP101322-BSB — ABB three-phase squirrel cage motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp101322-bsb",
+      "recordPath": "equipment/abb-article-3gbp101322-bsb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp101322-bsb.json"
+    },
+    {
+      "id": "abb-article-3gbp102510-asl",
+      "name": "3GBP102510-ASL — M3BP 100LA 4",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp102510-asl",
+      "recordPath": "equipment/abb-article-3gbp102510-asl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp102510-asl.json"
+    },
+    {
+      "id": "abb-article-3gbp162420-adg",
+      "name": "3GBP162420-ADG — ABB cast iron induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp162420-adg",
+      "recordPath": "equipment/abb-article-3gbp162420-adg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp162420-adg.json"
+    },
+    {
+      "id": "abb-article-3gbp205420-adg",
+      "name": "3GBP205420-ADG — ABB three-phase squirrel cage induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp205420-adg",
+      "recordPath": "equipment/abb-article-3gbp205420-adg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp205420-adg.json"
+    },
+    {
+      "id": "abb-article-3gbp312220-bdg",
+      "name": "3GBP312220-BDG — ABB three-phase squirrel-cage induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp312220-bdg",
+      "recordPath": "equipment/abb-article-3gbp312220-bdg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp312220-bdg.json"
+    },
+    {
+      "id": "abb-article-3gbp312410-adg",
+      "name": "3GBP312410-ADG — ABB three-phase squirrel-cage induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp312410-adg",
+      "recordPath": "equipment/abb-article-3gbp312410-adg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp312410-adg.json"
+    },
+    {
+      "id": "abb-article-3gbp352210-adk",
+      "name": "3GBP352210-ADK — ABB three-phase squirrel-cage induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp352210-adk",
+      "recordPath": "equipment/abb-article-3gbp352210-adk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp352210-adk.json"
+    },
+    {
+      "id": "abb-article-3gbp353810-adg",
+      "name": "3GBP353810-ADG — ABB three-phase squirrel-cage induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp353810-adg",
+      "recordPath": "equipment/abb-article-3gbp353810-adg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp353810-adg.json"
+    },
+    {
+      "id": "abb-article-3gbp353810-bdk",
+      "name": "3GBP353810-BDK — ABB three-phase squirrel cage induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp353810-bdk",
+      "recordPath": "equipment/abb-article-3gbp353810-bdk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp353810-bdk.json"
+    },
+    {
+      "id": "abb-article-3gbp111350-adl",
+      "name": "3GBP111350-ADL — M3BP 112ME 2",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp111350-adl",
+      "recordPath": "equipment/abb-article-3gbp111350-adl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp111350-adl.json"
+    },
+    {
+      "id": "abb-article-3gbp112322-aeb",
+      "name": "3GBP112322-AEB — ABB cast iron induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp112322-aeb",
+      "recordPath": "equipment/abb-article-3gbp112322-aeb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp112322-aeb.json"
+    },
+    {
+      "id": "abb-article-3gbp131324-asb",
+      "name": "3GBP131324-ASB — ABB three-phase squirrel-cage induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp131324-asb",
+      "recordPath": "equipment/abb-article-3gbp131324-asb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp131324-asb.json"
+    },
+    {
+      "id": "abb-article-3gbp132322-adb",
+      "name": "3GBP132322-ADB — ABB three-phase squirrel-cage induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp132322-adb",
+      "recordPath": "equipment/abb-article-3gbp132322-adb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp132322-adb.json"
+    },
+    {
+      "id": "abb-article-3gbp133270-afk",
+      "name": "3GBP133270-AFK — ABB three-phase squirrel-cage motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp133270-afk",
+      "recordPath": "equipment/abb-article-3gbp133270-afk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp133270-afk.json"
+    },
+    {
+      "id": "abb-article-3gbp133324-adb",
+      "name": "3GBP133324-ADB — M3BP 132SMF 6",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp133324-adb",
+      "recordPath": "equipment/abb-article-3gbp133324-adb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp133324-adb.json"
+    },
+    {
+      "id": "abb-article-3gaa092315-adecn",
+      "name": "3GAA092315-ADECN — M3AA 90LD 4 +540",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gaa092315-adecn",
+      "recordPath": "equipment/abb-article-3gaa092315-adecn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gaa092315-adecn.json"
+    },
+    {
+      "id": "abb-article-3gaa093314-bse",
+      "name": "3GAA093314-BSE — ABB three-phase squirrel-cage motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gaa093314-bse",
+      "recordPath": "equipment/abb-article-3gaa093314-bse.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gaa093314-bse.json"
+    },
+    {
+      "id": "abb-article-3gaa093520-ahe",
+      "name": "3GAA093520-AHE — M3AA 90LB 6",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gaa093520-ahe",
+      "recordPath": "equipment/abb-article-3gaa093520-ahe.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gaa093520-ahe.json"
+    },
+    {
+      "id": "abb-article-3gaa132314-asek1",
+      "name": "3GAA132314-ASEK1 — M3AA 132 MA 4 IE2",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gaa132314-asek1",
+      "recordPath": "equipment/abb-article-3gaa132314-asek1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gaa132314-asek1.json"
+    },
+    {
+      "id": "abb-article-3gbp162410-adg",
+      "name": "3GBP162410-ADG — M3BP 160MLA 4",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp162410-adg",
+      "recordPath": "equipment/abb-article-3gbp162410-adg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp162410-adg.json"
+    },
+    {
+      "id": "abb-article-3gbp163410-adm",
+      "name": "3GBP163410-ADM — 3-Phase squirrel cage motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp163410-adm",
+      "recordPath": "equipment/abb-article-3gbp163410-adm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp163410-adm.json"
+    },
+    {
+      "id": "abb-article-3gbp222220-beg",
+      "name": "3GBP222220-BEG — ABB three-phase squirrel-cage induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp222220-beg",
+      "recordPath": "equipment/abb-article-3gbp222220-beg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp222220-beg.json"
+    },
+    {
+      "id": "abb-article-3gbp223210-adk",
+      "name": "3GBP223210-ADK — ABB low-voltage AC motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp223210-adk",
+      "recordPath": "equipment/abb-article-3gbp223210-adk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp223210-adk.json"
+    },
+    {
+      "id": "abb-article-3gbp223230-asg",
+      "name": "3GBP223230-ASG — ABB low-voltage AC motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp223230-asg",
+      "recordPath": "equipment/abb-article-3gbp223230-asg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp223230-asg.json"
+    },
+    {
+      "id": "abb-article-3gbp224210-asg",
+      "name": "3GBP224210-ASG — M3BP 225SMA 8",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp224210-asg",
+      "recordPath": "equipment/abb-article-3gbp224210-asg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp224210-asg.json"
+    },
+    {
+      "id": "abb-article-3gbp224220-bsg",
+      "name": "3GBP224220-BSG — ABB low-voltage AC motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp224220-bsg",
+      "recordPath": "equipment/abb-article-3gbp224220-bsg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp224220-bsg.json"
+    },
+    {
+      "id": "abb-article-3gbp228224-hdg",
+      "name": "3GBP228224-HDG — M3BP 225SMB 4/6",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp228224-hdg",
+      "recordPath": "equipment/abb-article-3gbp228224-hdg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp228224-hdg.json"
+    },
+    {
+      "id": "abb-article-3gbp252210-adk",
+      "name": "3GBP252210-ADK — ABB three-phase squirrel-cage motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp252210-adk",
+      "recordPath": "equipment/abb-article-3gbp252210-adk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp252210-adk.json"
+    },
+    {
+      "id": "abb-article-3gbp281210-bdg",
+      "name": "3GBP281210-BDG — ABB cast iron electric motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp281210-bdg",
+      "recordPath": "equipment/abb-article-3gbp281210-bdg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp281210-bdg.json"
+    },
+    {
+      "id": "abb-article-3gbp281220-asg",
+      "name": "3GBP281220-ASG — ABB cast iron electric motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp281220-asg",
+      "recordPath": "equipment/abb-article-3gbp281220-asg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp281220-asg.json"
+    },
+    {
+      "id": "abb-article-3gbp281230-bdk",
+      "name": "3GBP281230-BDK — ABB three-phase squirrel-cage motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp281230-bdk",
+      "recordPath": "equipment/abb-article-3gbp281230-bdk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp281230-bdk.json"
+    },
+    {
+      "id": "abb-article-3gbp281240-adl",
+      "name": "3GBP281240-ADL — M3BP 280SMD 2",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp281240-adl",
+      "recordPath": "equipment/abb-article-3gbp281240-adl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp281240-adl.json"
+    },
+    {
+      "id": "abb-article-3gbp281420-bdg",
+      "name": "3GBP281420-BDG — ABB three-phase squirrel-cage induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp281420-bdg",
+      "recordPath": "equipment/abb-article-3gbp281420-bdg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp281420-bdg.json"
+    },
+    {
+      "id": "abb-article-3gbp282210-bdg",
+      "name": "3GBP282210-BDG — ABB three-phase squirrel-cage induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp282210-bdg",
+      "recordPath": "equipment/abb-article-3gbp282210-bdg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp282210-bdg.json"
+    },
+    {
+      "id": "abb-article-3gbp282220-adg",
+      "name": "3GBP282220-ADG — ABB three-phase squirrel-cage induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp282220-adg",
+      "recordPath": "equipment/abb-article-3gbp282220-adg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp282220-adg.json"
+    },
+    {
+      "id": "abb-article-3gbp282230-adk",
+      "name": "3GBP282230-ADK — ABB three-phase squirrel-cage induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp282230-adk",
+      "recordPath": "equipment/abb-article-3gbp282230-adk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp282230-adk.json"
+    },
+    {
+      "id": "abb-article-3gbp282410-bdg",
+      "name": "3GBP282410-BDG — M3BP 280MLA 4",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp282410-bdg",
+      "recordPath": "equipment/abb-article-3gbp282410-bdg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp282410-bdg.json"
+    },
+    {
+      "id": "abb-article-3gbp282420-adg",
+      "name": "3GBP282420-ADG — ABB cast iron induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp282420-adg",
+      "recordPath": "equipment/abb-article-3gbp282420-adg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp282420-adg.json"
+    },
+    {
+      "id": "abb-article-3gbp283220-bdk",
+      "name": "3GBP283220-BDK — ABB cast iron induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp283220-bdk",
+      "recordPath": "equipment/abb-article-3gbp283220-bdk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp283220-bdk.json"
+    },
+    {
+      "id": "abb-article-3gbp285230-beg",
+      "name": "3GBP285230-BEG — ABB low-voltage cast iron motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp285230-beg",
+      "recordPath": "equipment/abb-article-3gbp285230-beg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp285230-beg.json"
+    },
+    {
+      "id": "abb-article-3gbp288221-adg",
+      "name": "3GBP288221-ADG — ABB low-voltage cast iron motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp288221-adg",
+      "recordPath": "equipment/abb-article-3gbp288221-adg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp288221-adg.json"
+    },
+    {
+      "id": "abb-article-3gbp288224-bdg",
+      "name": "3GBP288224-BDG — ABB three-phase squirrel-cage induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp288224-bdg",
+      "recordPath": "equipment/abb-article-3gbp288224-bdg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp288224-bdg.json"
+    },
+    {
+      "id": "abb-article-3gbp288234-bdg",
+      "name": "3GBP288234-BDG — ABB three-phase squirrel-cage induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp288234-bdg",
+      "recordPath": "equipment/abb-article-3gbp288234-bdg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp288234-bdg.json"
+    },
+    {
+      "id": "abb-article-3gbp289238-bdg",
+      "name": "IE2 High Efficiency Cast Iron Motors, 105 kW, (3GBP289238-BDG)",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp289238-bdg",
+      "recordPath": "equipment/abb-article-3gbp289238-bdg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp289238-bdg.json"
+    },
+    {
+      "id": "abb-article-3gbp071330-asl",
+      "name": "3GBP071330-ASL — M3BP 71MC 2",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp071330-asl",
+      "recordPath": "equipment/abb-article-3gbp071330-asl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp071330-asl.json"
+    },
+    {
+      "id": "abb-article-3gbp072340-bsl",
+      "name": "3GBP072340-BSL — M3BP 71MD 4",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp072340-bsl",
+      "recordPath": "equipment/abb-article-3gbp072340-bsl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp072340-bsl.json"
+    },
+    {
+      "id": "abb-article-3gbp072450-asl",
+      "name": "3GBP072450-ASL — M3BP 71MLE 4",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp072450-asl",
+      "recordPath": "equipment/abb-article-3gbp072450-asl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp072450-asl.json"
+    },
+    {
+      "id": "abb-article-3gbp104810-ask",
+      "name": "3GBP104810-ASK — ABB three-phase squirrel-cage induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp104810-ask",
+      "recordPath": "equipment/abb-article-3gbp104810-ask.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp104810-ask.json"
+    },
+    {
+      "id": "abb-article-3gbp102420-adl",
+      "name": "3GBP102420-ADL — M3BP 100MLB 4",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp102420-adl",
+      "recordPath": "equipment/abb-article-3gbp102420-adl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp102420-adl.json"
+    },
+    {
+      "id": "abb-article-3gbp203410-adk",
+      "name": "3GBP203410-ADK — M3BP 200MLA 6",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp203410-adk",
+      "recordPath": "equipment/abb-article-3gbp203410-adk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp203410-adk.json"
+    },
+    {
+      "id": "abb-article-3gaa093540-ask",
+      "name": "3GAA093540-ASK — ABB three-phase induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gaa093540-ask",
+      "recordPath": "equipment/abb-article-3gaa093540-ask.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gaa093540-ask.json"
+    },
+    {
+      "id": "abb-article-3gbp161420-ask",
+      "name": "3GBP161420-ASK — ABB three-phase induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp161420-ask",
+      "recordPath": "equipment/abb-article-3gbp161420-ask.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp161420-ask.json"
+    },
+    {
+      "id": "abb-article-acs580-01-293a-4",
+      "name": "ACS580-01-293A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-293a-4",
+      "recordPath": "equipment/abb-article-acs580-01-293a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-293a-4.json"
+    },
+    {
+      "id": "abb-article-acs880-01-014a-5",
+      "name": "ACS880-01-014A-5 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-014a-5",
+      "recordPath": "equipment/abb-article-acs880-01-014a-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-014a-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-017a-3",
+      "name": "ACS880-01-017A-3 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-017a-3",
+      "recordPath": "equipment/abb-article-acs880-01-017a-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-017a-3.json"
+    },
+    {
+      "id": "abb-article-acs880-01-021a-5",
+      "name": "ACS880-01-021A-5 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-021a-5",
+      "recordPath": "equipment/abb-article-acs880-01-021a-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-021a-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-027a-5",
+      "name": "ACS880-01-027A-5 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-027a-5",
+      "recordPath": "equipment/abb-article-acs880-01-027a-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-027a-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-02a1-5",
+      "name": "ACS880-01-02A1-5 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-02a1-5",
+      "recordPath": "equipment/abb-article-acs880-01-02a1-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-02a1-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-02a4-3",
+      "name": "ACS880-01-02A4-3 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-02a4-3",
+      "recordPath": "equipment/abb-article-acs880-01-02a4-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-02a4-3.json"
+    },
+    {
+      "id": "abb-article-acs880-01-032a-3",
+      "name": "ACS880-01-032A-3 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-032a-3",
+      "recordPath": "equipment/abb-article-acs880-01-032a-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-032a-3.json"
+    },
+    {
+      "id": "abb-article-acs880-01-034a-5",
+      "name": "ACS880-01-034A-5 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-034a-5",
+      "recordPath": "equipment/abb-article-acs880-01-034a-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-034a-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-038a-3",
+      "name": "ACS880-01-038A-3 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-038a-3",
+      "recordPath": "equipment/abb-article-acs880-01-038a-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-038a-3.json"
+    },
+    {
+      "id": "abb-article-acs880-01-03a0-5",
+      "name": "ACS880-01-03A0-5 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-03a0-5",
+      "recordPath": "equipment/abb-article-acs880-01-03a0-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-03a0-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-03a3-3",
+      "name": "ACS880-01-03A3-3 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-03a3-3",
+      "recordPath": "equipment/abb-article-acs880-01-03a3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-03a3-3.json"
+    },
+    {
+      "id": "abb-article-acs880-01-03a4-5",
+      "name": "ACS880-01-03A4-5 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-03a4-5",
+      "recordPath": "equipment/abb-article-acs880-01-03a4-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-03a4-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-040a-5",
+      "name": "ACS880-01-040A-5 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-040a-5",
+      "recordPath": "equipment/abb-article-acs880-01-040a-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-040a-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-045a-3",
+      "name": "ACS880-01-045A-3 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-045a-3",
+      "recordPath": "equipment/abb-article-acs880-01-045a-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-045a-3.json"
+    },
+    {
+      "id": "abb-article-acs880-01-04a0-3",
+      "name": "ACS880-01-04A0-3 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-04a0-3",
+      "recordPath": "equipment/abb-article-acs880-01-04a0-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-04a0-3.json"
+    },
+    {
+      "id": "abb-article-acs880-01-04a8-5",
+      "name": "ACS880-01-04A8-5 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-04a8-5",
+      "recordPath": "equipment/abb-article-acs880-01-04a8-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-04a8-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-052a-5",
+      "name": "ACS880-01-052A-5 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-052a-5",
+      "recordPath": "equipment/abb-article-acs880-01-052a-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-052a-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-05a2-5",
+      "name": "ACS880-01-05A2-5 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-05a2-5",
+      "recordPath": "equipment/abb-article-acs880-01-05a2-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-05a2-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-05a6-3",
+      "name": "ACS880-01-05A6-3 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-05a6-3",
+      "recordPath": "equipment/abb-article-acs880-01-05a6-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-05a6-3.json"
+    },
+    {
+      "id": "abb-article-acs880-01-061a-3",
+      "name": "ACS880-01-061A-3 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-061a-3",
+      "recordPath": "equipment/abb-article-acs880-01-061a-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-061a-3.json"
+    },
+    {
+      "id": "abb-article-acs880-01-065a-5",
+      "name": "ACS880-01-065A-5 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-065a-5",
+      "recordPath": "equipment/abb-article-acs880-01-065a-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-065a-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-072a-3",
+      "name": "ACS880-01-072A-3 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-072a-3",
+      "recordPath": "equipment/abb-article-acs880-01-072a-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-072a-3.json"
+    },
+    {
+      "id": "abb-article-acs880-01-077a-5",
+      "name": "ACS880-01-077A-5 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-077a-5",
+      "recordPath": "equipment/abb-article-acs880-01-077a-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-077a-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-07a2-3",
+      "name": "ACS880-01-07A2-3 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-07a2-3",
+      "recordPath": "equipment/abb-article-acs880-01-07a2-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-07a2-3.json"
+    },
+    {
+      "id": "abb-article-acs880-01-07a6-5",
+      "name": "ACS880-01-07A6-5 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-07a6-5",
+      "recordPath": "equipment/abb-article-acs880-01-07a6-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-07a6-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-087a-3",
+      "name": "ACS880-01-087A-3 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-087a-3",
+      "recordPath": "equipment/abb-article-acs880-01-087a-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-087a-3.json"
+    },
+    {
+      "id": "abb-article-acs880-01-096a-5",
+      "name": "ACS880-01-096A-5 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-096a-5",
+      "recordPath": "equipment/abb-article-acs880-01-096a-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-096a-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-105a-3",
+      "name": "ACS880-01-105A-3 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-105a-3",
+      "recordPath": "equipment/abb-article-acs880-01-105a-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-105a-3.json"
+    },
+    {
+      "id": "abb-article-acs880-01-293a-3",
+      "name": "ACS880-01-293A-3 — ABB variable-frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-293a-3",
+      "recordPath": "equipment/abb-article-acs880-01-293a-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-293a-3.json"
+    },
+    {
+      "id": "abb-article-acs580-01-105a-4-b056",
+      "name": "ACS580-01-105A-4+B056 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-105a-4-b056",
+      "recordPath": "equipment/abb-article-acs580-01-105a-4-b056.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-105a-4-b056.json"
+    },
+    {
+      "id": "abb-article-acs580-07-0246a-4",
+      "name": "ACS580-07-0246A-4 — ABB cabinet-built AC variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-07-0246a-4",
+      "recordPath": "equipment/abb-article-acs580-07-0246a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-07-0246a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-07-0363a-4",
+      "name": "ACS580-07-0363A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-07-0363a-4",
+      "recordPath": "equipment/abb-article-acs580-07-0363a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-07-0363a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-07-0880a-4",
+      "name": "ACS580-07-0880A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-07-0880a-4",
+      "recordPath": "equipment/abb-article-acs580-07-0880a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-07-0880a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-01-363a-4-b056",
+      "name": "ACS580-01-363A-4+B056 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-363a-4-b056",
+      "recordPath": "equipment/abb-article-acs580-01-363a-4-b056.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-363a-4-b056.json"
+    },
+    {
+      "id": "danfoss-article-131b4224",
+      "name": "131B4224 — VLT® HVAC Drive FC-102, (P5K5) 5.5 kW / 7.5 HP, Three phase, 380–480 VAC, IP55 / Type 12, A5",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b4224",
+      "recordPath": "equipment/danfoss-article-131b4224.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b4224.json"
+    },
+    {
+      "id": "danfoss-article-130b5778",
+      "name": "130B5778 — Brake Resistor, 1750 ohm, 10W/100%",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5778",
+      "recordPath": "equipment/danfoss-article-130b5778.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5778.json"
+    },
+    {
+      "id": "danfoss-article-130b5780",
+      "name": "130B5780 — Brake Resistor, 350 ohm, 10W/100%",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5780",
+      "recordPath": "equipment/danfoss-article-130b5780.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5780.json"
+    },
+    {
+      "id": "danfoss-article-141f4231",
+      "name": "141F4231 — Vacon100 MM4 Motor Mount Flange",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-141f4231",
+      "recordPath": "equipment/danfoss-article-141f4231.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-141f4231.json"
+    },
+    {
+      "id": "danfoss-article-131b1273",
+      "name": "131B1273 — VLT® HVAC Drive FC-102, (P11K) 11 kW / 15 HP, Triphasé, 380–480 VCA, IP21 / Type 1, B1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1273",
+      "recordPath": "equipment/danfoss-article-131b1273.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1273.json"
+    },
+    {
+      "id": "danfoss-article-131b1278",
+      "name": "131B1278 — VLT® HVAC Drive FC-102, (P11K) 11 kW / 15 HP, Triphasé, 380–480 VCA, IP21 / Type 1, B1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1278",
+      "recordPath": "equipment/danfoss-article-131b1278.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1278.json"
+    },
+    {
+      "id": "danfoss-article-131b1279",
+      "name": "131B1279 — VLT® HVAC Drive FC-102, (P11K) 11 kW / 15 HP, Three phase, 380–480 VAC, IP21 / Type 1, B1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1279",
+      "recordPath": "equipment/danfoss-article-131b1279.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1279.json"
+    },
+    {
+      "id": "danfoss-article-131b3531",
+      "name": "131B3531 — VLT® HVAC Drive FC-102, (P18K) 18.5 kW / 25 HP, Three phase, 380–480 VAC, IP21 / Type 1 Backplate, B1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b3531",
+      "recordPath": "equipment/danfoss-article-131b3531.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b3531.json"
+    },
+    {
+      "id": "danfoss-article-131b4249",
+      "name": "131B4249 — FC-102P18KT4P55H1XGXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b4249",
+      "recordPath": "equipment/danfoss-article-131b4249.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b4249.json"
+    },
+    {
+      "id": "danfoss-article-135u2214",
+      "name": "135U2214 — VLT® HVAC Drive FC- 102, (N355) 355 KW / 500 HP, Three phase, 380 - 480 VAC, (E20) IP20 / Chassis, E3H",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-135u2214",
+      "recordPath": "equipment/danfoss-article-135u2214.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-135u2214.json"
+    },
+    {
+      "id": "danfoss-article-131b8885",
+      "name": "131B8885 — VLT® AQUA Drive FC-202, 0.75 kW, three-phase, 380–480 V AC, IP20, A2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b8885",
+      "recordPath": "equipment/danfoss-article-131b8885.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b8885.json"
+    },
+    {
+      "id": "danfoss-article-136u5243",
+      "name": "136U5243 — VLT® AQUA Drive FC- 202, (N500) 500 KW / 650 HP, Three phase, 380 - 480 VAC, (E54) IP54 / Type 12, E2H",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-136u5243",
+      "recordPath": "equipment/danfoss-article-136u5243.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-136u5243.json"
+    },
+    {
+      "id": "danfoss-article-137x9849",
+      "name": "137X9849 — FC-202N560T4E20H2XGCXXXSXXXXAQBPCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-137x9849",
+      "recordPath": "equipment/danfoss-article-137x9849.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-137x9849.json"
+    },
+    {
+      "id": "danfoss-article-132x3881",
+      "name": "132X3881 — VACON0100-3L-0046-5-X+FBIE+HMGR+SDE9+QDSS+GSSE",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132x3881",
+      "recordPath": "equipment/danfoss-article-132x3881.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132x3881.json"
+    },
+    {
+      "id": "danfoss-article-135x2232",
+      "name": "135X2232 — VACON0100-3L-0012-4-X-R02",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-135x2232",
+      "recordPath": "equipment/danfoss-article-135x2232.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-135x2232.json"
+    },
+    {
+      "id": "danfoss-article-132h2138",
+      "name": "132H2138 — NXP00416-A2T1SSV-A8A3A5B200",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132h2138",
+      "recordPath": "equipment/danfoss-article-132h2138.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132h2138.json"
+    },
+    {
+      "id": "danfoss-article-132h2447",
+      "name": "132H2447 — NXP01405-A5H0SSV-A1A2000000",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132h2447",
+      "recordPath": "equipment/danfoss-article-132h2447.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132h2447.json"
+    },
+    {
+      "id": "danfoss-article-132h2937",
+      "name": "132H2937 — NXP06505-A2L0SSB-A1A30000CI",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132h2937",
+      "recordPath": "equipment/danfoss-article-132h2937.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132h2937.json"
+    },
+    {
+      "id": "abb-article-3gbp286230-bdg",
+      "name": "3GBP286230-BDG — M3BP 280SMC 12",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp286230-bdg",
+      "recordPath": "equipment/abb-article-3gbp286230-bdg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp286230-bdg.json"
+    },
+    {
+      "id": "danfoss-article-131b6126",
+      "name": "131B6126 — FC-102P15KT4E55H1XGXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b6126",
+      "recordPath": "equipment/danfoss-article-131b6126.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b6126.json"
+    },
+    {
+      "id": "danfoss-article-131b6816",
+      "name": "131B6816 — FC-102P15KT4E55H1XGCXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b6816",
+      "recordPath": "equipment/danfoss-article-131b6816.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b6816.json"
+    },
+    {
+      "id": "danfoss-article-131b7578",
+      "name": "131B7578 — FC-102P15KT4E55H3XGX1XXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b7578",
+      "recordPath": "equipment/danfoss-article-131b7578.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b7578.json"
+    },
+    {
+      "id": "danfoss-article-131b3318",
+      "name": "131B3318 — FC-102P4K0T4E55H1XGXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b3318",
+      "recordPath": "equipment/danfoss-article-131b3318.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b3318.json"
+    },
+    {
+      "id": "danfoss-article-131b4234",
+      "name": "131B4234 — FC-102P3K0T4E55H2XGCXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b4234",
+      "recordPath": "equipment/danfoss-article-131b4234.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b4234.json"
+    },
+    {
+      "id": "danfoss-article-131f1617",
+      "name": "131F1617 — VLT® HVAC Drive FC-102",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f1617",
+      "recordPath": "equipment/danfoss-article-131f1617.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f1617.json"
+    },
+    {
+      "id": "danfoss-article-131f7571",
+      "name": "131F7571 — VLT® HVAC Drive FC-102",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f7571",
+      "recordPath": "equipment/danfoss-article-131f7571.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f7571.json"
+    },
+    {
+      "id": "danfoss-article-131b8903",
+      "name": "131B8903 — FC-202P2K2T4E20H2XGXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b8903",
+      "recordPath": "equipment/danfoss-article-131b8903.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b8903.json"
+    },
+    {
+      "id": "danfoss-article-134f9935",
+      "name": "134F9935 — VLT® AQUA Drive FC- 202, (N110) 110 kW / 150 hk, Trefaset, 380 - 480 VAC, IP54 med terminalafskærmning, D1H",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134f9935",
+      "recordPath": "equipment/danfoss-article-134f9935.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134f9935.json"
+    },
+    {
+      "id": "danfoss-article-132f0058",
+      "name": "132F0058 — VLT® Micro Drive FC- 51, (P11K) 11 KW / 15 HP, Three phase, 380 - 480 VAC, (E20) IP20 / Chassis, M4-FRAME",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0058",
+      "recordPath": "equipment/danfoss-article-132f0058.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0058.json"
+    },
+    {
+      "id": "danfoss-article-132f0059",
+      "name": "132F0059 — FC-051P15KT4E20H3BXCXXXSXXX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0059",
+      "recordPath": "equipment/danfoss-article-132f0059.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0059.json"
+    },
+    {
+      "id": "danfoss-article-132f0060",
+      "name": "132F0060 — VLT® Micro Drive FC- 51, (P18K) 18.5 KW / 25 HP, Three phase, 380 - 480 VAC, (E20) IP20 / Chassis, M5-FRAME",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0060",
+      "recordPath": "equipment/danfoss-article-132f0060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0060.json"
+    },
+    {
+      "id": "danfoss-article-131n0177",
+      "name": "131N0177 — VLT® HVAC Drive FC- 101",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0177",
+      "recordPath": "equipment/danfoss-article-131n0177.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0177.json"
+    },
+    {
+      "id": "danfoss-article-132h4255",
+      "name": "132H4255 — NXP02055-A5T0BSV-A1A2BC00CI+QGLM+FL21+APFIFF09V172",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132h4255",
+      "recordPath": "equipment/danfoss-article-132h4255.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132h4255.json"
+    },
+    {
+      "id": "danfoss-article-134h3257",
+      "name": "134H3257 — VLT® HVAC Drive FC-102",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134h3257",
+      "recordPath": "equipment/danfoss-article-134h3257.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134h3257.json"
+    },
+    {
+      "id": "danfoss-article-131n0227",
+      "name": "131N0227 — VLT® HVAC Drive FC- 101",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0227",
+      "recordPath": "equipment/danfoss-article-131n0227.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0227.json"
+    }
+  ]
+}

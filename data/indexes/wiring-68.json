@@ -1,0 +1,2190 @@
+{
+  "schemaVersion": 1,
+  "category": "wiring",
+  "page": 68,
+  "entries": [
+    {
+      "id": "mennekes-article-1667",
+      "name": "Panel mounted socket with TwinCONTACT 1667",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1667",
+      "recordPath": "equipment/mennekes-article-1667.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1667.json"
+    },
+    {
+      "id": "mennekes-article-1669",
+      "name": "Panel mounted receptacle with TwinCONTACT 1669",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1669",
+      "recordPath": "equipment/mennekes-article-1669.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1669.json"
+    },
+    {
+      "id": "mennekes-article-1671",
+      "name": "Panel mounted receptacle with TwinCONTACT 1671",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1671",
+      "recordPath": "equipment/mennekes-article-1671.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1671.json"
+    },
+    {
+      "id": "mennekes-article-1672",
+      "name": "Panel mounted receptacle with TwinCONTACT 1672",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1672",
+      "recordPath": "equipment/mennekes-article-1672.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1672.json"
+    },
+    {
+      "id": "mennekes-article-1673",
+      "name": "Panel mounted receptacle with TwinCONTACT 1673",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1673",
+      "recordPath": "equipment/mennekes-article-1673.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1673.json"
+    },
+    {
+      "id": "mennekes-article-1675",
+      "name": "Panel mounted receptacle with TwinCONTACT 1675",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1675",
+      "recordPath": "equipment/mennekes-article-1675.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1675.json"
+    },
+    {
+      "id": "mennekes-article-1677",
+      "name": "Anbausteckdose mit TwinCONTACT 1677",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1677",
+      "recordPath": "equipment/mennekes-article-1677.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1677.json"
+    },
+    {
+      "id": "mennekes-article-1678",
+      "name": "Panel mounted receptacle with TwinCONTACT 1678",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1678",
+      "recordPath": "equipment/mennekes-article-1678.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1678.json"
+    },
+    {
+      "id": "mennekes-article-1679",
+      "name": "Panel mounted receptacle with TwinCONTACT 1679",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1679",
+      "recordPath": "equipment/mennekes-article-1679.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1679.json"
+    },
+    {
+      "id": "mennekes-article-1680",
+      "name": "Anbausteckdose mit TwinCONTACT 1680",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1680",
+      "recordPath": "equipment/mennekes-article-1680.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1680.json"
+    },
+    {
+      "id": "mennekes-article-1682",
+      "name": "Anbausteckdose mit TwinCONTACT 1682",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1682",
+      "recordPath": "equipment/mennekes-article-1682.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1682.json"
+    },
+    {
+      "id": "mennekes-article-1700",
+      "name": "Anbausteckdose mit TwinCONTACT 1700",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1700",
+      "recordPath": "equipment/mennekes-article-1700.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1700.json"
+    },
+    {
+      "id": "mennekes-article-1702",
+      "name": "Anbausteckdose mit TwinCONTACT 1702",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1702",
+      "recordPath": "equipment/mennekes-article-1702.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1702.json"
+    },
+    {
+      "id": "mennekes-article-1703",
+      "name": "Anbausteckdose mit TwinCONTACT 1703",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1703",
+      "recordPath": "equipment/mennekes-article-1703.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1703.json"
+    },
+    {
+      "id": "mennekes-article-17014",
+      "name": "Anbausteckdose SCHUKO® 17014",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-17014",
+      "recordPath": "equipment/mennekes-article-17014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-17014.json"
+    },
+    {
+      "id": "mennekes-article-1707",
+      "name": "Anbausteckdose mit TwinCONTACT 1707",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1707",
+      "recordPath": "equipment/mennekes-article-1707.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1707.json"
+    },
+    {
+      "id": "mennekes-article-17006",
+      "name": "Panel mounted receptacle SCHUKO® 17006",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-17006",
+      "recordPath": "equipment/mennekes-article-17006.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-17006.json"
+    },
+    {
+      "id": "mennekes-article-1709",
+      "name": "Anbausteckdose mit TwinCONTACT 1709",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1709",
+      "recordPath": "equipment/mennekes-article-1709.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1709.json"
+    },
+    {
+      "id": "mennekes-article-1710",
+      "name": "Panel mounted receptacle with TwinCONTACT 1710",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1710",
+      "recordPath": "equipment/mennekes-article-1710.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1710.json"
+    },
+    {
+      "id": "mennekes-article-1711",
+      "name": "Panel mounted receptacle with TwinCONTACT 1711",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1711",
+      "recordPath": "equipment/mennekes-article-1711.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1711.json"
+    },
+    {
+      "id": "mennekes-article-1713",
+      "name": "Panel mounted receptacle with TwinCONTACT 1713",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1713",
+      "recordPath": "equipment/mennekes-article-1713.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1713.json"
+    },
+    {
+      "id": "mennekes-article-1714",
+      "name": "Anbausteckdose mit TwinCONTACT 1714",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1714",
+      "recordPath": "equipment/mennekes-article-1714.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1714.json"
+    },
+    {
+      "id": "mennekes-article-1716",
+      "name": "Anbausteckdose mit TwinCONTACT 1716",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1716",
+      "recordPath": "equipment/mennekes-article-1716.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1716.json"
+    },
+    {
+      "id": "mennekes-article-1717",
+      "name": "Anbausteckdose mit TwinCONTACT 1717",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1717",
+      "recordPath": "equipment/mennekes-article-1717.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1717.json"
+    },
+    {
+      "id": "mennekes-article-1733",
+      "name": "Panel mounted receptacle with TwinCONTACT 1733",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1733",
+      "recordPath": "equipment/mennekes-article-1733.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1733.json"
+    },
+    {
+      "id": "mennekes-article-1735",
+      "name": "Panel mounted socket with TwinCONTACT 1735",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1735",
+      "recordPath": "equipment/mennekes-article-1735.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1735.json"
+    },
+    {
+      "id": "mennekes-article-1739",
+      "name": "Panel mounted socket with TwinCONTACT 1739",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1739",
+      "recordPath": "equipment/mennekes-article-1739.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1739.json"
+    },
+    {
+      "id": "mennekes-article-1745",
+      "name": "Base semiempotrable con TwinCONTACT 1745",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1745",
+      "recordPath": "equipment/mennekes-article-1745.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1745.json"
+    },
+    {
+      "id": "mennekes-article-1747",
+      "name": "Panel mounted socket with TwinCONTACT 1747",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1747",
+      "recordPath": "equipment/mennekes-article-1747.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1747.json"
+    },
+    {
+      "id": "mennekes-article-1786",
+      "name": "Panel mounted receptacle with TwinCONTACT 1786",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1786",
+      "recordPath": "equipment/mennekes-article-1786.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1786.json"
+    },
+    {
+      "id": "mennekes-article-1790",
+      "name": "Inbouwcontactdoos met TwinCONTACT 1790",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1790",
+      "recordPath": "equipment/mennekes-article-1790.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1790.json"
+    },
+    {
+      "id": "mennekes-article-1792",
+      "name": "Panel mounted socket with TwinCONTACT 1792",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1792",
+      "recordPath": "equipment/mennekes-article-1792.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1792.json"
+    },
+    {
+      "id": "mennekes-article-1793",
+      "name": "Inbouwcontactdoos TwinCONTACT 1793",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1793",
+      "recordPath": "equipment/mennekes-article-1793.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1793.json"
+    },
+    {
+      "id": "mennekes-article-1798",
+      "name": "Panel mounted receptacle with TwinCONTACT 1798",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1798",
+      "recordPath": "equipment/mennekes-article-1798.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1798.json"
+    },
+    {
+      "id": "mennekes-article-1800",
+      "name": "Anbausteckdose mit TwinCONTACT 1800",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1800",
+      "recordPath": "equipment/mennekes-article-1800.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1800.json"
+    },
+    {
+      "id": "mennekes-article-1803",
+      "name": "Panel mounted receptacle with TwinCONTACT 1803",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1803",
+      "recordPath": "equipment/mennekes-article-1803.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1803.json"
+    },
+    {
+      "id": "mennekes-article-1804",
+      "name": "Panel mounted receptacle with TwinCONTACT 1804",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1804",
+      "recordPath": "equipment/mennekes-article-1804.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1804.json"
+    },
+    {
+      "id": "mennekes-article-1806",
+      "name": "Panel mounted receptacle with TwinCONTACT 1806",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1806",
+      "recordPath": "equipment/mennekes-article-1806.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1806.json"
+    },
+    {
+      "id": "mennekes-article-1809",
+      "name": "Panel mounted receptacle with TwinCONTACT 1809",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1809",
+      "recordPath": "equipment/mennekes-article-1809.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1809.json"
+    },
+    {
+      "id": "mennekes-article-1813",
+      "name": "Panel mounted receptacle with TwinCONTACT 1813",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1813",
+      "recordPath": "equipment/mennekes-article-1813.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1813.json"
+    },
+    {
+      "id": "mennekes-article-1815",
+      "name": "Panel mounted receptacle with TwinCONTACT 1815",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1815",
+      "recordPath": "equipment/mennekes-article-1815.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1815.json"
+    },
+    {
+      "id": "mennekes-article-1816",
+      "name": "Anbausteckdose mit TwinCONTACT 1816",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1816",
+      "recordPath": "equipment/mennekes-article-1816.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1816.json"
+    },
+    {
+      "id": "mennekes-article-20148a",
+      "name": "Panel mounted receptacle 20148A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-20148a",
+      "recordPath": "equipment/mennekes-article-20148a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-20148a.json"
+    },
+    {
+      "id": "mennekes-article-205a",
+      "name": "Panel mounted receptacle 205A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-205a",
+      "recordPath": "equipment/mennekes-article-205a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-205a.json"
+    },
+    {
+      "id": "mennekes-article-21160a",
+      "name": "Panel mounted socket 21160A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-21160a",
+      "recordPath": "equipment/mennekes-article-21160a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-21160a.json"
+    },
+    {
+      "id": "mennekes-article-212a",
+      "name": "Panel mounted receptacle 212A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-212a",
+      "recordPath": "equipment/mennekes-article-212a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-212a.json"
+    },
+    {
+      "id": "mennekes-article-209a",
+      "name": "Panel mounted receptacle 209A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-209a",
+      "recordPath": "equipment/mennekes-article-209a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-209a.json"
+    },
+    {
+      "id": "mennekes-article-3031",
+      "name": "Panel mounted receptacle 3031",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-3031",
+      "recordPath": "equipment/mennekes-article-3031.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-3031.json"
+    },
+    {
+      "id": "mennekes-article-216a",
+      "name": "Panel mounted socket 216A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-216a",
+      "recordPath": "equipment/mennekes-article-216a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-216a.json"
+    },
+    {
+      "id": "mennekes-article-3049",
+      "name": "Panel mounted receptacles with TwinCONTACT 3049",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-3049",
+      "recordPath": "equipment/mennekes-article-3049.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-3049.json"
+    },
+    {
+      "id": "mennekes-article-2180a",
+      "name": "Panel mounted receptacle 2180A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-2180a",
+      "recordPath": "equipment/mennekes-article-2180a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-2180a.json"
+    },
+    {
+      "id": "mennekes-article-3157",
+      "name": "Anbausteckdose mit TwinCONTACT 3157",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-3157",
+      "recordPath": "equipment/mennekes-article-3157.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-3157.json"
+    },
+    {
+      "id": "mennekes-article-3197",
+      "name": "Anbausteckdose 3197",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-3197",
+      "recordPath": "equipment/mennekes-article-3197.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-3197.json"
+    },
+    {
+      "id": "mennekes-article-3566",
+      "name": "Panel mounted receptacle with TwinCONTACT 3566",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-3566",
+      "recordPath": "equipment/mennekes-article-3566.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-3566.json"
+    },
+    {
+      "id": "mennekes-article-3380",
+      "name": "Panel mounted receptacle 3380",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-3380",
+      "recordPath": "equipment/mennekes-article-3380.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-3380.json"
+    },
+    {
+      "id": "mennekes-article-3575",
+      "name": "Panel mounted socket 3575",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-3575",
+      "recordPath": "equipment/mennekes-article-3575.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-3575.json"
+    },
+    {
+      "id": "mennekes-article-7504",
+      "name": "Panel mounted receptacle 7504",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-7504",
+      "recordPath": "equipment/mennekes-article-7504.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7504.json"
+    },
+    {
+      "id": "mennekes-article-7520",
+      "name": "Panel mounted receptacle 7520",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-7520",
+      "recordPath": "equipment/mennekes-article-7520.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7520.json"
+    },
+    {
+      "id": "mennekes-article-7512",
+      "name": "Anbausteckdose 7512",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-7512",
+      "recordPath": "equipment/mennekes-article-7512.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7512.json"
+    },
+    {
+      "id": "mennekes-article-7521",
+      "name": "Panel mounted receptacle 7521",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-7521",
+      "recordPath": "equipment/mennekes-article-7521.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7521.json"
+    },
+    {
+      "id": "mennekes-article-851",
+      "name": "Anbausteckdose 851",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-851",
+      "recordPath": "equipment/mennekes-article-851.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-851.json"
+    },
+    {
+      "id": "mennekes-article-7524",
+      "name": "Panel mounted receptacle 7524",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-7524",
+      "recordPath": "equipment/mennekes-article-7524.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7524.json"
+    },
+    {
+      "id": "mennekes-article-858",
+      "name": "Panel mounted socket 858",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-858",
+      "recordPath": "equipment/mennekes-article-858.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-858.json"
+    },
+    {
+      "id": "mennekes-article-903",
+      "name": "Panel mounted receptacle 903",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-903",
+      "recordPath": "equipment/mennekes-article-903.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-903.json"
+    },
+    {
+      "id": "mennekes-article-7531",
+      "name": "Panel mounted socket 7531",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-7531",
+      "recordPath": "equipment/mennekes-article-7531.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7531.json"
+    },
+    {
+      "id": "mennekes-article-70276",
+      "name": "EverGUM combination unit 70276",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70276",
+      "recordPath": "equipment/mennekes-article-70276.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70276.json"
+    },
+    {
+      "id": "mennekes-article-70349",
+      "name": "EverGUM® Steckdosenkombination mit FI Typ A 70349",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70349",
+      "recordPath": "equipment/mennekes-article-70349.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70349.json"
+    },
+    {
+      "id": "mennekes-article-70350",
+      "name": "EverGUM® Steckdosenkombination mit FI Typ A 70350",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70350",
+      "recordPath": "equipment/mennekes-article-70350.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70350.json"
+    },
+    {
+      "id": "mennekes-article-70351",
+      "name": "EverGUM® Steckdosenkombination mit FI Typ A 70351",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70351",
+      "recordPath": "equipment/mennekes-article-70351.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70351.json"
+    },
+    {
+      "id": "mennekes-article-70352",
+      "name": "EverGUM® Steckdosenkombination mit FI Typ A 70352",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70352",
+      "recordPath": "equipment/mennekes-article-70352.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70352.json"
+    },
+    {
+      "id": "mennekes-article-70410",
+      "name": "EverGUM receptacle combination with RCD type A 70410",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70410",
+      "recordPath": "equipment/mennekes-article-70410.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70410.json"
+    },
+    {
+      "id": "mennekes-article-70412",
+      "name": "EverGUM receptacle combination with RCD type A 70412",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70412",
+      "recordPath": "equipment/mennekes-article-70412.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70412.json"
+    },
+    {
+      "id": "mennekes-article-70416",
+      "name": "EverGUM receptacle combination with RCD type A 70416",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70416",
+      "recordPath": "equipment/mennekes-article-70416.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70416.json"
+    },
+    {
+      "id": "mennekes-article-70433",
+      "name": "EverGUM combination unit 70433",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70433",
+      "recordPath": "equipment/mennekes-article-70433.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70433.json"
+    },
+    {
+      "id": "mennekes-article-70434",
+      "name": "EverGUM combination unit 70434",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70434",
+      "recordPath": "equipment/mennekes-article-70434.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70434.json"
+    },
+    {
+      "id": "mennekes-article-70435",
+      "name": "EverGUM combination unit 70435",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70435",
+      "recordPath": "equipment/mennekes-article-70435.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70435.json"
+    },
+    {
+      "id": "mennekes-article-70436",
+      "name": "EverGUM combination unit with RCD type A 70436",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70436",
+      "recordPath": "equipment/mennekes-article-70436.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70436.json"
+    },
+    {
+      "id": "mennekes-article-70437",
+      "name": "EverGUM receptacle combination with RCD type A 70437",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70437",
+      "recordPath": "equipment/mennekes-article-70437.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70437.json"
+    },
+    {
+      "id": "mennekes-article-70438",
+      "name": "EverGUM receptacle combination with RCD type A 70438",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70438",
+      "recordPath": "equipment/mennekes-article-70438.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70438.json"
+    },
+    {
+      "id": "mennekes-article-70439",
+      "name": "EverGUM combination unit with RCD type A 70439",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70439",
+      "recordPath": "equipment/mennekes-article-70439.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70439.json"
+    },
+    {
+      "id": "mennekes-article-70442",
+      "name": "Caja combinada EverGUM con interruptor diferencial tipo A 70442",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70442",
+      "recordPath": "equipment/mennekes-article-70442.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70442.json"
+    },
+    {
+      "id": "mennekes-article-70443",
+      "name": "EverGUM combination unit with RCD type A 70443",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70443",
+      "recordPath": "equipment/mennekes-article-70443.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70443.json"
+    },
+    {
+      "id": "mennekes-article-70444",
+      "name": "EverGUM® Steckdosenkombination mit FI Typ A 70444",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70444",
+      "recordPath": "equipment/mennekes-article-70444.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70444.json"
+    },
+    {
+      "id": "mennekes-article-70446",
+      "name": "EverGUM receptacle combination 70446",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70446",
+      "recordPath": "equipment/mennekes-article-70446.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70446.json"
+    },
+    {
+      "id": "mennekes-article-70447",
+      "name": "EverGUM® Steckdosenkombination 70447",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70447",
+      "recordPath": "equipment/mennekes-article-70447.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70447.json"
+    },
+    {
+      "id": "mennekes-article-70448",
+      "name": "EverGUM® Steckdosenkombination mit FI Typ A 70448",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70448",
+      "recordPath": "equipment/mennekes-article-70448.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70448.json"
+    },
+    {
+      "id": "mennekes-article-70449",
+      "name": "Portable combination unit with RCD type A 70449",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70449",
+      "recordPath": "equipment/mennekes-article-70449.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70449.json"
+    },
+    {
+      "id": "mennekes-article-70531",
+      "name": "EverGUM receptacle combination with RCD type A 70531",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70531",
+      "recordPath": "equipment/mennekes-article-70531.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70531.json"
+    },
+    {
+      "id": "mennekes-article-70702",
+      "name": "EverGUM® Steckdosenkombination mit FI Typ A 70702",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70702",
+      "recordPath": "equipment/mennekes-article-70702.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70702.json"
+    },
+    {
+      "id": "mennekes-article-70724",
+      "name": "EverGUM combination unit with RCD type A 70724",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70724",
+      "recordPath": "equipment/mennekes-article-70724.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70724.json"
+    },
+    {
+      "id": "mennekes-article-910020",
+      "name": "AMAXX® Steckdosenkombination 910020",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-910020",
+      "recordPath": "equipment/mennekes-article-910020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-910020.json"
+    },
+    {
+      "id": "mennekes-article-910030",
+      "name": "AMAXX receptacle combination with RCD type A 910030",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-910030",
+      "recordPath": "equipment/mennekes-article-910030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-910030.json"
+    },
+    {
+      "id": "mennekes-article-910031",
+      "name": "AMAXX receptacle combination 910031",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-910031",
+      "recordPath": "equipment/mennekes-article-910031.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-910031.json"
+    },
+    {
+      "id": "mennekes-article-910032",
+      "name": "AMAXX receptacle combination 910032",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-910032",
+      "recordPath": "equipment/mennekes-article-910032.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-910032.json"
+    },
+    {
+      "id": "mennekes-article-920005",
+      "name": "AMAXX receptacle combination 920005",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920005",
+      "recordPath": "equipment/mennekes-article-920005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920005.json"
+    },
+    {
+      "id": "mennekes-article-920011",
+      "name": "AMAXX® Steckdosenkombination 920011",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920011",
+      "recordPath": "equipment/mennekes-article-920011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920011.json"
+    },
+    {
+      "id": "mennekes-article-920017",
+      "name": "AMAXX receptacle combination 920017",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920017",
+      "recordPath": "equipment/mennekes-article-920017.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920017.json"
+    },
+    {
+      "id": "mennekes-article-920027",
+      "name": "AMAXX receptacle combination 920027",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920027",
+      "recordPath": "equipment/mennekes-article-920027.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920027.json"
+    },
+    {
+      "id": "mennekes-article-920032",
+      "name": "AMAXX® Steckdosenkombination 920032",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920032",
+      "recordPath": "equipment/mennekes-article-920032.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920032.json"
+    },
+    {
+      "id": "mennekes-article-920033",
+      "name": "AMAXX® Steckdosenkombination mit FI Typ A 920033",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920033",
+      "recordPath": "equipment/mennekes-article-920033.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920033.json"
+    },
+    {
+      "id": "mennekes-article-920034",
+      "name": "AMAXX® Steckdosenkombination 920034",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920034",
+      "recordPath": "equipment/mennekes-article-920034.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920034.json"
+    },
+    {
+      "id": "mennekes-article-920035",
+      "name": "AMAXX® Steckdosenkombination mit FI Typ A 920035",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920035",
+      "recordPath": "equipment/mennekes-article-920035.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920035.json"
+    },
+    {
+      "id": "mennekes-article-920036",
+      "name": "AMAXX® Steckdosenkombination mit FI Typ A 920036",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920036",
+      "recordPath": "equipment/mennekes-article-920036.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920036.json"
+    },
+    {
+      "id": "mennekes-article-920037",
+      "name": "AMAXX® combination unit with RCD type A 920037",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920037",
+      "recordPath": "equipment/mennekes-article-920037.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920037.json"
+    },
+    {
+      "id": "mennekes-article-920038",
+      "name": "AMAXX receptacle combination with RCD type A 920038",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920038",
+      "recordPath": "equipment/mennekes-article-920038.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920038.json"
+    },
+    {
+      "id": "mennekes-article-920080",
+      "name": "AMAXX receptacle combination with RCD type B 920080",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920080",
+      "recordPath": "equipment/mennekes-article-920080.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920080.json"
+    },
+    {
+      "id": "mennekes-article-920081",
+      "name": "AMAXX® Steckdosenkombination mit FI Typ B 920081",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-920081",
+      "recordPath": "equipment/mennekes-article-920081.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-920081.json"
+    },
+    {
+      "id": "mennekes-article-92386",
+      "name": "DELTA-BOX 92386",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-92386",
+      "recordPath": "equipment/mennekes-article-92386.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-92386.json"
+    },
+    {
+      "id": "mennekes-article-92908",
+      "name": "DELTA-BOX receptacle combination 92908",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-92908",
+      "recordPath": "equipment/mennekes-article-92908.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-92908.json"
+    },
+    {
+      "id": "mennekes-article-92909",
+      "name": "DELTA-BOX combination unit 92909",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-92909",
+      "recordPath": "equipment/mennekes-article-92909.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-92909.json"
+    },
+    {
+      "id": "mennekes-article-92913",
+      "name": "DELTA-BOX receptacle combination 92913",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-92913",
+      "recordPath": "equipment/mennekes-article-92913.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-92913.json"
+    },
+    {
+      "id": "mennekes-article-92914",
+      "name": "DELTA-BOX combination unit 92914",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-92914",
+      "recordPath": "equipment/mennekes-article-92914.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-92914.json"
+    },
+    {
+      "id": "mennekes-article-930003",
+      "name": "AMAXX® combination unit 930003",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-930003",
+      "recordPath": "equipment/mennekes-article-930003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-930003.json"
+    },
+    {
+      "id": "mennekes-article-930011",
+      "name": "AMAXX® Steckdosenkombination 930011",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-930011",
+      "recordPath": "equipment/mennekes-article-930011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-930011.json"
+    },
+    {
+      "id": "mennekes-article-930024",
+      "name": "AMAXX receptacle combination with RCD type A 930024",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-930024",
+      "recordPath": "equipment/mennekes-article-930024.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-930024.json"
+    },
+    {
+      "id": "mennekes-article-930025",
+      "name": "AMAXX® Steckdosenkombination mit FI Typ A 930025",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-930025",
+      "recordPath": "equipment/mennekes-article-930025.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-930025.json"
+    },
+    {
+      "id": "mennekes-article-940005",
+      "name": "AMAXX® combination unit with RCD type A 940005",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-940005",
+      "recordPath": "equipment/mennekes-article-940005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-940005.json"
+    },
+    {
+      "id": "mennekes-article-940010",
+      "name": "AMAXX receptacle combination with RCD type A 940010",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-940010",
+      "recordPath": "equipment/mennekes-article-940010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-940010.json"
+    },
+    {
+      "id": "mennekes-article-940016",
+      "name": "AMAXX® Steckdosenkombination mit FI Typ A 940016",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-940016",
+      "recordPath": "equipment/mennekes-article-940016.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-940016.json"
+    },
+    {
+      "id": "mennekes-article-940080",
+      "name": "AMAXX® Steckdosenkombination mit FI Typ B 940080",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-940080",
+      "recordPath": "equipment/mennekes-article-940080.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-940080.json"
+    },
+    {
+      "id": "mennekes-article-94356ge",
+      "name": "3KRAFT® 94356GE",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-94356ge",
+      "recordPath": "equipment/mennekes-article-94356ge.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-94356ge.json"
+    },
+    {
+      "id": "mennekes-article-94357ro",
+      "name": "3KRAFT® 94357RO",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-94357ro",
+      "recordPath": "equipment/mennekes-article-94357ro.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-94357ro.json"
+    },
+    {
+      "id": "mennekes-article-94556ge",
+      "name": "AirKRAFT® 94556GE",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-94556ge",
+      "recordPath": "equipment/mennekes-article-94556ge.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-94556ge.json"
+    },
+    {
+      "id": "mennekes-article-94557ro",
+      "name": "AirKRAFT® 94557RO",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-94557ro",
+      "recordPath": "equipment/mennekes-article-94557ro.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-94557ro.json"
+    },
+    {
+      "id": "mennekes-article-94559ge",
+      "name": "AirKRAFT® 94559GE",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-94559ge",
+      "recordPath": "equipment/mennekes-article-94559ge.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-94559ge.json"
+    },
+    {
+      "id": "mennekes-article-948070",
+      "name": "AMAXX® Steckdosenkombination mit eichrechtskonformem Energiezähler und mit FI Typ A 948070",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-948070",
+      "recordPath": "equipment/mennekes-article-948070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-948070.json"
+    },
+    {
+      "id": "mennekes-article-9500118rt",
+      "name": "EverBOX® Grip PRCD-S mit FI Typ B 9500118RT",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-9500118rt",
+      "recordPath": "equipment/mennekes-article-9500118rt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-9500118rt.json"
+    },
+    {
+      "id": "mennekes-article-960060",
+      "name": "AMAXX s receptacle combination with RCD type A 960060",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-960060",
+      "recordPath": "equipment/mennekes-article-960060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-960060.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432476",
+      "name": "LV432476 — Long rear connections, ComPacT NSX, EasyPact CVS, 630A, set of 2 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432476",
+      "recordPath": "equipment/schneider-electric-article-lv432476.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432476.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432485",
+      "name": "LV432485 — right angle terminal extensions, ComPact NSX 400/630, set of 4 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432485",
+      "recordPath": "equipment/schneider-electric-article-lv432485.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432485.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432505",
+      "name": "LV432505 — Crimp lugs for aluminium cable, ComPacT NSX400/630, 240mm², set of 4 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432505",
+      "recordPath": "equipment/schneider-electric-article-lv432505.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432505.json"
+    },
+    {
+      "id": "danfoss-article-130b5776",
+      "name": "130B5776 — LCP Cable, 3m",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5776",
+      "recordPath": "equipment/danfoss-article-130b5776.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5776.json"
+    },
+    {
+      "id": "mennekes-article-1136a",
+      "name": "Wall mounted socket 1136A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1136a",
+      "recordPath": "equipment/mennekes-article-1136a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1136a.json"
+    },
+    {
+      "id": "mennekes-article-1137a",
+      "name": "Wall mounted socket 1137A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1137a",
+      "recordPath": "equipment/mennekes-article-1137a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1137a.json"
+    },
+    {
+      "id": "mennekes-article-1140a",
+      "name": "Wall mounted receptacle 1140A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1140a",
+      "recordPath": "equipment/mennekes-article-1140a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1140a.json"
+    },
+    {
+      "id": "mennekes-article-1141a",
+      "name": "Wall mounted socket 1141A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1141a",
+      "recordPath": "equipment/mennekes-article-1141a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1141a.json"
+    },
+    {
+      "id": "mennekes-article-1142a",
+      "name": "Wall mounted receptacle 1142A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1142a",
+      "recordPath": "equipment/mennekes-article-1142a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1142a.json"
+    },
+    {
+      "id": "mennekes-article-1145a",
+      "name": "Wall mounted receptacle 1145A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1145a",
+      "recordPath": "equipment/mennekes-article-1145a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1145a.json"
+    },
+    {
+      "id": "mennekes-article-128a",
+      "name": "Wall mounted receptacle 128A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-128a",
+      "recordPath": "equipment/mennekes-article-128a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-128a.json"
+    },
+    {
+      "id": "mennekes-article-129a",
+      "name": "Wandsteckdose 129A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-129a",
+      "recordPath": "equipment/mennekes-article-129a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-129a.json"
+    },
+    {
+      "id": "mennekes-article-131a",
+      "name": "Wandsteckdose 131A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-131a",
+      "recordPath": "equipment/mennekes-article-131a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-131a.json"
+    },
+    {
+      "id": "mennekes-article-132a",
+      "name": "Wall mounted receptacle 132A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-132a",
+      "recordPath": "equipment/mennekes-article-132a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-132a.json"
+    },
+    {
+      "id": "mennekes-article-133a",
+      "name": "Wall mounted receptacle 133A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-133a",
+      "recordPath": "equipment/mennekes-article-133a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-133a.json"
+    },
+    {
+      "id": "mennekes-article-134a",
+      "name": "Wandsteckdose 134A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-134a",
+      "recordPath": "equipment/mennekes-article-134a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-134a.json"
+    },
+    {
+      "id": "mennekes-article-135a",
+      "name": "Wandsteckdose 135A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-135a",
+      "recordPath": "equipment/mennekes-article-135a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-135a.json"
+    },
+    {
+      "id": "mennekes-article-137",
+      "name": "Wandsteckdose 137",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-137",
+      "recordPath": "equipment/mennekes-article-137.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-137.json"
+    },
+    {
+      "id": "mennekes-article-138",
+      "name": "Wandsteckdose 138",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-138",
+      "recordPath": "equipment/mennekes-article-138.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-138.json"
+    },
+    {
+      "id": "mennekes-article-139",
+      "name": "Wall mounted receptacle 139",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-139",
+      "recordPath": "equipment/mennekes-article-139.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-139.json"
+    },
+    {
+      "id": "mennekes-article-140",
+      "name": "Wall mounted receptacle 140",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-140",
+      "recordPath": "equipment/mennekes-article-140.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-140.json"
+    },
+    {
+      "id": "mennekes-article-142",
+      "name": "Wall mounted receptacle 142",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-142",
+      "recordPath": "equipment/mennekes-article-142.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-142.json"
+    },
+    {
+      "id": "mennekes-article-2007a",
+      "name": "Wall mounted socket 2007A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-2007a",
+      "recordPath": "equipment/mennekes-article-2007a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-2007a.json"
+    },
+    {
+      "id": "mennekes-article-21233",
+      "name": "Wall mounted receptacle 21233",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-21233",
+      "recordPath": "equipment/mennekes-article-21233.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-21233.json"
+    },
+    {
+      "id": "mennekes-article-21253a",
+      "name": "Wall mounted receptacle 21253A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-21253a",
+      "recordPath": "equipment/mennekes-article-21253a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-21253a.json"
+    },
+    {
+      "id": "mennekes-article-21361a",
+      "name": "Wall mounted receptacle 21361A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-21361a",
+      "recordPath": "equipment/mennekes-article-21361a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-21361a.json"
+    },
+    {
+      "id": "mennekes-article-21468",
+      "name": "Wall mounted receptacle 21468",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-21468",
+      "recordPath": "equipment/mennekes-article-21468.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-21468.json"
+    },
+    {
+      "id": "mennekes-article-23964",
+      "name": "Wall mounted receptacles 23964",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-23964",
+      "recordPath": "equipment/mennekes-article-23964.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-23964.json"
+    },
+    {
+      "id": "mennekes-article-24315",
+      "name": "Base mural 24315",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-24315",
+      "recordPath": "equipment/mennekes-article-24315.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-24315.json"
+    },
+    {
+      "id": "mennekes-article-3773",
+      "name": "Wall mounted receptacle 3773",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-3773",
+      "recordPath": "equipment/mennekes-article-3773.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-3773.json"
+    },
+    {
+      "id": "mennekes-article-3774",
+      "name": "Wall mounted receptacle 3774",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-3774",
+      "recordPath": "equipment/mennekes-article-3774.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-3774.json"
+    },
+    {
+      "id": "mennekes-article-5519a",
+      "name": "Wall mounted socket 5519A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-5519a",
+      "recordPath": "equipment/mennekes-article-5519a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-5519a.json"
+    },
+    {
+      "id": "mennekes-article-856",
+      "name": "Wall mounted socket 856",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-856",
+      "recordPath": "equipment/mennekes-article-856.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-856.json"
+    },
+    {
+      "id": "mennekes-article-11033f",
+      "name": "Presa da pannello SCHUKO® 11033F",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-11033f",
+      "recordPath": "equipment/mennekes-article-11033f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-11033f.json"
+    },
+    {
+      "id": "mennekes-article-11080",
+      "name": "Inbouwcontactdoos SCHUKO® 11080",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-11080",
+      "recordPath": "equipment/mennekes-article-11080.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-11080.json"
+    },
+    {
+      "id": "mennekes-article-1123a",
+      "name": "Panel mounted socket 1123A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1123a",
+      "recordPath": "equipment/mennekes-article-1123a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1123a.json"
+    },
+    {
+      "id": "mennekes-article-1125a",
+      "name": "Panel mounted socket 1125A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1125a",
+      "recordPath": "equipment/mennekes-article-1125a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1125a.json"
+    },
+    {
+      "id": "mennekes-article-1127a",
+      "name": "Panel mounted socket 1127A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1127a",
+      "recordPath": "equipment/mennekes-article-1127a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1127a.json"
+    },
+    {
+      "id": "mennekes-article-1150a",
+      "name": "Panel mounted socket 1150A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1150a",
+      "recordPath": "equipment/mennekes-article-1150a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1150a.json"
+    },
+    {
+      "id": "mennekes-article-1152a",
+      "name": "Panel mounted receptacle 1152A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1152a",
+      "recordPath": "equipment/mennekes-article-1152a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1152a.json"
+    },
+    {
+      "id": "mennekes-article-1154a",
+      "name": "Panel mounted socket 1154A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1154a",
+      "recordPath": "equipment/mennekes-article-1154a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1154a.json"
+    },
+    {
+      "id": "mennekes-article-1247a",
+      "name": "Panel mounted receptacle 1247A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1247a",
+      "recordPath": "equipment/mennekes-article-1247a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1247a.json"
+    },
+    {
+      "id": "mennekes-article-1249a",
+      "name": "Panel mounted socket 1249A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1249a",
+      "recordPath": "equipment/mennekes-article-1249a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1249a.json"
+    },
+    {
+      "id": "mennekes-article-1251a",
+      "name": "Panel mounted socket 1251A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1251a",
+      "recordPath": "equipment/mennekes-article-1251a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1251a.json"
+    },
+    {
+      "id": "mennekes-article-1260a",
+      "name": "Panel mounted receptacle 1260A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1260a",
+      "recordPath": "equipment/mennekes-article-1260a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1260a.json"
+    },
+    {
+      "id": "mennekes-article-1263a",
+      "name": "Panel mounted receptacle 1263A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1263a",
+      "recordPath": "equipment/mennekes-article-1263a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1263a.json"
+    },
+    {
+      "id": "mennekes-article-1455",
+      "name": "Panel mounted receptacle 1455",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1455",
+      "recordPath": "equipment/mennekes-article-1455.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1455.json"
+    },
+    {
+      "id": "mennekes-article-1456",
+      "name": "Panel mounted receptacle 1456",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1456",
+      "recordPath": "equipment/mennekes-article-1456.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1456.json"
+    },
+    {
+      "id": "mennekes-article-1458",
+      "name": "Anbausteckdose 1458",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1458",
+      "recordPath": "equipment/mennekes-article-1458.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1458.json"
+    },
+    {
+      "id": "mennekes-article-1460",
+      "name": "Panel mounted receptacle 1460",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1460",
+      "recordPath": "equipment/mennekes-article-1460.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1460.json"
+    },
+    {
+      "id": "mennekes-article-1788",
+      "name": "Anbausteckdose mit TwinCONTACT 1788",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-1788",
+      "recordPath": "equipment/mennekes-article-1788.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1788.json"
+    },
+    {
+      "id": "mennekes-article-204a",
+      "name": "Panel mounted receptacle 204A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-204a",
+      "recordPath": "equipment/mennekes-article-204a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-204a.json"
+    },
+    {
+      "id": "mennekes-article-206a",
+      "name": "Panel mounted receptacle 206A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-206a",
+      "recordPath": "equipment/mennekes-article-206a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-206a.json"
+    },
+    {
+      "id": "mennekes-article-208a",
+      "name": "Panel mounted socket 208A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-208a",
+      "recordPath": "equipment/mennekes-article-208a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-208a.json"
+    },
+    {
+      "id": "mennekes-article-211a",
+      "name": "Panel mounted socket 211A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-211a",
+      "recordPath": "equipment/mennekes-article-211a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-211a.json"
+    },
+    {
+      "id": "mennekes-article-213a",
+      "name": "Panel mounted socket 213A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-213a",
+      "recordPath": "equipment/mennekes-article-213a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-213a.json"
+    },
+    {
+      "id": "mennekes-article-215a",
+      "name": "Panel mounted receptacle 215A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-215a",
+      "recordPath": "equipment/mennekes-article-215a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-215a.json"
+    },
+    {
+      "id": "mennekes-article-2179a",
+      "name": "Panel mounted socket 2179A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-2179a",
+      "recordPath": "equipment/mennekes-article-2179a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-2179a.json"
+    },
+    {
+      "id": "mennekes-article-2181a",
+      "name": "Panel mounted receptacle 2181A",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-2181a",
+      "recordPath": "equipment/mennekes-article-2181a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-2181a.json"
+    },
+    {
+      "id": "mennekes-article-3283",
+      "name": "Panel mounted socket 3283",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-3283",
+      "recordPath": "equipment/mennekes-article-3283.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-3283.json"
+    },
+    {
+      "id": "mennekes-article-3507",
+      "name": "Panel mounted receptacle 3507",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-3507",
+      "recordPath": "equipment/mennekes-article-3507.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-3507.json"
+    },
+    {
+      "id": "mennekes-article-7525",
+      "name": "Panel mounted receptacle 7525",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-7525",
+      "recordPath": "equipment/mennekes-article-7525.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7525.json"
+    },
+    {
+      "id": "mennekes-article-7534",
+      "name": "Panel mounted socket 7534",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-7534",
+      "recordPath": "equipment/mennekes-article-7534.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7534.json"
+    },
+    {
+      "id": "mennekes-article-7535",
+      "name": "Anbausteckdose 7535",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-7535",
+      "recordPath": "equipment/mennekes-article-7535.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7535.json"
+    },
+    {
+      "id": "mennekes-article-6303565",
+      "name": "Mounting plate for power post 6303565",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-6303565",
+      "recordPath": "equipment/mennekes-article-6303565.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-6303565.json"
+    },
+    {
+      "id": "mennekes-article-6304597",
+      "name": "Modulblech für Energiepoller 6304597",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-6304597",
+      "recordPath": "equipment/mennekes-article-6304597.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-6304597.json"
+    },
+    {
+      "id": "mennekes-article-6305047",
+      "name": "Mounting plate for power post 6305047",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-6305047",
+      "recordPath": "equipment/mennekes-article-6305047.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-6305047.json"
+    },
+    {
+      "id": "mennekes-article-70640",
+      "name": "EverGUM® Steckdosenkombination 70640",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-70640",
+      "recordPath": "equipment/mennekes-article-70640.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-70640.json"
+    },
+    {
+      "id": "danfoss-article-175z0929",
+      "name": "175Z0929 — LCP Cable, 3m",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-175z0929",
+      "recordPath": "equipment/danfoss-article-175z0929.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-175z0929.json"
+    }
+  ]
+}

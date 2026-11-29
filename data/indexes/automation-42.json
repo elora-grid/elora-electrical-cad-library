@@ -1776,6 +1776,1000 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-183179",
       "recordPath": "equipment/eaton-article-183179.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-183179.json"
+    },
+    {
+      "id": "abb-article-acs580-01-169a-4",
+      "name": "ACS580-01-169A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-169a-4",
+      "recordPath": "equipment/abb-article-acs580-01-169a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-169a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-01-169a-4-b056",
+      "name": "ACS580-01-169A-4+B056 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-169a-4-b056",
+      "recordPath": "equipment/abb-article-acs580-01-169a-4-b056.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-169a-4-b056.json"
+    },
+    {
+      "id": "abb-article-acs580-01-430a-4",
+      "name": "ACS580-01-430A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-430a-4",
+      "recordPath": "equipment/abb-article-acs580-01-430a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-430a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-01-206a-4-b056",
+      "name": "ACS580-01-206A-4+B056 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-206a-4-b056",
+      "recordPath": "equipment/abb-article-acs580-01-206a-4-b056.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-206a-4-b056.json"
+    },
+    {
+      "id": "abb-article-acs580-01-246a-4-b056",
+      "name": "ACS580-01-246A-4+B056 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-246a-4-b056",
+      "recordPath": "equipment/abb-article-acs580-01-246a-4-b056.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-246a-4-b056.json"
+    },
+    {
+      "id": "schneider-electric-article-lv434063",
+      "name": "LV434063 — I/O (input/output) application module, Enerlin'X",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434063",
+      "recordPath": "equipment/schneider-electric-article-lv434063.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434063.json"
+    },
+    {
+      "id": "abb-article-acs580-01-145a-4",
+      "name": "ACS580-01-145A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-145a-4",
+      "recordPath": "equipment/abb-article-acs580-01-145a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-145a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-01-026a-4",
+      "name": "ACS580-01-026A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-026a-4",
+      "recordPath": "equipment/abb-article-acs580-01-026a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-026a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-01-033a-4",
+      "name": "ACS580-01-033A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-033a-4",
+      "recordPath": "equipment/abb-article-acs580-01-033a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-033a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-01-039a-4",
+      "name": "ACS580-01-039A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-039a-4",
+      "recordPath": "equipment/abb-article-acs580-01-039a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-039a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-01-033a-4-b056",
+      "name": "ACS580-01-033A-4+B056 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-033a-4-b056",
+      "recordPath": "equipment/abb-article-acs580-01-033a-4-b056.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-033a-4-b056.json"
+    },
+    {
+      "id": "abb-article-acs580-01-026a-4-b056",
+      "name": "ACS580-01-026A-4+B056 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-026a-4-b056",
+      "recordPath": "equipment/abb-article-acs580-01-026a-4-b056.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-026a-4-b056.json"
+    },
+    {
+      "id": "abb-article-acs580-01-039a-4-b056",
+      "name": "ACS580-01-039A-4+B056 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-039a-4-b056",
+      "recordPath": "equipment/abb-article-acs580-01-039a-4-b056.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-039a-4-b056.json"
+    },
+    {
+      "id": "schneider-electric-article-hmibscea53d1edl",
+      "name": "HMIBSCEA53D1EDL — EV charge controller, EcoStruxure EV Charging Expert, 100 charging stations, dynamic charge management",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-hmibscea53d1edl",
+      "recordPath": "equipment/schneider-electric-article-hmibscea53d1edl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-hmibscea53d1edl.json"
+    },
+    {
+      "id": "schneider-electric-article-hmibscea53d1edm",
+      "name": "HMIBSCEA53D1EDM — Charge controller, EVlink, 50 charging stations, dynamic charge management",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-hmibscea53d1edm",
+      "recordPath": "equipment/schneider-electric-article-hmibscea53d1edm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-hmibscea53d1edm.json"
+    },
+    {
+      "id": "schneider-electric-article-hmibscea53d1eds",
+      "name": "HMIBSCEA53D1EDS — EcoStruxure EV Charging Expert",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-hmibscea53d1eds",
+      "recordPath": "equipment/schneider-electric-article-hmibscea53d1eds.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-hmibscea53d1eds.json"
+    },
+    {
+      "id": "danfoss-article-135x3842",
+      "name": "135X3842 — VLT® HVAC Drive FC-102",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-135x3842",
+      "recordPath": "equipment/danfoss-article-135x3842.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-135x3842.json"
+    },
+    {
+      "id": "danfoss-article-131b8911",
+      "name": "131B8911 — VLT® AQUA Drive FC-202",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b8911",
+      "recordPath": "equipment/danfoss-article-131b8911.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b8911.json"
+    },
+    {
+      "id": "danfoss-article-131b0011",
+      "name": "131B0011 — VLT® AutomationDrive FC- 302, (P3K7) 3,7kW / 5,0HP, Triphasé, 200 - 240VCA, (E20) IP20 / Châssis, A3",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b0011",
+      "recordPath": "equipment/danfoss-article-131b0011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b0011.json"
+    },
+    {
+      "id": "danfoss-article-132f0001",
+      "name": "132F0001 — VLT® Micro Drive FC- 51, 0.18 KW / 0.25 HP, Single phase, 200 - 240 VAC, (E20) IP20 / Chassis, M1-FRAME",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0001",
+      "recordPath": "equipment/danfoss-article-132f0001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0001.json"
+    },
+    {
+      "id": "danfoss-article-132b0200",
+      "name": "132B0200 — VLT® Control Panel LCP 31",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0200",
+      "recordPath": "equipment/danfoss-article-132b0200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0200.json"
+    },
+    {
+      "id": "danfoss-article-134f9937",
+      "name": "134F9937 — VLT® AQUA Drive FC- 202, (N132) 132 kW / 200 hk, Trefaset, 380 - 480 VAC, IP54 med terminalafskærmning, D1H",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134f9937",
+      "recordPath": "equipment/danfoss-article-134f9937.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134f9937.json"
+    },
+    {
+      "id": "danfoss-article-134f0372",
+      "name": "134F0372 — FC-202N200T4E20H2XGCXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134f0372",
+      "recordPath": "equipment/danfoss-article-134f0372.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134f0372.json"
+    },
+    {
+      "id": "danfoss-article-134f4177",
+      "name": "134F4177 — VLT® AQUA Drive FC-202, (N200) 200 KW / 300 HP, Three phase, 380 - 480 VAC, (E54) IP54 / Type 12, D2H",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134f4177",
+      "recordPath": "equipment/danfoss-article-134f4177.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134f4177.json"
+    },
+    {
+      "id": "danfoss-article-134f4178",
+      "name": "134F4178 — VLT® AQUA Drive FC-202, (N200) 200 KW / 300 HP, Three phase, 380 - 480 VAC, (E54) IP54 / Type 12, D2H",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134f4178",
+      "recordPath": "equipment/danfoss-article-134f4178.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134f4178.json"
+    },
+    {
+      "id": "danfoss-article-134h0029",
+      "name": "134H0029 — VLT® AQUA Drive FC-202, (N250) 250 KW / 350 HP, Three phase, 380 - 480 VAC, (E20) IP20 / Chassis, D4H",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134h0029",
+      "recordPath": "equipment/danfoss-article-134h0029.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134h0029.json"
+    },
+    {
+      "id": "danfoss-article-132n7493",
+      "name": "132N7493 — VLT® AQUA Drive FC-202, N450, 450 kW / 600 HP, IP20 / Chassis, E3H",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132n7493",
+      "recordPath": "equipment/danfoss-article-132n7493.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132n7493.json"
+    },
+    {
+      "id": "danfoss-article-131h4577",
+      "name": "131H4577 — VLT® AutomationDrive FC- 302, 15kW, Trifásica, 200-240V, IP20, B4",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131h4577",
+      "recordPath": "equipment/danfoss-article-131h4577.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131h4577.json"
+    },
+    {
+      "id": "danfoss-article-132f0009",
+      "name": "132F0009 — VLT® Micro Drive FC-51, 0.37 kW, three phase, 200–240 VAC, IP20, M1 frame",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0009",
+      "recordPath": "equipment/danfoss-article-132f0009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0009.json"
+    },
+    {
+      "id": "danfoss-article-132f0010",
+      "name": "132F0010 — VLT® Micro Drive FC-51, 0.75 kW, three phase, 200–240 VAC, IP20, M1 frame",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0010",
+      "recordPath": "equipment/danfoss-article-132f0010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0010.json"
+    },
+    {
+      "id": "danfoss-article-131x0525",
+      "name": "131X0525 — FCD302P2K2T4W66H1X1FMFCFXXXXA0BXXXXXXD0",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131x0525",
+      "recordPath": "equipment/danfoss-article-131x0525.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131x0525.json"
+    },
+    {
+      "id": "danfoss-article-131n0186",
+      "name": "131N0186 — VLT® HVAC Drive FC- 101",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0186",
+      "recordPath": "equipment/danfoss-article-131n0186.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0186.json"
+    },
+    {
+      "id": "danfoss-article-130b1117",
+      "name": "130B1117 — LCP Mounting Kit, w/ no LCP",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1117",
+      "recordPath": "equipment/danfoss-article-130b1117.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1117.json"
+    },
+    {
+      "id": "danfoss-article-130b1129",
+      "name": "130B1129 — LCP Mounting Kit FC IP55/66, 8m",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1129",
+      "recordPath": "equipment/danfoss-article-130b1129.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1129.json"
+    },
+    {
+      "id": "abb-article-acs880-01-414a-5",
+      "name": "ACS880-01-414A-5 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-414a-5",
+      "recordPath": "equipment/abb-article-acs880-01-414a-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-414a-5.json"
+    },
+    {
+      "id": "abb-article-acs880-01-430a-3",
+      "name": "ACS880-01-430A-3 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs880-01-430a-3",
+      "recordPath": "equipment/abb-article-acs880-01-430a-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs880-01-430a-3.json"
+    },
+    {
+      "id": "abb-article-acs580-01-046a-4",
+      "name": "ACS580-01-046A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-046a-4",
+      "recordPath": "equipment/abb-article-acs580-01-046a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-046a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-01-088a-4",
+      "name": "ACS580-01-088A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-088a-4",
+      "recordPath": "equipment/abb-article-acs580-01-088a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-088a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-01-106a-4",
+      "name": "ACS580-01-106A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-106a-4",
+      "recordPath": "equipment/abb-article-acs580-01-106a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-106a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-01-106a-4-b056",
+      "name": "ACS580-01-106A-4+B056 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-106a-4-b056",
+      "recordPath": "equipment/abb-article-acs580-01-106a-4-b056.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-106a-4-b056.json"
+    },
+    {
+      "id": "abb-article-acs580-07-0640a-4",
+      "name": "ACS580-07-0640A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-07-0640a-4",
+      "recordPath": "equipment/abb-article-acs580-07-0640a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-07-0640a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-07-0715a-4",
+      "name": "ACS580-07-0715A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-07-0715a-4",
+      "recordPath": "equipment/abb-article-acs580-07-0715a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-07-0715a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-07-0870a-4",
+      "name": "ACS580-07-0870A-4 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-07-0870a-4",
+      "recordPath": "equipment/abb-article-acs580-07-0870a-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-07-0870a-4.json"
+    },
+    {
+      "id": "abb-article-acs580-01-045a-4-b056-v992",
+      "name": "ACS580-01-045A-4+B056+V992 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-045a-4-b056-v992",
+      "recordPath": "equipment/abb-article-acs580-01-045a-4-b056-v992.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-045a-4-b056-v992.json"
+    },
+    {
+      "id": "abb-article-acs580-01-046a-4-b056",
+      "name": "ACS580-01-046A-4+B056 — ABB variable frequency drive",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-046a-4-b056",
+      "recordPath": "equipment/abb-article-acs580-01-046a-4-b056.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-046a-4-b056.json"
+    },
+    {
+      "id": "schneider-electric-article-hmibscea53d1edb",
+      "name": "HMIBSCEA53D1EDB — Charge controller, EVlink, 5 charging stations, dynamic charge management",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-hmibscea53d1edb",
+      "recordPath": "equipment/schneider-electric-article-hmibscea53d1edb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-hmibscea53d1edb.json"
+    },
+    {
+      "id": "danfoss-article-132f0008",
+      "name": "132F0008 — VLT® Micro Drive FC-51, (PK25) 0.25 kW / 0.33 HP, Three phase, 200–240 VAC, (E20) IP20 / Chassis, M1-FRAME",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0008",
+      "recordPath": "equipment/danfoss-article-132f0008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0008.json"
+    },
+    {
+      "id": "danfoss-article-132f0028",
+      "name": "132F0028 — VLT® Micro Drive FC-51, (P5K5) 5.5 kW / 7.5 HP, Three phase, 380–480 VAC, (E20) IP20 / Chassis, M3-FRAME",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0028",
+      "recordPath": "equipment/danfoss-article-132f0028.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0028.json"
+    },
+    {
+      "id": "danfoss-article-132f0061",
+      "name": "132F0061 — VLT® Micro Drive FC-51, (P22K) 22 kW / 30 HP, Three phase, 380–480 VAC, (E20) IP20 / Chassis, M5-FRAME",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0061",
+      "recordPath": "equipment/danfoss-article-132f0061.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0061.json"
+    },
+    {
+      "id": "danfoss-article-130b1078",
+      "name": "130B1078 — VLT® Control Panel LCP 102, graphical",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1078",
+      "recordPath": "equipment/danfoss-article-130b1078.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1078.json"
+    },
+    {
+      "id": "danfoss-article-130b1107",
+      "name": "130B1107 — VLT® Control Panel LCP 102",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1107",
+      "recordPath": "equipment/danfoss-article-130b1107.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1107.json"
+    },
+    {
+      "id": "danfoss-article-134b0564",
+      "name": "134B0564 — LCP 102 mounting kit, FCP/FCM106",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134b0564",
+      "recordPath": "equipment/danfoss-article-134b0564.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134b0564.json"
+    },
+    {
+      "id": "danfoss-article-141f4176",
+      "name": "141F4176 — VACON-PAN-HMGR-MC05-X",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-141f4176",
+      "recordPath": "equipment/danfoss-article-141f4176.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-141f4176.json"
+    },
+    {
+      "id": "mennekes-article-18624",
+      "name": "18624 — Nachrüstset AMEDIO Downgrade",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18624",
+      "recordPath": "equipment/mennekes-article-18624.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18624.json"
+    },
+    {
+      "id": "mennekes-article-30714",
+      "name": "30714 — AMEDIO RFID Karten 10x User",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-30714",
+      "recordPath": "equipment/mennekes-article-30714.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-30714.json"
+    },
+    {
+      "id": "legrand-article-0-288-12",
+      "name": "0 288 12 — Module programmable DMX³6300, DMX³4000 et DMX³2500 avec 6 sorties programmables",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-288-12",
+      "recordPath": "equipment/legrand-article-0-288-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-288-12.json"
+    },
+    {
+      "id": "danfoss-article-131b3603",
+      "name": "131B3603 — VLT® HVAC Drive FC-102",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b3603",
+      "recordPath": "equipment/danfoss-article-131b3603.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b3603.json"
+    },
+    {
+      "id": "danfoss-article-131b3611",
+      "name": "131B3611 — VLT® HVAC Drive FC-102",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b3611",
+      "recordPath": "equipment/danfoss-article-131b3611.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b3611.json"
+    },
+    {
+      "id": "danfoss-article-131b1271",
+      "name": "131B1271 — VLT® HVAC Drive FC-102",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1271",
+      "recordPath": "equipment/danfoss-article-131b1271.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1271.json"
+    },
+    {
+      "id": "danfoss-article-131b1272",
+      "name": "131B1272 — VLT® HVAC Drive FC-102",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1272",
+      "recordPath": "equipment/danfoss-article-131b1272.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1272.json"
+    },
+    {
+      "id": "danfoss-article-131f6629",
+      "name": "131F6629 — VLT® HVAC Drive FC-102",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f6629",
+      "recordPath": "equipment/danfoss-article-131f6629.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f6629.json"
+    },
+    {
+      "id": "danfoss-article-131b0007",
+      "name": "131B0007 — VLT® AutomationDrive FC- 302, (P2K2) 2,2kW / 3,0HP, Triphasé, 200 - 240VCA, (E20) IP20 / Châssis, A2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b0007",
+      "recordPath": "equipment/danfoss-article-131b0007.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b0007.json"
+    },
+    {
+      "id": "danfoss-article-131b0008",
+      "name": "131B0008 — VLT® AutomationDrive FC- 302, (P2K2) 2,2kW / 3,0HP, Triphasé, 200 - 240VCA, (E20) IP20 / Châssis, A2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b0008",
+      "recordPath": "equipment/danfoss-article-131b0008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b0008.json"
+    },
+    {
+      "id": "danfoss-article-131b0009",
+      "name": "131B0009 — VLT® AutomationDrive FC- 302, (P3K7) 3,7kW / 5,0HP, Triphasé, 200 - 240VCA, (E20) IP20 / Châssis, A3",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b0009",
+      "recordPath": "equipment/danfoss-article-131b0009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b0009.json"
+    },
+    {
+      "id": "danfoss-article-131b1592",
+      "name": "131B1592 — FC-302P11KT5E21H2BGXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1592",
+      "recordPath": "equipment/danfoss-article-131b1592.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1592.json"
+    },
+    {
+      "id": "danfoss-article-131b0004",
+      "name": "131B0004 — FC-302P7K5T5E20H1BXXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b0004",
+      "recordPath": "equipment/danfoss-article-131b0004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b0004.json"
+    },
+    {
+      "id": "danfoss-article-134f6520",
+      "name": "134F6520 — FC-302N160T5E20H4XGC7XXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134f6520",
+      "recordPath": "equipment/danfoss-article-134f6520.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134f6520.json"
+    },
+    {
+      "id": "danfoss-article-130b1110",
+      "name": "130B1110 — VLT® Relay Option MCB 105, uncoated",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1110",
+      "recordPath": "equipment/danfoss-article-130b1110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1110.json"
+    },
+    {
+      "id": "danfoss-article-130b1124",
+      "name": "130B1124 — VLT® Control Panel LCP 101, numeric",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1124",
+      "recordPath": "equipment/danfoss-article-130b1124.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1124.json"
+    },
+    {
+      "id": "danfoss-article-130b1125",
+      "name": "130B1125 — VLT® General Purpose I/O MCB 101,unctd",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1125",
+      "recordPath": "equipment/danfoss-article-130b1125.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1125.json"
+    },
+    {
+      "id": "danfoss-article-130b1210",
+      "name": "130B1210 — VLT® Relay Option MCB 105, coated",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1210",
+      "recordPath": "equipment/danfoss-article-130b1210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1210.json"
+    },
+    {
+      "id": "danfoss-article-130b1234",
+      "name": "130B1234 — VLT® Motion Control MCO 305, coated",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1234",
+      "recordPath": "equipment/danfoss-article-130b1234.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1234.json"
+    },
+    {
+      "id": "danfoss-article-132b0100",
+      "name": "132B0100 — VLT® Control Panel LCP 11, bez potenciom",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0100",
+      "recordPath": "equipment/danfoss-article-132b0100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0100.json"
+    },
+    {
+      "id": "danfoss-article-132b0101",
+      "name": "132B0101 — VLT® Control Panel LCP 12, w. potmeter",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0101",
+      "recordPath": "equipment/danfoss-article-132b0101.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0101.json"
+    },
+    {
+      "id": "danfoss-article-132b0102",
+      "name": "132B0102 — LCP Remote Mounting Kit,w/ 3m cable",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0102",
+      "recordPath": "equipment/danfoss-article-132b0102.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0102.json"
+    },
+    {
+      "id": "danfoss-article-134u2995",
+      "name": "134U2995 — VLT® Midi Drive FC- 280, 1.1 kW / 1.5 HP, Three phase 380-480 VAC, IP20 / Chassis, K1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u2995",
+      "recordPath": "equipment/danfoss-article-134u2995.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u2995.json"
+    },
+    {
+      "id": "danfoss-article-134u3011",
+      "name": "134U3011 — VLT® Midi Drive FC- 280, 2.2 kW / 3.0 HP, Three phase 380-480 VAC, IP20 / Chassis, K1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u3011",
+      "recordPath": "equipment/danfoss-article-134u3011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u3011.json"
+    },
+    {
+      "id": "danfoss-article-130b1113",
+      "name": "130B1113 — LCP Mounting Kit w/ graphical LCP102, 3m",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1113",
+      "recordPath": "equipment/danfoss-article-130b1113.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1113.json"
+    },
+    {
+      "id": "danfoss-article-130b1114",
+      "name": "130B1114 — LCP-Einbausatz num. LCP101,3m",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1114",
+      "recordPath": "equipment/danfoss-article-130b1114.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1114.json"
+    },
+    {
+      "id": "danfoss-article-132b0281",
+      "name": "132B0281 — Adaptor, Graphical LCP",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0281",
+      "recordPath": "equipment/danfoss-article-132b0281.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0281.json"
+    },
+    {
+      "id": "danfoss-article-132b0359",
+      "name": "132B0359 — VLT® Memory Module MCM 102",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0359",
+      "recordPath": "equipment/danfoss-article-132b0359.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0359.json"
+    },
+    {
+      "id": "danfoss-article-132b0363",
+      "name": "132B0363 — Adapter Plate, VLT2800 size A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0363",
+      "recordPath": "equipment/danfoss-article-132b0363.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0363.json"
+    },
+    {
+      "id": "danfoss-article-132b0466",
+      "name": "132B0466 — VLT® Memory Module MCM 103",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0466",
+      "recordPath": "equipment/danfoss-article-132b0466.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0466.json"
+    },
+    {
+      "id": "danfoss-article-130b1000",
+      "name": "130B1000 — VLT® Motion Control Tool MCT 10",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1000",
+      "recordPath": "equipment/danfoss-article-130b1000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1000.json"
+    },
+    {
+      "id": "danfoss-article-131h5972",
+      "name": "131H5972 — VLT® HVAC Drive FC-102",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131h5972",
+      "recordPath": "equipment/danfoss-article-131h5972.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131h5972.json"
+    },
+    {
+      "id": "danfoss-article-131b8511",
+      "name": "131B8511 — VLT® AQUA Drive FC- 202, 1,5kW, Trifásica, 380-480V CA, IP66, A5",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b8511",
+      "recordPath": "equipment/danfoss-article-131b8511.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b8511.json"
+    },
+    {
+      "id": "danfoss-article-131b8499",
+      "name": "131B8499 — VLT® HVAC Drive FC-102, (P3K0) 3.0 kW / 4.0 HP, Three phase, 380–480 VAC, IP55 / Type 12, A5",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b8499",
+      "recordPath": "equipment/danfoss-article-131b8499.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b8499.json"
+    },
+    {
+      "id": "danfoss-article-132b0254",
+      "name": "132B0254 — VLT® Control Panel LCP 21, numeric",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0254",
+      "recordPath": "equipment/danfoss-article-132b0254.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0254.json"
+    },
+    {
+      "id": "danfoss-article-132b0364",
+      "name": "132B0364 — Adapter Plate, VLT2800 size B",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0364",
+      "recordPath": "equipment/danfoss-article-132b0364.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0364.json"
     }
   ]
 }

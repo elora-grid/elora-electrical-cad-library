@@ -1,0 +1,114 @@
+# MENNEKES — Anbausteckdose 7512
+
+MENNEKES Anbausteckdose 7512. Abschaltbare Anbausteckdose in Horizontalbauweise mit Schraubkontakt, mechanischer DUO-Verriegelung und Vorhängeschlossaufnahme. Manufacturer datasheet and CAD files for switched interlocked panel-mounted receptacle selection and layout, identified by part number 7512.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/mennekes-article-7512) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7512.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7512.json) · [Official manufacturer source](https://www.mennekes.de/industry/produkt-details/7512/)
+
+- Category: Wiring & terminals
+- Entry type: product
+- Part number: 7512
+- Formats: PDF, ZIP
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-11-26T05:32:08.128Z
+
+Manufacturer files for the listed part number. Open the original files in compatible software. Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: Anbausteckdose 7512
+- Manufacturer: MENNEKES
+- Resource type: Product
+- Part number: 7512
+- Manufacturer reference: 7512
+- Ampere: 32 A
+- Pole: 3 p
+- Volt: 230 V
+- Uhrzeitstellung: 6 h
+- Hertz: 50-60 Hz
+- Anschlusstechnik: Schraubkontakt
+- Schutzart: IP44
+- Gehäusematerial: Kunststoff
+- Gewicht: 690 g
+- Prüfzeichen: CQC
+- Available files: PDF / ZIP
+- Listed file formats: PDF, ZIP
+- Listed files: 1
+- Available previews: No browser preview; original files are downloadable
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-11-26
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: 7512 ([source](https://www.mennekes.de/industry/produkt-details/7512/))
+- Ampere: 32 A ([source](https://www.mennekes.de/industry/produkt-details/7512/))
+- Pole: 3 p ([source](https://www.mennekes.de/industry/produkt-details/7512/))
+- Volt: 230 V ([source](https://www.mennekes.de/industry/produkt-details/7512/))
+- Uhrzeitstellung: 6 h ([source](https://www.mennekes.de/industry/produkt-details/7512/))
+- Hertz: 50-60 Hz ([source](https://www.mennekes.de/industry/produkt-details/7512/))
+- Anschlusstechnik: Schraubkontakt ([source](https://www.mennekes.de/industry/produkt-details/7512/))
+- Schutzart: IP44 ([source](https://www.mennekes.de/industry/produkt-details/7512/))
+- Gehäusematerial: Kunststoff ([source](https://www.mennekes.de/industry/produkt-details/7512/))
+- Gewicht: 690 g ([source](https://www.mennekes.de/industry/produkt-details/7512/))
+- Prüfzeichen: CQC ([source](https://www.mennekes.de/industry/produkt-details/7512/))
+- Available files: PDF / ZIP ([source](https://www.mennekes.de/industry/produkt-details/7512/))
+
+## What the equipment does
+
+An interlock prevents a specified action unless the required conditions are satisfied. Its mechanical or electrical arrangement determines what it supervises.
+
+In switchgear, an interlock can prevent a particular switching operation while the associated equipment is in an incompatible position.
+
+Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- [MENNEKES official source](https://www.mennekes.de/industry/produkt-details/7512/)
+
+## Choosing a file
+
+Start with 7512. The files above belong to MENNEKES's Anbausteckdose 7512 resource; match any model or option suffix in the filename to your selected unit.
+Available here: ZIP. The original filename is STEP CAD data 7512.
+
+## Equipment references and drawing guides
+
+- [Terminal strip assembly](https://eloragrid.ai/objects/terminal-strip)
+- [Cable gland](https://eloragrid.ai/objects/ga-cable-gland)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mennekes-article-7512)
+
+- STEP CAD data 7512: public (public\_original); delivered format ZIP, contained formats not recorded.
+Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+### STEP CAD data 7512
+
+- Format: ZIP
+- Purpose: Manufacturer native CAD file
+- [Official source](https://www.mennekes.de/fileadmin/products_media/downloads/cad-daten/20200917/stp/7512_stp.zip)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mennekes-article-7512/native-1852748f4fd7e59ad51ed710-zip)
+- Redistribution: unknown
+- Original SHA-256: 1852748f4fd7e59ad51ed710120394716c25c57d29efb96fa74c29ff61680666
+- Original bytes: 1405871
+- Revision: Not recorded
+- Retrieved: 2026-11-26T05:32:09.602Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-26T09:23:33.323Z
+- Hosting attribution: MENNEKES
+- [Hosting evidence](https://www.mennekes.de/industry/produkt-details/7512/)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://www.mennekes.de/fileadmin/products_media/downloads/cad-daten/20200917/stp/7512_stp.zip)
+- [Rights evidence](https://www.mennekes.de/industry/produkt-details/7512/)
+- Delivery: original; ZIP; 1405871 bytes
+- Delivery SHA-256: 1852748f4fd7e59ad51ed710120394716c25c57d29efb96fa74c29ff61680666
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

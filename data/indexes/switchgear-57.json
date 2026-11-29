@@ -801,6 +801,1949 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-f4e81d90e43352cfe13132d1",
       "recordPath": "equipment/eaton-article-f4e81d90e43352cfe13132d1.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-f4e81d90e43352cfe13132d1.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848341",
+      "name": "LV848341 — Switch disconnector, MasterPact MTZ3 40HA, 4000A, 187kA/690VAC 50/60Hz (Icm), 4P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848341",
+      "recordPath": "equipment/schneider-electric-article-lv848341.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848341.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848330",
+      "name": "LV848330 — Masterpact MTZ2 40 HA",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848330",
+      "recordPath": "equipment/schneider-electric-article-lv848330.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848330.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848085",
+      "name": "LV848085 — MasterPact MTZ2 32HA",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848085",
+      "recordPath": "equipment/schneider-electric-article-lv848085.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848085.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848095",
+      "name": "LV848095 — Switch disconnector, MasterPact MTZ2 40HA, 4000A, 145kA/690VAC 50/60Hz (Icm), 3P, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848095",
+      "recordPath": "equipment/schneider-electric-article-lv848095.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848095.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848263",
+      "name": "LV848263 — Switch disconnector, MasterPact MTZ2 12HA, 1250A, 145kA/690VAC 50/60Hz (Icm), 3P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848263",
+      "recordPath": "equipment/schneider-electric-article-lv848263.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848263.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848325",
+      "name": "LV848325 — switch disconnector Masterpact MTZ2 40 HA, 4000 A, 3 poles, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848325",
+      "recordPath": "equipment/schneider-electric-article-lv848325.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848325.json"
+    },
+    {
+      "id": "legrand-article-028289",
+      "name": "028289 — Interrupteur ouvert version fixe DMX³-I6300 4P 6300A - taille 3",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028289",
+      "recordPath": "equipment/legrand-article-028289.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028289.json"
+    },
+    {
+      "id": "mennekes-article-83725",
+      "name": "Stainless steel combination unit with RCD type A 83725",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-83725",
+      "recordPath": "equipment/mennekes-article-83725.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-83725.json"
+    },
+    {
+      "id": "mennekes-article-900005",
+      "name": "AMAXX receptacle combination with RCD type A 900005",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-900005",
+      "recordPath": "equipment/mennekes-article-900005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-900005.json"
+    },
+    {
+      "id": "mennekes-article-910001",
+      "name": "AMAXX receptacle combination with RCD type A 910001",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-910001",
+      "recordPath": "equipment/mennekes-article-910001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-910001.json"
+    },
+    {
+      "id": "mennekes-article-910002",
+      "name": "AMAXX receptacle combination with RCD type A 910002",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-910002",
+      "recordPath": "equipment/mennekes-article-910002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-910002.json"
+    },
+    {
+      "id": "mennekes-article-910005",
+      "name": "AMAXX receptacle combination 910005",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-910005",
+      "recordPath": "equipment/mennekes-article-910005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-910005.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848111",
+      "name": "LV848111 — Switch disconnector, MasterPact MTZ3 40HA, 4000A, 187kA/690VAC 50/60Hz (Icm), 4P, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848111",
+      "recordPath": "equipment/schneider-electric-article-lv848111.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848111.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848006",
+      "name": "LV848006 — Switch disconnector, MasterPact MTZ2 08HF, 800A, 187kA/690VAC 50/60Hz (Icm), 3P, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848006",
+      "recordPath": "equipment/schneider-electric-article-lv848006.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848006.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848018",
+      "name": "LV848018 — Switch disconnector, MasterPact MTZ2 10NA, 1000A, 88kA/690VAC 50/60Hz (Icm), 3P, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848018",
+      "recordPath": "equipment/schneider-electric-article-lv848018.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848018.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848061",
+      "name": "LV848061 — MasterPact MTZ2 20HA",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848061",
+      "recordPath": "equipment/schneider-electric-article-lv848061.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848061.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848096",
+      "name": "LV848096 — MasterPact MTZ2 40HF",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848096",
+      "recordPath": "equipment/schneider-electric-article-lv848096.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848096.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848269",
+      "name": "LV848269 — Masterpact MTZ2 12 NA",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848269",
+      "recordPath": "equipment/schneider-electric-article-lv848269.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848269.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848752",
+      "name": "LV848752 — Masterpact MTZ2 kuormankytkin 4000A 50kA 1150VAC 3-napainen runko ulosvedettävä",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848752",
+      "recordPath": "equipment/schneider-electric-article-lv848752.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848752.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848759",
+      "name": "LV848759 — switch disconnector Masterpact MTZ2 20 HA10. 1000 VAC. 2000 A. 4 poles. drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848759",
+      "recordPath": "equipment/schneider-electric-article-lv848759.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848759.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847252",
+      "name": "LV847252 — Switch disconnector, MasterPact MTZ1 10HA, 1000A, 75kA/690VAC 50/60Hz (Icm), 3P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847252",
+      "recordPath": "equipment/schneider-electric-article-lv847252.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847252.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847256",
+      "name": "LV847256 — Switch disconnector, MasterPact MTZ1 16HA, 1600A, 75kA/690VAC 50/60Hz (Icm), 3P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847256",
+      "recordPath": "equipment/schneider-electric-article-lv847256.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847256.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847257",
+      "name": "LV847257 — Switch disconnector, MasterPact MTZ1 16HA, 1600A, 75kA/690VAC 50/60Hz (Icm), 4P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847257",
+      "recordPath": "equipment/schneider-electric-article-lv847257.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847257.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848123",
+      "name": "LV848123 — Switch disconnector, MasterPact MTZ3 63HA, 6300A, 187kA/690VAC 50/60Hz (Icm), 4P, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848123",
+      "recordPath": "equipment/schneider-electric-article-lv848123.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848123.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848344",
+      "name": "LV848344 — Switch disconnector, MasterPact MTZ3 50HA, 5000A, 187kA/690VAC 50/60Hz (Icm), 3P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848344",
+      "recordPath": "equipment/schneider-electric-article-lv848344.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848344.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848353",
+      "name": "LV848353 — Switch disconnector, MasterPact MTZ3 63HA, 6300A, 187kA/690VAC 50/60Hz (Icm), 4P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848353",
+      "recordPath": "equipment/schneider-electric-article-lv848353.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848353.json"
+    },
+    {
+      "id": "schneider-electric-article-33439",
+      "name": "33439 — Molded case switch-disconnector Compact NS1600 NA – 1600 A – 4 poles",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-33439",
+      "recordPath": "equipment/schneider-electric-article-33439.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-33439.json"
+    },
+    {
+      "id": "schneider-electric-article-33495",
+      "name": "33495 — Switch disconnector, Compact NS1600 NA, fixed, manually operated, 1600 A, 4 poles, complete device",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-33495",
+      "recordPath": "equipment/schneider-electric-article-33495.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-33495.json"
+    },
+    {
+      "id": "schneider-electric-article-34033",
+      "name": "34033 — Molded case switch-disconnector Compact NS3200 NA – 3200 A – 3 poles",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-34033",
+      "recordPath": "equipment/schneider-electric-article-34033.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-34033.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848025",
+      "name": "LV848025 — switch disconnector Masterpact MTZ2 10 NA, 1000 A, 4 poles, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848025",
+      "recordPath": "equipment/schneider-electric-article-lv848025.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848025.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848053",
+      "name": "LV848053 — switch disconnector Masterpact MTZ2 16 NA, 1600 A, 4 poles, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848053",
+      "recordPath": "equipment/schneider-electric-article-lv848053.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848053.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848248",
+      "name": "LV848248 — switch disconnector Masterpact MTZ2 10 NA, 1000 A, 3 poles, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848248",
+      "recordPath": "equipment/schneider-electric-article-lv848248.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848248.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848262",
+      "name": "LV848262 — Switch disconnector, MasterPact MTZ2 12NA, 1250A, 88kA/690VAC 50/60Hz (Icm), 3P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848262",
+      "recordPath": "equipment/schneider-electric-article-lv848262.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848262.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848276",
+      "name": "LV848276 — Switch-disconnector Masterpact MTZ2 16 NA - 1600 A - 3P drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848276",
+      "recordPath": "equipment/schneider-electric-article-lv848276.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848276.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848033",
+      "name": "LV848033 — MasterPact MTZ2 12HA",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848033",
+      "recordPath": "equipment/schneider-electric-article-lv848033.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848033.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848054",
+      "name": "LV848054 — MasterPact MTZ2 16HA",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848054",
+      "recordPath": "equipment/schneider-electric-article-lv848054.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848054.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848090",
+      "name": "LV848090 — Switch disconnector, MasterPact MTZ2 32HA, 3200A, 145kA/690VAC 50/60Hz (Icm), 4P, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848090",
+      "recordPath": "equipment/schneider-electric-article-lv848090.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848090.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848100",
+      "name": "LV848100 — Switch disconnector, MasterPact MTZ2 40HA, 4000A, 145kA/690VAC 50/60Hz (Icm), 4P, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848100",
+      "recordPath": "equipment/schneider-electric-article-lv848100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848100.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848270",
+      "name": "LV848270 — Switch disconnector, MasterPact MTZ2 12HA, 1250A, 145kA/690VAC 50/60Hz (Icm), 4P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848270",
+      "recordPath": "equipment/schneider-electric-article-lv848270.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848270.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848291",
+      "name": "LV848291 — Switch disconnector, MasterPact MTZ2 20HA, 2000A, 145kA/690VAC 50/60Hz (Icm), 3P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848291",
+      "recordPath": "equipment/schneider-electric-article-lv848291.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848291.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848320",
+      "name": "LV848320 — basic switch disconnector Masterpact MTZ2 32 HA, 3200 A, 4 poles, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848320",
+      "recordPath": "equipment/schneider-electric-article-lv848320.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848320.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848013",
+      "name": "LV848013 — MasterPact MTZ2 - interrupteur - HF - 800A - 4P - fixe",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848013",
+      "recordPath": "equipment/schneider-electric-article-lv848013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848013.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848020",
+      "name": "LV848020 — MasterPact MTZ2 - interrupteur - HF - 1000A - 3P - fixe",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848020",
+      "recordPath": "equipment/schneider-electric-article-lv848020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848020.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848075",
+      "name": "LV848075 — switch disconnector Masterpact MTZ2 25 HF, 2500 A, 3 poles, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848075",
+      "recordPath": "equipment/schneider-electric-article-lv848075.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848075.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848081",
+      "name": "LV848081 — switch disconnector Masterpact MTZ2 25 HF, 2500 A, 4 poles, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848081",
+      "recordPath": "equipment/schneider-electric-article-lv848081.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848081.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848305",
+      "name": "LV848305 — MasterPact MTZ2 25HF",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848305",
+      "recordPath": "equipment/schneider-electric-article-lv848305.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848305.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848316",
+      "name": "LV848316 — MasterPact MTZ2 32 HF",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848316",
+      "recordPath": "equipment/schneider-electric-article-lv848316.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848316.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848321",
+      "name": "LV848321 — MasterPact MTZ2 32HF",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848321",
+      "recordPath": "equipment/schneider-electric-article-lv848321.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848321.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848326",
+      "name": "LV848326 — MasterPact MTZ2 40HF",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848326",
+      "recordPath": "equipment/schneider-electric-article-lv848326.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848326.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848745",
+      "name": "LV848745 — Masterpact MTZ2 08 HA10",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848745",
+      "recordPath": "equipment/schneider-electric-article-lv848745.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848745.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847159",
+      "name": "LV847159 — Switch disconnector, MasterPact MTZ1 06HA, 630A, 75kA/690VAC 50/60Hz (Icm), 3P, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847159",
+      "recordPath": "equipment/schneider-electric-article-lv847159.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847159.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847163",
+      "name": "LV847163 — Switch disconnector, MasterPact MTZ1 10HA, 1000A, 75kA/690VAC 50/60Hz (Icm), 3P, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847163",
+      "recordPath": "equipment/schneider-electric-article-lv847163.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847163.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847166",
+      "name": "LV847166 — Switch-disconnector Masterpact MTZ1 12 HA - 1250 A - 4P fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847166",
+      "recordPath": "equipment/schneider-electric-article-lv847166.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847166.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847167",
+      "name": "LV847167 — Switch-disconnector Masterpact MTZ1 16 HA - 1600 A - 3P fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847167",
+      "recordPath": "equipment/schneider-electric-article-lv847167.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847167.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847168",
+      "name": "LV847168 — Switch-disconnector Masterpact MTZ1 16 HA - 1600 A - 4P fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847168",
+      "recordPath": "equipment/schneider-electric-article-lv847168.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847168.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847249",
+      "name": "LV847249 — Switch-disconnector Masterpact MTZ1 06 HA - 630 A - 4P drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847249",
+      "recordPath": "equipment/schneider-electric-article-lv847249.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847249.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847251",
+      "name": "LV847251 — Switch-disconnector Masterpact MTZ1 08 HA - 800 A - 4P drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847251",
+      "recordPath": "equipment/schneider-electric-article-lv847251.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847251.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847255",
+      "name": "LV847255 — Switch-disconnector Masterpact MTZ1 12 HA - 1250 A - 4P drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847255",
+      "recordPath": "equipment/schneider-electric-article-lv847255.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847255.json"
+    },
+    {
+      "id": "legrand-article-028787",
+      "name": "028787 — Interrupteur ouvert DMX³-I4000 débrochable taille 2 - 3P - 3200A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028787",
+      "recordPath": "equipment/legrand-article-028787.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028787.json"
+    },
+    {
+      "id": "legrand-article-028797",
+      "name": "028797 — Interrupteur ouvert DMX³-I4000 débrochable taille 2 - 4P - 3200A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028797",
+      "recordPath": "equipment/legrand-article-028797.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028797.json"
+    },
+    {
+      "id": "legrand-article-028288",
+      "name": "028288 — Interrupteur ouvert version fixe DMX³-I6300 3P 6300A - taille 3",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028288",
+      "recordPath": "equipment/legrand-article-028288.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028288.json"
+    },
+    {
+      "id": "legrand-article-028299",
+      "name": "028299 — Interrupteur ouvert version débrochable DMX³-I6300 4P 6300A - taille 3",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028299",
+      "recordPath": "equipment/legrand-article-028299.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028299.json"
+    },
+    {
+      "id": "mennekes-article-83744",
+      "name": "Aufputz-Verteiler 83744",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-83744",
+      "recordPath": "equipment/mennekes-article-83744.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-83744.json"
+    },
+    {
+      "id": "mennekes-article-84373",
+      "name": "Stainless steel flush-mounted combination unit with RCD type A 84373",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-84373",
+      "recordPath": "equipment/mennekes-article-84373.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-84373.json"
+    },
+    {
+      "id": "mennekes-article-84374",
+      "name": "Stainless steel flush-mounted combination unit with RCD type A 84374",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-84374",
+      "recordPath": "equipment/mennekes-article-84374.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-84374.json"
+    },
+    {
+      "id": "mennekes-article-950040",
+      "name": "AMAXX® combination unit with RCD type A 950040",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-950040",
+      "recordPath": "equipment/mennekes-article-950040.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-950040.json"
+    },
+    {
+      "id": "mennekes-article-950041",
+      "name": "AMAXX® combination unit with RCD type A 950041",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-950041",
+      "recordPath": "equipment/mennekes-article-950041.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-950041.json"
+    },
+    {
+      "id": "mennekes-article-9500417",
+      "name": "EverBOX with RCD type A 9500417",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-9500417",
+      "recordPath": "equipment/mennekes-article-9500417.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-9500417.json"
+    },
+    {
+      "id": "mennekes-article-9500706",
+      "name": "EverBOX with RCD type A 9500706",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-9500706",
+      "recordPath": "equipment/mennekes-article-9500706.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-9500706.json"
+    },
+    {
+      "id": "mennekes-article-9500719",
+      "name": "EverBOX with RCD type A 9500719",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-9500719",
+      "recordPath": "equipment/mennekes-article-9500719.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-9500719.json"
+    },
+    {
+      "id": "mennekes-article-9500722",
+      "name": "EverBOX with RCD type A 9500722",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-9500722",
+      "recordPath": "equipment/mennekes-article-9500722.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-9500722.json"
+    },
+    {
+      "id": "mennekes-article-9500748",
+      "name": "EverBOX with RCD type A 9500748",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-9500748",
+      "recordPath": "equipment/mennekes-article-9500748.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-9500748.json"
+    },
+    {
+      "id": "mennekes-article-9502956rt",
+      "name": "EverBOX® Grip mit FI Typ A 9502956RT",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-9502956rt",
+      "recordPath": "equipment/mennekes-article-9502956rt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-9502956rt.json"
+    },
+    {
+      "id": "mennekes-article-9502969rt",
+      "name": "EverBOX® Grip mit FI Typ A 9502969RT",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-9502969rt",
+      "recordPath": "equipment/mennekes-article-9502969rt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-9502969rt.json"
+    },
+    {
+      "id": "mennekes-article-9502972sw",
+      "name": "EverBOX® Grip mit FI Typ A 9502972SW",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-9502972sw",
+      "recordPath": "equipment/mennekes-article-9502972sw.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-9502972sw.json"
+    },
+    {
+      "id": "mennekes-article-9502985rt",
+      "name": "EverBOX® Grip mit FI Typ A 9502985RT",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-9502985rt",
+      "recordPath": "equipment/mennekes-article-9502985rt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-9502985rt.json"
+    },
+    {
+      "id": "mennekes-article-9503750rt",
+      "name": "EverBOX® Grip mit FI Typ A 9503750RT",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-9503750rt",
+      "recordPath": "equipment/mennekes-article-9503750rt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-9503750rt.json"
+    },
+    {
+      "id": "mennekes-article-9504245rt",
+      "name": "EverBOX® Grip mit FI Typ A 9504245RT",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-9504245rt",
+      "recordPath": "equipment/mennekes-article-9504245rt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-9504245rt.json"
+    },
+    {
+      "id": "mennekes-article-9505505",
+      "name": "EverBOX® mit eichrechtskonformem Energiezähler und mit FI Typ A 9505505",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-9505505",
+      "recordPath": "equipment/mennekes-article-9505505.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-9505505.json"
+    },
+    {
+      "id": "mennekes-article-9508282rt",
+      "name": "EverBOX® Grip PRCD-S mit FI Typ B 9508282RT",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-9508282rt",
+      "recordPath": "equipment/mennekes-article-9508282rt.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-9508282rt.json"
+    },
+    {
+      "id": "mennekes-article-955953",
+      "name": "AMAXX® Steckdosenkombination mit eichrechtskonformem Energiezähler und mit FI Typ A 955953",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-955953",
+      "recordPath": "equipment/mennekes-article-955953.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-955953.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848004",
+      "name": "LV848004 — Switch disconnector, MasterPact MTZ2 08NA, 800A, 88kA/690VAC 50/60Hz (Icm), 3P, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848004",
+      "recordPath": "equipment/schneider-electric-article-lv848004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848004.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848005",
+      "name": "LV848005 — Switch disconnector, MasterPact MTZ2 08HA, 800A, 145kA/690VAC 50/60Hz (Icm), 3P, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848005",
+      "recordPath": "equipment/schneider-electric-article-lv848005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848005.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848011",
+      "name": "LV848011 — switch disconnector Masterpact MTZ2 08 NA, 800 A, 4 poles, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848011",
+      "recordPath": "equipment/schneider-electric-article-lv848011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848011.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848032",
+      "name": "LV848032 — Switch disconnector, MasterPact MTZ2 12NA, 1250A, 88kA/690VAC 50/60Hz (Icm), 3P, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848032",
+      "recordPath": "equipment/schneider-electric-article-lv848032.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848032.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848046",
+      "name": "LV848046 — Switch disconnector, MasterPact MTZ2 16NA, 1600A, 88kA/690VAC 50/60Hz (Icm), 3P, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848046",
+      "recordPath": "equipment/schneider-electric-article-lv848046.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848046.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848074",
+      "name": "LV848074 — MasterPact MTZ2 25HA",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848074",
+      "recordPath": "equipment/schneider-electric-article-lv848074.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848074.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848331",
+      "name": "LV848331 — Masterpact MTZ2 40 HF",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848331",
+      "recordPath": "equipment/schneider-electric-article-lv848331.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848331.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848755",
+      "name": "LV848755 — Switch disconnector, MasterPact MTZ2 08HA10, 800A, 105kA/1150VAC 50/60Hz (Icm), 4P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848755",
+      "recordPath": "equipment/schneider-electric-article-lv848755.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848755.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848756",
+      "name": "LV848756 — switch disconnector Masterpact MTZ2 10 HA10, 1000 VAC, 1000 A, 4 poles, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848756",
+      "recordPath": "equipment/schneider-electric-article-lv848756.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848756.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848757",
+      "name": "LV848757 — switch disconnector Masterpact MTZ2 12 HA 10, 1000 VAC, 1250 A, 4 poles, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848757",
+      "recordPath": "equipment/schneider-electric-article-lv848757.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848757.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848758",
+      "name": "LV848758 — switch disconnector Masterpact MTZ2 16 HA 10, 1000 VAC, 1600 A, 4 poles, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848758",
+      "recordPath": "equipment/schneider-electric-article-lv848758.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848758.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848760",
+      "name": "LV848760 — switch disconnector Masterpact MTZ2 25 HA 10, 1000 VAC, 2500 A, 4 poles, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848760",
+      "recordPath": "equipment/schneider-electric-article-lv848760.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848760.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848761",
+      "name": "LV848761 — switch disconnector Masterpact MTZ2 32 HA10, 1000 VAC, 3200 A, 4 poles, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848761",
+      "recordPath": "equipment/schneider-electric-article-lv848761.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848761.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848762",
+      "name": "LV848762 — Switch disconnector Masterpact MTZ2 40 HA10",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848762",
+      "recordPath": "equipment/schneider-electric-article-lv848762.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848762.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847248",
+      "name": "LV847248 — Switch-disconnector Masterpact MTZ1 06 HA - 630 A - 3P drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847248",
+      "recordPath": "equipment/schneider-electric-article-lv847248.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847248.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847250",
+      "name": "LV847250 — Switch disconnector, MasterPact MTZ1 08HA, 800A, 75kA/690VAC 50/60Hz (Icm), 3P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847250",
+      "recordPath": "equipment/schneider-electric-article-lv847250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847250.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847254",
+      "name": "LV847254 — Switch disconnector, MasterPact MTZ1 12HA, 1250A, 75kA/690VAC 50/60Hz (Icm), 3P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847254",
+      "recordPath": "equipment/schneider-electric-article-lv847254.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847254.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848108",
+      "name": "LV848108 — Switch disconnector, MasterPact MTZ3 40HA, 4000A, 187kA/690VAC 50/60Hz (Icm), 3P, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848108",
+      "recordPath": "equipment/schneider-electric-article-lv848108.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848108.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848114",
+      "name": "LV848114 — Switch disconnector, MasterPact MTZ3 50HA, 5000A, 187kA/690VAC 50/60Hz (Icm), 3P, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848114",
+      "recordPath": "equipment/schneider-electric-article-lv848114.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848114.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848117",
+      "name": "LV848117 — Switch disconnector, MasterPact MTZ3 50HA, 5000A, 187kA/690VAC 50/60Hz (Icm), 4P, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848117",
+      "recordPath": "equipment/schneider-electric-article-lv848117.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848117.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848120",
+      "name": "LV848120 — Switch disconnector, MasterPact MTZ3 63HA, 6300A, 187kA/690VAC 50/60Hz (Icm), 3P, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848120",
+      "recordPath": "equipment/schneider-electric-article-lv848120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848120.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848338",
+      "name": "LV848338 — Switch disconnector, MasterPact MTZ3 40HA, 4000A, 187kA/690VAC 50/60Hz (Icm), 3P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848338",
+      "recordPath": "equipment/schneider-electric-article-lv848338.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848338.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848347",
+      "name": "LV848347 — Switch disconnector, MasterPact MTZ3 50HA, 5000A, 187kA/690VAC 50/60Hz (Icm), 4P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848347",
+      "recordPath": "equipment/schneider-electric-article-lv848347.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848347.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848350",
+      "name": "LV848350 — Switch disconnector, MasterPact MTZ3 63HA, 6300A, 187kA/690VAC 50/60Hz (Icm), 3P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848350",
+      "recordPath": "equipment/schneider-electric-article-lv848350.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848350.json"
+    },
+    {
+      "id": "schneider-electric-article-34024",
+      "name": "34024 — molded case switch-disconnector Compact NS1600b NA - 1600 A - 3 poles",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-34024",
+      "recordPath": "equipment/schneider-electric-article-34024.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-34024.json"
+    },
+    {
+      "id": "schneider-electric-article-34025",
+      "name": "34025 — molded case switch-disconnector Compact NS1600b NA - 1600 A - 4 poles",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-34025",
+      "recordPath": "equipment/schneider-electric-article-34025.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-34025.json"
+    },
+    {
+      "id": "schneider-electric-article-34034",
+      "name": "34034 — Molded case switch-disconnector Compact NS3200 NA - 3200 A - 4 poles",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-34034",
+      "recordPath": "equipment/schneider-electric-article-34034.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-34034.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848039",
+      "name": "LV848039 — switch disconnector Masterpact MTZ2 12 NA, 1250 A, 4 poles, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848039",
+      "recordPath": "equipment/schneider-electric-article-lv848039.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848039.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848234",
+      "name": "LV848234 — Switch disconnector, MasterPact MTZ2 08NA, 800A, 88kA/690VAC 50/60Hz (Icm), 3P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848234",
+      "recordPath": "equipment/schneider-electric-article-lv848234.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848234.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848241",
+      "name": "LV848241 — switch disconnector Masterpact MTZ2 08 NA, 800 A, 4 poles, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848241",
+      "recordPath": "equipment/schneider-electric-article-lv848241.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848241.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848255",
+      "name": "LV848255 — Switch disconnector, MasterPact MTZ2 10NA, 1000A, 88kA/690VAC 50/60Hz (Icm), 4P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848255",
+      "recordPath": "equipment/schneider-electric-article-lv848255.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848255.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848283",
+      "name": "LV848283 — Lastfrånskiljare , MasterPact, MTZ2 16 NA, 1600 A, 4P, utdragbar",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848283",
+      "recordPath": "equipment/schneider-electric-article-lv848283.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848283.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848012",
+      "name": "LV848012 — Switch disconnector, MasterPact MTZ2 08HA, 800A, 145kA/690VAC 50/60Hz (Icm), 4P, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848012",
+      "recordPath": "equipment/schneider-electric-article-lv848012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848012.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848019",
+      "name": "LV848019 — Masterpact MTZ2 10 HA",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848019",
+      "recordPath": "equipment/schneider-electric-article-lv848019.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848019.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848026",
+      "name": "LV848026 — Masterpact MTZ2 10 HA",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848026",
+      "recordPath": "equipment/schneider-electric-article-lv848026.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848026.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848040",
+      "name": "LV848040 — Masterpact MTZ2 12 HA",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848040",
+      "recordPath": "equipment/schneider-electric-article-lv848040.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848040.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848047",
+      "name": "LV848047 — Masterpact MTZ2 16 HA",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848047",
+      "recordPath": "equipment/schneider-electric-article-lv848047.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848047.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848068",
+      "name": "LV848068 — Masterpact MTZ2 20 HA",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848068",
+      "recordPath": "equipment/schneider-electric-article-lv848068.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848068.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848080",
+      "name": "LV848080 — MasterPact MTZ2 25HA",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848080",
+      "recordPath": "equipment/schneider-electric-article-lv848080.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848080.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848235",
+      "name": "LV848235 — Switch disconnector, MasterPact MTZ2 08HA, 800A, 145kA/690VAC 50/60Hz (Icm), 3P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848235",
+      "recordPath": "equipment/schneider-electric-article-lv848235.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848235.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848242",
+      "name": "LV848242 — Switch disconnector, MasterPact MTZ2 08HA, 800A, 145kA/690VAC 50/60Hz (Icm), 4P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848242",
+      "recordPath": "equipment/schneider-electric-article-lv848242.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848242.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848249",
+      "name": "LV848249 — switch disconnector Masterpact MTZ2 10 HA, 1000 A, 3 poles, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848249",
+      "recordPath": "equipment/schneider-electric-article-lv848249.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848249.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848256",
+      "name": "LV848256 — Switch disconnector, MasterPact MTZ2 10HA, 1000A, 145kA/690VAC 50/60Hz (Icm), 4P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848256",
+      "recordPath": "equipment/schneider-electric-article-lv848256.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848256.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848277",
+      "name": "LV848277 — switch disconnector Masterpact MTZ2 16 HA, 1600 A, 3 poles, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848277",
+      "recordPath": "equipment/schneider-electric-article-lv848277.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848277.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848284",
+      "name": "LV848284 — switch disconnector Masterpact MTZ2 16 HA, 1600 A, 4 poles, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848284",
+      "recordPath": "equipment/schneider-electric-article-lv848284.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848284.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848298",
+      "name": "LV848298 — Switch disconnector, MasterPact MTZ2 20HA, 2000A, 145kA/690VAC 50/60Hz (Icm), 4P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848298",
+      "recordPath": "equipment/schneider-electric-article-lv848298.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848298.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848304",
+      "name": "LV848304 — Switch-disconnector Masterpact MTZ2 25 HA - 2500 A - 3P drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848304",
+      "recordPath": "equipment/schneider-electric-article-lv848304.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848304.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848310",
+      "name": "LV848310 — Switch disconnector, MasterPact MTZ2 25HA, 2500A, 145kA/690VAC 50/60Hz (Icm), 4P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848310",
+      "recordPath": "equipment/schneider-electric-article-lv848310.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848310.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848315",
+      "name": "LV848315 — Switch disconnector, MasterPact MTZ2 32HA, 3200A, 145kA/690VAC 50/60Hz (Icm), 3P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848315",
+      "recordPath": "equipment/schneider-electric-article-lv848315.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848315.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848027",
+      "name": "LV848027 — switch disconnector Masterpact MTZ2 10 HF, 1000 A, 4 poles, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848027",
+      "recordPath": "equipment/schneider-electric-article-lv848027.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848027.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848034",
+      "name": "LV848034 — switch disconnector Masterpact MTZ2 12 HF, 1250 A, 3 poles, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848034",
+      "recordPath": "equipment/schneider-electric-article-lv848034.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848034.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848041",
+      "name": "LV848041 — switch disconnector Masterpact MTZ2 12 HF, 1250 A, 4 poles, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848041",
+      "recordPath": "equipment/schneider-electric-article-lv848041.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848041.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848048",
+      "name": "LV848048 — switch disconnector Masterpact MTZ2 16 HF, 1600 A, 3 poles, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848048",
+      "recordPath": "equipment/schneider-electric-article-lv848048.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848048.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848055",
+      "name": "LV848055 — switch disconnector Masterpact MTZ2 16 HF, 1600 A, 4 poles, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848055",
+      "recordPath": "equipment/schneider-electric-article-lv848055.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848055.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848062",
+      "name": "LV848062 — Switch disconnector, MasterPact MTZ2 20HF, 2000A, 187kA/690VAC 50/60Hz (Icm), 3P, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848062",
+      "recordPath": "equipment/schneider-electric-article-lv848062.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848062.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848069",
+      "name": "LV848069 — switch disconnector Masterpact MTZ2 20 HF, 2000 A, 4 poles, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848069",
+      "recordPath": "equipment/schneider-electric-article-lv848069.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848069.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848086",
+      "name": "LV848086 — switch disconnector Masterpact MTZ2 32 HF, 3200 A, 3 poles, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848086",
+      "recordPath": "equipment/schneider-electric-article-lv848086.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848086.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848091",
+      "name": "LV848091 — Switch disconnector, MasterPact MTZ2 32HF, 3200A, 187kA/690VAC 50/60Hz (Icm), 4P, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848091",
+      "recordPath": "equipment/schneider-electric-article-lv848091.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848091.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848101",
+      "name": "LV848101 — switch disconnector Masterpact MTZ2 40 HF, 4000 A, 4 poles, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848101",
+      "recordPath": "equipment/schneider-electric-article-lv848101.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848101.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848236",
+      "name": "LV848236 — Switch disconnector, MasterPact MTZ2 08HF, 800A, 187kA/690VAC 50/60Hz (Icm), 3P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848236",
+      "recordPath": "equipment/schneider-electric-article-lv848236.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848236.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848243",
+      "name": "LV848243 — Switch disconnector, MasterPact MTZ2 08HF, 800A, 187kA/690VAC 50/60Hz (Icm), 4P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848243",
+      "recordPath": "equipment/schneider-electric-article-lv848243.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848243.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848250",
+      "name": "LV848250 — switch disconnector Masterpact MTZ2 10 HF, 1000 A, 3 poles, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848250",
+      "recordPath": "equipment/schneider-electric-article-lv848250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848250.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848257",
+      "name": "LV848257 — Switch disconnector, MasterPact MTZ2 10HF, 1000A, 187kA/690VAC 50/60Hz (Icm), 4P, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848257",
+      "recordPath": "equipment/schneider-electric-article-lv848257.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848257.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848264",
+      "name": "LV848264 — switch disconnector Masterpact MTZ2 12 HF, 1250 A, 3 poles, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848264",
+      "recordPath": "equipment/schneider-electric-article-lv848264.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848264.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848271",
+      "name": "LV848271 — switch disconnector Masterpact MTZ2 12 HF, 1250 A, 4 poles, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848271",
+      "recordPath": "equipment/schneider-electric-article-lv848271.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848271.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848278",
+      "name": "LV848278 — MasterPact MTZ2 1600A HF Icm 187kA/690V 3P Trenner Einschubtechnik",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848278",
+      "recordPath": "equipment/schneider-electric-article-lv848278.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848278.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848285",
+      "name": "LV848285 — switch disconnector Masterpact MTZ2 16 HF, 1600 A, 4 poles, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848285",
+      "recordPath": "equipment/schneider-electric-article-lv848285.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848285.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848292",
+      "name": "LV848292 — MasterPact MTZ2 20HF",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848292",
+      "recordPath": "equipment/schneider-electric-article-lv848292.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848292.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848299",
+      "name": "LV848299 — MasterPact MTZ2 20HF",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848299",
+      "recordPath": "equipment/schneider-electric-article-lv848299.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848299.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848311",
+      "name": "LV848311 — MasterPact MTZ2 25HF",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848311",
+      "recordPath": "equipment/schneider-electric-article-lv848311.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848311.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848746",
+      "name": "LV848746 — Switch disconnector Masterpact MTZ2 10 HA10, 1000 VAC, 1000 A, 3 poles, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848746",
+      "recordPath": "equipment/schneider-electric-article-lv848746.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848746.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848747",
+      "name": "LV848747 — Switch disconnector Masterpact MTZ2 12 HA10, 1000 VAC, 1250 A, 3 poles, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848747",
+      "recordPath": "equipment/schneider-electric-article-lv848747.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848747.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848748",
+      "name": "LV848748 — Switch disconnector Masterpact MTZ2 16 HA10, 1000 VAC, 1600 A, 3 poles, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848748",
+      "recordPath": "equipment/schneider-electric-article-lv848748.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848748.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848749",
+      "name": "LV848749 — Switch disconnector Masterpact MTZ2 20 HA10, 1000 VAC, 2000 A, 3 poles, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848749",
+      "recordPath": "equipment/schneider-electric-article-lv848749.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848749.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848750",
+      "name": "LV848750 — Switch disconnector Masterpact MTZ2 25 HA10, 1000 VAC, 2500 A, 3 poles, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848750",
+      "recordPath": "equipment/schneider-electric-article-lv848750.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848750.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848751",
+      "name": "LV848751 — Switch disconnector Masterpact MTZ2 32 HA10, 1000 VAC, 3200 A, 3 poles, drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848751",
+      "recordPath": "equipment/schneider-electric-article-lv848751.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848751.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847160",
+      "name": "LV847160 — Switch-disconnector Masterpact MTZ1 06 HA - 630 A - 4P fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847160",
+      "recordPath": "equipment/schneider-electric-article-lv847160.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847160.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847161",
+      "name": "LV847161 — Switch disconnector, MasterPact MTZ1 08HA, 800A, 75kA/690VAC 50/60Hz (Icm), 3P, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847161",
+      "recordPath": "equipment/schneider-electric-article-lv847161.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847161.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847162",
+      "name": "LV847162 — Switch-disconnector Masterpact MTZ1 08 HA - 800 A - 4P fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847162",
+      "recordPath": "equipment/schneider-electric-article-lv847162.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847162.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847164",
+      "name": "LV847164 — Switch disconnector, MasterPact MTZ1 10HA, 1000A, 75kA/690VAC 50/60Hz (Icm), 4P, fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847164",
+      "recordPath": "equipment/schneider-electric-article-lv847164.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847164.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847165",
+      "name": "LV847165 — Switch-disconnector Masterpact MTZ1 12 HA - 1250 A - 3P fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847165",
+      "recordPath": "equipment/schneider-electric-article-lv847165.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847165.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847253",
+      "name": "LV847253 — Switch-disconnector Masterpact MTZ1 10 HA - 1000 A - 4P drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847253",
+      "recordPath": "equipment/schneider-electric-article-lv847253.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847253.json"
+    },
+    {
+      "id": "schneider-electric-article-rm6c3nedir06",
+      "name": "RM6C3NEDIR06 — Gas Insulated Switchgear, RM6, NE-DI, 20kA 3s, 630A, 24kV, VIP45, non-extensible",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-rm6c3nedir06",
+      "recordPath": "equipment/schneider-electric-article-rm6c3nedir06.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-rm6c3nedir06.json"
+    },
+    {
+      "id": "schneider-electric-article-rm6c1neiidir06",
+      "name": "RM6C1NEIIDIR06 — Gas Insulated Switchgear, RM6, NE-IIDI, 20kA 1s, 630A, 24kV, VIP45, non-extensible",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-rm6c1neiidir06",
+      "recordPath": "equipment/schneider-electric-article-rm6c1neiidir06.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-rm6c1neiidir06.json"
+    },
+    {
+      "id": "schneider-electric-article-rm6c1nedidir07",
+      "name": "RM6C1NEDIDIR07 — Gas Insulated Switchgear, RM6, NE-DIDI, 20kA/1s, 630A, 24kV, VIP400, non-extensible",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-rm6c1nedidir07",
+      "recordPath": "equipment/schneider-electric-article-rm6c1nedidir07.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-rm6c1nedidir07.json"
+    },
+    {
+      "id": "schneider-electric-article-rm6c1neidir07",
+      "name": "RM6C1NEIDIR07 — Gas Insulated Switchgear, RM6, NE-IDI, 20kA 1s, 630A, 24kV, VIP400, non-extensible",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-rm6c1neidir07",
+      "recordPath": "equipment/schneider-electric-article-rm6c1neidir07.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-rm6c1neidir07.json"
+    },
+    {
+      "id": "schneider-electric-article-rm6c1deqr02",
+      "name": "RM6C1DEQR02 — Gas Insulated Switchgear, RM6, DE-Q 20kA/1s 630A 24kV - Extension kit - without fuses",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-rm6c1deqr02",
+      "recordPath": "equipment/schneider-electric-article-rm6c1deqr02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-rm6c1deqr02.json"
+    },
+    {
+      "id": "danfoss-article-141f4186",
+      "name": "141F4186 — Vacon100 MM5 Main Switch Option",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-141f4186",
+      "recordPath": "equipment/danfoss-article-141f4186.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-141f4186.json"
+    },
+    {
+      "id": "mennekes-article-7401729",
+      "name": "EverGUM® Steckdosenkombination mit FI Typ A 7401729",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-7401729",
+      "recordPath": "equipment/mennekes-article-7401729.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7401729.json"
+    },
+    {
+      "id": "mennekes-article-7419565",
+      "name": "EverGUM® Steckdosenkombination mit eichrechtskonformem Energiezähler und mit FI Typ A 7419565",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-7419565",
+      "recordPath": "equipment/mennekes-article-7419565.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7419565.json"
+    },
+    {
+      "id": "mennekes-article-7528118",
+      "name": "EverGUM® Steckdosenkombination mit eichrechtskonformem Energiezähler und mit FI Typ A 7528118",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-7528118",
+      "recordPath": "equipment/mennekes-article-7528118.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-7528118.json"
+    },
+    {
+      "id": "mennekes-article-83698",
+      "name": "Caja combinada mural con interruptor diferencial tipo A 83698",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-83698",
+      "recordPath": "equipment/mennekes-article-83698.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-83698.json"
+    },
+    {
+      "id": "mennekes-article-83705",
+      "name": "Aufputz-Verteiler mit FI Typ A 83705",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-83705",
+      "recordPath": "equipment/mennekes-article-83705.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-83705.json"
+    },
+    {
+      "id": "mennekes-article-71064",
+      "name": "EverGUM® Steckdosenkombination mit FI Typ A 71064",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-71064",
+      "recordPath": "equipment/mennekes-article-71064.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-71064.json"
     }
   ]
 }

@@ -198,3 +198,8 @@
 - [LOVATO Electric: 8LP2TZGB — Monoblock buzzer, 24VAC/DC, 80dB](lovato-order-f640b0131253199031a0f057.md)
 - [LOVATO Electric: 8LP2TZGE — Monoblock buzzer, 110VAC/DC, 80dB](lovato-order-94161989c3da5c10082e25ae.md)
 - [LOVATO Electric: 8LP2TZGM — Monoblock buzzer, 230VAC, 80dB](lovato-order-bbae6552839371c74aedb267.md)
+- [MENNEKES: 320011 — Prüfbox Typ F für Ladesysteme](mennekes-article-320011.md)
+- [MENNEKES: 320014 — Testbox TwInlet Universal](mennekes-article-320014.md)
+- [MENNEKES: 86004000 — Fertigfundament Version 1](mennekes-article-86004000.md)
+- [MENNEKES: 86005000 — Fertigfundament Version 2](mennekes-article-86005000.md)
+- [MENNEKES: 320013 — Testbox TwInlet type F](mennekes-article-320013.md)

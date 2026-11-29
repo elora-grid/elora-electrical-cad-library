@@ -2666,6 +2666,476 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121380",
       "recordPath": "equipment/eaton-article-121380.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-121380.json"
+    },
+    {
+      "id": "schneider-electric-article-eva1pbs1",
+      "name": "EVA1PBS1 — EVlink Pro AC Pedestal for 1 charging station",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-eva1pbs1",
+      "recordPath": "equipment/schneider-electric-article-eva1pbs1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-eva1pbs1.json"
+    },
+    {
+      "id": "schneider-electric-article-eva1pbs2",
+      "name": "EVA1PBS2 — EVlink Pro AC Pedestal for 2 charging stations",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-eva1pbs2",
+      "recordPath": "equipment/schneider-electric-article-eva1pbs2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-eva1pbs2.json"
+    },
+    {
+      "id": "schneider-electric-article-eva1rfkes",
+      "name": "EVA1RFKES — EVlink Pro AC Metal enclosure, IP66, pedestal mount in metallic kit enclosure",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-eva1rfkes",
+      "recordPath": "equipment/schneider-electric-article-eva1rfkes.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-eva1rfkes.json"
+    },
+    {
+      "id": "schneider-electric-article-eva1rfks1",
+      "name": "EVA1RFKS1 — EVlink Pro AC Metal Kit Enclosure for 1 Floor Standing Charging Station Steel",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-eva1rfks1",
+      "recordPath": "equipment/schneider-electric-article-eva1rfks1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-eva1rfks1.json"
+    },
+    {
+      "id": "legrand-article-0-201-03",
+      "name": "0 201 03 — Coffret de distribution métal à équiper XL³400 - 600x575x175mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-03",
+      "recordPath": "equipment/legrand-article-0-201-03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-03.json"
+    },
+    {
+      "id": "legrand-article-0-201-19",
+      "name": "0 201 19 — Armoire de distribution métal à équiper XL³400 - 1900x575x175mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-19",
+      "recordPath": "equipment/legrand-article-0-201-19.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-19.json"
+    },
+    {
+      "id": "legrand-article-337222",
+      "name": "337222 — XL3 S 160 Verteiler - 2x24 TE - Metall",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337222",
+      "recordPath": "equipment/legrand-article-337222.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337222.json"
+    },
+    {
+      "id": "legrand-article-337217",
+      "name": "337217 — XL3 S 160 Verteiler - 7x36 TE - Metall",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337217",
+      "recordPath": "equipment/legrand-article-337217.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337217.json"
+    },
+    {
+      "id": "legrand-article-337216",
+      "name": "337216 — XL3 S 160 Verteiler - 6x36 TE - Metall",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337216",
+      "recordPath": "equipment/legrand-article-337216.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337216.json"
+    },
+    {
+      "id": "legrand-article-337225",
+      "name": "337225 — XL3 S 160 Verteiler - 5x24 TE - Metall",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337225",
+      "recordPath": "equipment/legrand-article-337225.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337225.json"
+    },
+    {
+      "id": "legrand-article-337224",
+      "name": "337224 — XL3 S 160 Verteiler - 4x24 TE - Metall",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337224",
+      "recordPath": "equipment/legrand-article-337224.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337224.json"
+    },
+    {
+      "id": "legrand-article-337218",
+      "name": "337218 — XL3 S 160 Verteiler - 8x36 TE - Metall",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337218",
+      "recordPath": "equipment/legrand-article-337218.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337218.json"
+    },
+    {
+      "id": "legrand-article-337226",
+      "name": "337226 — XL3 S 160 Verteiler - 6x24 TE - Metall",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337226",
+      "recordPath": "equipment/legrand-article-337226.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337226.json"
+    },
+    {
+      "id": "legrand-article-337223",
+      "name": "337223 — XL3 S 160 Verteiler - 3x24 TE - Metall",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-337223",
+      "recordPath": "equipment/legrand-article-337223.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-337223.json"
+    },
+    {
+      "id": "mennekes-article-18559",
+      "name": "18559 — Schutzdach AMTRON® f. Edelstahlsäule",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18559",
+      "recordPath": "equipment/mennekes-article-18559.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18559.json"
+    },
+    {
+      "id": "mennekes-article-18558",
+      "name": "18558 — Edelstahlsäule für AMTRON®",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18558",
+      "recordPath": "equipment/mennekes-article-18558.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18558.json"
+    },
+    {
+      "id": "mennekes-article-18592",
+      "name": "18592 — Standfuß für AMTRON®",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18592",
+      "recordPath": "equipment/mennekes-article-18592.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18592.json"
+    },
+    {
+      "id": "mennekes-article-18566",
+      "name": "18566 — Edelstahlsäule für 2x AMTRON®",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18566",
+      "recordPath": "equipment/mennekes-article-18566.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18566.json"
+    },
+    {
+      "id": "mennekes-article-18632",
+      "name": "18632 — Stainless steel column AMTRON Prof TC",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18632",
+      "recordPath": "equipment/mennekes-article-18632.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18632.json"
+    },
+    {
+      "id": "mennekes-article-18593",
+      "name": "18593 — Standfuß für 2 AMTRON®",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18593",
+      "recordPath": "equipment/mennekes-article-18593.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18593.json"
+    },
+    {
+      "id": "mennekes-article-18633",
+      "name": "18633 — RVS zuil 2x AMTRON Prof. TC",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18633",
+      "recordPath": "equipment/mennekes-article-18633.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18633.json"
+    },
+    {
+      "id": "mennekes-article-18633sw",
+      "name": "18633SW — Edelstahlsäule sw 2x AMTRON® Prof. TC",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18633sw",
+      "recordPath": "equipment/mennekes-article-18633sw.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18633sw.json"
+    },
+    {
+      "id": "mennekes-article-18632sw",
+      "name": "18632SW — Stainless steel column bk AMTRON Prof TC",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18632sw",
+      "recordPath": "equipment/mennekes-article-18632sw.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18632sw.json"
+    },
+    {
+      "id": "mennekes-article-18638",
+      "name": "18638 — Prot. roof AMTRON Prof TC wall mounting",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18638",
+      "recordPath": "equipment/mennekes-article-18638.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18638.json"
+    },
+    {
+      "id": "mennekes-article-18636",
+      "name": "18636 — MENNEKES aansluitbox",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18636",
+      "recordPath": "equipment/mennekes-article-18636.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18636.json"
+    },
+    {
+      "id": "mennekes-article-18663",
+      "name": "18663 — Pedestal for AMTRON 4Y/4B",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18663",
+      "recordPath": "equipment/mennekes-article-18663.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18663.json"
+    },
+    {
+      "id": "mennekes-article-18639",
+      "name": "18639 — MENNEKES Anschlussbox Deckel",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18639",
+      "recordPath": "equipment/mennekes-article-18639.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18639.json"
+    },
+    {
+      "id": "mennekes-article-18664",
+      "name": "18664 — Standfuß für 2x AMTRON® 4Y/4B",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18664",
+      "recordPath": "equipment/mennekes-article-18664.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18664.json"
+    },
+    {
+      "id": "mennekes-article-18432",
+      "name": "Unterputzkombination für Strom- und Wasseranschluss aus Edelstahl 18432",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18432",
+      "recordPath": "equipment/mennekes-article-18432.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18432.json"
+    },
+    {
+      "id": "legrand-article-0-201-04",
+      "name": "0 201 04 — Coffret de distribution métal à équiper XL³400 - 750x575x175mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-04",
+      "recordPath": "equipment/legrand-article-0-201-04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-04.json"
+    },
+    {
+      "id": "legrand-article-0-201-05",
+      "name": "0 201 05 — Coffret de distribution métal à équiper XL³400 - 900x575x175mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-05",
+      "recordPath": "equipment/legrand-article-0-201-05.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-05.json"
+    },
+    {
+      "id": "legrand-article-0-201-06",
+      "name": "0 201 06 — Coffret de distribution métal à équiper XL³400 - 1050x575x175mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-06",
+      "recordPath": "equipment/legrand-article-0-201-06.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-06.json"
+    },
+    {
+      "id": "legrand-article-0-201-07",
+      "name": "0 201 07 — Coffret de distribution métal à équiper XL³400 - 1200x575x175mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-07",
+      "recordPath": "equipment/legrand-article-0-201-07.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-07.json"
+    },
+    {
+      "id": "legrand-article-0-201-08",
+      "name": "0 201 08 — Coffret de distribution métal à équiper XL³400 - 1500x575x175mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-08",
+      "recordPath": "equipment/legrand-article-0-201-08.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-08.json"
+    },
+    {
+      "id": "legrand-article-0-201-18",
+      "name": "0 201 18 — Armoire de distribution métal à équiper XL³400 - 1600x575x175mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-18",
+      "recordPath": "equipment/legrand-article-0-201-18.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-18.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08074",
+      "name": "LVS08074 — Floor standing enclosure, PrismaSeT G Pack 250, W 600mm, H 1830mm (9R + incomer), IP30, with front plates, for modular devices",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08074",
+      "recordPath": "equipment/schneider-electric-article-lvs08074.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08074.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08175",
+      "name": "LVS08175 — Duct, PrismaSeT G, wall mounted, without side plates, 15M, W300mm, H780mm, IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08175",
+      "recordPath": "equipment/schneider-electric-article-lvs08175.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08175.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08204d",
+      "name": "LVS08204D — PrismaSeT G armoire L = 600mm 33 modules",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08204d",
+      "recordPath": "equipment/schneider-electric-article-lvs08204d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08204d.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08243",
+      "name": "LVS08243 — Floor standing enclosure, PrismaSeT G, W 850mm, H 1730mm (30M), IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08243",
+      "recordPath": "equipment/schneider-electric-article-lvs08243.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08243.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08272",
+      "name": "LVS08272 — Floor standing duct, PrismaSeT G, W 300mm, H 1580mm (27M), IP30, without side plates",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08272",
+      "recordPath": "equipment/schneider-electric-article-lvs08272.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08272.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08273",
+      "name": "LVS08273 — Floor standing duct, PrismaSeT G, W 300mm, H 1720mm (30M), IP30, without side plates",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08273",
+      "recordPath": "equipment/schneider-electric-article-lvs08273.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08273.json"
     }
   ]
 }

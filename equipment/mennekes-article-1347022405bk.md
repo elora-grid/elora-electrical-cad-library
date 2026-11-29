@@ -1,0 +1,102 @@
+# MENNEKES — 1347022405BK — AMTRON® 4Business 760 22 kW T2
+
+MENNEKES 1347022405BK — AMTRON® 4Business 760 22 kW T2. Socket-outlet wallbox compliant with German calibration law, with RFID access and direct backend integration. Manufacturer datasheet, equipment manual and CAD files for AC electric vehicle charging station selection and layout, identified by part number 1347022405BK.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/mennekes-article-1347022405bk) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1347022405bk.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/mennekes-article-1347022405bk.json) · [Official manufacturer source](https://www.mennekes.at/emobility/produkt-details/1347022405BK/)
+
+- Category: Auxiliary power & UPS
+- Entry type: product
+- Part number: 1347022405BK
+- Formats: PDF, ZIP
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-11-26T04:01:47.655Z
+
+Manufacturer files for the listed part number. Open the original files in compatible software. Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: 1347022405BK — AMTRON® 4Business 760 22 kW T2
+- Manufacturer: MENNEKES
+- Resource type: Product
+- Part number: 1347022405BK
+- Manufacturer reference: 1347022405BK
+- Maximum charging power per charging point: 22 kW
+- Connection: Three-phase
+- Meter: Integrated, MID-compliant and readable from outside
+- EAN: 4015394308546
+- Available files: PDF / ZIP
+- Listed file formats: PDF, ZIP
+- Listed files: 1
+- Available previews: No browser preview; original files are downloadable
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-11-26
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: 1347022405BK ([source](https://www.mennekes.at/emobility/produkt-details/1347022405BK/))
+- Maximum charging power per charging point: 22 kW ([source](https://www.mennekes.at/emobility/produkt-details/1347022405BK/))
+- Connection: Three-phase ([source](https://www.mennekes.at/emobility/produkt-details/1347022405BK/))
+- Meter: Integrated, MID-compliant and readable from outside ([source](https://www.mennekes.at/emobility/produkt-details/1347022405BK/))
+- EAN: 4015394308546 ([source](https://www.mennekes.at/emobility/produkt-details/1347022405BK/))
+- Available files: PDF / ZIP ([source](https://www.mennekes.at/emobility/produkt-details/1347022405BK/))
+
+## What the equipment does
+
+An electric-vehicle charging interface manages the connection and exchange of information or power between a vehicle and charging equipment. The named interface identifies which part of that job it performs.
+
+In a microgrid serving an industrial site, charging equipment can coordinate vehicle charging with the site's available power.
+
+Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- [MENNEKES official source](https://www.mennekes.at/emobility/produkt-details/1347022405BK/)
+
+## Choosing a file
+
+Start with 1347022405BK. The files above belong to MENNEKES's 1347022405BK — AMTRON® 4Business 760 22 kW T2 resource; match any model or option suffix in the filename to your selected unit.
+Available here: ZIP. The original filename is AMTRON 4Business 700 T2 STEP files.
+
+## Equipment references and drawing guides
+
+- [DIN-rail AC/DC power supply](https://eloragrid.ai/objects/ga-din-rail-ac-dc-power-supply)
+- [AC UPS cabinet](https://eloragrid.ai/objects/ga-ac-ups-cabinet)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mennekes-article-1347022405bk)
+
+- AMTRON 4Business 700 T2 STEP files: public (public\_original); delivered format ZIP, contained formats not recorded.
+Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+### AMTRON 4Business 700 T2 STEP files
+
+- Format: ZIP
+- Purpose: Manufacturer native CAD file
+- [Official source](https://www.mennekes.at/fileadmin/products_media/medien_sge2/cad_daten/stp/amtron_4business_700_t2.zip)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/mennekes-article-1347022405bk/native-a03ea07426902ca7f50e52e4-zip)
+- Redistribution: unknown
+- Original SHA-256: a03ea07426902ca7f50e52e499244876a730ec91323911aff491a74f93b34995
+- Original bytes: 3848977
+- Revision: Not recorded
+- Retrieved: 2026-11-26T04:01:48.063Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-26T09:23:33.283Z
+- Hosting attribution: MENNEKES
+- [Hosting evidence](https://www.mennekes.at/emobility/produkt-details/1347022405BK/)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://www.mennekes.at/fileadmin/products_media/medien_sge2/cad_daten/stp/amtron_4business_700_t2.zip)
+- [Rights evidence](https://www.mennekes.at/emobility/produkt-details/1347022405BK/)
+- Delivery: original; ZIP; 3848977 bytes
+- Delivery SHA-256: a03ea07426902ca7f50e52e499244876a730ec91323911aff491a74f93b34995
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

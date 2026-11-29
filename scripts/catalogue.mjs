@@ -54,7 +54,7 @@ const record = object({
   marketNote:str,kind:enumeration(['product','family','library','configurator','drawing']),partNumber:str,
   sourceUrl:url,officialEvidenceUrl:url,sourcePublisher:str,formats:strings,
   availability:enumeration(['direct','account','configurator','request','catalogue']),accessNote:str,checkedAt:str,
-  files:{type:'array',items:file},artifacts:{type:'array',items:artifact},relationships:{type:'array',items:object({targetId:id,type:enumeration(['same_equipment_file','revision_of','documented_accessory','family_member','similar_item']),evidenceUrls:{type:'array',items:url},reviewedAt:str})},standards:strings,standardNote:str,fileClasses:strings,configurationNote:str,canonicalUrl:url,
+  files:{type:'array',items:file},artifacts:{type:'array',items:artifact},relationships:{type:'array',items:object({targetId:id,type:enumeration(['same_equipment_file','revision_of','documented_accessory','family_member','similar_item']),evidenceUrls:{type:'array',items:url},reviewedAt:str})},standards:strings,standardNote:str,fileClasses:strings,configurationNote:str,canonicalUrl:url,canonicalPath:{type:'string',pattern:'^/equipment-library/equipment/[a-z0-9_-]+$'},documentKeywords:str,
   fileChoiceGuidance:strings,requestTopic:id,
   equipmentFacts:{type:'array',items:object({label:str,value:str})},
   previewImage:{type:'string',pattern:'^/tools/cad-library/(preview|drawing-preview)/'},
@@ -103,7 +103,10 @@ export function validateCatalogue(catalogue) {
   const ids=new Set();
   for(const r of rows){
     if(ids.has(r.id))throw Error('Duplicate record ID');ids.add(r.id);
-    if(r.canonicalUrl!==`${BASE}/equipment/${r.id}`)throw Error('Unexpected canonical URL');
+    // Newer equipment pages live under /equipment-library and name that route in canonicalPath.
+    const canonical=r.canonicalPath===undefined?`${BASE}/equipment/${r.id}`:`https://eloragrid.ai/equipment-library/equipment/${r.id}`;
+    if(r.canonicalPath!==undefined&&r.canonicalPath!==`/equipment-library/equipment/${r.id}`)throw Error('Unexpected canonical path');
+    if(r.canonicalUrl!==canonical)throw Error('Unexpected canonical URL');
     if(r.previewImage){
       const preview=new URL(r.previewImage,'https://eloragrid.ai');
       const route=r.previewImage.includes('/drawing-preview/')?'drawing-preview':'preview';

@@ -42,3 +42,11 @@ test('original and delivery identities retained; CSV formula cells escaped',()=>
 test('path traversal cannot create equipment files',()=>{
   const s=copy();s.equipment[0].id='../secret';s.equipment[0].canonicalUrl=BASE+'/equipment/../secret';assert.throws(()=>validateCatalogue(s),/invalid pattern/);
 });
+test('equipment-library pages validate only with a matching canonical path',()=>{
+  const s=copy(),r=s.equipment[0];
+  r.canonicalPath=`/equipment-library/equipment/${r.id}`;r.canonicalUrl=`https://eloragrid.ai${r.canonicalPath}`;r.documentKeywords='datasheet installation manual';
+  validateCatalogue(s);
+  const mismatched=structuredClone(s);mismatched.equipment[0].canonicalUrl=`${BASE}/equipment/${r.id}`;assert.throws(()=>validateCatalogue(mismatched),/Unexpected canonical URL/);
+  const elsewhere=structuredClone(s);elsewhere.equipment[0].canonicalPath='/equipment-library/equipment/another-item';assert.throws(()=>validateCatalogue(elsewhere),/Unexpected canonical path/);
+  const pathless=copy();pathless.equipment[0].canonicalUrl=`https://eloragrid.ai/equipment-library/equipment/${r.id}`;assert.throws(()=>validateCatalogue(pathless),/Unexpected canonical URL/);
+});

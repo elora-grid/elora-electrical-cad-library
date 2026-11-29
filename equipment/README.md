@@ -305,11 +305,15 @@ Browse [Elora's CAD library](https://eloragrid.ai/tools/cad-library) or search [
 - [Entries 16001–16250](index-wiring-65.md)
 - [Entries 16251–16385](index-wiring-66.md)
 
-## Auxiliary power & UPS (669 entries)
+## Auxiliary power & UPS (1669 entries)
 
 - [Entries 1–250](index-power-supplies-1.md)
 - [Entries 251–500](index-power-supplies-2.md)
-- [Entries 501–669](index-power-supplies-3.md)
+- [Entries 501–750](index-power-supplies-3.md)
+- [Entries 751–1000](index-power-supplies-4.md)
+- [Entries 1001–1250](index-power-supplies-5.md)
+- [Entries 1251–1500](index-power-supplies-6.md)
+- [Entries 1501–1669](index-power-supplies-7.md)
 
 ## Motors & drives (1968 entries)
 

@@ -1,0 +1,94 @@
+# MEAN WELL — MEAN WELL NDR-240-24
+
+MEAN WELL NDR-240-24 power supply: 24V DC output, 10A rated current and 240W rated power. Find its manufacturer datasheet, CAD file availability and equipment manuals, with the NDR-240 variant comparison.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/mean-well-ndr-240-24) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/mean-well-ndr-240-24.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/mean-well-ndr-240-24.json) · [Official manufacturer source](https://www.meanwell.com/webapp/product/search.aspx?prod=NDR-240)
+
+- Category: Auxiliary power & UPS
+- Entry type: product
+- Part number: NDR-240-24
+- Formats: PDF, STEP
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-11-24T00:00:00.000Z
+
+Datasheets and verified manuals are hosted in the equipment documents section.
+Manufacturer documentation. Confirm regional approvals for the selected model.
+
+## Equipment and file summary
+
+- Equipment / resource: MEAN WELL NDR-240-24
+- Manufacturer: MEAN WELL
+- Resource type: Product
+- Part number: NDR-240-24
+- Dc Voltage: 24V
+- Rated Current: 10A
+- Rated Power: 240W
+- Listed file formats: PDF, STEP
+- Listed files: 1
+- Available previews: Manufacturer source / drawing request
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-11-24
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Dc Voltage: 24V ([source](https://www.meanwell.com/Upload/PDF/NDR-240/NDR-240-SPEC.PDF#page=2))
+- Rated Current: 10A ([source](https://www.meanwell.com/Upload/PDF/NDR-240/NDR-240-SPEC.PDF#page=2))
+- Rated Power: 240W ([source](https://www.meanwell.com/Upload/PDF/NDR-240/NDR-240-SPEC.PDF#page=2))
+
+## What the equipment does
+
+A power supply turns incoming electrical power into the voltage and form needed by connected equipment.
+
+In a switchgear control panel, an AC-to-DC power supply can provide DC power for relays, controller modules and indication circuits.
+
+Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- [MEAN WELL official source](https://www.meanwell.com/Upload/PDF/NDR-240/NDR-240-SPEC.PDF)
+
+## Choosing a file
+
+Start with NDR-240-24. The files above belong to MEAN WELL's MEAN WELL NDR-240-24 resource; match any model or option suffix in the filename to your selected unit.
+Available here: ZIP. The original filename is NDR-240-3D.zip.
+
+## Equipment references and drawing guides
+
+- [DIN-rail AC/DC power supply](https://eloragrid.ai/objects/ga-din-rail-ac-dc-power-supply)
+- [AC UPS cabinet](https://eloragrid.ai/objects/ga-ac-ups-cabinet)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mean-well-ndr-240-24)
+
+- NDR-240-3D.zip: public (official\_source); delivered format ZIP, contained formats STEP.
+Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+### NDR-240-3D.zip
+
+- Format: ZIP
+- Purpose: Manufacturer CAD package for the NDR-240 family. Confirm the drawing dimensions and selected variant before use.
+- [Official source](https://www.meanwell.com/upload/pdf/NDR-240/NDR-240-3D.zip)
+- Site download: unavailable; use the official source or Request CAD on the equipment page.
+- Redistribution: unknown
+- Original SHA-256: e160a0d6eaf66b31cb3c9dfce8c4d813c44d70d64264411c29275e419ba1e44b
+- Original bytes: 637838
+- Revision: Not recorded
+- Retrieved: 2026-11-24
+
+<details>
+<summary>Archive members</summary>
+
+- NDR-240-3D.stp
+
+</details>
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

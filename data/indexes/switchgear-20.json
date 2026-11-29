@@ -1339,7 +1339,8 @@
       "name": "OTP16HB3M",
       "manufacturer": "ABB",
       "formats": [
-        "IGES"
+        "IGES",
+        "DXF"
       ],
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otp16hb3m-c37e452855",
       "recordPath": "equipment/mfr-abb-otp16hb3m-c37e452855.md",

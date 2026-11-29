@@ -1088,6 +1088,13 @@
             "type": "string",
             "pattern": "^https://[^\\s]+$"
           },
+          "canonicalPath": {
+            "type": "string",
+            "pattern": "^/equipment-library/equipment/[a-z0-9_-]+$"
+          },
+          "documentKeywords": {
+            "type": "string"
+          },
           "fileChoiceGuidance": {
             "type": "array",
             "items": {

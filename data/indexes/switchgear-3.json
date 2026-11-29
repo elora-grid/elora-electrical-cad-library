@@ -233,7 +233,9 @@
       "manufacturer": "ABB",
       "drawingNumber": "9AKK107492A7282",
       "formats": [
-        "PDF"
+        "PDF",
+        "DWG",
+        "DXF"
       ],
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253",
       "recordPath": "equipment/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253.md",
@@ -257,7 +259,8 @@
       "manufacturer": "ABB",
       "drawingNumber": "OHB125J12.STP",
       "formats": [
-        "STEP"
+        "STEP",
+        "DXF"
       ],
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-ohb125j12-d880e910",
       "recordPath": "equipment/abb-ohb125j12-d880e910.md",
@@ -305,7 +308,8 @@
       "manufacturer": "ABB",
       "drawingNumber": "OHB45J6.STP",
       "formats": [
-        "STEP"
+        "STEP",
+        "DXF"
       ],
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-ohb45j6-456406b8",
       "recordPath": "equipment/abb-ohb45j6-456406b8.md",

@@ -8,7 +8,7 @@ ABB XT7 M III-IV fixed version rear terminals HR/VR: breaker connection or acces
 - Entry type: drawing
 - Part number: Select exact configuration
 - Drawing/document number: 1SDH002013A1110
-- Formats: DXF
+- Formats: DXF, STEP
 - Discovery markets: Global
 - Access: request
 - Checked: 2026-11-03
@@ -25,12 +25,12 @@ This reference covers the connection or accessory named in “XT7 M III-IV fixed
 - Manufacturer drawing: 1SDH002013A1110
 - Manufacturer reference: 1SDH002013A1110
 - Document revision: B
-- Listed file formats: DXF
-- Listed files: 1
-- Available previews: Manufacturer source / drawing request
+- Listed file formats: DXF, STEP
+- Listed files: 11
+- Available previews: 1 drawing previews; 9 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free CAD Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,6 +63,12 @@ ABB reference 1SDH002013A1110. The file list retains the original source and rec
 
 Use 1SDH002013A1110.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
 
+## Preview
+
+![ABB XT7 M III-IV fixed version rear terminals HR/VR: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49/native-e7c31d66d22c797fc7b315d2-step?asset=e7c31d66d22c797fc7b315d276706548ad8210d26c864b3bbf6c732fa61e30f8&view=thumb&v=6eeec49a26d079a2)
+
+[View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
+
 ## Equipment references and drawing guides
 
 - [Air circuit breaker](https://eloragrid.ai/objects/ga-air-circuit-breaker)
@@ -76,6 +82,16 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49)
 
 - 1SDH002013A1110.dxf: public (official\_source); delivered format DXF, contained formats DXF.
+- 1SDH002065A1337 XT7M 3p Fixed Circuit Breaker.stp: public (public\_original); delivered format STEP, contained formats STEP.
+- 1SDH002065A1437\_XT7M\_4p\_Fixed\_Circuit Breaker.stp: public (public\_original); delivered format STEP, contained formats STEP.
+- 1SDH002065A1479\_XT7-XT7M\_3P\_Fixed\_HR\_top.stp: public (public\_original); delivered format STEP, contained formats STEP.
+- 1SDH002065A1481\_XT7-XT7M\_3P\_Fixed\_HR\_bottom.stp: public (public\_original); delivered format STEP, contained formats STEP.
+- 1SDH002065A1482\_XT7-XT7M\_4P\_Fixed\_HR\_top.stp: public (public\_original); delivered format STEP, contained formats STEP.
+- 1SDH002065A1484\_XT7-XT7M\_4P\_Fixed\_HR\_bottom.stp: public (public\_original); delivered format STEP, contained formats STEP.
+- 1SDH002065A1488\_XT7-XT7M\_3P\_Fixed\_VR\_top.stp: public (public\_original); delivered format STEP, contained formats STEP.
+- 1SDH002065A1507\_XT7-XT7M\_3P\_Fixed\_VR\_bottom.stp: public (public\_original); delivered format STEP, contained formats STEP.
+- 1SDH002065A1509\_XT7-XT7M\_4P\_Fixed\_VR\_top.stp: public (public\_original); delivered format STEP, contained formats STEP.
+- 1SDH002065A1511\_XT7-XT7M\_4P\_Fixed\_VR\_bottom.stp: public (public\_original); delivered format STEP, contained formats STEP.
 Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
@@ -93,5 +109,205 @@ Public originals and reviewed equivalents need no account. Exclusive conversions
 - Retrieved: 2026-11-03T02:24:24.634529Z
 - Rights review: Copying or disclosure expressly prohibited. The original and previews derived from it remain off the public delivery list.
 - [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+
+### 1SDH002065A1337 XT7M 3p Fixed Circuit Breaker.stp
+
+- Format: STEP
+- Purpose: Manufacturer 3D model (STEP)
+- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1337&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49/native-d8bad0a3dd1b2b86dc8abc3d-step)
+- Redistribution: unknown
+- Original SHA-256: d8bad0a3dd1b2b86dc8abc3d2b73d2ac77e8d062e9a93ca15e6a932ec3a904dd
+- Original bytes: 36562111
+- Revision: Not recorded
+- Retrieved: 2026-11-25T23:29:33.362Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-25T23:55:48.775Z
+- Hosting attribution: ABB
+- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1337&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- Delivery: original; STEP; 36562111 bytes
+- Delivery SHA-256: d8bad0a3dd1b2b86dc8abc3d2b73d2ac77e8d062e9a93ca15e6a932ec3a904dd
+
+### 1SDH002065A1437\_XT7M\_4p\_Fixed\_Circuit Breaker.stp
+
+- Format: STEP
+- Purpose: Manufacturer 3D model (STEP)
+- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1437&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49/native-1514b230a46d9c0c6a9c8b0d-step)
+- Redistribution: unknown
+- Original SHA-256: 1514b230a46d9c0c6a9c8b0dbe1abbfd76b96af75594d4c7f88bd6d536ec73b8
+- Original bytes: 22702352
+- Revision: Not recorded
+- Retrieved: 2026-11-25T23:29:40.537Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-25T23:55:48.775Z
+- Hosting attribution: ABB
+- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1437&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- Delivery: original; STEP; 22702352 bytes
+- Delivery SHA-256: 1514b230a46d9c0c6a9c8b0dbe1abbfd76b96af75594d4c7f88bd6d536ec73b8
+
+### 1SDH002065A1479\_XT7-XT7M\_3P\_Fixed\_HR\_top.stp
+
+- Format: STEP
+- Purpose: Manufacturer 3D model (STEP)
+- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1479&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49/native-13df0fa40182792370ed4ad3-step)
+- Redistribution: unknown
+- Original SHA-256: 13df0fa40182792370ed4ad35458af32681858e9cde04f12af3c47bd1d6bc6ed
+- Original bytes: 943655
+- Revision: Not recorded
+- Retrieved: 2026-11-25T23:29:45.242Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-25T23:55:48.775Z
+- Hosting attribution: ABB
+- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1479&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- Delivery: original; STEP; 943655 bytes
+- Delivery SHA-256: 13df0fa40182792370ed4ad35458af32681858e9cde04f12af3c47bd1d6bc6ed
+
+### 1SDH002065A1481\_XT7-XT7M\_3P\_Fixed\_HR\_bottom.stp
+
+- Format: STEP
+- Purpose: Manufacturer 3D model (STEP)
+- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1481&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49/native-e7c31d66d22c797fc7b315d2-step)
+- Redistribution: unknown
+- Original SHA-256: e7c31d66d22c797fc7b315d276706548ad8210d26c864b3bbf6c732fa61e30f8
+- Original bytes: 946689
+- Revision: Not recorded
+- Retrieved: 2026-11-25T23:29:50.787Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-25T23:55:48.775Z
+- Hosting attribution: ABB
+- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1481&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- Delivery: original; STEP; 946689 bytes
+- Delivery SHA-256: e7c31d66d22c797fc7b315d276706548ad8210d26c864b3bbf6c732fa61e30f8
+
+### 1SDH002065A1482\_XT7-XT7M\_4P\_Fixed\_HR\_top.stp
+
+- Format: STEP
+- Purpose: Manufacturer 3D model (STEP)
+- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1482&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49/native-97b902beb5f8a9ebc66c7c3c-step)
+- Redistribution: unknown
+- Original SHA-256: 97b902beb5f8a9ebc66c7c3cc7ed44c7bd10bf1b683a77fdf4fdd6df1b6c50f0
+- Original bytes: 1284191
+- Revision: Not recorded
+- Retrieved: 2026-11-25T23:29:55.546Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-25T23:55:48.775Z
+- Hosting attribution: ABB
+- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1482&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- Delivery: original; STEP; 1284191 bytes
+- Delivery SHA-256: 97b902beb5f8a9ebc66c7c3cc7ed44c7bd10bf1b683a77fdf4fdd6df1b6c50f0
+
+### 1SDH002065A1484\_XT7-XT7M\_4P\_Fixed\_HR\_bottom.stp
+
+- Format: STEP
+- Purpose: Manufacturer 3D model (STEP)
+- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1484&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49/native-8932819fbd58fc939bec21cf-step)
+- Redistribution: unknown
+- Original SHA-256: 8932819fbd58fc939bec21cf9122e20ff80600228223d7778505c1bb3ddf516f
+- Original bytes: 1235286
+- Revision: Not recorded
+- Retrieved: 2026-11-25T23:30:00.880Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-25T23:55:48.775Z
+- Hosting attribution: ABB
+- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1484&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- Delivery: original; STEP; 1235286 bytes
+- Delivery SHA-256: 8932819fbd58fc939bec21cf9122e20ff80600228223d7778505c1bb3ddf516f
+
+### 1SDH002065A1488\_XT7-XT7M\_3P\_Fixed\_VR\_top.stp
+
+- Format: STEP
+- Purpose: Manufacturer 3D model (STEP)
+- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1488&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49/native-5204ac18679637bad356d7d8-step)
+- Redistribution: unknown
+- Original SHA-256: 5204ac18679637bad356d7d8ddce0c4c95759bd260da667f65b9bd7308eeb8f6
+- Original bytes: 940429
+- Revision: Not recorded
+- Retrieved: 2026-11-25T23:30:06.507Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-25T23:55:48.775Z
+- Hosting attribution: ABB
+- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1488&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- Delivery: original; STEP; 940429 bytes
+- Delivery SHA-256: 5204ac18679637bad356d7d8ddce0c4c95759bd260da667f65b9bd7308eeb8f6
+
+### 1SDH002065A1507\_XT7-XT7M\_3P\_Fixed\_VR\_bottom.stp
+
+- Format: STEP
+- Purpose: Manufacturer 3D model (STEP)
+- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1507&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49/native-b25ef9c307dc0b07546d672c-step)
+- Redistribution: unknown
+- Original SHA-256: b25ef9c307dc0b07546d672c1353788198d6832aedf40059d08e6de9092fa45a
+- Original bytes: 952572
+- Revision: Not recorded
+- Retrieved: 2026-11-25T23:30:11.401Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-25T23:55:48.775Z
+- Hosting attribution: ABB
+- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1507&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- Delivery: original; STEP; 952572 bytes
+- Delivery SHA-256: b25ef9c307dc0b07546d672c1353788198d6832aedf40059d08e6de9092fa45a
+
+### 1SDH002065A1509\_XT7-XT7M\_4P\_Fixed\_VR\_top.stp
+
+- Format: STEP
+- Purpose: Manufacturer 3D model (STEP)
+- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1509&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49/native-993460b1a1ce2bc5e204cf82-step)
+- Redistribution: unknown
+- Original SHA-256: 993460b1a1ce2bc5e204cf82b6c9f6cfca2a1f8598ca6a394f7fc22cb76f1bc6
+- Original bytes: 1309342
+- Revision: Not recorded
+- Retrieved: 2026-11-25T23:30:16.261Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-25T23:55:48.775Z
+- Hosting attribution: ABB
+- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1509&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- Delivery: original; STEP; 1309342 bytes
+- Delivery SHA-256: 993460b1a1ce2bc5e204cf82b6c9f6cfca2a1f8598ca6a394f7fc22cb76f1bc6
+
+### 1SDH002065A1511\_XT7-XT7M\_4P\_Fixed\_VR\_bottom.stp
+
+- Format: STEP
+- Purpose: Manufacturer 3D model (STEP)
+- [Official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1511&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49/native-7a24e80237b9ad8bd2361534-step)
+- Redistribution: unknown
+- Original SHA-256: 7a24e80237b9ad8bd236153401cf975f76ea9eeb28da783c7d8afe3ab3aa39f2
+- Original bytes: 1261336
+- Revision: Not recorded
+- Retrieved: 2026-11-25T23:30:21.003Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-25T23:55:48.775Z
+- Hosting attribution: ABB
+- [Hosting evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1511&LanguageCode=en&DocumentPartId=&Action=Launch)
+- [Rights evidence](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+- Delivery: original; STEP; 1261336 bytes
+- Delivery SHA-256: 7a24e80237b9ad8bd236153401cf975f76ea9eeb28da783c7d8afe3ab3aa39f2
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

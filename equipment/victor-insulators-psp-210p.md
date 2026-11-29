@@ -30,11 +30,11 @@ Use the row for PSP-210P on PDF page 14. The download is the complete catalogue,
 - Cantilever strength (lb): 2000 2000
 - Standards: ANSI C29.19
 - Listed file formats: PDF
-- Listed files: 1
+- Listed files: 2
 - Available previews: 1 catalogue page previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free CAD Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -94,6 +94,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/victor-insulators-psp-210p)
 
 - Victor-Insulators-2026-Catalog\_full-Substation.pdf: public (public\_original); delivered format PDF, contained formats PDF.
+- PSP-210P.pdf: public (public\_original); delivered format PDF, contained formats PDF.
 Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
@@ -117,5 +118,25 @@ Public originals and reviewed equivalents need no account. Exclusive conversions
 - [Rights evidence](https://www.victorinsulators.com/wp-content/uploads/2026/04/Victor-Insulators-2026-Catalog_full-Substation.pdf)
 - Delivery: original; PDF; 14636783 bytes
 - Delivery SHA-256: cd4b2c7e19718be233ee6820589e786bc30f6f80eaff72afd5889943d3fad5ec
+
+### PSP-210P.pdf
+
+- Format: PDF
+- Purpose: Manufacturer drawing sheet (PDF)
+- [Official source](https://www.victorinsulators.com/wp-content/uploads/2020/04/PSP-210P.pdf)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/victor-insulators-psp-210p/native-00584e4fb472e488c57f0a93-pdf)
+- Redistribution: unknown
+- Original SHA-256: 00584e4fb472e488c57f0a93bddd46623c6dff31c67bccbceb0fbd446442aaea
+- Original bytes: 56086
+- Revision: Not recorded
+- Retrieved: 2026-11-25T23:31:00.734Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-25T23:55:48.775Z
+- Hosting attribution: Victor Insulators
+- [Hosting evidence](https://www.victorinsulators.com/products/substation-products/station-posts/)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://www.victorinsulators.com/wp-content/uploads/2020/04/PSP-210P.pdf)
+- [Rights evidence](https://www.victorinsulators.com/products/substation-products/station-posts/)
+- Delivery: original; PDF; 56086 bytes
+- Delivery SHA-256: 00584e4fb472e488c57f0a93bddd46623c6dff31c67bccbceb0fbd446442aaea
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

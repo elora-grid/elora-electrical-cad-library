@@ -372,7 +372,8 @@
       "manufacturer": "ABB",
       "drawingNumber": "9AKK108472A1081",
       "formats": [
-        "STEP"
+        "STEP",
+        "DXF"
       ],
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-e91-32-pv-7242d8b2",
       "recordPath": "equipment/abb-e91-32-pv-7242d8b2.md",

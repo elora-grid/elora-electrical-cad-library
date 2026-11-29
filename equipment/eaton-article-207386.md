@@ -7,7 +7,7 @@ Eaton P3-100/I5-SI — Safety switch, P3, 100 A, 3 pole, Emergency switching off
 - Category: Automation & controls
 - Entry type: product
 - Part number: 207386
-- Formats: DWG, STEP
+- Formats: DWG, STEP, DXF
 - Discovery markets: Global
 - Access: direct
 - Checked: 2026-11-17T03:15:57.362394+00:00
@@ -25,12 +25,12 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Manufacturer reference: 207386
 - Manufacturer type: P3-100/I5-SI
 - Available native formats: DWG / STEP
-- Listed file formats: DWG, STEP
-- Listed files: 2
+- Listed file formats: DWG, STEP, DXF
+- Listed files: 3
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free CAD Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -80,6 +80,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-erd-mcad-3d-models-p3-i5-svb.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-erd-mcad-drawings-p3-i5-svb.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
+- eaton-erd-mcad-drawings-p3-i5-svb.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
@@ -121,5 +122,24 @@ Public originals and reviewed equivalents need no account. Exclusive conversions
 - [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-erd-mcad-drawings-p3-i5-svb.dwg)
 - Delivery: source-bundle; ZIP; 434141 bytes
 - Delivery SHA-256: dd354d1329956274b6c8b4c2e056125b127de0f9d8341f7ff269afba69fc9c0f
+
+### eaton-erd-mcad-drawings-p3-i5-svb.dxf
+
+- Format: DXF
+- Purpose: DXF converted from the manufacturer's original DWG (eaton-erd-mcad-drawings-p3-i5-svb.dwg).
+- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-erd-mcad-drawings-p3-i5-svb.dwg)
+- Site download: unavailable; use the official source or Request CAD on the equipment page.
+- Redistribution: unknown
+- Original SHA-256: c2fff72403fa7bfe2bbfc4266186b73bd1c8dd070917150aba474e2303fb30c6
+- Original bytes: 492288
+- Revision: Not recorded
+- Retrieved: Not acquired
+- Hosting basis: no-explicit-prohibition; reviewed 2026-11-17T03:15:57.362394+00:00
+- Hosting attribution: Eaton
+- [Hosting evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-erd-mcad-drawings-p3-i5-svb.dwg)
+- Rights review: Manufacturer source and unchanged retained native bytes reviewed under the existing no-explicit-prohibition hosting policy. Copyright remains with the publisher; separate written redistribution permission is not claimed.
+- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg04/eaton-erd-mcad-drawings-p3-i5-svb.dwg)
+- Delivery: converted; DXF; 2217036 bytes
+- Delivery SHA-256: 395cc9b89ef69c44cc8f2aa481b90f61f4110ac3e51a8b743d71ed7aa02e2f51
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

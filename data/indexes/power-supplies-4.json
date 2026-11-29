@@ -1,0 +1,3002 @@
+{
+  "schemaVersion": 1,
+  "category": "power-supplies",
+  "page": 4,
+  "entries": [
+    {
+      "id": "mean-well-lrs-100-3-3",
+      "name": "MEAN WELL LRS-100-3.3",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-100-3-3",
+      "recordPath": "equipment/mean-well-lrs-100-3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-100-3-3.json"
+    },
+    {
+      "id": "mean-well-lrs-100-5",
+      "name": "MEAN WELL LRS-100-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-100-5",
+      "recordPath": "equipment/mean-well-lrs-100-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-100-5.json"
+    },
+    {
+      "id": "mean-well-lrs-100-12",
+      "name": "MEAN WELL LRS-100-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-100-12",
+      "recordPath": "equipment/mean-well-lrs-100-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-100-12.json"
+    },
+    {
+      "id": "mean-well-lrs-100-15",
+      "name": "MEAN WELL LRS-100-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-100-15",
+      "recordPath": "equipment/mean-well-lrs-100-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-100-15.json"
+    },
+    {
+      "id": "mean-well-lrs-100-24",
+      "name": "MEAN WELL LRS-100-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-100-24",
+      "recordPath": "equipment/mean-well-lrs-100-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-100-24.json"
+    },
+    {
+      "id": "mean-well-lrs-100-36",
+      "name": "MEAN WELL LRS-100-36",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-100-36",
+      "recordPath": "equipment/mean-well-lrs-100-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-100-36.json"
+    },
+    {
+      "id": "mean-well-lrs-100-48",
+      "name": "MEAN WELL LRS-100-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-100-48",
+      "recordPath": "equipment/mean-well-lrs-100-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-100-48.json"
+    },
+    {
+      "id": "mean-well-lrs-100n2-12",
+      "name": "MEAN WELL LRS-100N2-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-100n2-12",
+      "recordPath": "equipment/mean-well-lrs-100n2-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-100n2-12.json"
+    },
+    {
+      "id": "mean-well-lrs-100n2-24",
+      "name": "MEAN WELL LRS-100N2-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-100n2-24",
+      "recordPath": "equipment/mean-well-lrs-100n2-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-100n2-24.json"
+    },
+    {
+      "id": "mean-well-lrs-100n2-36",
+      "name": "MEAN WELL LRS-100N2-36",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-100n2-36",
+      "recordPath": "equipment/mean-well-lrs-100n2-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-100n2-36.json"
+    },
+    {
+      "id": "mean-well-lrs-100n2-48",
+      "name": "MEAN WELL LRS-100N2-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-100n2-48",
+      "recordPath": "equipment/mean-well-lrs-100n2-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-100n2-48.json"
+    },
+    {
+      "id": "mean-well-lrs-150-12",
+      "name": "MEAN WELL LRS-150-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-150-12",
+      "recordPath": "equipment/mean-well-lrs-150-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-150-12.json"
+    },
+    {
+      "id": "mean-well-lrs-150-15",
+      "name": "MEAN WELL LRS-150-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-150-15",
+      "recordPath": "equipment/mean-well-lrs-150-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-150-15.json"
+    },
+    {
+      "id": "mean-well-lrs-150-24",
+      "name": "MEAN WELL LRS-150-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-150-24",
+      "recordPath": "equipment/mean-well-lrs-150-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-150-24.json"
+    },
+    {
+      "id": "mean-well-lrs-150-36",
+      "name": "MEAN WELL LRS-150-36",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-150-36",
+      "recordPath": "equipment/mean-well-lrs-150-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-150-36.json"
+    },
+    {
+      "id": "mean-well-lrs-150-48",
+      "name": "MEAN WELL LRS-150-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-150-48",
+      "recordPath": "equipment/mean-well-lrs-150-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-150-48.json"
+    },
+    {
+      "id": "mean-well-lrs-150f-5",
+      "name": "MEAN WELL LRS-150F-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-150f-5",
+      "recordPath": "equipment/mean-well-lrs-150f-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-150f-5.json"
+    },
+    {
+      "id": "mean-well-lrs-150f-12",
+      "name": "MEAN WELL LRS-150F-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-150f-12",
+      "recordPath": "equipment/mean-well-lrs-150f-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-150f-12.json"
+    },
+    {
+      "id": "mean-well-lrs-150f-15",
+      "name": "MEAN WELL LRS-150F-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-150f-15",
+      "recordPath": "equipment/mean-well-lrs-150f-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-150f-15.json"
+    },
+    {
+      "id": "mean-well-lrs-150f-24",
+      "name": "MEAN WELL LRS-150F-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-150f-24",
+      "recordPath": "equipment/mean-well-lrs-150f-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-150f-24.json"
+    },
+    {
+      "id": "mean-well-lrs-150f-36",
+      "name": "MEAN WELL LRS-150F-36",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-150f-36",
+      "recordPath": "equipment/mean-well-lrs-150f-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-150f-36.json"
+    },
+    {
+      "id": "mean-well-lrs-150f-48",
+      "name": "MEAN WELL LRS-150F-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-150f-48",
+      "recordPath": "equipment/mean-well-lrs-150f-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-150f-48.json"
+    },
+    {
+      "id": "mean-well-lrs-200-3-3",
+      "name": "MEAN WELL LRS-200-3.3",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-200-3-3",
+      "recordPath": "equipment/mean-well-lrs-200-3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-200-3-3.json"
+    },
+    {
+      "id": "mean-well-lrs-200-4-2",
+      "name": "MEAN WELL LRS-200-4.2",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-200-4-2",
+      "recordPath": "equipment/mean-well-lrs-200-4-2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-200-4-2.json"
+    },
+    {
+      "id": "mean-well-lrs-200-5",
+      "name": "MEAN WELL LRS-200-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-200-5",
+      "recordPath": "equipment/mean-well-lrs-200-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-200-5.json"
+    },
+    {
+      "id": "mean-well-lrs-200-12",
+      "name": "MEAN WELL LRS-200-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-200-12",
+      "recordPath": "equipment/mean-well-lrs-200-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-200-12.json"
+    },
+    {
+      "id": "mean-well-lrs-200-15",
+      "name": "MEAN WELL LRS-200-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-200-15",
+      "recordPath": "equipment/mean-well-lrs-200-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-200-15.json"
+    },
+    {
+      "id": "mean-well-lrs-200-24",
+      "name": "MEAN WELL LRS-200-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-200-24",
+      "recordPath": "equipment/mean-well-lrs-200-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-200-24.json"
+    },
+    {
+      "id": "mean-well-lrs-200-36",
+      "name": "MEAN WELL LRS-200-36",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-200-36",
+      "recordPath": "equipment/mean-well-lrs-200-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-200-36.json"
+    },
+    {
+      "id": "mean-well-lrs-200-48",
+      "name": "MEAN WELL LRS-200-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-200-48",
+      "recordPath": "equipment/mean-well-lrs-200-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-200-48.json"
+    },
+    {
+      "id": "mean-well-lrs-200n2-12",
+      "name": "MEAN WELL LRS-200N2-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-200n2-12",
+      "recordPath": "equipment/mean-well-lrs-200n2-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-200n2-12.json"
+    },
+    {
+      "id": "mean-well-lrs-200n2-24",
+      "name": "MEAN WELL LRS-200N2-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-200n2-24",
+      "recordPath": "equipment/mean-well-lrs-200n2-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-200n2-24.json"
+    },
+    {
+      "id": "mean-well-lrs-200n2-36",
+      "name": "MEAN WELL LRS-200N2-36",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-200n2-36",
+      "recordPath": "equipment/mean-well-lrs-200n2-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-200n2-36.json"
+    },
+    {
+      "id": "mean-well-lrs-200n2-48",
+      "name": "MEAN WELL LRS-200N2-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-200n2-48",
+      "recordPath": "equipment/mean-well-lrs-200n2-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-200n2-48.json"
+    },
+    {
+      "id": "mean-well-lrs-35-5",
+      "name": "MEAN WELL LRS-35-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-35-5",
+      "recordPath": "equipment/mean-well-lrs-35-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-35-5.json"
+    },
+    {
+      "id": "mean-well-lrs-35-12",
+      "name": "MEAN WELL LRS-35-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-35-12",
+      "recordPath": "equipment/mean-well-lrs-35-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-35-12.json"
+    },
+    {
+      "id": "mean-well-lrs-35-15",
+      "name": "MEAN WELL LRS-35-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-35-15",
+      "recordPath": "equipment/mean-well-lrs-35-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-35-15.json"
+    },
+    {
+      "id": "mean-well-lrs-35-24",
+      "name": "MEAN WELL LRS-35-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-35-24",
+      "recordPath": "equipment/mean-well-lrs-35-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-35-24.json"
+    },
+    {
+      "id": "mean-well-lrs-35-36",
+      "name": "MEAN WELL LRS-35-36",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-35-36",
+      "recordPath": "equipment/mean-well-lrs-35-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-35-36.json"
+    },
+    {
+      "id": "mean-well-lrs-35-48",
+      "name": "MEAN WELL LRS-35-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-35-48",
+      "recordPath": "equipment/mean-well-lrs-35-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-35-48.json"
+    },
+    {
+      "id": "mean-well-lrs-350-3-3",
+      "name": "MEAN WELL LRS-350-3.3",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-350-3-3",
+      "recordPath": "equipment/mean-well-lrs-350-3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-350-3-3.json"
+    },
+    {
+      "id": "mean-well-lrs-350-4-2",
+      "name": "MEAN WELL LRS-350-4.2",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-350-4-2",
+      "recordPath": "equipment/mean-well-lrs-350-4-2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-350-4-2.json"
+    },
+    {
+      "id": "mean-well-lrs-350-5",
+      "name": "MEAN WELL LRS-350-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-350-5",
+      "recordPath": "equipment/mean-well-lrs-350-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-350-5.json"
+    },
+    {
+      "id": "mean-well-lrs-350-12",
+      "name": "MEAN WELL LRS-350-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-350-12",
+      "recordPath": "equipment/mean-well-lrs-350-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-350-12.json"
+    },
+    {
+      "id": "mean-well-lrs-350-15",
+      "name": "MEAN WELL LRS-350-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-350-15",
+      "recordPath": "equipment/mean-well-lrs-350-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-350-15.json"
+    },
+    {
+      "id": "mean-well-lrs-350-24",
+      "name": "MEAN WELL LRS-350-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-350-24",
+      "recordPath": "equipment/mean-well-lrs-350-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-350-24.json"
+    },
+    {
+      "id": "mean-well-lrs-350-36",
+      "name": "MEAN WELL LRS-350-36",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-350-36",
+      "recordPath": "equipment/mean-well-lrs-350-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-350-36.json"
+    },
+    {
+      "id": "mean-well-lrs-350-48",
+      "name": "MEAN WELL LRS-350-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-350-48",
+      "recordPath": "equipment/mean-well-lrs-350-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-350-48.json"
+    },
+    {
+      "id": "mean-well-lrs-350n2-12",
+      "name": "MEAN WELL LRS-350N2-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-350n2-12",
+      "recordPath": "equipment/mean-well-lrs-350n2-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-350n2-12.json"
+    },
+    {
+      "id": "mean-well-lrs-350n2-24",
+      "name": "MEAN WELL LRS-350N2-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-350n2-24",
+      "recordPath": "equipment/mean-well-lrs-350n2-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-350n2-24.json"
+    },
+    {
+      "id": "mean-well-lrs-350n2-36",
+      "name": "MEAN WELL LRS-350N2-36",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-350n2-36",
+      "recordPath": "equipment/mean-well-lrs-350n2-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-350n2-36.json"
+    },
+    {
+      "id": "mean-well-lrs-350n2-48",
+      "name": "MEAN WELL LRS-350N2-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-350n2-48",
+      "recordPath": "equipment/mean-well-lrs-350n2-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-350n2-48.json"
+    },
+    {
+      "id": "mean-well-lrs-450-5",
+      "name": "MEAN WELL LRS-450-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-450-5",
+      "recordPath": "equipment/mean-well-lrs-450-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-450-5.json"
+    },
+    {
+      "id": "mean-well-lrs-450-12",
+      "name": "MEAN WELL LRS-450-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-450-12",
+      "recordPath": "equipment/mean-well-lrs-450-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-450-12.json"
+    },
+    {
+      "id": "mean-well-lrs-450-15",
+      "name": "MEAN WELL LRS-450-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-450-15",
+      "recordPath": "equipment/mean-well-lrs-450-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-450-15.json"
+    },
+    {
+      "id": "mean-well-lrs-450-24",
+      "name": "MEAN WELL LRS-450-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-450-24",
+      "recordPath": "equipment/mean-well-lrs-450-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-450-24.json"
+    },
+    {
+      "id": "mean-well-lrs-450-36",
+      "name": "MEAN WELL LRS-450-36",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-450-36",
+      "recordPath": "equipment/mean-well-lrs-450-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-450-36.json"
+    },
+    {
+      "id": "mean-well-lrs-450-48",
+      "name": "MEAN WELL LRS-450-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-450-48",
+      "recordPath": "equipment/mean-well-lrs-450-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-450-48.json"
+    },
+    {
+      "id": "mean-well-lrs-50-3-3",
+      "name": "MEAN WELL LRS-50-3.3",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-50-3-3",
+      "recordPath": "equipment/mean-well-lrs-50-3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-50-3-3.json"
+    },
+    {
+      "id": "mean-well-lrs-50-5",
+      "name": "MEAN WELL LRS-50-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-50-5",
+      "recordPath": "equipment/mean-well-lrs-50-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-50-5.json"
+    },
+    {
+      "id": "mean-well-lrs-50-12",
+      "name": "MEAN WELL LRS-50-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-50-12",
+      "recordPath": "equipment/mean-well-lrs-50-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-50-12.json"
+    },
+    {
+      "id": "mean-well-lrs-50-15",
+      "name": "MEAN WELL LRS-50-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-50-15",
+      "recordPath": "equipment/mean-well-lrs-50-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-50-15.json"
+    },
+    {
+      "id": "mean-well-lrs-50-24",
+      "name": "MEAN WELL LRS-50-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-50-24",
+      "recordPath": "equipment/mean-well-lrs-50-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-50-24.json"
+    },
+    {
+      "id": "mean-well-lrs-50-36",
+      "name": "MEAN WELL LRS-50-36",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-50-36",
+      "recordPath": "equipment/mean-well-lrs-50-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-50-36.json"
+    },
+    {
+      "id": "mean-well-lrs-50-48",
+      "name": "MEAN WELL LRS-50-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-50-48",
+      "recordPath": "equipment/mean-well-lrs-50-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-50-48.json"
+    },
+    {
+      "id": "mean-well-lrs-600-5",
+      "name": "MEAN WELL LRS-600-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-600-5",
+      "recordPath": "equipment/mean-well-lrs-600-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-600-5.json"
+    },
+    {
+      "id": "mean-well-lrs-600-12",
+      "name": "MEAN WELL LRS-600-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-600-12",
+      "recordPath": "equipment/mean-well-lrs-600-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-600-12.json"
+    },
+    {
+      "id": "mean-well-lrs-600-15",
+      "name": "MEAN WELL LRS-600-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-600-15",
+      "recordPath": "equipment/mean-well-lrs-600-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-600-15.json"
+    },
+    {
+      "id": "mean-well-lrs-600-24",
+      "name": "MEAN WELL LRS-600-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-600-24",
+      "recordPath": "equipment/mean-well-lrs-600-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-600-24.json"
+    },
+    {
+      "id": "mean-well-lrs-600-27",
+      "name": "MEAN WELL LRS-600-27",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-600-27",
+      "recordPath": "equipment/mean-well-lrs-600-27.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-600-27.json"
+    },
+    {
+      "id": "mean-well-lrs-600-36",
+      "name": "MEAN WELL LRS-600-36",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-600-36",
+      "recordPath": "equipment/mean-well-lrs-600-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-600-36.json"
+    },
+    {
+      "id": "mean-well-lrs-600-48",
+      "name": "MEAN WELL LRS-600-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-600-48",
+      "recordPath": "equipment/mean-well-lrs-600-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-600-48.json"
+    },
+    {
+      "id": "mean-well-lrs-600n2-12",
+      "name": "MEAN WELL LRS-600N2-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-600n2-12",
+      "recordPath": "equipment/mean-well-lrs-600n2-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-600n2-12.json"
+    },
+    {
+      "id": "mean-well-lrs-600n2-24",
+      "name": "MEAN WELL LRS-600N2-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-600n2-24",
+      "recordPath": "equipment/mean-well-lrs-600n2-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-600n2-24.json"
+    },
+    {
+      "id": "mean-well-lrs-600n2-36",
+      "name": "MEAN WELL LRS-600N2-36",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-600n2-36",
+      "recordPath": "equipment/mean-well-lrs-600n2-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-600n2-36.json"
+    },
+    {
+      "id": "mean-well-lrs-600n2-48",
+      "name": "MEAN WELL LRS-600N2-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-600n2-48",
+      "recordPath": "equipment/mean-well-lrs-600n2-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-600n2-48.json"
+    },
+    {
+      "id": "mean-well-lrs-75-5",
+      "name": "MEAN WELL LRS-75-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-75-5",
+      "recordPath": "equipment/mean-well-lrs-75-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-75-5.json"
+    },
+    {
+      "id": "mean-well-lrs-75-12",
+      "name": "MEAN WELL LRS-75-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-75-12",
+      "recordPath": "equipment/mean-well-lrs-75-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-75-12.json"
+    },
+    {
+      "id": "mean-well-lrs-75-15",
+      "name": "MEAN WELL LRS-75-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-75-15",
+      "recordPath": "equipment/mean-well-lrs-75-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-75-15.json"
+    },
+    {
+      "id": "mean-well-lrs-75-24",
+      "name": "MEAN WELL LRS-75-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-75-24",
+      "recordPath": "equipment/mean-well-lrs-75-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-75-24.json"
+    },
+    {
+      "id": "mean-well-lrs-75-36",
+      "name": "MEAN WELL LRS-75-36",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-75-36",
+      "recordPath": "equipment/mean-well-lrs-75-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-75-36.json"
+    },
+    {
+      "id": "mean-well-lrs-75-48",
+      "name": "MEAN WELL LRS-75-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-lrs-75-48",
+      "recordPath": "equipment/mean-well-lrs-75-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-lrs-75-48.json"
+    },
+    {
+      "id": "mean-well-rsp-100-3-3",
+      "name": "MEAN WELL RSP-100-3.3",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-100-3-3",
+      "recordPath": "equipment/mean-well-rsp-100-3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-100-3-3.json"
+    },
+    {
+      "id": "mean-well-rsp-100-5",
+      "name": "MEAN WELL RSP-100-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-100-5",
+      "recordPath": "equipment/mean-well-rsp-100-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-100-5.json"
+    },
+    {
+      "id": "mean-well-rsp-100-7-5",
+      "name": "MEAN WELL RSP-100-7.5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-100-7-5",
+      "recordPath": "equipment/mean-well-rsp-100-7-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-100-7-5.json"
+    },
+    {
+      "id": "mean-well-rsp-100-12",
+      "name": "MEAN WELL RSP-100-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-100-12",
+      "recordPath": "equipment/mean-well-rsp-100-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-100-12.json"
+    },
+    {
+      "id": "mean-well-rsp-100-13-5",
+      "name": "MEAN WELL RSP-100-13.5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-100-13-5",
+      "recordPath": "equipment/mean-well-rsp-100-13-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-100-13-5.json"
+    },
+    {
+      "id": "mean-well-rsp-100-15",
+      "name": "MEAN WELL RSP-100-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-100-15",
+      "recordPath": "equipment/mean-well-rsp-100-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-100-15.json"
+    },
+    {
+      "id": "mean-well-rsp-100-24",
+      "name": "MEAN WELL RSP-100-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-100-24",
+      "recordPath": "equipment/mean-well-rsp-100-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-100-24.json"
+    },
+    {
+      "id": "mean-well-rsp-100-27",
+      "name": "MEAN WELL RSP-100-27",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-100-27",
+      "recordPath": "equipment/mean-well-rsp-100-27.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-100-27.json"
+    },
+    {
+      "id": "mean-well-rsp-100-48",
+      "name": "MEAN WELL RSP-100-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-100-48",
+      "recordPath": "equipment/mean-well-rsp-100-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-100-48.json"
+    },
+    {
+      "id": "mean-well-rsp-1000-12",
+      "name": "MEAN WELL RSP-1000-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-1000-12",
+      "recordPath": "equipment/mean-well-rsp-1000-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-1000-12.json"
+    },
+    {
+      "id": "mean-well-rsp-1000-15",
+      "name": "MEAN WELL RSP-1000-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-1000-15",
+      "recordPath": "equipment/mean-well-rsp-1000-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-1000-15.json"
+    },
+    {
+      "id": "mean-well-rsp-1000-24",
+      "name": "MEAN WELL RSP-1000-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-1000-24",
+      "recordPath": "equipment/mean-well-rsp-1000-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-1000-24.json"
+    },
+    {
+      "id": "mean-well-rsp-1000-27",
+      "name": "MEAN WELL RSP-1000-27",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-1000-27",
+      "recordPath": "equipment/mean-well-rsp-1000-27.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-1000-27.json"
+    },
+    {
+      "id": "mean-well-rsp-1000-48",
+      "name": "MEAN WELL RSP-1000-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-1000-48",
+      "recordPath": "equipment/mean-well-rsp-1000-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-1000-48.json"
+    },
+    {
+      "id": "mean-well-rsp-150-3-3",
+      "name": "MEAN WELL RSP-150-3.3",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-150-3-3",
+      "recordPath": "equipment/mean-well-rsp-150-3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-150-3-3.json"
+    },
+    {
+      "id": "mean-well-rsp-150-5",
+      "name": "MEAN WELL RSP-150-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-150-5",
+      "recordPath": "equipment/mean-well-rsp-150-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-150-5.json"
+    },
+    {
+      "id": "mean-well-rsp-150-7-5",
+      "name": "MEAN WELL RSP-150-7.5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-150-7-5",
+      "recordPath": "equipment/mean-well-rsp-150-7-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-150-7-5.json"
+    },
+    {
+      "id": "mean-well-rsp-150-12",
+      "name": "MEAN WELL RSP-150-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-150-12",
+      "recordPath": "equipment/mean-well-rsp-150-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-150-12.json"
+    },
+    {
+      "id": "mean-well-rsp-150-13-5",
+      "name": "MEAN WELL RSP-150-13.5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-150-13-5",
+      "recordPath": "equipment/mean-well-rsp-150-13-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-150-13-5.json"
+    },
+    {
+      "id": "mean-well-rsp-150-15",
+      "name": "MEAN WELL RSP-150-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-150-15",
+      "recordPath": "equipment/mean-well-rsp-150-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-150-15.json"
+    },
+    {
+      "id": "mean-well-rsp-150-24",
+      "name": "MEAN WELL RSP-150-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-150-24",
+      "recordPath": "equipment/mean-well-rsp-150-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-150-24.json"
+    },
+    {
+      "id": "mean-well-rsp-150-27",
+      "name": "MEAN WELL RSP-150-27",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-150-27",
+      "recordPath": "equipment/mean-well-rsp-150-27.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-150-27.json"
+    },
+    {
+      "id": "mean-well-rsp-150-48",
+      "name": "MEAN WELL RSP-150-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-150-48",
+      "recordPath": "equipment/mean-well-rsp-150-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-150-48.json"
+    },
+    {
+      "id": "mean-well-rsp-1500-5",
+      "name": "MEAN WELL RSP-1500-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-1500-5",
+      "recordPath": "equipment/mean-well-rsp-1500-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-1500-5.json"
+    },
+    {
+      "id": "mean-well-rsp-1500-12",
+      "name": "MEAN WELL RSP-1500-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-1500-12",
+      "recordPath": "equipment/mean-well-rsp-1500-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-1500-12.json"
+    },
+    {
+      "id": "mean-well-rsp-1500-15",
+      "name": "MEAN WELL RSP-1500-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-1500-15",
+      "recordPath": "equipment/mean-well-rsp-1500-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-1500-15.json"
+    },
+    {
+      "id": "mean-well-rsp-1500-24",
+      "name": "MEAN WELL RSP-1500-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-1500-24",
+      "recordPath": "equipment/mean-well-rsp-1500-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-1500-24.json"
+    },
+    {
+      "id": "mean-well-rsp-1500-27",
+      "name": "MEAN WELL RSP-1500-27",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-1500-27",
+      "recordPath": "equipment/mean-well-rsp-1500-27.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-1500-27.json"
+    },
+    {
+      "id": "mean-well-rsp-1500-48",
+      "name": "MEAN WELL RSP-1500-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-1500-48",
+      "recordPath": "equipment/mean-well-rsp-1500-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-1500-48.json"
+    },
+    {
+      "id": "mean-well-rsp-1600-12",
+      "name": "MEAN WELL RSP-1600-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-1600-12",
+      "recordPath": "equipment/mean-well-rsp-1600-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-1600-12.json"
+    },
+    {
+      "id": "mean-well-rsp-1600-24",
+      "name": "MEAN WELL RSP-1600-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-1600-24",
+      "recordPath": "equipment/mean-well-rsp-1600-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-1600-24.json"
+    },
+    {
+      "id": "mean-well-rsp-1600-27",
+      "name": "MEAN WELL RSP-1600-27",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-1600-27",
+      "recordPath": "equipment/mean-well-rsp-1600-27.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-1600-27.json"
+    },
+    {
+      "id": "mean-well-rsp-1600-36",
+      "name": "MEAN WELL RSP-1600-36",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-1600-36",
+      "recordPath": "equipment/mean-well-rsp-1600-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-1600-36.json"
+    },
+    {
+      "id": "mean-well-rsp-1600-48",
+      "name": "MEAN WELL RSP-1600-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-1600-48",
+      "recordPath": "equipment/mean-well-rsp-1600-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-1600-48.json"
+    },
+    {
+      "id": "mean-well-rsp-200-2-5",
+      "name": "MEAN WELL RSP-200-2.5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-200-2-5",
+      "recordPath": "equipment/mean-well-rsp-200-2-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-200-2-5.json"
+    },
+    {
+      "id": "mean-well-rsp-200-3-3",
+      "name": "MEAN WELL RSP-200-3.3",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-200-3-3",
+      "recordPath": "equipment/mean-well-rsp-200-3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-200-3-3.json"
+    },
+    {
+      "id": "mean-well-rsp-200-4",
+      "name": "MEAN WELL RSP-200-4",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-200-4",
+      "recordPath": "equipment/mean-well-rsp-200-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-200-4.json"
+    },
+    {
+      "id": "mean-well-rsp-200-5",
+      "name": "MEAN WELL RSP-200-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-200-5",
+      "recordPath": "equipment/mean-well-rsp-200-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-200-5.json"
+    },
+    {
+      "id": "mean-well-rsp-200-7-5",
+      "name": "MEAN WELL RSP-200-7.5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-200-7-5",
+      "recordPath": "equipment/mean-well-rsp-200-7-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-200-7-5.json"
+    },
+    {
+      "id": "mean-well-rsp-200-12",
+      "name": "MEAN WELL RSP-200-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-200-12",
+      "recordPath": "equipment/mean-well-rsp-200-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-200-12.json"
+    },
+    {
+      "id": "mean-well-rsp-200-13-5",
+      "name": "MEAN WELL RSP-200-13.5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-200-13-5",
+      "recordPath": "equipment/mean-well-rsp-200-13-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-200-13-5.json"
+    },
+    {
+      "id": "mean-well-rsp-200-15",
+      "name": "MEAN WELL RSP-200-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-200-15",
+      "recordPath": "equipment/mean-well-rsp-200-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-200-15.json"
+    },
+    {
+      "id": "mean-well-rsp-200-24",
+      "name": "MEAN WELL RSP-200-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-200-24",
+      "recordPath": "equipment/mean-well-rsp-200-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-200-24.json"
+    },
+    {
+      "id": "mean-well-rsp-200-27",
+      "name": "MEAN WELL RSP-200-27",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-200-27",
+      "recordPath": "equipment/mean-well-rsp-200-27.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-200-27.json"
+    },
+    {
+      "id": "mean-well-rsp-200-36",
+      "name": "MEAN WELL RSP-200-36",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-200-36",
+      "recordPath": "equipment/mean-well-rsp-200-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-200-36.json"
+    },
+    {
+      "id": "mean-well-rsp-200-48",
+      "name": "MEAN WELL RSP-200-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-200-48",
+      "recordPath": "equipment/mean-well-rsp-200-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-200-48.json"
+    },
+    {
+      "id": "mean-well-rsp-2000-12",
+      "name": "MEAN WELL RSP-2000-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-2000-12",
+      "recordPath": "equipment/mean-well-rsp-2000-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-2000-12.json"
+    },
+    {
+      "id": "mean-well-rsp-2000-24",
+      "name": "MEAN WELL RSP-2000-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-2000-24",
+      "recordPath": "equipment/mean-well-rsp-2000-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-2000-24.json"
+    },
+    {
+      "id": "mean-well-rsp-2000-48",
+      "name": "MEAN WELL RSP-2000-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-2000-48",
+      "recordPath": "equipment/mean-well-rsp-2000-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-2000-48.json"
+    },
+    {
+      "id": "mean-well-rsp-2400-12",
+      "name": "MEAN WELL RSP-2400-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP",
+        "IGES"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-2400-12",
+      "recordPath": "equipment/mean-well-rsp-2400-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-2400-12.json"
+    },
+    {
+      "id": "mean-well-rsp-2400-24",
+      "name": "MEAN WELL RSP-2400-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP",
+        "IGES"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-2400-24",
+      "recordPath": "equipment/mean-well-rsp-2400-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-2400-24.json"
+    },
+    {
+      "id": "mean-well-rsp-2400-48",
+      "name": "MEAN WELL RSP-2400-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP",
+        "IGES"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-2400-48",
+      "recordPath": "equipment/mean-well-rsp-2400-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-2400-48.json"
+    },
+    {
+      "id": "mean-well-rsp-3000-12",
+      "name": "MEAN WELL RSP-3000-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-3000-12",
+      "recordPath": "equipment/mean-well-rsp-3000-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-3000-12.json"
+    },
+    {
+      "id": "mean-well-rsp-3000-24",
+      "name": "MEAN WELL RSP-3000-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-3000-24",
+      "recordPath": "equipment/mean-well-rsp-3000-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-3000-24.json"
+    },
+    {
+      "id": "mean-well-rsp-3000-48",
+      "name": "MEAN WELL RSP-3000-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-3000-48",
+      "recordPath": "equipment/mean-well-rsp-3000-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-3000-48.json"
+    },
+    {
+      "id": "mean-well-rsp-320-2-5",
+      "name": "MEAN WELL RSP-320-2.5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-320-2-5",
+      "recordPath": "equipment/mean-well-rsp-320-2-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-320-2-5.json"
+    },
+    {
+      "id": "mean-well-rsp-320-3-3",
+      "name": "MEAN WELL RSP-320-3.3",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-320-3-3",
+      "recordPath": "equipment/mean-well-rsp-320-3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-320-3-3.json"
+    },
+    {
+      "id": "mean-well-rsp-320-4",
+      "name": "MEAN WELL RSP-320-4",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-320-4",
+      "recordPath": "equipment/mean-well-rsp-320-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-320-4.json"
+    },
+    {
+      "id": "mean-well-rsp-320-5",
+      "name": "MEAN WELL RSP-320-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-320-5",
+      "recordPath": "equipment/mean-well-rsp-320-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-320-5.json"
+    },
+    {
+      "id": "mean-well-rsp-320-7-5",
+      "name": "MEAN WELL RSP-320-7.5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-320-7-5",
+      "recordPath": "equipment/mean-well-rsp-320-7-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-320-7-5.json"
+    },
+    {
+      "id": "mean-well-rsp-320-12",
+      "name": "MEAN WELL RSP-320-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-320-12",
+      "recordPath": "equipment/mean-well-rsp-320-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-320-12.json"
+    },
+    {
+      "id": "mean-well-rsp-320-13-5",
+      "name": "MEAN WELL RSP-320-13.5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-320-13-5",
+      "recordPath": "equipment/mean-well-rsp-320-13-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-320-13-5.json"
+    },
+    {
+      "id": "mean-well-rsp-320-15",
+      "name": "MEAN WELL RSP-320-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-320-15",
+      "recordPath": "equipment/mean-well-rsp-320-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-320-15.json"
+    },
+    {
+      "id": "mean-well-rsp-320-24",
+      "name": "MEAN WELL RSP-320-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-320-24",
+      "recordPath": "equipment/mean-well-rsp-320-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-320-24.json"
+    },
+    {
+      "id": "mean-well-rsp-320-27",
+      "name": "MEAN WELL RSP-320-27",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-320-27",
+      "recordPath": "equipment/mean-well-rsp-320-27.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-320-27.json"
+    },
+    {
+      "id": "mean-well-rsp-320-36",
+      "name": "MEAN WELL RSP-320-36",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-320-36",
+      "recordPath": "equipment/mean-well-rsp-320-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-320-36.json"
+    },
+    {
+      "id": "mean-well-rsp-320-48",
+      "name": "MEAN WELL RSP-320-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-320-48",
+      "recordPath": "equipment/mean-well-rsp-320-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-320-48.json"
+    },
+    {
+      "id": "mean-well-rsp-500-3-3",
+      "name": "MEAN WELL RSP-500-3.3",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-500-3-3",
+      "recordPath": "equipment/mean-well-rsp-500-3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-500-3-3.json"
+    },
+    {
+      "id": "mean-well-rsp-500-4",
+      "name": "MEAN WELL RSP-500-4",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-500-4",
+      "recordPath": "equipment/mean-well-rsp-500-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-500-4.json"
+    },
+    {
+      "id": "mean-well-rsp-500-5",
+      "name": "MEAN WELL RSP-500-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-500-5",
+      "recordPath": "equipment/mean-well-rsp-500-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-500-5.json"
+    },
+    {
+      "id": "mean-well-rsp-500-12",
+      "name": "MEAN WELL RSP-500-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-500-12",
+      "recordPath": "equipment/mean-well-rsp-500-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-500-12.json"
+    },
+    {
+      "id": "mean-well-rsp-500-15",
+      "name": "MEAN WELL RSP-500-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-500-15",
+      "recordPath": "equipment/mean-well-rsp-500-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-500-15.json"
+    },
+    {
+      "id": "mean-well-rsp-500-24",
+      "name": "MEAN WELL RSP-500-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-500-24",
+      "recordPath": "equipment/mean-well-rsp-500-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-500-24.json"
+    },
+    {
+      "id": "mean-well-rsp-500-27",
+      "name": "MEAN WELL RSP-500-27",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-500-27",
+      "recordPath": "equipment/mean-well-rsp-500-27.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-500-27.json"
+    },
+    {
+      "id": "mean-well-rsp-500-48",
+      "name": "MEAN WELL RSP-500-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-500-48",
+      "recordPath": "equipment/mean-well-rsp-500-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-500-48.json"
+    },
+    {
+      "id": "mean-well-rsp-75-3-3",
+      "name": "MEAN WELL RSP-75-3.3",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-75-3-3",
+      "recordPath": "equipment/mean-well-rsp-75-3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-75-3-3.json"
+    },
+    {
+      "id": "mean-well-rsp-75-5",
+      "name": "MEAN WELL RSP-75-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-75-5",
+      "recordPath": "equipment/mean-well-rsp-75-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-75-5.json"
+    },
+    {
+      "id": "mean-well-rsp-75-7-5",
+      "name": "MEAN WELL RSP-75-7.5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-75-7-5",
+      "recordPath": "equipment/mean-well-rsp-75-7-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-75-7-5.json"
+    },
+    {
+      "id": "mean-well-rsp-75-12",
+      "name": "MEAN WELL RSP-75-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-75-12",
+      "recordPath": "equipment/mean-well-rsp-75-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-75-12.json"
+    },
+    {
+      "id": "mean-well-rsp-75-13-5",
+      "name": "MEAN WELL RSP-75-13.5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-75-13-5",
+      "recordPath": "equipment/mean-well-rsp-75-13-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-75-13-5.json"
+    },
+    {
+      "id": "mean-well-rsp-75-15",
+      "name": "MEAN WELL RSP-75-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-75-15",
+      "recordPath": "equipment/mean-well-rsp-75-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-75-15.json"
+    },
+    {
+      "id": "mean-well-rsp-75-24",
+      "name": "MEAN WELL RSP-75-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-75-24",
+      "recordPath": "equipment/mean-well-rsp-75-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-75-24.json"
+    },
+    {
+      "id": "mean-well-rsp-75-27",
+      "name": "MEAN WELL RSP-75-27",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-75-27",
+      "recordPath": "equipment/mean-well-rsp-75-27.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-75-27.json"
+    },
+    {
+      "id": "mean-well-rsp-75-48",
+      "name": "MEAN WELL RSP-75-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-75-48",
+      "recordPath": "equipment/mean-well-rsp-75-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-75-48.json"
+    },
+    {
+      "id": "mean-well-rsp-750-5",
+      "name": "MEAN WELL RSP-750-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-750-5",
+      "recordPath": "equipment/mean-well-rsp-750-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-750-5.json"
+    },
+    {
+      "id": "mean-well-rsp-750-12",
+      "name": "MEAN WELL RSP-750-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-750-12",
+      "recordPath": "equipment/mean-well-rsp-750-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-750-12.json"
+    },
+    {
+      "id": "mean-well-rsp-750-15",
+      "name": "MEAN WELL RSP-750-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-750-15",
+      "recordPath": "equipment/mean-well-rsp-750-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-750-15.json"
+    },
+    {
+      "id": "mean-well-rsp-750-24",
+      "name": "MEAN WELL RSP-750-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-750-24",
+      "recordPath": "equipment/mean-well-rsp-750-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-750-24.json"
+    },
+    {
+      "id": "mean-well-rsp-750-27",
+      "name": "MEAN WELL RSP-750-27",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-750-27",
+      "recordPath": "equipment/mean-well-rsp-750-27.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-750-27.json"
+    },
+    {
+      "id": "mean-well-rsp-750-48",
+      "name": "MEAN WELL RSP-750-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rsp-750-48",
+      "recordPath": "equipment/mean-well-rsp-750-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rsp-750-48.json"
+    },
+    {
+      "id": "mean-well-rs-100-3-3",
+      "name": "MEAN WELL RS-100-3.3",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-100-3-3",
+      "recordPath": "equipment/mean-well-rs-100-3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-100-3-3.json"
+    },
+    {
+      "id": "mean-well-rs-100-5",
+      "name": "MEAN WELL RS-100-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-100-5",
+      "recordPath": "equipment/mean-well-rs-100-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-100-5.json"
+    },
+    {
+      "id": "mean-well-rs-100-12",
+      "name": "MEAN WELL RS-100-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-100-12",
+      "recordPath": "equipment/mean-well-rs-100-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-100-12.json"
+    },
+    {
+      "id": "mean-well-rs-100-15",
+      "name": "MEAN WELL RS-100-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-100-15",
+      "recordPath": "equipment/mean-well-rs-100-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-100-15.json"
+    },
+    {
+      "id": "mean-well-rs-100-24",
+      "name": "MEAN WELL RS-100-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-100-24",
+      "recordPath": "equipment/mean-well-rs-100-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-100-24.json"
+    },
+    {
+      "id": "mean-well-rs-100-48",
+      "name": "MEAN WELL RS-100-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-100-48",
+      "recordPath": "equipment/mean-well-rs-100-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-100-48.json"
+    },
+    {
+      "id": "mean-well-rs-15-3-3",
+      "name": "MEAN WELL RS-15-3.3",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-15-3-3",
+      "recordPath": "equipment/mean-well-rs-15-3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-15-3-3.json"
+    },
+    {
+      "id": "mean-well-rs-15-5",
+      "name": "MEAN WELL RS-15-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-15-5",
+      "recordPath": "equipment/mean-well-rs-15-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-15-5.json"
+    },
+    {
+      "id": "mean-well-rs-15-12",
+      "name": "MEAN WELL RS-15-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-15-12",
+      "recordPath": "equipment/mean-well-rs-15-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-15-12.json"
+    },
+    {
+      "id": "mean-well-rs-15-15",
+      "name": "MEAN WELL RS-15-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-15-15",
+      "recordPath": "equipment/mean-well-rs-15-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-15-15.json"
+    },
+    {
+      "id": "mean-well-rs-15-24",
+      "name": "MEAN WELL RS-15-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-15-24",
+      "recordPath": "equipment/mean-well-rs-15-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-15-24.json"
+    },
+    {
+      "id": "mean-well-rs-15-48",
+      "name": "MEAN WELL RS-15-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-15-48",
+      "recordPath": "equipment/mean-well-rs-15-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-15-48.json"
+    },
+    {
+      "id": "mean-well-rs-150-3-3",
+      "name": "MEAN WELL RS-150-3.3",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-150-3-3",
+      "recordPath": "equipment/mean-well-rs-150-3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-150-3-3.json"
+    },
+    {
+      "id": "mean-well-rs-150-5",
+      "name": "MEAN WELL RS-150-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-150-5",
+      "recordPath": "equipment/mean-well-rs-150-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-150-5.json"
+    },
+    {
+      "id": "mean-well-rs-150-12",
+      "name": "MEAN WELL RS-150-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-150-12",
+      "recordPath": "equipment/mean-well-rs-150-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-150-12.json"
+    },
+    {
+      "id": "mean-well-rs-150-15",
+      "name": "MEAN WELL RS-150-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-150-15",
+      "recordPath": "equipment/mean-well-rs-150-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-150-15.json"
+    },
+    {
+      "id": "mean-well-rs-150-24",
+      "name": "MEAN WELL RS-150-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-150-24",
+      "recordPath": "equipment/mean-well-rs-150-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-150-24.json"
+    },
+    {
+      "id": "mean-well-rs-150-48",
+      "name": "MEAN WELL RS-150-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-150-48",
+      "recordPath": "equipment/mean-well-rs-150-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-150-48.json"
+    },
+    {
+      "id": "mean-well-rs-25-3-3",
+      "name": "MEAN WELL RS-25-3.3",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-25-3-3",
+      "recordPath": "equipment/mean-well-rs-25-3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-25-3-3.json"
+    },
+    {
+      "id": "mean-well-rs-25-5",
+      "name": "MEAN WELL RS-25-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-25-5",
+      "recordPath": "equipment/mean-well-rs-25-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-25-5.json"
+    },
+    {
+      "id": "mean-well-rs-25-12",
+      "name": "MEAN WELL RS-25-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-25-12",
+      "recordPath": "equipment/mean-well-rs-25-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-25-12.json"
+    },
+    {
+      "id": "mean-well-rs-25-15",
+      "name": "MEAN WELL RS-25-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-25-15",
+      "recordPath": "equipment/mean-well-rs-25-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-25-15.json"
+    },
+    {
+      "id": "mean-well-rs-25-24",
+      "name": "MEAN WELL RS-25-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-25-24",
+      "recordPath": "equipment/mean-well-rs-25-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-25-24.json"
+    },
+    {
+      "id": "mean-well-rs-25-48",
+      "name": "MEAN WELL RS-25-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-25-48",
+      "recordPath": "equipment/mean-well-rs-25-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-25-48.json"
+    },
+    {
+      "id": "mean-well-rs-35-3-3",
+      "name": "MEAN WELL RS-35-3.3",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-35-3-3",
+      "recordPath": "equipment/mean-well-rs-35-3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-35-3-3.json"
+    },
+    {
+      "id": "mean-well-rs-35-5",
+      "name": "MEAN WELL RS-35-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-35-5",
+      "recordPath": "equipment/mean-well-rs-35-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-35-5.json"
+    },
+    {
+      "id": "mean-well-rs-35-12",
+      "name": "MEAN WELL RS-35-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-35-12",
+      "recordPath": "equipment/mean-well-rs-35-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-35-12.json"
+    },
+    {
+      "id": "mean-well-rs-35-15",
+      "name": "MEAN WELL RS-35-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-35-15",
+      "recordPath": "equipment/mean-well-rs-35-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-35-15.json"
+    },
+    {
+      "id": "mean-well-rs-35-24",
+      "name": "MEAN WELL RS-35-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-35-24",
+      "recordPath": "equipment/mean-well-rs-35-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-35-24.json"
+    },
+    {
+      "id": "mean-well-rs-35-48",
+      "name": "MEAN WELL RS-35-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-35-48",
+      "recordPath": "equipment/mean-well-rs-35-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-35-48.json"
+    },
+    {
+      "id": "mean-well-rs-50-3-3",
+      "name": "MEAN WELL RS-50-3.3",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-50-3-3",
+      "recordPath": "equipment/mean-well-rs-50-3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-50-3-3.json"
+    },
+    {
+      "id": "mean-well-rs-50-5",
+      "name": "MEAN WELL RS-50-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-50-5",
+      "recordPath": "equipment/mean-well-rs-50-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-50-5.json"
+    },
+    {
+      "id": "mean-well-rs-50-12",
+      "name": "MEAN WELL RS-50-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-50-12",
+      "recordPath": "equipment/mean-well-rs-50-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-50-12.json"
+    },
+    {
+      "id": "mean-well-rs-50-15",
+      "name": "MEAN WELL RS-50-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-50-15",
+      "recordPath": "equipment/mean-well-rs-50-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-50-15.json"
+    },
+    {
+      "id": "mean-well-rs-50-24",
+      "name": "MEAN WELL RS-50-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-50-24",
+      "recordPath": "equipment/mean-well-rs-50-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-50-24.json"
+    },
+    {
+      "id": "mean-well-rs-50-48",
+      "name": "MEAN WELL RS-50-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-50-48",
+      "recordPath": "equipment/mean-well-rs-50-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-50-48.json"
+    },
+    {
+      "id": "mean-well-rs-75-3-3",
+      "name": "MEAN WELL RS-75-3.3",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-75-3-3",
+      "recordPath": "equipment/mean-well-rs-75-3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-75-3-3.json"
+    },
+    {
+      "id": "mean-well-rs-75-5",
+      "name": "MEAN WELL RS-75-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-75-5",
+      "recordPath": "equipment/mean-well-rs-75-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-75-5.json"
+    },
+    {
+      "id": "mean-well-rs-75-12",
+      "name": "MEAN WELL RS-75-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-75-12",
+      "recordPath": "equipment/mean-well-rs-75-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-75-12.json"
+    },
+    {
+      "id": "mean-well-rs-75-15",
+      "name": "MEAN WELL RS-75-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-75-15",
+      "recordPath": "equipment/mean-well-rs-75-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-75-15.json"
+    },
+    {
+      "id": "mean-well-rs-75-24",
+      "name": "MEAN WELL RS-75-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-75-24",
+      "recordPath": "equipment/mean-well-rs-75-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-75-24.json"
+    },
+    {
+      "id": "mean-well-rs-75-48",
+      "name": "MEAN WELL RS-75-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-rs-75-48",
+      "recordPath": "equipment/mean-well-rs-75-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-rs-75-48.json"
+    },
+    {
+      "id": "mean-well-hrp-100-3-3",
+      "name": "MEAN WELL HRP-100-3.3",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-100-3-3",
+      "recordPath": "equipment/mean-well-hrp-100-3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-100-3-3.json"
+    },
+    {
+      "id": "mean-well-hrp-100-5",
+      "name": "MEAN WELL HRP-100-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-100-5",
+      "recordPath": "equipment/mean-well-hrp-100-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-100-5.json"
+    },
+    {
+      "id": "mean-well-hrp-100-7-5",
+      "name": "MEAN WELL HRP-100-7.5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-100-7-5",
+      "recordPath": "equipment/mean-well-hrp-100-7-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-100-7-5.json"
+    },
+    {
+      "id": "mean-well-hrp-100-12",
+      "name": "MEAN WELL HRP-100-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-100-12",
+      "recordPath": "equipment/mean-well-hrp-100-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-100-12.json"
+    },
+    {
+      "id": "mean-well-hrp-100-15",
+      "name": "MEAN WELL HRP-100-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-100-15",
+      "recordPath": "equipment/mean-well-hrp-100-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-100-15.json"
+    },
+    {
+      "id": "mean-well-hrp-100-24",
+      "name": "MEAN WELL HRP-100-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-100-24",
+      "recordPath": "equipment/mean-well-hrp-100-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-100-24.json"
+    },
+    {
+      "id": "mean-well-hrp-100-36",
+      "name": "MEAN WELL HRP-100-36",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-100-36",
+      "recordPath": "equipment/mean-well-hrp-100-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-100-36.json"
+    },
+    {
+      "id": "mean-well-hrp-100-48",
+      "name": "MEAN WELL HRP-100-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-100-48",
+      "recordPath": "equipment/mean-well-hrp-100-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-100-48.json"
+    },
+    {
+      "id": "mean-well-hrp-150-3-3",
+      "name": "MEAN WELL HRP-150-3.3",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-150-3-3",
+      "recordPath": "equipment/mean-well-hrp-150-3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-150-3-3.json"
+    },
+    {
+      "id": "mean-well-hrp-150-5",
+      "name": "MEAN WELL HRP-150-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-150-5",
+      "recordPath": "equipment/mean-well-hrp-150-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-150-5.json"
+    },
+    {
+      "id": "mean-well-hrp-150-7-5",
+      "name": "MEAN WELL HRP-150-7.5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-150-7-5",
+      "recordPath": "equipment/mean-well-hrp-150-7-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-150-7-5.json"
+    },
+    {
+      "id": "mean-well-hrp-150-12",
+      "name": "MEAN WELL HRP-150-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-150-12",
+      "recordPath": "equipment/mean-well-hrp-150-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-150-12.json"
+    },
+    {
+      "id": "mean-well-hrp-150-15",
+      "name": "MEAN WELL HRP-150-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-150-15",
+      "recordPath": "equipment/mean-well-hrp-150-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-150-15.json"
+    },
+    {
+      "id": "mean-well-hrp-150-24",
+      "name": "MEAN WELL HRP-150-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-150-24",
+      "recordPath": "equipment/mean-well-hrp-150-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-150-24.json"
+    },
+    {
+      "id": "mean-well-hrp-150-36",
+      "name": "MEAN WELL HRP-150-36",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-150-36",
+      "recordPath": "equipment/mean-well-hrp-150-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-150-36.json"
+    },
+    {
+      "id": "mean-well-hrp-150-48",
+      "name": "MEAN WELL HRP-150-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-150-48",
+      "recordPath": "equipment/mean-well-hrp-150-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-150-48.json"
+    },
+    {
+      "id": "mean-well-hrp-150n3-12",
+      "name": "MEAN WELL HRP-150N3-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-150n3-12",
+      "recordPath": "equipment/mean-well-hrp-150n3-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-150n3-12.json"
+    },
+    {
+      "id": "mean-well-hrp-150n3-24",
+      "name": "MEAN WELL HRP-150N3-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-150n3-24",
+      "recordPath": "equipment/mean-well-hrp-150n3-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-150n3-24.json"
+    },
+    {
+      "id": "mean-well-hrp-150n3-36",
+      "name": "MEAN WELL HRP-150N3-36",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-150n3-36",
+      "recordPath": "equipment/mean-well-hrp-150n3-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-150n3-36.json"
+    },
+    {
+      "id": "mean-well-hrp-150n3-48",
+      "name": "MEAN WELL HRP-150N3-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-150n3-48",
+      "recordPath": "equipment/mean-well-hrp-150n3-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-150n3-48.json"
+    },
+    {
+      "id": "mean-well-hrp-200-3-3",
+      "name": "MEAN WELL HRP-200-3.3",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-200-3-3",
+      "recordPath": "equipment/mean-well-hrp-200-3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-200-3-3.json"
+    },
+    {
+      "id": "mean-well-hrp-200-5",
+      "name": "MEAN WELL HRP-200-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-200-5",
+      "recordPath": "equipment/mean-well-hrp-200-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-200-5.json"
+    },
+    {
+      "id": "mean-well-hrp-200-7-5",
+      "name": "MEAN WELL HRP-200-7.5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-200-7-5",
+      "recordPath": "equipment/mean-well-hrp-200-7-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-200-7-5.json"
+    },
+    {
+      "id": "mean-well-hrp-200-12",
+      "name": "MEAN WELL HRP-200-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-200-12",
+      "recordPath": "equipment/mean-well-hrp-200-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-200-12.json"
+    },
+    {
+      "id": "mean-well-hrp-200-15",
+      "name": "MEAN WELL HRP-200-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-200-15",
+      "recordPath": "equipment/mean-well-hrp-200-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-200-15.json"
+    },
+    {
+      "id": "mean-well-hrp-200-24",
+      "name": "MEAN WELL HRP-200-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-200-24",
+      "recordPath": "equipment/mean-well-hrp-200-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-200-24.json"
+    },
+    {
+      "id": "mean-well-hrp-200-36",
+      "name": "MEAN WELL HRP-200-36",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-200-36",
+      "recordPath": "equipment/mean-well-hrp-200-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-200-36.json"
+    },
+    {
+      "id": "mean-well-hrp-200-48",
+      "name": "MEAN WELL HRP-200-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-200-48",
+      "recordPath": "equipment/mean-well-hrp-200-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-200-48.json"
+    },
+    {
+      "id": "mean-well-hrp-300-3-3",
+      "name": "MEAN WELL HRP-300-3.3",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-300-3-3",
+      "recordPath": "equipment/mean-well-hrp-300-3-3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-300-3-3.json"
+    },
+    {
+      "id": "mean-well-hrp-300-5",
+      "name": "MEAN WELL HRP-300-5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-300-5",
+      "recordPath": "equipment/mean-well-hrp-300-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-300-5.json"
+    },
+    {
+      "id": "mean-well-hrp-300-7-5",
+      "name": "MEAN WELL HRP-300-7.5",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-300-7-5",
+      "recordPath": "equipment/mean-well-hrp-300-7-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-300-7-5.json"
+    },
+    {
+      "id": "mean-well-hrp-300-12",
+      "name": "MEAN WELL HRP-300-12",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-300-12",
+      "recordPath": "equipment/mean-well-hrp-300-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-300-12.json"
+    },
+    {
+      "id": "mean-well-hrp-300-15",
+      "name": "MEAN WELL HRP-300-15",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-300-15",
+      "recordPath": "equipment/mean-well-hrp-300-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-300-15.json"
+    },
+    {
+      "id": "mean-well-hrp-300-24",
+      "name": "MEAN WELL HRP-300-24",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-300-24",
+      "recordPath": "equipment/mean-well-hrp-300-24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-300-24.json"
+    },
+    {
+      "id": "mean-well-hrp-300-36",
+      "name": "MEAN WELL HRP-300-36",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-300-36",
+      "recordPath": "equipment/mean-well-hrp-300-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-300-36.json"
+    },
+    {
+      "id": "mean-well-hrp-300-48",
+      "name": "MEAN WELL HRP-300-48",
+      "manufacturer": "MEAN WELL",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mean-well-hrp-300-48",
+      "recordPath": "equipment/mean-well-hrp-300-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mean-well-hrp-300-48.json"
+    }
+  ]
+}

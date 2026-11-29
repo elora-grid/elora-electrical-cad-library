@@ -7,7 +7,7 @@ Official SmartShunt dimensional CAD. Exact voltage, power, hardware generation a
 - Category: Battery storage & PCS
 - Entry type: family
 - Part number: Select exact configuration
-- Formats: STEP, PDF
+- Formats: STEP, PDF, DXF
 - Discovery markets: US, AU, Global
 - Access: direct
 - Checked: 2026-10-28T05:56:51.745742+00:00
@@ -22,12 +22,12 @@ Choose the exact drawing configuration and revision; related files are not inter
 - Manufacturer: Victron Energy
 - Resource type: Product family
 - Standards: IEC 61010
-- Listed file formats: STEP, PDF
-- Listed files: 16
+- Listed file formats: STEP, PDF, DXF
+- Listed files: 20
 - Available previews: 8 drawing previews; 8 interactive model variants
 - Recorded revisions: 00, 01, 05
 - Source checked: 2026-10-28
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free CAD Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
@@ -83,6 +83,10 @@ Related GA references provide equipment context; a related category does not est
 - DimensionDrawing-SmartShunt500A50mV-IP65.pdf: public (public\_original); delivered format PDF, contained formats PDF.
 - SmartShunt-1000A50mV.pdf: public (public\_original); delivered format PDF, contained formats PDF.
 - SmartShunt-2000A50mV.pdf: public (public\_original); delivered format PDF, contained formats PDF.
+- Dimension-Drawing-SmartShunt-300A-3D.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
+- Dimension-Drawing-SmartShunt-300A-IP65-3D.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
+- DimensionDrawing-SmartShunt-500A50mV-3D.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
+- DimensionDrawing-SmartShunt500A50mV-IP65-3D.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
@@ -422,5 +426,89 @@ Public originals and reviewed equivalents need no account. Exclusive conversions
 - [Rights evidence](https://www.victronenergy.com/p/legal-notice)
 - Delivery: original; PDF; 639611 bytes
 - Delivery SHA-256: f47822ef5f55fa87e7f61eb3c6e5e97428b82f5b8d7828ce6523d0e0a1c00775
+
+### Dimension-Drawing-SmartShunt-300A-3D.dxf
+
+- Format: DXF
+- Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original 3D model (Dimension-Drawing-SmartShunt-300A-3D.STEP).
+- [Official source](https://www.victronenergy.com/upload/documents/Dimension-Drawing-SmartShunt-300A-3D.STEP)
+- Site download: unavailable; use the official source or Request CAD on the equipment page.
+- Redistribution: unknown
+- Original SHA-256: d2977551c63f8341d0524bffaf5425549caa16f106c62e70a2083012d5b0f8ae
+- Original bytes: 1937939
+- Revision: 00
+- Retrieved: 2026-10-13
+- Hosting basis: no-explicit-prohibition; reviewed 2026-10-14T02:47:39.871680+00:00
+- Hosting attribution: Victron Energy
+- [Hosting evidence](https://www.victronenergy.com/battery-monitors/smart-battery-shunt)
+- Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
+- [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
+- [Rights evidence](https://www.victronenergy.com/)
+- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- Delivery: converted; DXF; 209703 bytes
+- Delivery SHA-256: 2d388a1355db8e7d11388f2c854bbd9073dc3d8ba156209a7c4418dc1ff82048
+
+### Dimension-Drawing-SmartShunt-300A-IP65-3D.dxf
+
+- Format: DXF
+- Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original 3D model (Dimension-Drawing-SmartShunt-300A-IP65-3D.STEP).
+- [Official source](https://www.victronenergy.com/upload/documents/Dimension-Drawing-SmartShunt-300A-IP65-3D.STEP)
+- Site download: unavailable; use the official source or Request CAD on the equipment page.
+- Redistribution: unknown
+- Original SHA-256: 2b5189d93617152d5e7b584579521c9f00dc772932668f4037008db17365029a
+- Original bytes: 6718456
+- Revision: 00
+- Retrieved: 2026-10-13
+- Hosting basis: no-explicit-prohibition; reviewed 2026-10-14T02:47:39.871680+00:00
+- Hosting attribution: Victron Energy
+- [Hosting evidence](https://www.victronenergy.com/battery-monitors/smart-battery-shunt)
+- Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
+- [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
+- [Rights evidence](https://www.victronenergy.com/)
+- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- Delivery: converted; DXF; 368130 bytes
+- Delivery SHA-256: 62b229370762ebee77eae98dde5ce58958fa68ddd176bdbbdd8ed8e7a707e89d
+
+### DimensionDrawing-SmartShunt-500A50mV-3D.dxf
+
+- Format: DXF
+- Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original 3D model (DimensionDrawing-SmartShunt-500A50mV-3D.STEP).
+- [Official source](https://www.victronenergy.com/upload/documents/DimensionDrawing-SmartShunt-500A50mV-3D.STEP)
+- Site download: unavailable; use the official source or Request CAD on the equipment page.
+- Redistribution: unknown
+- Original SHA-256: ac02f79818ae02e753af45e311daccaff396c4335aa3663ed55d2b01aef79aad
+- Original bytes: 1916119
+- Revision: 01
+- Retrieved: 2026-10-13
+- Hosting basis: no-explicit-prohibition; reviewed 2026-10-14T02:47:39.871680+00:00
+- Hosting attribution: Victron Energy
+- [Hosting evidence](https://www.victronenergy.com/battery-monitors/smart-battery-shunt)
+- Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
+- [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
+- [Rights evidence](https://www.victronenergy.com/)
+- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- Delivery: converted; DXF; 330374 bytes
+- Delivery SHA-256: 3f54d1cc866a205ef175e0bb45e392f498f6852254e141a7a05f5680168c37da
+
+### DimensionDrawing-SmartShunt500A50mV-IP65-3D.dxf
+
+- Format: DXF
+- Purpose: DXF 2D views (front, top and side) projected from the manufacturer's original 3D model (DimensionDrawing-SmartShunt500A50mV-IP65-3D.STEP).
+- [Official source](https://www.victronenergy.com/upload/documents/DimensionDrawing-SmartShunt500A50mV-IP65-3D.STEP)
+- Site download: unavailable; use the official source or Request CAD on the equipment page.
+- Redistribution: unknown
+- Original SHA-256: 987c9112a6b41bc436ff28e217c8c6abae92c8411d99655a59071489d99bd9fa
+- Original bytes: 6663148
+- Revision: 05
+- Retrieved: 2026-10-13
+- Hosting basis: no-explicit-prohibition; reviewed 2026-10-14T02:47:39.871680+00:00
+- Hosting attribution: Victron Energy
+- [Hosting evidence](https://www.victronenergy.com/battery-monitors/smart-battery-shunt)
+- Rights review: Reviewed official download/source pages, linked notices and available archive notices. No explicit prohibition on publishing this acquired CAD was identified. Redistribution permission remains unconfirmed; no licence is asserted. Linked terms govern product sales, software supplied with products and confidential buyer information; no explicit prohibition for public CAD downloads was identified.
+- [Rights evidence](https://www.victronenergy.com/communication-centres/cerbo-gx)
+- [Rights evidence](https://www.victronenergy.com/)
+- [Rights evidence](https://www.victronenergy.com/upload/documents/VICTRON-ENERGY-B.V.-TERMS-&-CONDITIONS-OF-SALE.pdf)
+- Delivery: converted; DXF; 719935 bytes
+- Delivery SHA-256: 36f8499658df52b7b8bc0f12abc76a16c1cc516660a84c3d6d15cd53d7b87973
 
 Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

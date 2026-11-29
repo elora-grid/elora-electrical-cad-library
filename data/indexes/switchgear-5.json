@@ -1183,7 +1183,8 @@
       "manufacturer": "ABB",
       "drawingNumber": "OT100-125F6.STP",
       "formats": [
-        "STEP"
+        "STEP",
+        "DWG"
       ],
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-ot100-125f6-10b399198a",
       "recordPath": "equipment/abb-ot100-125f6-10b399198a.md",
@@ -1619,7 +1620,8 @@
       "manufacturer": "ABB",
       "drawingNumber": "9AKK108468A2283",
       "formats": [
-        "STEP"
+        "STEP",
+        "DWG"
       ],
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-ot1000-ot1250e03-stp-d0d71c312d",
       "recordPath": "equipment/abb-ot1000-ot1250e03-stp-d0d71c312d.md",

@@ -1,7 +1,7 @@
 {
   "openapi": "3.1.0",
   "info": {
-    "title": "Elora CAD Library agent API",
+    "title": "Elora Equipment Library agent API",
     "version": "1.4.0",
     "description": "Registered free website/API/MCP delivery: up to 60 individual files/formats per personal 24-hour window starting with first admission, subject to 1 GiB hosted bytes per UTC day, shared 10 GiB/UTC day or lower global ceiling, and service limits; delivery may stop earlier. Anonymous trial: 50 public files/512 MiB per UTC day. Website email registration is reusable. Exclusive conversions require a verified account. Existing server-verified active paid plans: 10,000 files per UTC calendar month, not unlimited. No new plan, price or charge. The stated numerical free allowance is 10 times TraceParts Free six CAD models/24h; files and models differ and no blanket superiority is implied. See the sourced qualified comparison extension."
   },
@@ -735,6 +735,257 @@
           }
         }
       }
+    },
+    "/items/{id}/documents": {
+      "get": {
+        "operationId": "getEquipmentDocuments",
+        "summary": "Find hosted datasheets and equipment manuals for an equipment item",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "schema": {
+              "enum": [
+                "agent"
+              ]
+            },
+            "description": "Omit all query parameters for the original complete metadata response. Use agent for a bounded document page."
+          },
+          {
+            "name": "kind",
+            "in": "query",
+            "schema": {
+              "enum": [
+                "datasheet",
+                "manual"
+              ]
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 99999,
+              "default": 1
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "catalogue_version",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "With view=agent: paginated hosted PDFs with model-specific citations, manufacturer sources, checksums and explicit availability. Without query parameters: original complete metadata.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/components/schemas/DocumentPage"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "schema_version": {
+                          "type": "string"
+                        },
+                        "catalogue_version": {
+                          "type": "string"
+                        },
+                        "equipment_id": {
+                          "type": "string"
+                        },
+                        "total": {
+                          "type": "integer"
+                        },
+                        "documents": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "additionalProperties": true
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid filters or pagination.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Equipment was not found in the published catalogue."
+          },
+          "409": {
+            "description": "Catalogue changed; restart pagination.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Service rate limit; honour Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Catalogue temporarily unavailable; retry without claiming missing documents.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/items/{id}/preview": {
+      "get": {
+        "operationId": "getCadItemPreview",
+        "summary": "Read available equipment preview metadata",
+        "description": "Optional published model, drawing and reviewed catalogue-image metadata. Null means no published preview. Existing preview routes enforce their approval and access gates. No CAD downloads, reservations, generation or conversion.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "maxLength": 160,
+              "pattern": "^[a-z0-9_-]+$"
+            }
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "equipment_id",
+                    "model",
+                    "drawing",
+                    "image"
+                  ],
+                  "properties": {
+                    "equipment_id": {
+                      "type": "string"
+                    },
+                    "model": {
+                      "type": [
+                        "object",
+                        "null"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "drawing": {
+                      "type": [
+                        "object",
+                        "null"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "image": {
+                      "type": [
+                        "object",
+                        "null"
+                      ],
+                      "additionalProperties": true
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input; correct parameters",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown or unpublished artifact",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Capacity limit; obey Retry-After",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Temporarily unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {
@@ -827,6 +1078,23 @@
               "catalogue_reference",
               null
             ]
+          },
+          "document_counts": {
+            "type": "object",
+            "properties": {
+              "datasheets": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "manuals": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "datasheets",
+              "manuals"
+            ]
           }
         },
         "required": [
@@ -902,6 +1170,11 @@
           },
           "access": {
             "$ref": "#/components/schemas/Access"
+          },
+          "canonical_url": {
+            "type": "string",
+            "format": "uri",
+            "description": "Absolute canonical Elora equipment page for this published artifact. This is a citation and human review link, not a download URL."
           },
           "download_url": {
             "type": [
@@ -1043,6 +1316,11 @@
               "review_required",
               "unavailable"
             ]
+          },
+          "canonical_url": {
+            "type": "string",
+            "format": "uri",
+            "description": "Absolute canonical Elora equipment page for a resolved published artifact, including a known blocked result. Omitted when the artifact cannot be resolved. Not a download URL."
           },
           "download_url": {
             "type": "string"
@@ -1207,6 +1485,24 @@
                 "type": "string",
                 "pattern": "^[a-f0-9]{64}$",
                 "description": "Identity of the published catalogue. Pass it on subsequent pages; HTTP 409 requires restarting at page 1."
+              },
+              "documents_url": {
+                "type": "string"
+              },
+              "documents": {
+                "type": "array",
+                "maxItems": 10,
+                "items": {
+                  "$ref": "#/components/schemas/EquipmentDocument"
+                },
+                "description": "Datasheets first, then equipment manuals. Available through the existing get_cad_item MCP tool. Empty means none verified in this library."
+              },
+              "documents_total": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "documents_truncated": {
+                "type": "boolean"
               }
             },
             "required": [
@@ -1648,6 +1944,47 @@
           "registered_free_comparison": {
             "type": "object",
             "description": "Sourced numerical registered-free allowance comparison with distinct units and material qualifications."
+          },
+          "equipment_documents": {
+            "type": "object",
+            "properties": {
+              "mcp_tool": {
+                "const": "get_cad_item"
+              },
+              "kinds": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "datasheet",
+                    "manual"
+                  ]
+                }
+              },
+              "max_inline_documents": {
+                "const": 10
+              },
+              "download_access": {
+                "const": "public_static_pdf"
+              },
+              "registration_required": {
+                "const": false
+              },
+              "instructions": {
+                "type": "string"
+              },
+              "mcp_tools": {
+                "type": "object",
+                "description": "Dedicated resource tools in the updated public MCP. Discover tools at runtime; get_cad_item remains compatible."
+              }
+            },
+            "required": [
+              "mcp_tool",
+              "kinds",
+              "max_inline_documents",
+              "download_access",
+              "registration_required",
+              "instructions"
+            ]
           }
         }
       },
@@ -1731,6 +2068,206 @@
           "bytes_remaining",
           "reset"
         ]
+      },
+      "EquipmentSpecification": {
+        "type": "object",
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          },
+          "page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "source_url": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "label",
+          "value",
+          "page",
+          "source_url"
+        ]
+      },
+      "EquipmentDocument": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "datasheet",
+              "manual"
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "manufacturer": {
+            "type": "string"
+          },
+          "canonical_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "download_url": {
+            "type": "string",
+            "format": "uri",
+            "description": "Public hosted PDF. Fetch directly without CAD delivery planning or credentials."
+          },
+          "source_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "bytes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "format": {
+            "const": "PDF"
+          },
+          "page_count": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "revision": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "language": {
+            "type": "string"
+          },
+          "checked_at": {
+            "type": "string"
+          },
+          "access": {
+            "const": "public"
+          },
+          "registration_required": {
+            "const": false
+          },
+          "applicable_equipment_total": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "variant_comparison_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "specifications": {
+            "type": "array",
+            "description": "Only the selected model, with a citation for each rating. Conditions remain in the original PDF.",
+            "items": {
+              "$ref": "#/components/schemas/EquipmentSpecification"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "title",
+          "manufacturer",
+          "canonical_url",
+          "download_url",
+          "source_url",
+          "sha256",
+          "bytes",
+          "format",
+          "page_count",
+          "revision",
+          "language",
+          "checked_at",
+          "access",
+          "registration_required",
+          "applicable_equipment_total",
+          "variant_comparison_url",
+          "specifications"
+        ]
+      },
+      "DocumentPage": {
+        "type": "object",
+        "required": [
+          "schema_version",
+          "catalogue_version",
+          "equipment_id",
+          "kind",
+          "availability",
+          "availability_note",
+          "total",
+          "page",
+          "limit",
+          "next_page",
+          "documents"
+        ],
+        "properties": {
+          "schema_version": {
+            "const": "1"
+          },
+          "catalogue_version": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "equipment_id": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "datasheet",
+              "manual",
+              null
+            ]
+          },
+          "availability": {
+            "enum": [
+              "available",
+              "none_verified"
+            ]
+          },
+          "availability_note": {
+            "type": "string"
+          },
+          "total": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "page": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 99999
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "next_page": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "documents": {
+            "type": "array",
+            "maxItems": 100,
+            "items": {
+              "$ref": "#/components/schemas/EquipmentDocument"
+            }
+          }
+        }
       }
     },
     "securitySchemes": {

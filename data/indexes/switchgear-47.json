@@ -1651,7 +1651,8 @@
       "name": "32A 660V COMP F/HOLD(10)1.3KG — Fuse-holder, low voltage, 32 A, AC 690 V, BS88/A1, 1P, BS",
       "manufacturer": "Eaton",
       "formats": [
-        "STEP"
+        "STEP",
+        "DXF"
       ],
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-4605c7db7b826305881040b3",
       "recordPath": "equipment/eaton-article-4605c7db7b826305881040b3.md",

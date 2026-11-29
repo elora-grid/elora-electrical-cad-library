@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "canonical": "https://eloragrid.ai/tools/cad-library",
   "counts": {
-    "entries": 76512,
+    "entries": 77512,
     "manufacturers": 397,
     "categories": 19,
-    "listedFiles": 131711,
-    "hostedFileEntries": 114366,
-    "distinctHostedOriginals": 69809,
-    "previewableEntries": 49841,
+    "listedFiles": 132752,
+    "hostedFileEntries": 114399,
+    "distinctHostedOriginals": 69819,
+    "previewableEntries": 49843,
     "drawingEntries": 1175,
-    "publicArtifactAccessEntries": 127805,
-    "accountRequiredArtifactEntries": 3171,
-    "reviewRequiredArtifactEntries": 735,
+    "publicArtifactAccessEntries": 128826,
+    "accountRequiredArtifactEntries": 3183,
+    "reviewRequiredArtifactEntries": 743,
     "unavailableArtifactEntries": 0
   },
   "categories": [
@@ -1478,7 +1478,7 @@
     {
       "id": "power-supplies",
       "name": "Auxiliary power & UPS",
-      "count": 669,
+      "count": 1669,
       "pages": [
         {
           "path": "data/indexes/power-supplies-1.json",
@@ -1493,6 +1493,26 @@
         {
           "path": "data/indexes/power-supplies-3.json",
           "directory": "equipment/index-power-supplies-3.md",
+          "count": 250
+        },
+        {
+          "path": "data/indexes/power-supplies-4.json",
+          "directory": "equipment/index-power-supplies-4.md",
+          "count": 250
+        },
+        {
+          "path": "data/indexes/power-supplies-5.json",
+          "directory": "equipment/index-power-supplies-5.md",
+          "count": 250
+        },
+        {
+          "path": "data/indexes/power-supplies-6.json",
+          "directory": "equipment/index-power-supplies-6.md",
+          "count": 250
+        },
+        {
+          "path": "data/indexes/power-supplies-7.json",
+          "directory": "equipment/index-power-supplies-7.md",
           "count": 169
         }
       ]

@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.2.0 — 2026-12-08
+
+Align the public discovery catalogue with the live Equipment Library. Accept current bulk metadata and approved public GCS preview-image URLs, resolve image addresses correctly in Markdown and CSV, and retain every source field, original/delivery checksum and rights decision.
+
+Refresh the complete public snapshot, API contracts, indexes and readable equipment pages. Explain hosted file delivery through Elora, manufacturer-source exceptions, current registration and agent-key workflows, and the distinction between preview pictures, the metadata-only bulk export and internal JSONL publication into Cloud SQL.
+
+Add scheduled catalogue-version and API-contract checks. Refreshes verify the bulk export's publication-version header against the live API before replacing generated output. Failed or incomplete refreshes leave the last published mirror intact.
+
 ## 2.1.0 — 2026-11-17
 
 Track the deployed API/MCP release with complete artifact manifests, source/delivery identity checks, access/reader review provenance and both OpenAPI contracts. Preserve every field in the 551 MB valid JSON feed using bounded streaming reads and compressed transport. No single V8-sized string or decompressed full-file buffer is required. Document the verified public six-tool MCP endpoint and include artifact access labels in CSV/search output.

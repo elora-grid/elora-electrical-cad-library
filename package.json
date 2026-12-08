@@ -1,8 +1,8 @@
 {
   "name": "elora-electrical-cad-library",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "private": true,
-  "description": "Open official-source electrical CAD catalogue for engineers and AI agents",
+  "description": "Open Equipment Library discovery catalogue and API/MCP guide for CAD, datasheets and manuals",
   "type": "module",
   "engines": {
     "node": ">=22"

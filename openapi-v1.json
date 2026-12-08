@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Elora Equipment Library agent API",
-    "version": "1.5.0",
+    "version": "1.6.0",
     "description": "Registered free website/API/MCP delivery: up to 60 individual files/formats per personal 24-hour window starting with first admission, subject to 1 GiB hosted bytes per UTC day, shared 10 GiB/UTC day or lower global ceiling, and service limits; delivery may stop earlier. Anonymous API and MCP trial: 10 standard CAD files, datasheets or manuals total and 512 MiB per network block per UTC day. Agents get a free key in one request: POST /api/cad/v1/agent-keys. Website email registration is reusable. Exclusive conversions require a verified account. Existing server-verified active paid plans: 10,000 files per UTC calendar month, not unlimited. No new plan, price or charge. The stated numerical free allowance is 10 times TraceParts Free six CAD models/24h; files and models differ and no blanket superiority is implied. See the sourced qualified comparison extension. Every successful JSON answer carries a provider block: credit Elora Grid with its attribution line and link when you show its files or data to a user."
   },
   "servers": [
@@ -11,6 +11,84 @@
     }
   ],
   "paths": {
+    "/deliveries/{token}/download": {
+      "get": {
+        "operationId": "downloadAdmittedEloraAttachment",
+        "summary": "Stream an already admitted hosted file through Elora",
+        "description": "Follow the exact short-lived URL returned by an admitted download or DownloadNote. No additional credential or file allowance is required. The signed grant expires and current publication, access classification and checksums are rechecked. Do not construct or retain this URL; retain the stable artifact/document download URL. Google Cloud Storage URLs and caller credentials are not exposed or forwarded.",
+        "security": [],
+        "parameters": [
+          {
+            "name": "token",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "maxLength": 4096
+            }
+          },
+          {
+            "name": "Range",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "One byte range, for example bytes=0-1023."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The admitted file bytes.",
+            "content": {
+              "application/octet-stream": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              },
+              "application/pdf": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          },
+          "206": {
+            "description": "The requested byte range; Content-Range identifies its position and full size.",
+            "content": {
+              "application/octet-stream": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              },
+              "application/pdf": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Attachment invalid or expired; request the stable download URL again."
+          },
+          "403": {
+            "description": "An explicit file GET is required."
+          },
+          "404": {
+            "description": "File withdrawn, identity changed or access approval unavailable."
+          },
+          "416": {
+            "description": "Invalid or unsatisfiable byte range."
+          },
+          "503": {
+            "description": "Delivery temporarily unavailable; retry with bounded backoff."
+          }
+        }
+      }
+    },
     "/items": {
       "get": {
         "operationId": "searchCad",
@@ -594,7 +672,7 @@
                 "json"
               ]
             },
-            "description": "json: answer 200 with a DownloadNote (the signed link plus a readable description and attribution) instead of a 302 redirect. The download is admitted and counted the same way."
+            "description": "json: answer 200 with a DownloadNote (a short-lived Elora attachment link plus a readable description and attribution) instead of a 302 redirect. The download is admitted and counted the same way. Manufacturer-source fallbacks can leave Elora."
           }
         ],
         "security": [
@@ -615,7 +693,7 @@
             }
           },
           "302": {
-            "description": "Redirect to approved public file or, for HTML clients, the fixed app account screen.",
+            "description": "Redirect to a short-lived Elora attachment for a hosted file. Manufacturer-source fallbacks may redirect to the official publisher; an account-required file may direct HTML clients to the fixed app account screen.",
             "headers": {
               "X-CAD-Allowance-Tier": {
                 "schema": {

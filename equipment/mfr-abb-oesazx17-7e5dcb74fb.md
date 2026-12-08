@@ -30,7 +30,7 @@ Auxiliary contacts
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use 1SCC390012F0001.dxf to insert the supplied editable drawing into your layout
 
 ## Preview
 
-![ABB OESAZX17: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-oesazx17-7e5dcb74fb/abb-66f35a6b125c96a93091?asset=39af5418927750912140f6c24107888a326276dd913c89deaa47dc9c80d0daa1&view=thumb&v=01943a71e55e188a)
+![ABB OESAZX17: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f8/f8266e6845f4105616c9a8ea402a54721988cc6918e9e4c1e4538ffdc8388333.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-oesazx17-7e5dcb74fb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-oesazx17-7e5dcb74fb)
 
 - 1SCC390012F0001.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

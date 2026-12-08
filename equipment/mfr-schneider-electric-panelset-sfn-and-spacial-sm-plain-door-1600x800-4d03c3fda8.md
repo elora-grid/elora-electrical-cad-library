@@ -31,7 +31,7 @@ Use the manufacturer configuration named PanelSeT SFN and Spacial SM Plain door 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: V0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYSFND168\_2D-front.dxf (revision V0) to insert the supplied editable drawi
 
 ## Preview
 
-![Schneider Electric PanelSeT SFN and Spacial SM Plain door 1600x800: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1600x800-4d03c3fda8/se-b63f1a71ae8d76377227?asset=5ecc0ea5aa533c295e35830e65f9d67d77137edf9066cccbdd7f07bbddefeaf4&view=thumb&v=e5279da94c5dab48)
+![Schneider Electric PanelSeT SFN and Spacial SM Plain door 1600x800: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/32/327dadb17e86cb27c7b3fdaa980a7fd0e30547aaa8f0f1247609832c105b1a8e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-sfn-and-spacial-sm-plain-door-1600x800-4d03c3fda8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYSFND168\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYSFND168\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

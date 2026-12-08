@@ -29,40 +29,39 @@ Original PDF drawing for Drawing 139C5651SH1 - Outline Drawing ENCLOSURE TQC100F
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-When coordinating Drawing 139C5651SH1 - Outline Drawing ENCLOSURE TQC100F TQC100S NEMA TYPE 1 in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 1SQC930095D0201.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SQC930095D0201.pdf for Drawing 139C5651SH1 - Outline Drawing ENCLOSURE TQC100F TQC100S NEMA TYPE 1. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SQC930095D0201 revision B when checking a replacement.
+Use 1SQC930095D0201.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “Drawing 139C5651SH1 - Outline Drawing ENCLOSURE TQC100F TQC100S NEMA TYPE 1”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SQC930095D0201, revision B, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in 1SQC930095D0201.pdf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB Drawing 139C5651SH1 - Outline Drawing ENCLOSURE TQC100F TQC100S NEMA TYPE 1 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SQC930095D0201.pdf — B. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies Drawing 139C5651SH1 - Outline Drawing ENCLOSURE TQC100F TQC100S NEMA TYPE 1?
+### Which original files are supplied for Drawing 139C5651SH1 - Outline Drawing ENCLOSURE TQC100F TQC100S NEMA TYPE 1?
 
-The acquired file is 1SQC930095D0201.pdf, document 1SQC930095D0201, revision B. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB Drawing 139C5651SH1 - Outline Drawing ENCLOSURE TQC100F TQC100S NEMA TYPE 1: 1SQC930095D0201.pdf (PDF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for Drawing 139C5651SH1 - Outline Drawing ENCLOSURE TQC100F TQC100S NEMA TYPE 1 and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SQC930095D0201&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC930095D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 1SQC930095D0201.pdf for Drawing 139C5651SH1 - Outline Drawing ENCLOSURE TQC100F TQC100S NEMA TYPE 1. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SQC930095D0201 revision B when checking a replacement.
+Use 1SQC930095D0201.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing 139C5651SH1 - Outline Drawing ENCLOSURE TQC100F TQC100S NEMA TYPE 1: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-drawing-139c5651sh1-outline-drawing-enclosure-tqc100f-tqc100s-nema-type-1-6bc897e1/original?asset=f4362ee373fe91c70bc669b74beaf9dd4d43dc0f3d5db281074d2b0e7e471e44)
+![ABB Drawing 139C5651SH1 - Outline Drawing ENCLOSURE TQC100F TQC100S NEMA TYPE 1: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d8/d85c24565a22a49b77e6affe79c1cd1ca7751540ad5bcdd695e4e8cc972ffc4c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-139c5651sh1-outline-drawing-enclosure-tqc100f-tqc100s-nema-type-1-6bc897e1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-drawing-139c5651sh1-outline-drawing-enclosure-tqc100f-tqc100s-nema-type-1-6bc897e1)
 
 - 1SQC930095D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

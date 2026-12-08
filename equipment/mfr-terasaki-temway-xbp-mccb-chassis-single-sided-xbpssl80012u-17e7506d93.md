@@ -29,7 +29,7 @@ Use the manufacturer configuration named TemWay XBP MCCB Chassis Single Sided XB
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -41,7 +41,7 @@ A circuit breaker opens and closes a power circuit and can interrupt it when its
 
 Use Terasaki-XBPSSL80012U-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use Terasaki-XBPSSL80012U-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use Terasaki-XBPSSL80012U-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Terasaki-XBPSSL80012U-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -51,7 +51,7 @@ Use Terasaki-XBPSSL80012U-2D-CAD-Block.dwg to insert the supplied editable drawi
 
 ### Which original files are supplied for TemWay XBP MCCB Chassis Single Sided XBPSSL80012U?
 
-1 inspected original for Terasaki TemWay XBP MCCB Chassis Single Sided XBPSSL80012U: Terasaki-XBPSSL80012U-2D-CAD-Block.dwg (DWG).
+2 inspected originals for Terasaki TemWay XBP MCCB Chassis Single Sided XBPSSL80012U: Terasaki-XBPSSL80012U-2D-CAD-Block.dwg (DWG); Terasaki-XBPSSL80012U-2D-CAD-Block.dxf (DXF).
 
 ### Where did these Terasaki files come from?
 
@@ -61,11 +61,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use Terasaki-XBPSSL80012U-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use Terasaki-XBPSSL80012U-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Terasaki-XBPSSL80012U-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![Terasaki TemWay XBP MCCB Chassis Single Sided XBPSSL80012U: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-terasaki-temway-xbp-mccb-chassis-single-sided-xbpssl80012u-17e7506d93/nhp-182497?asset=2793fcf56af317c263982bb0855201049b9f8c9065cb7d344de2b605f2495aec&view=thumb&v=6af6e33d2e682306)
+![Terasaki TemWay XBP MCCB Chassis Single Sided XBPSSL80012U: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/dc/dc4ab8d3f2031c43a4f2a0f494142be9b95806862c84f88f71380ba9e1d06179.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-terasaki-temway-xbp-mccb-chassis-single-sided-xbpssl80012u-17e7506d93). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Terasaki-XBPSSL80012U-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - Terasaki-XBPSSL80012U-2D-CAD-Block.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

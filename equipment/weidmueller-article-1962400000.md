@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+Use 1962400000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1962400000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 1962400000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1962400000.stp. 1962400000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1962400000\_back.DWG, 1962400000\_bottom.DWG, 1962400000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SUZ 10.16HP/08/180G AG BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 10.16 mm, Number of poles: 8, Clamping yoke connection before placing it. 1962400000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1962400000\_back.DXF, 1962400000\_bottom.DXF, 1962400000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SUZ 10.16HP/08/180G AG BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 10.16 mm, Number of poles: 8, Clamping yoke connection before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1962400000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SUZ 10.16HP/08/180G AG BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 10.16 mm, Number of poles: 8, Clamping yoke connection?
+
+3 inspected originals for Weidmüller SUZ 10.16HP/08/180G AG BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 10.16 mm, Number of poles: 8, Clamping yoke connection: 1962400000.stp (STEP); 1962400000\_DWG.zip (ZIP); 1962400000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/suz-10-16hp08180g-ag-bk-bx/p/1962400000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/suz-10-16hp08180g-ag-bk-bx/p/1962400000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1962400000. The files above belong to Weidmüller's SUZ 10.16HP/08/180G AG BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 10.16 mm, Number of poles: 8, Clamping yoke connection resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 1962400000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1962400000.stp. 1962400000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1962400000\_back.DWG, 1962400000\_bottom.DWG, 1962400000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SUZ 10.16HP/08/180G AG BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 10.16 mm, Number of poles: 8, Clamping yoke connection before placing it. 1962400000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1962400000\_back.DXF, 1962400000\_bottom.DXF, 1962400000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SUZ 10.16HP/08/180G AG BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 10.16 mm, Number of poles: 8, Clamping yoke connection before placing it.
 
 ## Preview
 
-![Weidmüller SUZ 10.16HP/08/180G AG BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 10.16 mm, Number of poles: 8, Clamping yoke connection: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1962400000/native-69beb6066b85b1ed40336579-zip?asset=8421516d326de8c7e04ef0fdc3c052c737e6aaa8141ba4ae9cf611d64f0af754)
+![Weidmüller SUZ 10.16HP/08/180G AG BK BX — PCB plug-in connector (wire connection) / PCB plug-in connector (wire connection), 10.16 mm, Number of poles: 8, Clamping yoke connection: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e0/e0522dda252bd7495908813cd7d624ea75c3f4a0db6dfd1fc13455f9198836cb.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1962400000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1962400000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1962400000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1962400000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

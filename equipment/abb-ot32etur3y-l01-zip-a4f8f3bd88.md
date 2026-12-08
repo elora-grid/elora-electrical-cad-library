@@ -32,41 +32,44 @@ The supplied configuration is “OT32ETUR3Y-L01.zip”. Keep those frame, mounti
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: OT32ETUR3Y-L01.ZIP ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT32ETUR3Y-L01.ZIP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT32ETUR3Y-L01.ZIP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OT32ETUR3Y-L01.zip reference
+## What the equipment does
 
-ABB OT32ETUR3Y-L01.zip: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OT32ETUR3Y-L01.ZIP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-OT32ETUR3Y-L01.ZIP.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+OT32ETUR3Y-L01.ZIP (revision A) is the original ABB archive. Open OT32ETUR3Y-L01/Finished Model/OT32ETUR3Y-L01.igs inside it to place the original solid geometry in your 3D assembly.
 
-OT32ETUR3Y-L01.ZIP.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+OT32ETUR3Y-L01.ZIP (revision A) is the original ABB archive. Open OT32ETUR3Y-L01/Finished Model/OT32ETUR3Y-L01.igs inside it to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OT32ETUR3Y-L01.zip”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OT32ETUR3Y-L01.zip reference for?
+- Match ABB 1SCA131084R1001 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OT32ETUR3Y-L01.ZIP — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OT32ETUR3Y-L01.zip”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OT32ETUR3Y-L01.zip?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OT32ETUR3Y-L01.zip: OT32ETUR3Y-L01.ZIP (ZIP).
 
-ABB reference OT32ETUR3Y-L01.ZIP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OT32ETUR3Y-L01.ZIP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OT32ETUR3Y-L01.ZIP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OT32ETUR3Y-L01.ZIP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-OT32ETUR3Y-L01.ZIP.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+OT32ETUR3Y-L01.ZIP (revision A) is the original ABB archive. Open OT32ETUR3Y-L01/Finished Model/OT32ETUR3Y-L01.igs inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OT32ETUR3Y-L01.zip: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ot32etur3y-l01-zip-a4f8f3bd88/02b9a4a16a428fb61d9f?asset=62a61d3acf252feb3ad4670277d0e63b0e73924e1b3baa5b18512de4ae00064d&view=thumb&v=a5f4ce0c5a9e3c52)
+![ABB OT32ETUR3Y-L01.zip: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/89/89003511e4776ec25d5903dfc60bc1cf968c552e410015b09da2bbeac348f8a9.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ot32etur3y-l01-zip-a4f8f3bd88). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ot32etur3y-l01-zip-a4f8f3bd88)
 
 - OT32ETUR3Y-L01.ZIP: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

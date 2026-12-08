@@ -31,7 +31,7 @@ Manufacturer reference 1STD000980 identifies this switchboard or switchgear refe
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,34 +39,37 @@ Manufacturer reference 1STD000980 identifies this switchboard or switchgear refe
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000980&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: PKOH1060.stp: 655.8 × 314.5 × 598 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000980&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the System pro E power STP - 1STQ007445A0000 reference
+## What the equipment does
 
-ABB System pro E power STP - 1STQ007445A0000: switchboard or switchgear reference for panel arrangement and interfaces to adjacent equipment. Manufacturer reference 1STD000980.
+Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-Use PKOH1060.stp revision A for the supplied solid assembly in your 3D layout. Match the System pro E power STP - 1STQ007445A0000 configuration named by ABB.
+Use PKOH1060.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use PKOH1060.stp revision A for the supplied solid assembly in your 3D layout.
+Use PKOH1060.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- Check enclosure arrangement, incoming connection position and the view used for the adjoining section. A single module drawing does not establish the dimensions or fault rating of an assembled board.
-- PKOH1060.stp has approximate model bounds of 655.8 × 314.5 × 598 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the System pro E power STP - 1STQ007445A0000 reference for?
+- Match ABB System pro E power STP - 1STQ007445A0000 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: PKOH1060.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switchboard or switchgear reference for panel arrangement and interfaces to adjacent equipment. Check enclosure arrangement, incoming connection position and the view used for the adjoining section. A single module drawing does not establish the dimensions or fault rating of an assembled board.
+### Which original files are supplied for System pro E power STP - 1STQ007445A0000?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB System pro E power STP - 1STQ007445A0000: PKOH1060.stp (STEP).
 
-ABB reference 1STD000980. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000980&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1STD000980&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1STD000980&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use PKOH1060.stp revision A for the supplied solid assembly in your 3D layout.
+Use PKOH1060.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB System pro E power STP - 1STQ007445A0000: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-system-pro-e-power-stp-1stq007445a0000-20f76cd0da/ea0fe9749e748e0a0707?asset=ea0fe9749e748e0a0707418ca175b5c5cbceca7e592c6d7efa64a4794e41f011&view=thumb&v=b4c58e68a85147fd)
+![ABB System pro E power STP - 1STQ007445A0000: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/22/224deac770293bd7cc602eaa206863e20dfa211d8f357485e696f6c193bcf50a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-system-pro-e-power-stp-1stq007445a0000-20f76cd0da). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-system-pro-e-power-stp-1stq007445a0000-20f76cd0da)
 
 - PKOH1060.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

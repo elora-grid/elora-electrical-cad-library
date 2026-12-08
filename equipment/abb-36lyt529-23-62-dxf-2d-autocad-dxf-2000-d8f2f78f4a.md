@@ -33,7 +33,7 @@ The supplied configuration is “36LYT529\_23.62”. Keep those frame, mounting 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -50,37 +50,37 @@ The supplied configuration is “36LYT529\_23.62”. Keep those frame, mounting 
 - Manufacturer reference: 36LYT529\_23.62; 36LYT529 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=A))
 
-## Using the 36LYT529\_23.62 reference
+## What the equipment does
 
-ABB 36LYT529\_23.62: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 36LYT529\_23.62; 36LYT529.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 36LYT529\_23.62.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 36LYT529\_23.62.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-Use 36LYT529\_23.62.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 36LYT529.pdf revision A to read the original manufacturer sheet and its annotations. Use 36LYT529\_23.62.step revision A for the supplied solid assembly in your 3D layout. 36LYT529\_23.62.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 36LYT529\_23.62.sat is the manufacturer’s ACIS SAT solid file for “36LYT529\_23.62”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 36LYT529\_23.62.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 36LYT529\_23.62.dxf (revision A) to insert the supplied editable drawing into your layout. Use 36LYT529.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. Use 36LYT529\_23.62.step (revision A) to place the original solid geometry in your 3D assembly. Use 36LYT529\_23.62.igs (revision A) to place the original solid geometry in your 3D assembly. Use 36LYT529\_23.62.sat (revision A) to open the manufacturer package and select its exact named drawing. Use 36LYT529\_23.62.sldprt (revision A) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “36LYT529\_23.62”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: VERT D112D B5 TEFC B ODE MOUNT DRV INT SH GND ECS.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “36LYT529: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 5 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 36LYT529\_23.62 reference for?
+- Match ABB 36LYT529\_23.62 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 36LYT529\_23.62.dxf — A; 36LYT529.pdf — A; 36LYT529\_23.62.step — A; 36LYT529\_23.62.igs — A; 36LYT529\_23.62.sat — A; 36LYT529\_23.62.sldprt — A. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “36LYT529\_23.62”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 36LYT529\_23.62?
 
-### Which manufacturer reference identifies this drawing?
+6 inspected originals for ABB 36LYT529\_23.62: 36LYT529\_23.62.dxf (DXF); 36LYT529.pdf (PDF); 36LYT529\_23.62.step (STEP); 36LYT529\_23.62.igs (IGS); 36LYT529\_23.62.sat (SAT); 36LYT529\_23.62.sldprt (SLDPRT).
 
-ABB reference 36LYT529\_23.62; 36LYT529. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=36LYT529\_23.62&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT529_23.62&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 36LYT529\_23.62.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 36LYT529.pdf revision A to read the original manufacturer sheet and its annotations. Use 36LYT529\_23.62.step revision A for the supplied solid assembly in your 3D layout. 36LYT529\_23.62.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 36LYT529\_23.62.sat is the manufacturer’s ACIS SAT solid file for “36LYT529\_23.62”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 36LYT529\_23.62.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 36LYT529\_23.62.dxf (revision A) to insert the supplied editable drawing into your layout. Use 36LYT529.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. Use 36LYT529\_23.62.step (revision A) to place the original solid geometry in your 3D assembly. Use 36LYT529\_23.62.igs (revision A) to place the original solid geometry in your 3D assembly. Use 36LYT529\_23.62.sat (revision A) to open the manufacturer package and select its exact named drawing. Use 36LYT529\_23.62.sldprt (revision A) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 36LYT529\_23.62: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a/bb4b4e05d9884ee26d77?asset=bb4b4e05d9884ee26d77d6c3d48d5d96bbb86669a2df82bbe7afe1c8b4d39d07&view=thumb&v=295c3fac09ff3869)
+![ABB 36LYT529\_23.62: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/01/01e251f5f1f22937e74c1e2aebcb10542b5579ba3ef8142001655e4fb3d10610.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-36lyt529-23-62-dxf-2d-autocad-dxf-2000-d8f2f78f4a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -102,7 +102,7 @@ Related GA references provide equipment context; a related category does not est
 - 36LYT529\_23.62.igs: public (public\_original); delivered format IGS, contained formats IGES.
 - 36LYT529\_23.62.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 36LYT529\_23.62.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,40 +30,44 @@ Manufacturer reference 3GYB3918115 identifies this connection-hardware reference
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 3GYB3918115 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GYB3918115&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GYB3918115&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the Rotor terminal box drawing: Rotor terminal box for IEC, max 2500V / 2000A reference
+## What the equipment does
 
-ABB Rotor terminal box drawing: Rotor terminal box for IEC, max 2500V / 2000A: connection-hardware reference for terminal and conductor routing. Manufacturer reference 3GYB3918115.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-Use 3GYB3918115.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 3GYB3918115.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 3GYB3918115.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 3GYB3918115.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Rotor terminal box drawing: Rotor terminal box for IEC, max 2500V / 2000A reference for?
+- Match ABB Rotor terminal box drawing: Rotor terminal box for IEC, max 2500V / 2000A and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 3GYB3918115.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this connection-hardware reference for terminal and conductor routing. Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+### Which original files are supplied for Rotor terminal box drawing: Rotor terminal box for IEC, max 2500V / 2000A?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Rotor terminal box drawing: Rotor terminal box for IEC, max 2500V / 2000A: 3GYB3918115.pdf (PDF).
 
-ABB reference 3GYB3918115. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=3GYB3918115&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=3GYB3918115&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=3GYB3918115&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 3GYB3918115.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 3GYB3918115.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Rotor terminal box drawing: Rotor terminal box for IEC, max 2500V / 2000A: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-rotor-terminal-box-drawing-rotor-terminal-box-for-iec-max-2500v-2000a-cef1117565/c000dc67de5c4f4defb6?asset=afebb441bb1c0cb1e6790f736fb97bae6e5c0047ce814c010bf357267b14db4a)
+![ABB Rotor terminal box drawing: Rotor terminal box for IEC, max 2500V / 2000A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0f/0fad80edbb7ab9b0c9f3592cd7c81455816e1d0a0640151f15a206a644e79e07.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-rotor-terminal-box-drawing-rotor-terminal-box-for-iec-max-2500v-2000a-cef1117565). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-rotor-terminal-box-drawing-rotor-terminal-box-for-iec-max-2500v-2000a-cef1117565)
 
 - 3GYB3918115.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

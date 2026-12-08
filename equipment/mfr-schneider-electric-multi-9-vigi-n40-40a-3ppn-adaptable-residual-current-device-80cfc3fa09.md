@@ -31,7 +31,7 @@ Use the manufacturer configuration named Multi 9 Vigi N40 40A 3PPN Adaptable res
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADFD0002531\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Multi 9 Vigi N40 40A 3PPN Adaptable residual current device: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-multi-9-vigi-n40-40a-3ppn-adaptable-residual-current-device-80cfc3fa09/se-ecb6ebfdf93051f5472e?asset=88523dc09e061bacbfb8e7ee1b918630b40fdd037f88529d02acd13f979b8863&view=thumb&v=18553b4d624d2a73)
+![Schneider Electric Multi 9 Vigi N40 40A 3PPN Adaptable residual current device: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1f/1f7e4fa4715d212fa9f2bcdb2e998b9f72cd54fe98b115999bea15d2f5639f99.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-multi-9-vigi-n40-40a-3ppn-adaptable-residual-current-device-80cfc3fa09). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADFD0002531\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADFD0002531\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

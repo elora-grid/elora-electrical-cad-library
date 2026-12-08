@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Communication equipment carries measurements, status and commands between devices. The devices must support the same connection and communication method.
 
-In a microgrid, communication links let the controller receive battery status and send operating requests to an inverter.
+Use 179663.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 179663.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 179663.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 179663.stp. Use eaton-programmable-displays-mcad-3d-models-xv-303-10-b02-a00-1b.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-programmable-displays-mcad-3d-models-xv-303-10-b02-a00-1b.stp. Use XV\_303\_10\_B02\_A00\_1B.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified XV\_303\_10\_B02\_A00\_1B.dwg. Use eaton-xv\_303\_10\_b02\_a00\_1b-drawing.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-xv\_303\_10\_b02\_a00\_1b-drawing.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 179663 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for XV-303-10-B02-A00-1B — User interface, 24VDC, 10.1-inch PCT display,1024x600 pixels,1xEthernet,1xRS232,1xRS485, 1xCAN, 1xProfibus, 1xSD card slot, PLC function can be added?
+
+4 inspected originals for Eaton XV-303-10-B02-A00-1B — User interface, 24VDC, 10.1-inch PCT display,1024x600 pixels,1xEthernet,1xRS232,1xRS485, 1xCAN, 1xProfibus, 1xSD card slot, PLC function can be added: 179663.stp (STEP); eaton-programmable-displays-mcad-3d-models-xv-303-10-b02-a00-1b.stp (STEP); XV\_303\_10\_B02\_A00\_1B.dwg (DWG); eaton-xv\_303\_10\_b02\_a00\_1b-drawing.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/f1275168-baa6-4864-9e60-b6ec2b331085/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/f1275168-baa6-4864-9e60-b6ec2b331085/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 179663. The files above belong to Eaton's XV-303-10-B02-A00-1B — User interface, 24VDC, 10.1-inch PCT display,1024x600 pixels,1xEthernet,1xRS232,1xRS485, 1xCAN, 1xProfibus, 1xSD card slot, PLC function can be added resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use 179663.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 179663.stp. Use eaton-programmable-displays-mcad-3d-models-xv-303-10-b02-a00-1b.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-programmable-displays-mcad-3d-models-xv-303-10-b02-a00-1b.stp. Use XV\_303\_10\_B02\_A00\_1B.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified XV\_303\_10\_B02\_A00\_1B.dwg. Use eaton-xv\_303\_10\_b02\_a00\_1b-drawing.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-xv\_303\_10\_b02\_a00\_1b-drawing.dwg.
 
 ## Preview
 
-![Eaton XV-303-10-B02-A00-1B — User interface, 24VDC, 10.1-inch PCT display,1024x600 pixels,1xEthernet,1xRS232,1xRS485, 1xCAN, 1xProfibus, 1xSD card slot, PLC function can be added: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-179663/native-a51089d25c92637a03db2732-dwg?asset=a51089d25c92637a03db27329c37bd7310eaa84c9230164ff5eb68e7ed051aaf)
+![Eaton XV-303-10-B02-A00-1B — User interface, 24VDC, 10.1-inch PCT display,1024x600 pixels,1xEthernet,1xRS232,1xRS485, 1xCAN, 1xProfibus, 1xSD card slot, PLC function can be added: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/70/70e055f296304d1a7800311588f6f3ebbb419e081256c21865ac9b8669e40a37.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-179663). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -78,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 - eaton-programmable-displays-mcad-3d-models-xv-303-10-b02-a00-1b.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - XV\_303\_10\_B02\_A00\_1B.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - eaton-xv\_303\_10\_b02\_a00\_1b-drawing.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

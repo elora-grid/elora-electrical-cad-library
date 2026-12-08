@@ -32,7 +32,7 @@ CAD model
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB neXT Front 45W STD 250 - FT45S0V250: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-next-front-45w-std-250-ft45s0v250-b767e57680/abb-0e5ce6b846a3e6e186ac?asset=a8bfac22045d519f301eda0f4fcb3bbbbde32fad8c441d019aef2cd9e1d507f6&view=thumb&v=8e4e86807934f865)
+![ABB neXT Front 45W STD 250 - FT45S0V250: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5b/5ba305126fd6ae4b1e8b07d2b8e5a3e23dbcf1d7a9022f6ff9a832411a1a767f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-front-45w-std-250-ft45s0v250-b767e57680). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-next-front-45w-std-250-ft45s0v250-b767e57680)
 
 - 1SQC900157D0201.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

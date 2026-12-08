@@ -33,7 +33,7 @@ SIDE VERT.SEGREG. H=50MM D=500MM INT.UP. - 3D DRAWING
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use 1STD001827.stp (revision A) to place the original solid geometry in your 3D 
 
 ## Preview
 
-![ABB System pro E power - 1STQ001986B0000: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-system-pro-e-power-1stq001986b0000-9f8df4b0a8/abb-82be62242f74c3690585?asset=ebb6fd48d433e73900719a1e79b96d3b9f953fceb4c91163c6955bd782b300c5&view=thumb&v=0d13a3aee2462bb5)
+![ABB System pro E power - 1STQ001986B0000: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4a/4a8626c7413ea19d72db98d6e0c6575dd1b86bd96c134849ebf8b42508a77324.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-system-pro-e-power-1stq001986b0000-9f8df4b0a8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-system-pro-e-power-1stq001986b0000-9f8df4b0a8)
 
 - 1STD001827.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -26,42 +26,35 @@ The verified native member is Drives-Motors-Motion/GS and Durapulse AC Drives/AC
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An inductor stores energy in a magnetic field and resists rapid changes in current. A reactor is an inductor selected for a power-system job.
 
-For example, in a motor-drive panel with a separately selected reactor, use the LR-2025 reference to coordinate power-conductor approach, mounting fasteners and adjacent heat-sensitive equipment. Show the neighbouring equipment and the connection route so the installer can understand the intended arrangement.
+ac\_linereactors.zip is the original AutomationDirect archive. Open Drives-Motors-Motion/GS and Durapulse AC Drives/AC Line Reactors/LR-2025.dwg inside it to insert the supplied editable drawing into your layout.
 
-The verified native member is Drives-Motors-Motion/GS and Durapulse AC Drives/AC Line Reactors/LR-2025.dwg. Its identity was checked against the acquired manufacturer archive. Check the mounting pattern and terminal approach against the support and cable route; establish electrical selection from the product documentation. The drawing is a mechanical coordination reference, not a circuit design or certification record. Associated drawing identities with matching non-text geometry or explicit voltage/view aliases are grouped here: LR-4015, LR-4020. Grouping does not establish electrical interchangeability.
+ac\_linereactors.zip is the original AutomationDirect archive. Open Drives-Motors-Motion/GS and Durapulse AC Drives/AC Line Reactors/LR-2025.dwg inside it to insert the supplied editable drawing into your layout. ac\_linereactors.zip is the original AutomationDirect archive. Open Drives-Motors-Motion/GS and Durapulse AC Drives/AC Line Reactors/LR-4015.dwg inside it to insert the supplied editable drawing into your layout. ac\_linereactors.zip is the original AutomationDirect archive. Open Drives-Motors-Motion/GS and Durapulse AC Drives/AC Line Reactors/LR-4020.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that the project schedule calls for LR-2025 or an explicitly documented associated drawing identity.
-- Check the mounting pattern and terminal approach against the support and cable route; establish electrical selection from the product documentation.
-- Check the units and drawing revision before measuring or inserting geometry into a project.
-- Coordinate the mounting and connection faces with adjacent equipment, enclosure access and the cable route.
-- Verify ratings, compatible accessories and installation clearances using the manufacturer documentation for the exact device.
+- Match AutomationDirect LR-2025 line reactor and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the LR-2025 reference verify?
+### Which original files are supplied for LR-2025 line reactor?
 
-It verifies the acquired native drawing identity and its place in the official AC line-reactor hardware source collection. The source member and checksums identify the reviewed file; they do not establish the selected device rating or current revision.
+3 inspected originals for AutomationDirect LR-2025 line reactor: ac\_linereactors.zip (ZIP); ac\_linereactors.zip (ZIP); ac\_linereactors.zip (ZIP).
 
-### How should I use the original file?
+### Where did these AutomationDirect files come from?
 
-Download the unchanged manufacturer archive from the official route and locate Drives-Motors-Motion/GS and Durapulse AC Drives/AC Line Reactors/LR-2025.dwg. Check the drawing units and revision before using its geometry in the project.
-
-### Can grouped drawing identities replace one another electrically?
-
-No. Mechanical drawing grouping only avoids separate pages for matching geometry, views or voltage aliases. Confirm exact electrical function, connection arrangement and manufacturer compatibility separately.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The verified native member is Drives-Motors-Motion/GS and Durapulse AC Drives/AC Line Reactors/LR-2025.dwg. Its identity was checked against the acquired manufacturer archive. Check the mounting pattern and terminal approach against the support and cable route; establish electrical selection from the product documentation. The drawing is a mechanical coordination reference, not a circuit design or certification record. Associated drawing identities with matching non-text geometry or explicit voltage/view aliases are grouped here: LR-4015, LR-4020. Grouping does not establish electrical interchangeability.
+ac\_linereactors.zip is the original AutomationDirect archive. Open Drives-Motors-Motion/GS and Durapulse AC Drives/AC Line Reactors/LR-2025.dwg inside it to insert the supplied editable drawing into your layout. ac\_linereactors.zip is the original AutomationDirect archive. Open Drives-Motors-Motion/GS and Durapulse AC Drives/AC Line Reactors/LR-4015.dwg inside it to insert the supplied editable drawing into your layout. ac\_linereactors.zip is the original AutomationDirect archive. Open Drives-Motors-Motion/GS and Durapulse AC Drives/AC Line Reactors/LR-4020.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -80,32 +73,6 @@ The verified native member is Drives-Motors-Motion/GS and Durapulse AC Drives/AC
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Drives-Motors-Motion/GS and Durapulse AC Drives/AC Line Reactors/LR-2025.dwg
-
-- Format: DWG
-- Original bytes: 215775
-- Original SHA-256: baf9b8a259a1e6b1a5608b6056c393cf6f76a402ae19acf817f34d73edc8360a
-- Containing archive SHA-256: 497f09da39e7b0d1621a9c66339a497adbdfbb2ecaf123a8df172efea1091a2c
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/ac_linereactors.zip)
-
-### Drives-Motors-Motion/GS and Durapulse AC Drives/AC Line Reactors/LR-4015.dwg
-
-- Format: DWG
-- Original bytes: 215776
-- Original SHA-256: 19e30e9aca8e722fb1e7aec7b7fe9b19e656e46da0486b24ddb301536d3547c3
-- Containing archive SHA-256: 497f09da39e7b0d1621a9c66339a497adbdfbb2ecaf123a8df172efea1091a2c
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/ac_linereactors.zip)
-
-### Drives-Motors-Motion/GS and Durapulse AC Drives/AC Line Reactors/LR-4020.dwg
-
-- Format: DWG
-- Original bytes: 215766
-- Original SHA-256: 37470681466134c1b9d9bbedc1b9f2838568eaca7d54baa50515c50edd75d9a1
-- Containing archive SHA-256: 497f09da39e7b0d1621a9c66339a497adbdfbb2ecaf123a8df172efea1091a2c
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/ac_linereactors.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-lr-2025-d58a89c9e5f9)
@@ -113,7 +80,7 @@ Related GA references provide equipment context; a related category does not est
 - ac\_linereactors.zip: public (official\_source); delivered format ZIP, contained formats DWG.
 - ac\_linereactors.zip: public (official\_source); delivered format ZIP, contained formats DWG.
 - ac\_linereactors.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

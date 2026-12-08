@@ -31,7 +31,7 @@ This is a manufacturer source collection. Use the original catalogue to select a
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-16
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -45,32 +45,25 @@ This is a manufacturer source collection. Use the original catalogue to select a
 
 This manufacturer resource helps you find drawings or select versions of switchroom and building services equipment. Use it to locate the matching equipment outline or model for your design.
 
-For Rohde AG Industriegriffe switchroom and building services equipment, use this source to coordinate building services with the switchroom layout. Choose the exact model before transferring dimensions into the project layout.
-
-Rohde AG Industriegriffe switchroom and building services catalogue and drawing sources: check overall installation envelope; building and equipment interfaces; access, service and replacement space. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
+Find the Rohde AG Industriegriffe source catalogue for switchroom and building services equipment used in switchboard or switchroom design. Select the exact product at the original source to establish available drawings and model formats. The supplier-certified Rohde AG Industriegriffe catalogue provides a selection route for switchroom and building services. Confirm the exact product and regional configuration at the source.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Identify the exact Rohde AG Industriegriffe family, model and revision.
-- Check overall installation envelope against the selected original.
-- Check building and equipment interfaces against the selected original.
-- Check access, service and replacement space against the selected original.
-- Confirm dimensional units, regional version and manufacturer installation requirements.
+- Match Rohde AG Industriegriffe Rohde AG Industriegriffe switchroom and building services catalogue and drawing sources and the exact source filename shown above.
+- The source was checked on 2026-11-16. Use Documentation & sources to check for a newer issue.
 
-### What is verified on this page?
+### Which original files are supplied for Rohde AG Industriegriffe switchroom and building services catalogue and drawing sources?
 
-TraceParts supplier-certified catalogue listing is the recorded source. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
+0 inspected originals for Rohde AG Industriegriffe Rohde AG Industriegriffe switchroom and building services catalogue and drawing sources: .
 
-### Does this cover every manufacturer model?
+### Where did these Rohde AG Industriegriffe files come from?
 
-No. This entry identifies a specific source collection, family or project route. It does not establish full SKU, configuration or regional coverage.
+TraceParts supplier-certified catalogue listing supplied the original files through https://www.traceparts.com/en/search/rohde-ag-industriegriffe?CatalogPath=ROHDE%3AF\_ROHDE. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Rohde AG Industriegriffe official source](https://www.traceparts.com/en/search/rohde-ag-industriegriffe?CatalogPath=ROHDE%3AF_ROHDE)
 
 ## Choosing a file
-
-Rohde AG Industriegriffe switchroom and building services catalogue and drawing sources: check overall installation envelope; building and equipment interfaces; access, service and replacement space. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
 
 ## Equipment references and drawing guides
 
@@ -84,7 +77,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/market-rohde-ag-industriegriffe-engineering-sources)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

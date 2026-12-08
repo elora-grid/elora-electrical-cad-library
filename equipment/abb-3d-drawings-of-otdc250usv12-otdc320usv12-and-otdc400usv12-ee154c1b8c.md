@@ -30,41 +30,44 @@ The supplied configuration is “drawings of OTDC250USV12, OTDC320USV12 and OTDC
 - Available previews: 1 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK107045A1483 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107045A1483&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107045A1483&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the drawings of OTDC250USV12, OTDC320USV12 and OTDC400USV12 reference
+## What the equipment does
 
-ABB drawings of OTDC250USV12, OTDC320USV12 and OTDC400USV12: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 9AKK107045A1483.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-OTDC400USV12\_9AKK107045A1483.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OTDC400USV12\_9AKK107045A1483.igs (revision -) to place the original solid geometry in your 3D assembly.
 
-OTDC400USV12\_9AKK107045A1483.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OTDC400USV12\_9AKK107045A1483.igs (revision -) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “drawings of OTDC250USV12, OTDC320USV12 and OTDC400USV12”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the drawings of OTDC250USV12, OTDC320USV12 and OTDC400USV12 reference for?
+- Match ABB drawings of OTDC250USV12, OTDC320USV12 and OTDC400USV12 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OTDC400USV12\_9AKK107045A1483.igs — -. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “drawings of OTDC250USV12, OTDC320USV12 and OTDC400USV12”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for drawings of OTDC250USV12, OTDC320USV12 and OTDC400USV12?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB drawings of OTDC250USV12, OTDC320USV12 and OTDC400USV12: OTDC400USV12\_9AKK107045A1483.igs (IGS).
 
-ABB reference 9AKK107045A1483. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107045A1483&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK107045A1483&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107045A1483&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-OTDC400USV12\_9AKK107045A1483.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OTDC400USV12\_9AKK107045A1483.igs (revision -) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB drawings of OTDC250USV12, OTDC320USV12 and OTDC400USV12: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-3d-drawings-of-otdc250usv12-otdc320usv12-and-otdc400usv12-ee154c1b8c/28f2653dcf12e60d077c?asset=28f2653dcf12e60d077c10096e45206151d6262b5ab5ccb2ffc3ae0e93a987c7&view=thumb&v=3f27f3aeb325f003)
+![ABB drawings of OTDC250USV12, OTDC320USV12 and OTDC400USV12: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/af/af55a3a1d7e19c4847eb9440330e7a1f6b51dc0d37272345fd18e41045384078.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-3d-drawings-of-otdc250usv12-otdc320usv12-and-otdc400usv12-ee154c1b8c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-3d-drawings-of-otdc250usv12-otdc320usv12-and-otdc400usv12-ee154c1b8c)
 
 - OTDC400USV12\_9AKK107045A1483.igs: public (public\_original); delivered format IGS, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -4,763 +4,832 @@
   "page": 7,
   "entries": [
     {
-      "id": "hammond-power-solutions-article-dm034kkcn",
-      "name": "HPS Tribune Drive Isolation Transformer DM034KKCN",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-035247",
+      "name": "STI0,16(230/230) — Control transformer, 0.16 kVA, Rated input voltage 230± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm034kkcn",
-      "recordPath": "equipment/hammond-power-solutions-article-dm034kkcn.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm034kkcn.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-035247",
+      "recordPath": "equipment/eaton-article-035247.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-035247.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm034nj",
-      "name": "HPS Tribune Drive Isolation Transformer DM034NJ",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-046638",
+      "name": "STI0,25(400/230) — Control transformer, 0.25 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm034nj",
-      "recordPath": "equipment/hammond-power-solutions-article-dm034nj.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm034nj.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-046638",
+      "recordPath": "equipment/eaton-article-046638.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-046638.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm034njcn",
-      "name": "HPS Tribune Drive Isolation Transformer DM034NJCN",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-035251",
+      "name": "STI0,4(400/24) — Control transformer, 0.4 kVA, Rated input voltage 400± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm034njcn",
-      "recordPath": "equipment/hammond-power-solutions-article-dm034njcn.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm034njcn.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-035251",
+      "recordPath": "equipment/eaton-article-035251.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-035251.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm040bk",
-      "name": "HPS Tribune Drive Isolation Transformer DM040BK",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-046636",
+      "name": "STI0,2(400/230) — Control transformer, 0.2 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm040bk",
-      "recordPath": "equipment/hammond-power-solutions-article-dm040bk.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm040bk.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-046636",
+      "recordPath": "equipment/eaton-article-046636.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-046636.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm040bkc",
-      "name": "HPS Tribune Drive Isolation Transformer DM040BKC",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-040644",
+      "name": "STI0,63(230/230) — Control transformer, 0.63 kVA, Rated input voltage 230± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm040bkc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm040bkc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm040bkc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-040644",
+      "recordPath": "equipment/eaton-article-040644.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-040644.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm051nn",
-      "name": "HPS Tribune DM051NN",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-035250",
+      "name": "STI0,315(400/24) — Control transformer, 0.315 kVA, Rated input voltage 400± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm051nn",
-      "recordPath": "equipment/hammond-power-solutions-article-dm051nn.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm051nn.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-035250",
+      "recordPath": "equipment/eaton-article-035250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-035250.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm051nnc",
-      "name": "HPS Tribune DM051NNC",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-035257",
+      "name": "STI1,6(230/230) — Control transformer, 1.6 kVA, Rated input voltage 230± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm051nnc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm051nnc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm051nnc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-035257",
+      "recordPath": "equipment/eaton-article-035257.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-035257.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm063nn",
-      "name": "HPS Tribune DM063NN",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-035260",
+      "name": "STI3,0(400/230) — Control transformer, 3 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm063nn",
-      "recordPath": "equipment/hammond-power-solutions-article-dm063nn.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm063nn.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-035260",
+      "recordPath": "equipment/eaton-article-035260.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-035260.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm063nnc",
-      "name": "HPS Tribune DM063NNC",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-035262",
+      "name": "STI0,25(230/24) — Control transformer, 0.25 kVA, Rated input voltage 230± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm063nnc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm063nnc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm063nnc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-035262",
+      "recordPath": "equipment/eaton-article-035262.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-035262.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm075nn",
-      "name": "HPS Tribune DM075NN",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-035256",
+      "name": "STI1,3(230/230) — Control transformer, 1.3 kVA, Rated input voltage 230± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm075nn",
-      "recordPath": "equipment/hammond-power-solutions-article-dm075nn.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm075nn.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-035256",
+      "recordPath": "equipment/eaton-article-035256.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-035256.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm075nnc",
-      "name": "HPS Tribune DM075NNC",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-046635",
+      "name": "STI0,2(230/24) — Control transformer, 0.2 kVA, Rated input voltage 230± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm075nnc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm075nnc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm075nnc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-046635",
+      "recordPath": "equipment/eaton-article-046635.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-046635.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm093nn",
-      "name": "HPS Tribune DM093NN",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-046633",
+      "name": "STI0,16(400/230) — Control transformer, 0.16 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm093nn",
-      "recordPath": "equipment/hammond-power-solutions-article-dm093nn.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm093nn.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-046633",
+      "recordPath": "equipment/eaton-article-046633.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-046633.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm093nnc",
-      "name": "HPS Tribune DM093NNC",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-046637",
+      "name": "STI0,2(400/24) — Control transformer, 0.2 kVA, Rated input voltage 400± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm093nnc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm093nnc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm093nnc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-046637",
+      "recordPath": "equipment/eaton-article-046637.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-046637.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm118nn",
-      "name": "DM118NN — HPS Tribune Drive Isolation Transformer",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-040643",
+      "name": "STI0,5(230/230) — Control transformer, 0.5 kVA, Rated input voltage 230± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm118nn",
-      "recordPath": "equipment/hammond-power-solutions-article-dm118nn.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm118nn.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-040643",
+      "recordPath": "equipment/eaton-article-040643.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-040643.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm118nnc",
-      "name": "DM118NNC — HPS Tribune Drive Isolation Transformer",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-040641",
+      "name": "STI0,315(230/230) — Control transformer, 0.315 kVA, Rated input voltage 230± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm118nnc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm118nnc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm118nnc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-040641",
+      "recordPath": "equipment/eaton-article-040641.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-040641.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm145nn",
-      "name": "DM145NN — HPS Tribune Drive Isolation Transformer",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-035252",
+      "name": "STI0,5(400/24) — Control transformer, 0.5 kVA, Rated input voltage 400± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm145nn",
-      "recordPath": "equipment/hammond-power-solutions-article-dm145nn.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm145nn.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-035252",
+      "recordPath": "equipment/eaton-article-035252.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-035252.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm145nnc",
-      "name": "DM145NNC — HPS Tribune Drive Isolation Transformer",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-036396",
+      "name": "STI0,8(230/24) — Control transformer, 0.8 kVA, Rated input voltage 230± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm145nnc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm145nnc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm145nnc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-036396",
+      "recordPath": "equipment/eaton-article-036396.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-036396.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm175nn",
-      "name": "HPS Tribune DM175NN",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-046883",
+      "name": "STI0,63(400/230) — Control transformer, 0.63 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm175nn",
-      "recordPath": "equipment/hammond-power-solutions-article-dm175nn.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm175nn.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-046883",
+      "recordPath": "equipment/eaton-article-046883.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-046883.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm175nnc",
-      "name": "HPS Tribune DM175NNC",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-046952",
+      "name": "STI1,6(400/230) — Control transformer, 1.6 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm175nnc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm175nnc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm175nnc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-046952",
+      "recordPath": "equipment/eaton-article-046952.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-046952.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm220nn",
-      "name": "HPS Tribune DM220NN",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-046918",
+      "name": "STI1,3(400/230) — Control transformer, 1.3 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm220nn",
-      "recordPath": "equipment/hammond-power-solutions-article-dm220nn.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm220nn.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-046918",
+      "recordPath": "equipment/eaton-article-046918.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-046918.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm220nnc",
-      "name": "HPS Tribune DM220NNC",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-046889",
+      "name": "STI0,8(400/230) — Control transformer, 0.8 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm220nnc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm220nnc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm220nnc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-046889",
+      "recordPath": "equipment/eaton-article-046889.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-046889.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm275nn",
-      "name": "HPS Tribune DM275NN",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-046895",
+      "name": "STI1,0(400/230) — Control transformer, 1 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm275nn",
-      "recordPath": "equipment/hammond-power-solutions-article-dm275nn.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm275nn.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-046895",
+      "recordPath": "equipment/eaton-article-046895.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-046895.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm275nnc",
-      "name": "HPS Tribune DM275NNC",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204980",
+      "name": "STN0,25(400/230) — Control transformer, 0.25 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm275nnc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm275nnc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm275nnc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204980",
+      "recordPath": "equipment/eaton-article-204980.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204980.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm330nn",
-      "name": "HPS Tribune DM330NN",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204982",
+      "name": "STN0,315(400/230) — Control transformer, 0.315 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm330nn",
-      "recordPath": "equipment/hammond-power-solutions-article-dm330nn.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm330nn.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204982",
+      "recordPath": "equipment/eaton-article-204982.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204982.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm330nnc",
-      "name": "HPS Tribune DM330NNC",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204936",
+      "name": "STN0,06(400/230) — Control transformer, 0.06 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm330nnc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm330nnc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm330nnc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204936",
+      "recordPath": "equipment/eaton-article-204936.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204936.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm440nn",
-      "name": "DM440NN — Drive Isolation Transformers - Low Efficiency",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204942",
+      "name": "STN0,1(400/230) — Control transformer, 0.1 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm440nn",
-      "recordPath": "equipment/hammond-power-solutions-article-dm440nn.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm440nn.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204942",
+      "recordPath": "equipment/eaton-article-204942.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204942.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm440nnc",
-      "name": "DM440NNC — Drive Isolation Transformers - Low Efficiency",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204935",
+      "name": "STN0,06(230/24) — Control transformer, 0.06 kVA, Rated input voltage 230± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm440nnc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm440nnc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm440nnc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204935",
+      "recordPath": "equipment/eaton-article-204935.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204935.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm550nn",
-      "name": "DM550NN — Drive Isolation Transformers - Low Efficiency",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204951",
+      "name": "STN0,2(230/230) — Control transformer, 230 V, 0.2 kVA",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm550nn",
-      "recordPath": "equipment/hammond-power-solutions-article-dm550nn.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm550nn.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204951",
+      "recordPath": "equipment/eaton-article-204951.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204951.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm550nnc",
-      "name": "DM550NNC — Drive Isolation Transformers - Low Efficiency",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204949",
+      "name": "STN0,16(400/24) — Control transformer, 0.16 kVA, Rated input voltage 400± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm550nnc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm550nnc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm550nnc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204949",
+      "recordPath": "equipment/eaton-article-204949.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204949.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm660nn",
-      "name": "DM660NN — Drive Isolation Transformers - Low Efficiency",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204978",
+      "name": "STN0,2(400/24) — Control transformer, 0.2 kVA, Rated input voltage 400± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm660nn",
-      "recordPath": "equipment/hammond-power-solutions-article-dm660nn.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm660nn.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204978",
+      "recordPath": "equipment/eaton-article-204978.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204978.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm660nnc",
-      "name": "DM660NNC — Drive Isolation Transformers - Low Efficiency",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204976",
+      "name": "STN0,2(230/24) — Control transformer, 0.2 kVA, Rated input voltage 230± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm660nnc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm660nnc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm660nnc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204976",
+      "recordPath": "equipment/eaton-article-204976.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204976.json"
     },
     {
-      "id": "hammond-power-solutions-article-q007xekf",
-      "name": "HPS Titan N Q007XEKF",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204937",
+      "name": "STN0,06(400/24) — Control transformer, 0.06 kVA, Rated input voltage 400± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-q007xekf",
-      "recordPath": "equipment/hammond-power-solutions-article-q007xekf.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-q007xekf.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204937",
+      "recordPath": "equipment/eaton-article-204937.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204937.json"
     },
     {
-      "id": "hammond-power-solutions-article-q007yekf",
-      "name": "HPS Titan N Q007YEKF",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204947",
+      "name": "STN0,16(230/24) — Control transformer, 0.16 kVA, Rated input voltage 230± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-q007yekf",
-      "recordPath": "equipment/hammond-power-solutions-article-q007yekf.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-q007yekf.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204947",
+      "recordPath": "equipment/eaton-article-204947.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204947.json"
     },
     {
-      "id": "hammond-power-solutions-article-q010fekf",
-      "name": "HPS Titan N Q010FEKF",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204943",
+      "name": "STN0,1(400/24) — Control transformer, 0.1 kVA, Rated input voltage 400± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-q010fekf",
-      "recordPath": "equipment/hammond-power-solutions-article-q010fekf.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-q010fekf.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204943",
+      "recordPath": "equipment/eaton-article-204943.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204943.json"
     },
     {
-      "id": "hammond-power-solutions-article-q010lekf",
-      "name": "HPS Titan N Q010LEKF",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204977",
+      "name": "STN0,2(400/230) — Control transformer, 0.2 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-q010lekf",
-      "recordPath": "equipment/hammond-power-solutions-article-q010lekf.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-q010lekf.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204977",
+      "recordPath": "equipment/eaton-article-204977.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204977.json"
     },
     {
-      "id": "hammond-power-solutions-article-q010pekf",
-      "name": "HPS Titan N Q010PEKF",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204945",
+      "name": "STN0,16(230/230) — Control transformer, 230 V, 0.16 kVA",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-q010pekf",
-      "recordPath": "equipment/hammond-power-solutions-article-q010pekf.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-q010pekf.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204945",
+      "recordPath": "equipment/eaton-article-204945.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204945.json"
     },
     {
-      "id": "hammond-power-solutions-article-q010xekf",
-      "name": "HPS Titan N Q010XEKF",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204934",
+      "name": "STN0,06(230/230) — Control transformer, 230 V, 0.06 kVA",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-q010xekf",
-      "recordPath": "equipment/hammond-power-solutions-article-q010xekf.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-q010xekf.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204934",
+      "recordPath": "equipment/eaton-article-204934.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204934.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm063njc",
-      "name": "HPS Tribune Drive Isolation Transformer — DM063NJC",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204940",
+      "name": "STN0,1(230/230) — Control transformer, 230 V, 0.1 kVA",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm063njc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm063njc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm063njc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204940",
+      "recordPath": "equipment/eaton-article-204940.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204940.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm075bkc",
-      "name": "HPS Tribune Drive Isolation Transformer — DM075BKC",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204948",
+      "name": "STN0,16(400/230) — Control transformer, 0.16 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm075bkc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm075bkc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm075bkc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204948",
+      "recordPath": "equipment/eaton-article-204948.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204948.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm075jcc",
-      "name": "HPS Tribune Drive Isolation Transformer — DM075JCC",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204941",
+      "name": "STN0,1(230/24) — Control transformer, 0.1 kVA, Rated input voltage 230± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm075jcc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm075jcc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm075jcc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204941",
+      "recordPath": "equipment/eaton-article-204941.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204941.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm075jjc",
-      "name": "HPS Tribune Drive Isolation Transformer — DM075JJC",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-206924",
+      "name": "UTI0,2-115 — Control transformer, 0.2 kVA, Rated input voltage 208 – 600 V, Rated output voltage 2 x 115 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm075jjc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm075jjc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm075jjc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-206924",
+      "recordPath": "equipment/eaton-article-206924.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-206924.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm075kdc",
-      "name": "HPS Tribune Drive Isolation Transformer — DM075KDC",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-206925",
+      "name": "UTI0,315-115 — Control transformer, 0.315 kVA, Rated input voltage 208 – 600 V, Rated output voltage 2 x 115 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm075kdc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm075kdc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm075kdc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-206925",
+      "recordPath": "equipment/eaton-article-206925.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-206925.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm075kkc",
-      "name": "HPS Tribune Drive Isolation Transformer — DM075KKC",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-206923",
+      "name": "UTI0,1-115 — Control transformer, 0.1 kVA, Rated input voltage 208 – 600 V, Rated output voltage 2 x 115 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm075kkc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm075kkc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm075kkc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-206923",
+      "recordPath": "equipment/eaton-article-206923.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-206923.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm075njc",
-      "name": "HPS Tribune Drive Isolation Transformer — DM075NJC",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-206926",
+      "name": "UTI0,5-115 — Control transformer, 0.5 kVA, Rated input voltage 208 – 600 V, Rated output voltage 2 x 115 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm075njc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm075njc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm075njc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-206926",
+      "recordPath": "equipment/eaton-article-206926.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-206926.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm093bkc",
-      "name": "HPS Tribune Drive Isolation Transformer — DM093BKC",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204992",
+      "name": "STN1,0(400/230) — Control transformer, 1 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm093bkc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm093bkc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm093bkc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204992",
+      "recordPath": "equipment/eaton-article-204992.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204992.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm093jjc",
-      "name": "HPS Tribune DM093JJC",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204986",
+      "name": "STN0,5(400/230) — Control transformer, 0.5 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm093jjc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm093jjc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm093jjc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204986",
+      "recordPath": "equipment/eaton-article-204986.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204986.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm118jjc",
-      "name": "HPS Tribune DM118JJC",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204990",
+      "name": "STN0,8(400/230) — Control transformer, 0.8 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm118jjc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm118jjc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm118jjc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204990",
+      "recordPath": "equipment/eaton-article-204990.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204990.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm175bkc",
-      "name": "DM175BKC — Drive Isolation Transformers - Low Efficiency",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204984",
+      "name": "STN0,4(400/230) — Control transformer, 0.4 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm175bkc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm175bkc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm175bkc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204984",
+      "recordPath": "equipment/eaton-article-204984.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204984.json"
     },
     {
-      "id": "hammond-power-solutions-article-sk3a0750kk9s",
-      "name": "HPS Sentinel K SK3A0750KK9S",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-204988",
+      "name": "STN0,63(400/230) — Control transformer, 0.63 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a0750kk9s",
-      "recordPath": "equipment/hammond-power-solutions-article-sk3a0750kk9s.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sk3a0750kk9s.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-204988",
+      "recordPath": "equipment/eaton-article-204988.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-204988.json"
     },
     {
-      "id": "hammond-power-solutions-article-sk3a0750pb9k",
-      "name": "HPS Sentinel K SK3A0750PB9K",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-221510",
+      "name": "STN0,315(230/24) — Control transformer, 0.315 kVA, Rated input voltage 230± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a0750pb9k",
-      "recordPath": "equipment/hammond-power-solutions-article-sk3a0750pb9k.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sk3a0750pb9k.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-221510",
+      "recordPath": "equipment/eaton-article-221510.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-221510.json"
     },
     {
-      "id": "hammond-power-solutions-article-sk3a0750pb9s",
-      "name": "HPS Sentinel K SK3A0750PB9S",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-221526",
+      "name": "STN2,5(400/230) — Control transformer, 2.5 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a0750pb9s",
-      "recordPath": "equipment/hammond-power-solutions-article-sk3a0750pb9s.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sk3a0750pb9s.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-221526",
+      "recordPath": "equipment/eaton-article-221526.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-221526.json"
     },
     {
-      "id": "hammond-power-solutions-article-sk3a0750pk9k",
-      "name": "HPS Sentinel K SK3A0750PK9K",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-221528",
+      "name": "STN4,0(400/230) — Control transformer, 4 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a0750pk9k",
-      "recordPath": "equipment/hammond-power-solutions-article-sk3a0750pk9k.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sk3a0750pk9k.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-221528",
+      "recordPath": "equipment/eaton-article-221528.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-221528.json"
     },
     {
-      "id": "hammond-power-solutions-article-sk3a0750pk9s",
-      "name": "HPS Sentinel K SK3A0750PK9S",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-221517",
+      "name": "STN0,63(230/24) — Control transformer, 0.63 kVA, Rated input voltage 230± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a0750pk9s",
-      "recordPath": "equipment/hammond-power-solutions-article-sk3a0750pk9s.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sk3a0750pk9s.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-221517",
+      "recordPath": "equipment/eaton-article-221517.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-221517.json"
     },
     {
-      "id": "hammond-power-solutions-article-sk3a1000kb4k",
-      "name": "HPS Sentinel K SK3A1000KB4K",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-221527",
+      "name": "STN3,0(400/230) — Control transformer, 3 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a1000kb4k",
-      "recordPath": "equipment/hammond-power-solutions-article-sk3a1000kb4k.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sk3a1000kb4k.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-221527",
+      "recordPath": "equipment/eaton-article-221527.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-221527.json"
     },
     {
-      "id": "hammond-power-solutions-article-sk3a1000kb4s",
-      "name": "HPS Sentinel K SK3A1000KB4S",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-221514",
+      "name": "STN0,4(400/24) — Control transformer, 0.4 kVA, Rated input voltage 400± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a1000kb4s",
-      "recordPath": "equipment/hammond-power-solutions-article-sk3a1000kb4s.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sk3a1000kb4s.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-221514",
+      "recordPath": "equipment/eaton-article-221514.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-221514.json"
     },
     {
-      "id": "hammond-power-solutions-article-sk3a1000kk4k",
-      "name": "HPS Sentinel K SK3A1000KK4K",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-221511",
+      "name": "STN0,315(400/24) — Control transformer, 0.315 kVA, Rated input voltage 400± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a1000kk4k",
-      "recordPath": "equipment/hammond-power-solutions-article-sk3a1000kk4k.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sk3a1000kk4k.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-221511",
+      "recordPath": "equipment/eaton-article-221511.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-221511.json"
     },
     {
-      "id": "hammond-power-solutions-article-sk3a1000pb9k",
-      "name": "SK3A1000PB9K — HPS Sentinel K",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-221523",
+      "name": "STN1,3(400/230) — Control transformer, 1.3 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a1000pb9k",
-      "recordPath": "equipment/hammond-power-solutions-article-sk3a1000pb9k.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sk3a1000pb9k.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-221523",
+      "recordPath": "equipment/eaton-article-221523.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-221523.json"
     },
     {
-      "id": "hammond-power-solutions-article-sk3a1000pb9s",
-      "name": "SK3A1000PB9S — HPS Sentinel K",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-221515",
+      "name": "STN0,5(230/24) — Control transformer, 0.5 kVA, Rated input voltage 230± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a1000pb9s",
-      "recordPath": "equipment/hammond-power-solutions-article-sk3a1000pb9s.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sk3a1000pb9s.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-221515",
+      "recordPath": "equipment/eaton-article-221515.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-221515.json"
     },
     {
-      "id": "hammond-power-solutions-article-sk3a1000pk9k",
-      "name": "SK3A1000PK9K — HPS Sentinel K",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-221519",
+      "name": "STN0,8(230/24) — Control transformer, 0.8 kVA, Rated input voltage 230± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a1000pk9k",
-      "recordPath": "equipment/hammond-power-solutions-article-sk3a1000pk9k.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sk3a1000pk9k.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-221519",
+      "recordPath": "equipment/eaton-article-221519.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-221519.json"
     },
     {
-      "id": "hammond-power-solutions-article-sg3a1000py",
-      "name": "HPS Sentinel G SG3A1000PY",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-221525",
+      "name": "STN2,0(400/230) — Control transformer, 2 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sg3a1000py",
-      "recordPath": "equipment/hammond-power-solutions-article-sg3a1000py.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sg3a1000py.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-221525",
+      "recordPath": "equipment/eaton-article-221525.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-221525.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm220ccc",
-      "name": "HPS Tribune DM220CCC",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-221513",
+      "name": "STN0,4(230/24) — Control transformer, 0.4 kVA, Rated input voltage 230± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm220ccc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm220ccc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm220ccc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-221513",
+      "recordPath": "equipment/eaton-article-221513.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-221513.json"
     },
     {
-      "id": "hammond-power-solutions-article-sg3a0150kb0ab",
-      "name": "HPS Sentinel G SG3A0150KB0AB",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-221508",
+      "name": "STN0,25(230/24) — Control transformer, 0.25 kVA, Rated input voltage 230± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sg3a0150kb0ab",
-      "recordPath": "equipment/hammond-power-solutions-article-sg3a0150kb0ab.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sg3a0150kb0ab.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-221508",
+      "recordPath": "equipment/eaton-article-221508.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-221508.json"
     },
     {
-      "id": "hammond-power-solutions-article-sg3a0150kb0abc3",
-      "name": "HPS Sentinel G SG3A0150KB0ABC3",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-221521",
+      "name": "STN1,0(230/24) — Control transformer, 1 kVA, Rated input voltage 230± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sg3a0150kb0abc3",
-      "recordPath": "equipment/hammond-power-solutions-article-sg3a0150kb0abc3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-sg3a0150kb0abc3.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-221521",
+      "recordPath": "equipment/eaton-article-221521.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-221521.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm063bk",
-      "name": "HPS Tribune Drive Isolation Transformer DM063BK",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-221524",
+      "name": "STN1,6(400/230) — Control transformer, 1.6 kVA, Rated input voltage 400± 5 % V, Rated output voltage 230 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm063bk",
-      "recordPath": "equipment/hammond-power-solutions-article-dm063bk.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm063bk.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-221524",
+      "recordPath": "equipment/eaton-article-221524.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-221524.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm075bk",
-      "name": "HPS Tribune Drive Isolation Transformer DM075BK",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-221518",
+      "name": "STN0,63(400/24) — Control transformer, 0.63 kVA, Rated input voltage 400± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm075bk",
-      "recordPath": "equipment/hammond-power-solutions-article-dm075bk.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm075bk.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-221518",
+      "recordPath": "equipment/eaton-article-221518.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-221518.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm175ccc",
-      "name": "HPS Tribune Drive Isolation Transformer DM175CCC",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-221509",
+      "name": "STN0,25(400/24) — Control transformer, 0.25 kVA, Rated input voltage 400± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm175ccc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm175ccc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm175ccc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-221509",
+      "recordPath": "equipment/eaton-article-221509.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-221509.json"
     },
     {
-      "id": "hammond-power-solutions-article-dm330ccc",
-      "name": "HPS Tribune Drive Isolation Transformer DM330CCC",
-      "manufacturer": "Hammond Power Solutions",
+      "id": "eaton-article-221516",
+      "name": "STN0,5(400/24) — Control transformer, 0.5 kVA, Rated input voltage 400± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm330ccc",
-      "recordPath": "equipment/hammond-power-solutions-article-dm330ccc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hammond-power-solutions-article-dm330ccc.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-221516",
+      "recordPath": "equipment/eaton-article-221516.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-221516.json"
     },
     {
-      "id": "sungrow-article-mvs3200-us",
-      "name": "MVS3200-US — Sungrow medium-voltage turnkey transformer station",
-      "manufacturer": "Sungrow",
+      "id": "eaton-article-221520",
+      "name": "STN0,8(400/24) — Control transformer, 0.8 kVA, Rated input voltage 400± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-mvs3200-us",
-      "recordPath": "equipment/sungrow-article-mvs3200-us.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-mvs3200-us.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-221520",
+      "recordPath": "equipment/eaton-article-221520.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-221520.json"
     },
     {
-      "id": "sungrow-article-mvs3520-lv",
-      "name": "MVS3520-LV — Sungrow medium-voltage turnkey transformer station",
-      "manufacturer": "Sungrow",
+      "id": "eaton-article-221522",
+      "name": "STN1,0(400/24) — Control transformer, 1 kVA, Rated input voltage 400± 5 % V, Rated output voltage 24 V",
+      "manufacturer": "Eaton",
       "formats": [
-        "PDF"
+        "DWG",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-mvs3520-lv",
-      "recordPath": "equipment/sungrow-article-mvs3520-lv.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-mvs3520-lv.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-221522",
+      "recordPath": "equipment/eaton-article-221522.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-221522.json"
     }
   ]
 }

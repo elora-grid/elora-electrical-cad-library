@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A disconnector separates equipment from its supply under its specified conditions. Whether it can also interrupt load current depends on the device's switching rating.
 
-In a switchyard, a disconnector provides an isolation point for a circuit section within the site's operating procedure.
+Use dmv250n\_1814410\_1.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified dmv250n\_1814410\_1.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use dmv250n\_1814410\_1.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified dmv250n\_1814410\_1.stp. Use eaton-disconnector-mcad-drawings-dmv250n-1814410-1.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-disconnector-mcad-drawings-dmv250n-1814410-1.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 6099271 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for DMV-250/3/M4/P-G — Switch-disconnector, DMV, 250 A, 3 pole, STOP function, with grey knob, With metal shaft for a control panel depth of 400 mm, 9 mm connection hole?
+
+2 inspected originals for Eaton DMV-250/3/M4/P-G — Switch-disconnector, DMV, 250 A, 3 pole, STOP function, with grey knob, With metal shaft for a control panel depth of 400 mm, 9 mm connection hole: dmv250n\_1814410\_1.stp (STEP); eaton-disconnector-mcad-drawings-dmv250n-1814410-1.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/40d5dcb6-36c8-4770-b14d-26521268a014/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/40d5dcb6-36c8-4770-b14d-26521268a014/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 6099271. The files above belong to Eaton's DMV-250/3/M4/P-G — Switch-disconnector, DMV, 250 A, 3 pole, STOP function, with grey knob, With metal shaft for a control panel depth of 400 mm, 9 mm connection hole resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use dmv250n\_1814410\_1.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified dmv250n\_1814410\_1.stp. Use eaton-disconnector-mcad-drawings-dmv250n-1814410-1.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-disconnector-mcad-drawings-dmv250n-1814410-1.dwg.
 
 ## Preview
 
-![Eaton DMV-250/3/M4/P-G — Switch-disconnector, DMV, 250 A, 3 pole, STOP function, with grey knob, With metal shaft for a control panel depth of 400 mm, 9 mm connection hole: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-15a525137847948f64aa0aea/native-12ee6c91201e83d298e6e74b-dwg?asset=12ee6c91201e83d298e6e74b34232cc9fa279a05cafe5c08906975ec29f2cad4)
+![Eaton DMV-250/3/M4/P-G — Switch-disconnector, DMV, 250 A, 3 pole, STOP function, with grey knob, With metal shaft for a control panel depth of 400 mm, 9 mm connection hole: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2d/2d7d95e3d6d19f313089c328b9c33da7beb0cb06347a843acd61f62459752468.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-15a525137847948f64aa0aea). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - dmv250n\_1814410\_1.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-disconnector-mcad-drawings-dmv250n-1814410-1.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

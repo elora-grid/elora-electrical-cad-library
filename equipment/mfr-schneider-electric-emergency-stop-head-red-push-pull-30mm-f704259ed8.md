@@ -31,7 +31,7 @@ Use the manufacturer configuration named EMERGENCY STOP HEAD RED PUSH PULL 30MM.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use ZB5AT844\_3DCAD.stp (revision 1.0) to place the original solid geometry in y
 
 ## Preview
 
-![Schneider Electric EMERGENCY STOP HEAD RED PUSH PULL 30MM: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-emergency-stop-head-red-push-pull-30mm-f704259ed8/se-aa1f90dc1aa6be697f2a?asset=01e0c56c422c0429242b1d4e4c84f535399e11ae85a8d9fa00ad6b5c15f1d0dd&view=thumb&v=81fe7042a3123999)
+![Schneider Electric EMERGENCY STOP HEAD RED PUSH PULL 30MM: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/79/7962a7c4e883777e6b05909b57ffcbd9f3a599e3f03e6271a3a896920f620a5b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-emergency-stop-head-red-push-pull-30mm-f704259ed8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-emergency-stop-head-red-push-pull-30mm-f704259ed8)
 
 - ZB5AT844\_3DCAD.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use eaton-erd-mcad-3d-models-p1-i2.stp to place the original solid geometry in y
 
 ## Preview
 
-![Eaton P1-40/I2/N — On-Off switch, P1, 40 A, surface mounting, 3 pole + N, with black thumb grip and front plate: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-199908/native-2205e1cc02007c73ad7c26e8-dwg?asset=2205e1cc02007c73ad7c26e8e5df9802305257e38788190b9e99ef726b3b6a49)
+![Eaton P1-40/I2/N — On-Off switch, P1, 40 A, surface mounting, 3 pole + N, with black thumb grip and front plate: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8a/8acaee89605d6a5881c30bdada67214707a864babcc66eebad6a7bfaa45cc02d.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199908). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-erd-mcad-3d-models-p1-i2.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-erd-mcad-drawings-p1-i2.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

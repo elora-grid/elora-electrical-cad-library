@@ -26,42 +26,35 @@ The verified native member is PLC Families/CLICK/C0-08NA.dwg. Its identity was c
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An input module brings measurements or on/off signals from equipment into a controller so its program can respond.
 
-For example, in a pump panel collecting status from level and position switches, use the C0-08NA reference to coordinate field-input terminals, identification labels and module replacement. Show the neighbouring equipment and the connection route so the installer can understand the intended arrangement.
+click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-08NA.dwg inside it to insert the supplied editable drawing into your layout.
 
-The verified native member is PLC Families/CLICK/C0-08NA.dwg. Its identity was checked against the acquired manufacturer archive. Plan the controller and expansion devices together, with separate space for terminal wiring and programming access. The drawing is a mechanical coordination reference, not a circuit design or certification record. Associated drawing identities with matching non-text geometry or explicit voltage/view aliases are grouped here: C0-08ND3-1, C0-08ND3, C0-08NE3, C0-08TA, C0-08TD1, C0-08TD2, C0-08TR. Grouping does not establish electrical interchangeability.
+click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-08NA.dwg inside it to insert the supplied editable drawing into your layout. click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-08ND3-1.dwg inside it to insert the supplied editable drawing into your layout. click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-08ND3.dwg inside it to insert the supplied editable drawing into your layout. click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-08NE3.dwg inside it to insert the supplied editable drawing into your layout. click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-08TA.dwg inside it to insert the supplied editable drawing into your layout. click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-08TD1.dwg inside it to insert the supplied editable drawing into your layout. click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-08TD2.dwg inside it to insert the supplied editable drawing into your layout. click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-08TR.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that the project schedule calls for C0-08NA or an explicitly documented associated drawing identity.
-- Plan the controller and expansion devices together, with separate space for terminal wiring and programming access.
-- Check the units and drawing revision before measuring or inserting geometry into a project.
-- Map the shown hardware to the intended station position, terminal approach and control drawing; reserve access to ports and removable terminals.
-- Verify ratings, compatible accessories and installation clearances using the manufacturer documentation for the exact device.
+- Match AutomationDirect C0-08NA digital input module and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the C0-08NA reference verify?
+### Which original files are supplied for C0-08NA digital input module?
 
-It verifies the acquired native drawing identity and its place in the official CLICK PLC and I/O hardware source collection. The source member and checksums identify the reviewed file; they do not establish the selected device rating or current revision.
+8 inspected originals for AutomationDirect C0-08NA digital input module: click.zip (ZIP); click.zip (ZIP); click.zip (ZIP); click.zip (ZIP); click.zip (ZIP); click.zip (ZIP); click.zip (ZIP); click.zip (ZIP).
 
-### How should I use the original file?
+### Where did these AutomationDirect files come from?
 
-Download the unchanged manufacturer archive from the official route and locate PLC Families/CLICK/C0-08NA.dwg. Check the drawing units and revision before using its geometry in the project.
-
-### Can grouped drawing identities replace one another electrically?
-
-No. Mechanical drawing grouping only avoids separate pages for matching geometry, views or voltage aliases. Confirm exact electrical function, connection arrangement and manufacturer compatibility separately.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The verified native member is PLC Families/CLICK/C0-08NA.dwg. Its identity was checked against the acquired manufacturer archive. Plan the controller and expansion devices together, with separate space for terminal wiring and programming access. The drawing is a mechanical coordination reference, not a circuit design or certification record. Associated drawing identities with matching non-text geometry or explicit voltage/view aliases are grouped here: C0-08ND3-1, C0-08ND3, C0-08NE3, C0-08TA, C0-08TD1, C0-08TD2, C0-08TR. Grouping does not establish electrical interchangeability.
+click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-08NA.dwg inside it to insert the supplied editable drawing into your layout. click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-08ND3-1.dwg inside it to insert the supplied editable drawing into your layout. click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-08ND3.dwg inside it to insert the supplied editable drawing into your layout. click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-08NE3.dwg inside it to insert the supplied editable drawing into your layout. click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-08TA.dwg inside it to insert the supplied editable drawing into your layout. click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-08TD1.dwg inside it to insert the supplied editable drawing into your layout. click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-08TD2.dwg inside it to insert the supplied editable drawing into your layout. click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-08TR.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -86,72 +79,6 @@ The verified native member is PLC Families/CLICK/C0-08NA.dwg. Its identity was c
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### PLC Families/CLICK/C0-08NA.dwg
-
-- Format: DWG
-- Original bytes: 325070
-- Original SHA-256: 40564da68ad55bcc203628706a0f6fddbb8dc8a5d230e78ac3f4fa30ed15d226
-- Containing archive SHA-256: 71f1c0a03d3b29f0dd574829cadceb608666611411f54ce8f9b16694f7017ce1
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/click.zip)
-
-### PLC Families/CLICK/C0-08ND3-1.dwg
-
-- Format: DWG
-- Original bytes: 317306
-- Original SHA-256: efea3c03c0ea247b9a3661736fc29c0023b643fe5809bea7762054bfde83a7ae
-- Containing archive SHA-256: 71f1c0a03d3b29f0dd574829cadceb608666611411f54ce8f9b16694f7017ce1
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/click.zip)
-
-### PLC Families/CLICK/C0-08ND3.dwg
-
-- Format: DWG
-- Original bytes: 317328
-- Original SHA-256: 5915363695e8089303929a26d62c8b3b0a8510c1d702cacccdd45affaf5c77d6
-- Containing archive SHA-256: 71f1c0a03d3b29f0dd574829cadceb608666611411f54ce8f9b16694f7017ce1
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/click.zip)
-
-### PLC Families/CLICK/C0-08NE3.dwg
-
-- Format: DWG
-- Original bytes: 317393
-- Original SHA-256: 78109b2715d578fd7a0732ac896bdb2ef05b1e42c34d293d97a1cf83f632db2b
-- Containing archive SHA-256: 71f1c0a03d3b29f0dd574829cadceb608666611411f54ce8f9b16694f7017ce1
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/click.zip)
-
-### PLC Families/CLICK/C0-08TA.dwg
-
-- Format: DWG
-- Original bytes: 325082
-- Original SHA-256: 0b029ca34918d338aef703014618153e29c81d9a673031e71f3e53440d6b9fb5
-- Containing archive SHA-256: 71f1c0a03d3b29f0dd574829cadceb608666611411f54ce8f9b16694f7017ce1
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/click.zip)
-
-### PLC Families/CLICK/C0-08TD1.dwg
-
-- Format: DWG
-- Original bytes: 317379
-- Original SHA-256: 5c5c0b682b8b75a5beaf3ca3338d98787679eb2d9aaaa046bb779e9f46aa7f59
-- Containing archive SHA-256: 71f1c0a03d3b29f0dd574829cadceb608666611411f54ce8f9b16694f7017ce1
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/click.zip)
-
-### PLC Families/CLICK/C0-08TD2.dwg
-
-- Format: DWG
-- Original bytes: 317381
-- Original SHA-256: d565dd6f5d53f6a8acf293f68e1dd4daac1060fc9dbc89df70594e4398936ac2
-- Containing archive SHA-256: 71f1c0a03d3b29f0dd574829cadceb608666611411f54ce8f9b16694f7017ce1
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/click.zip)
-
-### PLC Families/CLICK/C0-08TR.dwg
-
-- Format: DWG
-- Original bytes: 325078
-- Original SHA-256: ead36127f45c3eb1f5f311ea2aca5cbcfa033833515a6ba0f6e0b52a0e6f2d67
-- Containing archive SHA-256: 71f1c0a03d3b29f0dd574829cadceb608666611411f54ce8f9b16694f7017ce1
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/click.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-c0-08na-71ea2b4bfc12)
@@ -164,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 - click.zip: public (official\_source); delivered format ZIP, contained formats DWG.
 - click.zip: public (official\_source); delivered format ZIP, contained formats DWG.
 - click.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

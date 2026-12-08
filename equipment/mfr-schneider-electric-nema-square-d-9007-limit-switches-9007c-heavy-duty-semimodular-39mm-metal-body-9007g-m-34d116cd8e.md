@@ -31,7 +31,7 @@ Use the manufacturer configuration named NEMA Square D 9007 Limit Switches, 9007
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0002549\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric NEMA Square D 9007 Limit Switches, 9007C Heavy Duty SemiModular 39mm Metal Body, 9007G metal side push rod plunger, spring return, comp. metal side push rod plunger, spring rtn + LED: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-nema-square-d-9007-limit-switches-9007c-heavy-duty-semimodular-39mm-metal-body-9007g-m-34d116cd8e/se-f9356785b4d0828293a2?asset=1a183fc26fd2fe54fa12a159a017858762ea15c52cd5e2659c4ac8db605e3b3e&view=thumb&v=d25a59d8560dcf33)
+![Schneider Electric NEMA Square D 9007 Limit Switches, 9007C Heavy Duty SemiModular 39mm Metal Body, 9007G metal side push rod plunger, spring return, comp. metal side push rod plunger, spring rtn + LED: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9a/9a5d786f2c78e31e73ff40cfdc50d6a25cb070588a189adafeaf5b71ecac8aef.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-nema-square-d-9007-limit-switches-9007c-heavy-duty-semimodular-39mm-metal-body-9007g-m-34d116cd8e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002549\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0002549\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

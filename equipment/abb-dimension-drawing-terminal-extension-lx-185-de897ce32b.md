@@ -30,40 +30,44 @@ Manufacturer reference 53540930-3.DXF; 53540930-3.PDF identifies this connection
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 53540930-3.DXF; 53540930-3.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540930-3.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540930-3.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the Dimension Drawing, Terminal Extension, LX 185 reference
+## What the equipment does
 
-ABB Dimension Drawing, Terminal Extension, LX 185: connection-hardware reference for terminal and conductor routing. Manufacturer reference 53540930-3.DXF; 53540930-3.PDF.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-Use 53540930\_3.dxf revision - for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 53540930\_3.dxf (revision -) to insert the supplied editable drawing into your layout.
 
-Use 53540930\_3.dxf revision - for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 53540930-3.PDF.pdf revision - to read the original manufacturer sheet and its annotations.
+Use 53540930\_3.dxf (revision -) to insert the supplied editable drawing into your layout. Use 53540930-3.PDF (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Dimension Drawing, Terminal Extension, LX 185 reference for?
+- Match ABB Dimension Drawing, Terminal Extension, LX 185 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 53540930\_3.dxf — -; 53540930-3.PDF — -. Use Documentation & sources to check for a newer issue.
 
-Use this connection-hardware reference for terminal and conductor routing. Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+### Which original files are supplied for Dimension Drawing, Terminal Extension, LX 185?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB Dimension Drawing, Terminal Extension, LX 185: 53540930\_3.dxf (DXF); 53540930-3.PDF (PDF).
 
-ABB reference 53540930-3.DXF; 53540930-3.PDF. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=53540930-3.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=53540930-3.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=53540930-3.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use 53540930\_3.dxf revision - for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 53540930-3.PDF.pdf revision - to read the original manufacturer sheet and its annotations.
+Use 53540930\_3.dxf (revision -) to insert the supplied editable drawing into your layout. Use 53540930-3.PDF (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Dimension Drawing, Terminal Extension, LX 185: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-dimension-drawing-terminal-extension-lx-185-de897ce32b/47983ec4d636be8b5e4f?asset=eadc4ee86c957aaf213296d8b86c831f31ab073c715b3410480a3e4b9a2e9ffe)
+![ABB Dimension Drawing, Terminal Extension, LX 185: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f5/f552e4db37829a6c3765272890320dde356ca2481f84127456a5cd51ddac3f9b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-dimension-drawing-terminal-extension-lx-185-de897ce32b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 53540930\_3.dxf: public (official\_source); delivered format DXF, contained formats DXF.
 - 53540930-3.PDF: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

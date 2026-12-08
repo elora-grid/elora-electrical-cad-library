@@ -31,7 +31,7 @@ Dimensions - Drilling plan
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -70,7 +70,7 @@ Use FPTE307657.DXF.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB A9, A12, A16, N + CA5 4pole: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-a9-a12-a16-n-ca5-4pole-62477ad66b/abb-3ef136aac0a2c7d01a0b?asset=fbd54b3b9929e20276954edf938e58e465fb40a136627311aec35b26f6cc5e17)
+![ABB A9, A12, A16, N + CA5 4pole: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/71/71e6a305847fc02e7e8f465cf2cae7f46c259477c37459d24c481f773e627eb2.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-a9-a12-a16-n-ca5-4pole-62477ad66b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 
 - FPTE307657.DXF.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - FPTE307657.PDF.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

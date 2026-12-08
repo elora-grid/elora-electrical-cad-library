@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ ES2044K.zip is the original ABB archive. Open ES2044K.stp inside it to place the
 
 ## Preview
 
-![ABB IS2 component ES2044K: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-is2-es2044k/native-58e06534ca8ebb7d749a1dfb-dwg?asset=58e06534ca8ebb7d749a1dfb277bf936cb7e9790f292e383a02d852f14a0d128)
+![ABB IS2 component ES2044K: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/95/953dc1004a1905abd1867cf6eac083582249db3db80d74b179e74dca848e9e66.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-is2-es2044k). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - ES2044K.zip: public (public\_original); delivered format ZIP, contained formats STEP.
 - ES2044K.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

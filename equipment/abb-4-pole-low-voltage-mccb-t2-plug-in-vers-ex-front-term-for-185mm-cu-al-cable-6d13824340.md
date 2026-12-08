@@ -30,41 +30,44 @@ The supplied configuration is “4 Pole low voltage MCCB -T2 - Plug-in vers. ex.
 - Available previews: 1 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: ITSCE-RH0012125 ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-RH0012125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-RH0012125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 
-## Using the 4 Pole low voltage MCCB -T2 - Plug-in vers. ex. front term. For 185mm Cu-Al cable reference
+## What the equipment does
 
-ABB 4 Pole low voltage MCCB -T2 - Plug-in vers. ex. front term. For 185mm Cu-Al cable: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference ITSCE-RH0012125.
+A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-Use ITSCE\_RH0012125.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use ITSCE\_RH0012125.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-Use ITSCE\_RH0012125.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use ITSCE\_RH0012125.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “4 Pole low voltage MCCB -T2 - Plug-in vers. ex. front term. For 185mm Cu-Al cable”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 4 Pole low voltage MCCB -T2 - Plug-in vers. ex. front term. For 185mm Cu-Al cable reference for?
+- Match ABB 4 Pole low voltage MCCB -T2 - Plug-in vers. ex. front term. For 185mm Cu-Al cable and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: ITSCE\_RH0012125.dxf — E. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “4 Pole low voltage MCCB -T2 - Plug-in vers. ex. front term. For 185mm Cu-Al cable”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 4 Pole low voltage MCCB -T2 - Plug-in vers. ex. front term. For 185mm Cu-Al cable?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 4 Pole low voltage MCCB -T2 - Plug-in vers. ex. front term. For 185mm Cu-Al cable: ITSCE\_RH0012125.dxf (DXF).
 
-ABB reference ITSCE-RH0012125. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-RH0012125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-RH0012125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-RH0012125&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use ITSCE\_RH0012125.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use ITSCE\_RH0012125.dxf (revision E) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 4 Pole low voltage MCCB -T2 - Plug-in vers. ex. front term. For 185mm Cu-Al cable: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-4-pole-low-voltage-mccb-t2-plug-in-vers-ex-front-term-for-185mm-cu-al-cable-6d13824340/6c5c7b7c34d792758f0a?asset=6c5c7b7c34d792758f0aa342339ce94a9993feb7021b1d59d55b1d3b661ee540)
+![ABB 4 Pole low voltage MCCB -T2 - Plug-in vers. ex. front term. For 185mm Cu-Al cable: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/34/3464b8cdaefd92d70fb4ec89d070036ed44a87efd848d1f82c42e25173e5e2ea.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-4-pole-low-voltage-mccb-t2-plug-in-vers-ex-front-term-for-185mm-cu-al-cable-6d13824340). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-4-pole-low-voltage-mccb-t2-plug-in-vers-ex-front-term-for-185mm-cu-al-cable-6d13824340)
 
 - ITSCE\_RH0012125.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

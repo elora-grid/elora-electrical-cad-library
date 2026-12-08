@@ -30,40 +30,44 @@ Manufacturer reference UD/2104217 identifies this instrumentation or control-con
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: UD/2104217 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104217&LanguageCode=en&DocumentPartId=2104217&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104217&LanguageCode=en&DocumentPartId=2104217&Action=Launch&DocumentRevisionId=A))
 
-## Using the User drawing -XFC G4 6200/6201EX Circuit board elements reference
+## What the equipment does
 
-ABB User drawing -XFC G4 6200/6201EX Circuit board elements: instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference UD/2104217.
+Automation equipment gathers information, follows control rules and passes commands between the equipment and the people operating it.
 
-Use UD/2104217.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2104217.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use UD/2104217.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2104217.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the User drawing -XFC G4 6200/6201EX Circuit board elements reference for?
+- Match ABB User drawing -XFC G4 6200/6201EX Circuit board elements and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: UD/2104217.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+### Which original files are supplied for User drawing -XFC G4 6200/6201EX Circuit board elements?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB User drawing -XFC G4 6200/6201EX Circuit board elements: UD/2104217.pdf (PDF).
 
-ABB reference UD/2104217. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104217&LanguageCode=en&DocumentPartId=2104217&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104217&LanguageCode=en&DocumentPartId=2104217&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104217&LanguageCode=en&DocumentPartId=2104217&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use UD/2104217.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2104217.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB User drawing -XFC G4 6200/6201EX Circuit board elements: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-user-drawing-xfc-g4-6200-6201ex-circuit-board-elements-6a28bb6c7d/73acbaf257cb1ff798da?asset=4161a3e199754c1de602903eeb3a7a9065e5b87635cee4769bd00245c6f80637)
+![ABB User drawing -XFC G4 6200/6201EX Circuit board elements: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f2/f2f6796bdd9092291bc4772e90e07937890459d4a65cfc15f8d8a97ee4c53b1e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-xfc-g4-6200-6201ex-circuit-board-elements-6a28bb6c7d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-user-drawing-xfc-g4-6200-6201ex-circuit-board-elements-6a28bb6c7d)
 
 - UD/2104217.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

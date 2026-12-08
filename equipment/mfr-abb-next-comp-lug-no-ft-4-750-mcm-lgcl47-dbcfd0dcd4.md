@@ -32,7 +32,7 @@ CAD model
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB NEXT COMP LUG NO FT 4 - 750 mcm - LGCL47: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-next-comp-lug-no-ft-4-750-mcm-lgcl47-dbcfd0dcd4/abb-ee6177ec2f442df9a5c6?asset=bf9f1e765b88265aa8f8631f631cecfb7e18c8d8508717b39de4e317630aa15a&view=thumb&v=6fbd7097fb1b0936)
+![ABB NEXT COMP LUG NO FT 4 - 750 mcm - LGCL47: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/aa/aa603c9c2c465e9b16bb0ec65f127d947af586b0f4d2e8c97afe88a3633f7c56.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-comp-lug-no-ft-4-750-mcm-lgcl47-dbcfd0dcd4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-next-comp-lug-no-ft-4-750-mcm-lgcl47-dbcfd0dcd4)
 
 - 1SQC900486D0201.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named M923 SpeedTec Power Connector 2090 CPWM
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Allen-Bradley-M923-SpeedTec-Power-Connector-2090-CPWM7DF-16-STP-3D-CAD-Block.zip
 
 ## Preview
 
-![Allen-Bradley M923 SpeedTec Power Connector 2090 CPWM7DF 16: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-m923-speedtec-power-connector-2090-cpwm7df-16-42c9e0ba63/nhp-204365?asset=29014cf2e5c51613b7fe9791c49834fee294e31b98cd959677b1afcfcd75bc37&view=thumb&v=331234ca8aa41d09)
+![Allen-Bradley M923 SpeedTec Power Connector 2090 CPWM7DF 16: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/89/890dc7f2a72afd9b3d273fd49893a0f6a5f10357a0c9ec7f2e09c71d296a95e7.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-m923-speedtec-power-connector-2090-cpwm7df-16-42c9e0ba63). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-m923-speedtec-power-connector-2090-cpwm7df-16-42c9e0ba63)
 
 - Allen-Bradley-M923-SpeedTec-Power-Connector-2090-CPWM7DF-16-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

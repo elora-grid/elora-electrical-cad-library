@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,7 +44,7 @@ A switch changes an electrical connection when a person or mechanism operates it
 
 Use eaton-erd-mcad-3d-models-p3-i5-svb.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-erd-mcad-3d-models-p3-i5-svb.stp.
 
-Use eaton-erd-mcad-3d-models-p3-i5-svb.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-erd-mcad-3d-models-p3-i5-svb.stp. Use eaton-erd-mcad-drawings-p3-i5-svb.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-erd-mcad-drawings-p3-i5-svb.dwg.
+Use eaton-erd-mcad-3d-models-p3-i5-svb.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-erd-mcad-3d-models-p3-i5-svb.stp. Use eaton-erd-mcad-drawings-p3-i5-svb.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-erd-mcad-drawings-p3-i5-svb.dwg. Use eaton-erd-mcad-drawings-p3-i5-svb.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -54,7 +54,7 @@ Use eaton-erd-mcad-3d-models-p3-i5-svb.stp to place the original solid geometry 
 
 ### Which original files are supplied for P3-100/I5-SI — Safety switch, P3, 100 A, 3 pole, Emergency switching off, red rotary handle, yellow locking ring, Lockable in position 0 with cover interlock?
 
-2 inspected originals for Eaton P3-100/I5-SI — Safety switch, P3, 100 A, 3 pole, Emergency switching off, red rotary handle, yellow locking ring, Lockable in position 0 with cover interlock: eaton-erd-mcad-3d-models-p3-i5-svb.stp (STEP); eaton-erd-mcad-drawings-p3-i5-svb.dwg (DWG).
+3 inspected originals for Eaton P3-100/I5-SI — Safety switch, P3, 100 A, 3 pole, Emergency switching off, red rotary handle, yellow locking ring, Lockable in position 0 with cover interlock: eaton-erd-mcad-3d-models-p3-i5-svb.stp (STEP); eaton-erd-mcad-drawings-p3-i5-svb.dwg (DWG); eaton-erd-mcad-drawings-p3-i5-svb.dxf (DXF).
 
 ### Where did these Eaton files come from?
 
@@ -64,7 +64,7 @@ Eaton supplied the original files through https://ecat.eaton.com/downloads/dbe0a
 
 ## Choosing a file
 
-Use eaton-erd-mcad-3d-models-p3-i5-svb.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-erd-mcad-3d-models-p3-i5-svb.stp. Use eaton-erd-mcad-drawings-p3-i5-svb.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-erd-mcad-drawings-p3-i5-svb.dwg.
+Use eaton-erd-mcad-3d-models-p3-i5-svb.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-erd-mcad-3d-models-p3-i5-svb.stp. Use eaton-erd-mcad-drawings-p3-i5-svb.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-erd-mcad-drawings-p3-i5-svb.dwg. Use eaton-erd-mcad-drawings-p3-i5-svb.dxf to insert the supplied editable drawing into your layout.
 
 ## Equipment references and drawing guides
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 - eaton-erd-mcad-3d-models-p3-i5-svb.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-erd-mcad-drawings-p3-i5-svb.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - eaton-erd-mcad-drawings-p3-i5-svb.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

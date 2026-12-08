@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A limit switch changes its contacts when a moving part presses its operating mechanism. It reports that the part has reached a particular position.
 
-In switchgear, a limit switch can indicate the position of a withdrawable breaker mechanism.
+Use ls\_front.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified ls\_front.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use ls\_front.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified ls\_front.stp. Use eaton-mechanical-limit-switches-mcad-drawings-ls-front.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-mechanical-limit-switches-mcad-drawings-ls-front.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 292366 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for LS-11D/F — Position switch, Rounded plunger, Basic device, not expandable, 1 N/O, 1 NC (late-break), Cage Clamp, Yellow, Insulated material, -25 - +70 °C?
+
+2 inspected originals for Eaton LS-11D/F — Position switch, Rounded plunger, Basic device, not expandable, 1 N/O, 1 NC (late-break), Cage Clamp, Yellow, Insulated material, -25 - +70 °C: ls\_front.stp (STEP); eaton-mechanical-limit-switches-mcad-drawings-ls-front.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/f8c8c888-c0df-4451-8eaf-daeda01f80de/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/f8c8c888-c0df-4451-8eaf-daeda01f80de/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 292366. The files above belong to Eaton's LS-11D/F — Position switch, Rounded plunger, Basic device, not expandable, 1 N/O, 1 NC (late-break), Cage Clamp, Yellow, Insulated material, -25 - +70 °C resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use ls\_front.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified ls\_front.stp. Use eaton-mechanical-limit-switches-mcad-drawings-ls-front.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-mechanical-limit-switches-mcad-drawings-ls-front.dwg.
 
 ## Preview
 
-![Eaton LS-11D/F — Position switch, Rounded plunger, Basic device, not expandable, 1 N/O, 1 NC (late-break), Cage Clamp, Yellow, Insulated material, -25 - +70 °C: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-292366/native-b03849ef1799d46f1fe5897d-dwg?asset=b03849ef1799d46f1fe5897d4d55e6acb60f4a35f8dc5f0967842c0d45a982e1)
+![Eaton LS-11D/F — Position switch, Rounded plunger, Basic device, not expandable, 1 N/O, 1 NC (late-break), Cage Clamp, Yellow, Insulated material, -25 - +70 °C: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4e/4e70fa4241d9cf321c41ced7f6c7fbf838f0823776b05cd5378912a7c34d46cf.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-292366). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - ls\_front.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-mechanical-limit-switches-mcad-drawings-ls-front.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

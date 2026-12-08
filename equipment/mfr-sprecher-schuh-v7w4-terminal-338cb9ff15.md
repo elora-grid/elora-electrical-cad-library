@@ -32,7 +32,7 @@ Use the manufacturer configuration named V7W4 Terminal.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,7 +46,7 @@ A terminal provides an identified point for joining wires to equipment or to oth
 
 Use Sprecher-Schuh-V7W4-Terminal-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use Sprecher-Schuh-V7W4-Terminal-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Sprecher-Schuh-V7W4-Terminal-STP-3D-CAD-Block.stp to place the original solid geometry in your 3D assembly.
+Use Sprecher-Schuh-V7W4-Terminal-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Sprecher-Schuh-V7W4-Terminal-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use Sprecher-Schuh-V7W4-Terminal-STP-3D-CAD-Block.stp to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -58,7 +58,7 @@ Use Sprecher-Schuh-V7W4-Terminal-DWG-2D-CAD-Block.dwg to insert the supplied edi
 
 ### Which original files are supplied for V7W4 Terminal?
 
-2 inspected originals for Sprecher + Schuh V7W4 Terminal: Sprecher-Schuh-V7W4-Terminal-DWG-2D-CAD-Block.dwg (DWG); Sprecher-Schuh-V7W4-Terminal-STP-3D-CAD-Block.stp (STEP).
+3 inspected originals for Sprecher + Schuh V7W4 Terminal: Sprecher-Schuh-V7W4-Terminal-DWG-2D-CAD-Block.dwg (DWG); Sprecher-Schuh-V7W4-Terminal-DWG-2D-CAD-Block.dxf (DXF); Sprecher-Schuh-V7W4-Terminal-STP-3D-CAD-Block.stp (STEP).
 
 ### Where did these Sprecher + Schuh files come from?
 
@@ -68,11 +68,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use Sprecher-Schuh-V7W4-Terminal-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Sprecher-Schuh-V7W4-Terminal-STP-3D-CAD-Block.stp to place the original solid geometry in your 3D assembly.
+Use Sprecher-Schuh-V7W4-Terminal-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Sprecher-Schuh-V7W4-Terminal-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use Sprecher-Schuh-V7W4-Terminal-STP-3D-CAD-Block.stp to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![Sprecher + Schuh V7W4 Terminal: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-sprecher-schuh-v7w4-terminal-338cb9ff15/nhp-193065?asset=bac8b0d526805cbf12be5e131eb43126fcbcb2c612d71e1b2ab75c295fee4161&view=thumb&v=4ea43eea5cdbd1f4)
+![Sprecher + Schuh V7W4 Terminal: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/21/21017d3e5ddadd7ba0b76ffd8f354acad198b1d181d2d2c9522abaebc8a3aa7a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-sprecher-schuh-v7w4-terminal-338cb9ff15). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 - Sprecher-Schuh-V7W4-Terminal-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - Sprecher-Schuh-V7W4-Terminal-DWG-2D-CAD-Block.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - Sprecher-Schuh-V7W4-Terminal-STP-3D-CAD-Block.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

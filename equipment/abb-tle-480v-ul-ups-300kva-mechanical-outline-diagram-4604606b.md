@@ -29,40 +29,39 @@ Original PDF drawing for TLE 480V UL UPS - 300kVA Mechanical Outline Diagram; AB
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A UPS uses stored energy or another designed supply arrangement to keep selected loads powered when the normal supply is interrupted.
 
-When coordinating TLE 480V UL UPS - 300kVA Mechanical Outline Diagram in microgrids, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 0001050346.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 0001050346.pdf for TLE 480V UL UPS - 300kVA Mechanical Outline Diagram. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 0001050346 revision A when checking a replacement.
+Use 0001050346.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “TLE 480V UL UPS - 300kVA Mechanical Outline Diagram”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 0001050346, revision A, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in 0001050346.pdf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB TLE 480V UL UPS - 300kVA Mechanical Outline Diagram and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 0001050346.pdf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies TLE 480V UL UPS - 300kVA Mechanical Outline Diagram?
+### Which original files are supplied for TLE 480V UL UPS - 300kVA Mechanical Outline Diagram?
 
-The acquired file is 0001050346.pdf, document 0001050346, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB TLE 480V UL UPS - 300kVA Mechanical Outline Diagram: 0001050346.pdf (PDF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for TLE 480V UL UPS - 300kVA Mechanical Outline Diagram and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=0001050346&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=0001050346&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 0001050346.pdf for TLE 480V UL UPS - 300kVA Mechanical Outline Diagram. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 0001050346 revision A when checking a replacement.
+Use 0001050346.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB TLE 480V UL UPS - 300kVA Mechanical Outline Diagram: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-tle-480v-ul-ups-300kva-mechanical-outline-diagram-4604606b/original?asset=5d37aca21c5f39e4b675df1fc78b480a8c605385b60b08255dc511cf498c97ee)
+![ABB TLE 480V UL UPS - 300kVA Mechanical Outline Diagram: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8f/8f8c0a0dafcafd83271c35f791bed2bf5f770fa62149c60a8fdc88dab22687ea.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-tle-480v-ul-ups-300kva-mechanical-outline-diagram-4604606b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-tle-480v-ul-ups-300kva-mechanical-outline-diagram-4604606b)
 
 - 0001050346.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

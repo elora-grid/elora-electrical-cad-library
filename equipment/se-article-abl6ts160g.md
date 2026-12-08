@@ -29,7 +29,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,19 +40,29 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A voltage transformer produces a reduced measuring voltage related to the power-system voltage so meters and protection relays can monitor it.
 
-In a substation, a voltage transformer supplies measurements used to check voltage before connecting two AC systems.
+Use ABL6\_TS\_1537\_115V\_1.6KVA\_3D-simpl.stp to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use ABL6\_TS\_1537\_115V\_1.6KVA\_3D-simpl.stp to place the original solid geometry in your 3D assembly. Use abl6\_ts\_1537\_115v\_1-6kva\_2d-front.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Schneider Electric ABL6TS160G and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for ABL6TS160G — voltage transformer - 230..400 V - 1 x 115 V - 1600 VA?
+
+2 inspected originals for Schneider Electric ABL6TS160G — voltage transformer - 230..400 V - 1 x 115 V - 1600 VA: ABL6\_TS\_1537\_115V\_1.6KVA\_3D-simpl.stp (STEP); abl6\_ts\_1537\_115v\_1-6kva\_2d-front.dxf (DXF).
+
+### Where did these Schneider Electric files come from?
+
+Schneider Electric supplied the original files through https://www.se.com/au/en/product/ABL6TS160G/voltage-transformer-230-400-v-1-x-115-v-1600-va/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Schneider Electric official source](https://www.se.com/au/en/product/ABL6TS160G/voltage-transformer-230-400-v-1-x-115-v-1600-va/)
 
 ## Choosing a file
 
-Start with ABL6TS160G. The files above belong to Schneider Electric's ABL6TS160G — voltage transformer - 230..400 V - 1 x 115 V - 1600 VA resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DXF. The individual filenames above distinguish the supplied variants.
+Use ABL6\_TS\_1537\_115V\_1.6KVA\_3D-simpl.stp to place the original solid geometry in your 3D assembly. Use abl6\_ts\_1537\_115v\_1-6kva\_2d-front.dxf to insert the supplied editable drawing into your layout.
 
 ## Equipment references and drawing guides
 
@@ -68,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 
 - ABL6\_TS\_1537\_115V\_1.6KVA\_3D-simpl.stp: public (official\_source); delivered format STEP, contained formats STEP.
 - abl6\_ts\_1537\_115v\_1-6kva\_2d-front.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

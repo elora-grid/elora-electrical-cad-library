@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-In a substation, the feeder breaker opens when the protection system detects a fault on the outgoing circuit.
+Use eaton-akustikmelder-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-akustikmelder-3d-model.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-akustikmelder-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-akustikmelder-3d-model.stp. Use eaton-buzzers-mcad-3d-models-m22-amc.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-buzzers-mcad-3d-models-m22-amc.stp. Use eaton-buzzers-mcad-drawings-akustikmelder.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-buzzers-mcad-drawings-akustikmelder.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 229015 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for M22-AMC — Acoustic device, compact, IP40\_x?
+
+3 inspected originals for Eaton M22-AMC — Acoustic device, compact, IP40\_x: eaton-akustikmelder-3d-model.stp (STEP); eaton-buzzers-mcad-3d-models-m22-amc.stp (STEP); eaton-buzzers-mcad-drawings-akustikmelder.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/7049b4fd-ab03-44a2-9620-105d9b406b83/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/7049b4fd-ab03-44a2-9620-105d9b406b83/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 229015. The files above belong to Eaton's M22-AMC — Acoustic device, compact, IP40\_x resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-akustikmelder-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-akustikmelder-3d-model.stp. Use eaton-buzzers-mcad-3d-models-m22-amc.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-buzzers-mcad-3d-models-m22-amc.stp. Use eaton-buzzers-mcad-drawings-akustikmelder.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-buzzers-mcad-drawings-akustikmelder.dwg.
 
 ## Preview
 
-![Eaton M22-AMC — Acoustic device, compact, IP40\_x: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-229015/native-7921440be4a8a9757d8b7d39-dwg?asset=7921440be4a8a9757d8b7d3998aabd4e0d0195f0a3dd40b398355c17dfb5bbe7)
+![Eaton M22-AMC — Acoustic device, compact, IP40\_x: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/74/74563956a6025caf3388fa462d1d8e5accdb19ffbb06bd5a071c9b2fb81d948d.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-229015). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - eaton-akustikmelder-3d-model.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-buzzers-mcad-3d-models-m22-amc.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-buzzers-mcad-drawings-akustikmelder.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

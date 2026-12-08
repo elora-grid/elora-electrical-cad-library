@@ -31,7 +31,7 @@ Use the manufacturer configuration named 1734SSI.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Allen-Bradley-1734-SSI-STEP-3D-CAD-Block.zip is the original NHP Electrical Engi
 
 ## Preview
 
-![Allen-Bradley 1734SSI: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-1734ssi-cff9fe76c0/nhp-205248?asset=f0db1e2f21433e74ad556ab0b582010c83b01af137c469d262cb978f6563a252&view=thumb&v=283d6a9bd0c47d32)
+![Allen-Bradley 1734SSI: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f9/f922ec4060041132415dad61b88a21a0c25f968c0ba6975b142ae1aed0c44ee5.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1734ssi-cff9fe76c0). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-1734ssi-cff9fe76c0)
 
 - Allen-Bradley-1734-SSI-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

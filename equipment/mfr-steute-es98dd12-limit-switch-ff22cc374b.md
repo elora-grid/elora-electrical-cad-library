@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Steute-ES98DD02-Limit-Switch-STEP-3D-CAD-Block.zip is the original Steute archiv
 
 ## Preview
 
-![Steute ES98DD12 Limit Switch: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-es98dd12-limit-switch-ff22cc374b/native-107a1ff30275af20c9288663-zip?asset=470c69d776199c22632998777eeca2d5b2f6ba72813695908c6c35bd85701255&view=thumb&v=044a98b62f6f9bf3)
+![Steute ES98DD12 Limit Switch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/aa/aac312f65d3c7c7d90b03e06d922649950deb368ece3928a6a866df5a246f64b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-es98dd12-limit-switch-ff22cc374b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +80,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-es98dd12-limit-switch-ff22cc374b)
 
 - Steute-ES98DD02-Limit-Switch-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Use the manufacturer configuration named PM820 METER UNIT ONLY W/O DISPLAY MG.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use MCADDE0000275\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric PM820 METER UNIT ONLY W/O DISPLAY MG: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-pm820-meter-unit-only-w-o-display-mg-5809dcc8f7/se-197f736fd0b15d567451?asset=88ef4136c922d01a7ca7c2b98a5a163786091e7ab76f17a1c345869f4fcf60bc&view=thumb&v=027d321dc616665f)
+![Schneider Electric PM820 METER UNIT ONLY W/O DISPLAY MG: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/39/3964c01c559e1dda15639e89cd9d91acfd6f07701b092047b634cd0ccd6e70ea.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-pm820-meter-unit-only-w-o-display-mg-5809dcc8f7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADDE0000275\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADDE0000275\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

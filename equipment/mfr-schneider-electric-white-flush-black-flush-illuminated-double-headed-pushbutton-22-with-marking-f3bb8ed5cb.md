@@ -31,7 +31,7 @@ Use the manufacturer configuration named white flush/black flush illuminated dou
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0002438\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric white flush/black flush illuminated double-headed pushbutton Ø22 with marking: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-white-flush-black-flush-illuminated-double-headed-pushbutton-22-with-marking-f3bb8ed5cb/se-824001011d6fa0f793e7?asset=9ac77cfbe17901688435b1b7d6c6cc2360f192f58ecffd930e9a5400c008f91d&view=thumb&v=1ed1f69ccb81d871)
+![Schneider Electric white flush/black flush illuminated double-headed pushbutton Ø22 with marking: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e7/e757d8476d73396c19f46780e14435ceeb03a19856e0e75c1e5e5ee084d474ba.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-white-flush-black-flush-illuminated-double-headed-pushbutton-22-with-marking-f3bb8ed5cb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002438\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0002438\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

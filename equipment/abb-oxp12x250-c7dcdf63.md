@@ -30,7 +30,7 @@ Original STEP 3D geometry for OXP12X250; ABB document 9AKK108470A2133
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for OXP12X250; ABB document 9AKK108470A2133
 
 Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-When coordinating OXP12X250 in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 20.0 × 250.0 × 12.0 mm along its own X, Y and Z axes.
+Use oxp12x250.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use oxp12x250.stp for OXP12X250. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 9AKK108470A2133 revision A when checking a replacement.
+Use oxp12x250.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “OXP12X250”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 9AKK108470A2133, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 20.0 × 250.0 × 12.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB OXP12X250 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: oxp12x250.stp — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies OXP12X250?
+### Which original files are supplied for OXP12X250?
 
-The acquired file is oxp12x250.stp, document 9AKK108470A2133, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB OXP12X250: oxp12x250.stp (STEP).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 20.0 × 250.0 × 12.0 mm along its own X, Y and Z axes. Use the installation requirements for OXP12X250 and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A2133&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A2133&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use oxp12x250.stp for OXP12X250. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 9AKK108470A2133 revision A when checking a replacement.
+Use oxp12x250.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OXP12X250: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-oxp12x250-c7dcdf63/original?asset=73a5059360a08d20bb279e545aa666d9f0978a5d19288a92ac63994caca4a608&view=thumb&v=df629624acd981ca)
+![ABB OXP12X250: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bc/bcccb9aaa6c79b93edc04f1c5b2988ae7ebc515ca0a1849cb19f6568971faed0.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-oxp12x250-c7dcdf63). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-oxp12x250-c7dcdf63)
 
 - oxp12x250.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

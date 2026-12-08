@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use SB115131\_2D-front.dxf to insert the supplied editable drawing into your lay
 
 ## Preview
 
-![Schneider Electric Easergy P3U 3CT 1Io 4VT 16DI 8DO 48-230V DI24V 2RJ45: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-easergy-p3u-3ct-1io-4vt-16di-8do-48-230v-di24v-2rj45-ff0caefae8/native-05f345ee21788dd794cda733-dxf?asset=05f345ee21788dd794cda7331524dab61f4de9dc898099be6d7a1e77c8adb63b)
+![Schneider Electric Easergy P3U 3CT 1Io 4VT 16DI 8DO 48-230V DI24V 2RJ45: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b3/b3643252dd5c3fe2141579867fa7f8ce7eab070db0f72ee32004ea1e1b8914be.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-easergy-p3u-3ct-1io-4vt-16di-8do-48-230v-di24v-2rj45-ff0caefae8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SB115131\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - SB115131\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

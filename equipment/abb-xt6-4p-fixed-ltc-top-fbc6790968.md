@@ -31,7 +31,7 @@ The supplied configuration is “XT6 4p Fixed LTC top”. Keep those frame, moun
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “XT6 4p Fixed LTC top”. Keep those frame, moun
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1243&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH002065A1243\_XT6\_4p\_Fixed\_LTC\_top.stp: 101.6 × 279 × 26.7 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1243&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the XT6 4p Fixed LTC top reference
+## What the equipment does
 
-ABB XT6 4p Fixed LTC top: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH002065A1243.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH002065A1243\_XT6\_4p\_Fixed\_LTC\_top.stp revision A for the supplied solid assembly in your 3D layout. Match the XT6 4p Fixed LTC top configuration named by ABB.
+Use 1SDH002065A1243\_XT6\_4p\_Fixed\_LTC\_top.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH002065A1243\_XT6\_4p\_Fixed\_LTC\_top.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A1243\_XT6\_4p\_Fixed\_LTC\_top.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1243\_XT6\_4p\_Fixed\_LTC\_top.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “XT6 4p Fixed LTC top”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH002065A1243\_XT6\_4p\_Fixed\_LTC\_top.stp has approximate model bounds of 101.6 × 279 × 26.7 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT6 4p Fixed LTC top reference for?
+- Match ABB XT6 4p Fixed LTC top and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH002065A1243\_XT6\_4p\_Fixed\_LTC\_top.stp — A; 1SDH002065A1243\_XT6\_4p\_Fixed\_LTC\_top.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “XT6 4p Fixed LTC top”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XT6 4p Fixed LTC top?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB XT6 4p Fixed LTC top: 1SDH002065A1243\_XT6\_4p\_Fixed\_LTC\_top.stp (STEP); 1SDH002065A1243\_XT6\_4p\_Fixed\_LTC\_top.dxf (DXF).
 
-ABB reference 1SDH002065A1243. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1243&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1243&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1243&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH002065A1243\_XT6\_4p\_Fixed\_LTC\_top.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A1243\_XT6\_4p\_Fixed\_LTC\_top.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1243\_XT6\_4p\_Fixed\_LTC\_top.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT6 4p Fixed LTC top: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt6-4p-fixed-ltc-top-fbc6790968/04c3d815a3fc43486420?asset=04c3d815a3fc434864208d203c760df93d57c0810058042e632a3e341bd64804&view=thumb&v=ab57c4b1d832e304)
+![ABB XT6 4p Fixed LTC top: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3a/3a69b5ba8c746bc5abd8ee2137dbde9ba8c1abcda20534576e641d5919d927c8.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt6-4p-fixed-ltc-top-fbc6790968). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH002065A1243\_XT6\_4p\_Fixed\_LTC\_top.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH002065A1243\_XT6\_4p\_Fixed\_LTC\_top.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

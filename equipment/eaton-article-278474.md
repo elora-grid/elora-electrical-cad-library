@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Overload protection responds when a motor is carrying excessive current for too long or heating beyond its configured limit. It can request that the motor is stopped.
 
-In a switchroom ventilation starter, it can stop a fan motor that is overloaded rather than allowing it to keep overheating.
+Use zb65\_xez.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified zb65\_xez.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use zb65\_xez.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified zb65\_xez.stp. Use eaton-accessories-mcad-drawings-zb65-xez.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-accessories-mcad-drawings-zb65-xez.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 278474 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for ZB65-XEZ — Individual mounting base, for ZB65 overload relay?
+
+2 inspected originals for Eaton ZB65-XEZ — Individual mounting base, for ZB65 overload relay: zb65\_xez.stp (STEP); eaton-accessories-mcad-drawings-zb65-xez.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/f91be197-258b-400f-a597-047a41e57a96/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/f91be197-258b-400f-a597-047a41e57a96/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 278474. The files above belong to Eaton's ZB65-XEZ — Individual mounting base, for ZB65 overload relay resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use zb65\_xez.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified zb65\_xez.stp. Use eaton-accessories-mcad-drawings-zb65-xez.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-accessories-mcad-drawings-zb65-xez.dwg.
 
 ## Preview
 
-![Eaton ZB65-XEZ — Individual mounting base, for ZB65 overload relay: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-278474/native-2d3267e742ff44fdc56a1171-dwg?asset=2d3267e742ff44fdc56a1171526ae87430b8ceb278f8383081c9c7fbd7fb01b3)
+![Eaton ZB65-XEZ — Individual mounting base, for ZB65 overload relay: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/dd/dd9eaacafdc04efbdfedc39d6fc8ba3e40fb1fe40d89342ca9449aceb1d434ac.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278474). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - zb65\_xez.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-accessories-mcad-drawings-zb65-xez.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

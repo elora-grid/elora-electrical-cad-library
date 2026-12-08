@@ -30,41 +30,44 @@ The supplied configuration is “35LYX145: Dimension Sheet”. Keep those frame,
 - Available previews: 1 drawing previews
 - Recorded revisions: F
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 35LYX145 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYX145&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
 - Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYX145&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F))
 
-## Using the 35LYX145 motor dimension drawing reference
+## What the equipment does
 
-ABB 35LYX145 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 35LYX145.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 35LYX145.pdf revision F to read the original manufacturer sheet and its annotations.
+Use 35LYX145.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 35LYX145.pdf revision F to read the original manufacturer sheet and its annotations.
+Use 35LYX145.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “35LYX145: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 35LYX145 motor dimension drawing reference for?
+- Match ABB 35LYX145 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 35LYX145.pdf — F. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “35LYX145: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 35LYX145 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 35LYX145 motor dimension drawing: 35LYX145.pdf (PDF).
 
-ABB reference 35LYX145. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=35LYX145&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=35LYX145&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYX145&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=F)
 
 ## Choosing a file
 
-Use 35LYX145.pdf revision F to read the original manufacturer sheet and its annotations.
+Use 35LYX145.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 35LYX145 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-35lyx145-dimension-sheet-40bf88a72a/7ed471c67afa3db39a23?asset=9df73f13a29408be598746369b6b8e3bd29f7f8d0830d1f070b109b229cfa326)
+![ABB 35LYX145 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f8/f86a8912a56f4d8eea539dd925dc492ee53e49b8256cf525a41f17e2c531f976.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-35lyx145-dimension-sheet-40bf88a72a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-35lyx145-dimension-sheet-40bf88a72a)
 
 - 35LYX145.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -26,41 +26,35 @@ The exact supplied files are Zag 1.STEP, ZAG1.dwg. Use STEP for placing the encl
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-For a layout that specifies ZAG 1, place its STEP model beside the other equipment and check cover access before committing the mounting position. Use the matching DWG when preparing the panel elevation.
+Zag 1.zip is the original Abtech archive. Open Zag 1.STEP inside it to place the original solid geometry in your 3D assembly.
 
-The exact supplied files are Zag 1.STEP, ZAG1.dwg. Use STEP for placing the enclosure in a 3D layout and DWG for a 2D drawing. Keep the manufacturer model suffix when comparing it with another size in the same range.
+Zag 1.zip is the original Abtech archive. Open Zag 1.STEP inside it to place the original solid geometry in your 3D assembly. zag\_2d.zip is the original Abtech archive. Open ZAG1.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the ZAG 1 size and suffix to the selected Abtech enclosure or accessory.
-- Find Zag 1.STEP in the archive path shown above.
-- Check cable-entry locations, mounting features and cover access against the selected product documentation.
-- Confirm material and any hazardous-area approval from the selected product documentation; the CAD filename does not establish these.
+- Match Abtech Abtech ZAG 1 enclosure CAD files and the exact source filename shown above.
+- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
 
-### Which CAD formats are available for ZAG 1?
+### Which original files are supplied for Abtech ZAG 1 enclosure CAD files?
 
-This page lists STEP and DWG geometry. The exact native filenames are Zag 1.STEP, ZAG1.dwg. Downloads retain the original manufacturer ZIPs.
+2 inspected originals for Abtech Abtech ZAG 1 enclosure CAD files: Zag 1.zip (ZIP); zag\_2d.zip (ZIP).
 
-### Does the ZAG 1 CAD file establish an enclosure approval?
+### Where did these Abtech files come from?
 
-The geometry helps with placement and mounting coordination. Material, environmental rating and any hazardous-area certification belong to the selected product documentation and configuration.
-
-### How do I find the ZAG 1 drawing inside the download?
-
-Use the exact archive path printed under each download. A 2D range archive can include other enclosure sizes; a 3D archive can contain the selected assembly. This page keeps the matching model filenames together.
+Abtech supplied the original files through https://www.abtech-inc.com/resources/cad-2d-3d. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Abtech official source](https://www.abtech-inc.com/resources/cad-2d-3d)
 
 ## Choosing a file
 
-The exact supplied files are Zag 1.STEP, ZAG1.dwg. Use STEP for placing the enclosure in a 3D layout and DWG for a 2D drawing. Keep the manufacturer model suffix when comparing it with another size in the same range.
+Zag 1.zip is the original Abtech archive. Open Zag 1.STEP inside it to place the original solid geometry in your 3D assembly. zag\_2d.zip is the original Abtech archive. Open ZAG1.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -71,7 +65,7 @@ The exact supplied files are Zag 1.STEP, ZAG1.dwg. Use STEP for placing the encl
 
 ## Preview
 
-![Abtech Abtech ZAG 1 enclosure CAD files: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/drawing-zag-1-91c8f749f004/reviewed-252b06b2b93d415342d0?asset=b3bd7ab3687988b36212e5f7fecae19ef4a81c713c7f2db3086c614aa1ca83cb-be375f5699352c7d&view=thumb&v=463ece1349662818)
+![Abtech Abtech ZAG 1 enclosure CAD files: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/95/954b056eb6130db16b6ba3ecda5a647dd16f3363f8fec07f043f81467b873e07.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/drawing-zag-1-91c8f749f004). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,31 +79,13 @@ The exact supplied files are Zag 1.STEP, ZAG1.dwg. Use STEP for placing the encl
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Zag 1.STEP
-
-- Format: STEP
-- Original bytes: 1085205
-- Original SHA-256: 45419382c34d67890158a1d6927bb95edb98c963cae65be889a2960232025346
-- Containing archive SHA-256: b3bd7ab3687988b36212e5f7fecae19ef4a81c713c7f2db3086c614aa1ca83cb
-- [Original publisher source](https://www.abtech-inc.com/downloads/245/Zag%201.zip)
-
-### ZAG1.dwg
-
-- Format: DWG
-- Original bytes: 71937
-- Original SHA-256: 5e046b9978321c7f46be94ea47e079cee7a0ba29ea76abfda2ccf00872cee970
-- Containing archive SHA-256: ad22ab2953f8d13dda67b44f4826aab67545a9808d69f21a5096e453357512aa
-- [Original publisher source](https://www.abtech-inc.com/downloads/129/zag_2d.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-zag-1-91c8f749f004)
 
 - Zag 1.zip: public (public\_original); delivered format ZIP, contained formats STEP.
 - zag\_2d.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,40 +30,44 @@ Manufacturer reference DWG/TSP341-N/BUZ/CFMUS\_NI\_TSP341-N-L2YB identifies this
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: DWG/TSP341-N/BUZ/CFMUS\_NI\_TSP341-N-L2YB ([source](https://search.abb.com/library/Download.aspx?DocumentID=DWG%2FTSP341-N%2FBUZ%2FCFMUS_NI_TSP341-N-L2YB&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=DWG%2FTSP341-N%2FBUZ%2FCFMUS_NI_TSP341-N-L2YB&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Control Drawing - TSP341-N \| BUZ \| Explosion Protection \| cFMus NI, TSP341-N-L2YB Rev. 1.00 reference
+## What the equipment does
 
-ABB Control Drawing - TSP341-N \| BUZ \| Explosion Protection \| cFMus NI, TSP341-N-L2YB Rev. 1.00: protection or metering reference for protection-panel and metering arrangement. Manufacturer reference DWG/TSP341-N/BUZ/CFMUS\_NI\_TSP341-N-L2YB.
+A protection relay watches electrical measurements for faults or abnormal conditions. When its configured rules are met, it can send a command to open a circuit breaker.
 
-Use DWG/TSP341-N/BUZ/CFMUS\_NI\_TSP341-N-L2YB.pdf revision A to read the original manufacturer sheet and its annotations.
+Use DWG/TSP341-N/BUZ/CFMUS\_NI\_TSP341-N-L2YB.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use DWG/TSP341-N/BUZ/CFMUS\_NI\_TSP341-N-L2YB.pdf revision A to read the original manufacturer sheet and its annotations.
+Use DWG/TSP341-N/BUZ/CFMUS\_NI\_TSP341-N-L2YB.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the exact case, terminal arrangement and mounting option. A device outline does not determine protection settings, CT ratios or the electrical design of the protected circuit.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Control Drawing - TSP341-N \| BUZ \| Explosion Protection \| cFMus NI, TSP341-N-L2YB Rev. 1.00 reference for?
+- Match ABB Control Drawing - TSP341-N \| BUZ \| Explosion Protection \| cFMus NI, TSP341-N-L2YB Rev. 1.00 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: DWG/TSP341-N/BUZ/CFMUS\_NI\_TSP341-N-L2YB.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this protection or metering reference for protection-panel and metering arrangement. Check the exact case, terminal arrangement and mounting option. A device outline does not determine protection settings, CT ratios or the electrical design of the protected circuit.
+### Which original files are supplied for Control Drawing - TSP341-N \| BUZ \| Explosion Protection \| cFMus NI, TSP341-N-L2YB Rev. 1.00?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Control Drawing - TSP341-N \| BUZ \| Explosion Protection \| cFMus NI, TSP341-N-L2YB Rev. 1.00: DWG/TSP341-N/BUZ/CFMUS\_NI\_TSP341-N-L2YB.pdf (PDF).
 
-ABB reference DWG/TSP341-N/BUZ/CFMUS\_NI\_TSP341-N-L2YB. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=DWG%2FTSP341-N%2FBUZ%2FCFMUS_NI_TSP341-N-L2YB&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=DWG%2FTSP341-N%2FBUZ%2FCFMUS\_NI\_TSP341-N-L2YB&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=DWG%2FTSP341-N%2FBUZ%2FCFMUS_NI_TSP341-N-L2YB&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use DWG/TSP341-N/BUZ/CFMUS\_NI\_TSP341-N-L2YB.pdf revision A to read the original manufacturer sheet and its annotations.
+Use DWG/TSP341-N/BUZ/CFMUS\_NI\_TSP341-N-L2YB.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Control Drawing - TSP341-N \| BUZ \| Explosion Protection \| cFMus NI, TSP341-N-L2YB Rev. 1.00: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-control-drawing-tsp341-n-buz-explosion-protection-cfmus-ni-tsp341-n-l2yb-rev-1-00-232ec95aae/f93866c7f78444a865c2?asset=f31013bdd69736b554dd00f3888161cb0f46f74f1c0c144e4ea5ee9accbd9708)
+![ABB Control Drawing - TSP341-N \| BUZ \| Explosion Protection \| cFMus NI, TSP341-N-L2YB Rev. 1.00: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3f/3f8da9a292225fa801610dd52393b7166fc8108f90b2a56fb9b9d1edaaba5d2c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-control-drawing-tsp341-n-buz-explosion-protection-cfmus-ni-tsp341-n-l2yb-rev-1-00-232ec95aae). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-control-drawing-tsp341-n-buz-explosion-protection-cfmus-ni-tsp341-n-l2yb-rev-1-00-232ec95aae)
 
 - DWG/TSP341-N/BUZ/CFMUS\_NI\_TSP341-N-L2YB.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named PanelSeT SFN Mounting plate fixing brac
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: V0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYSFNPB\_2D-front.dxf (revision V0) to insert the supplied editable drawing
 
 ## Preview
 
-![Schneider Electric PanelSeT SFN Mounting plate fixing brackets: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-sfn-mounting-plate-fixing-brackets-fd109fa5a9/se-fe0ff55d4e1def90936b?asset=a30a8fa12e9f3e49ea8ed871932cb07dac4f3fd6bf02bd281e974226ad9ca02b&view=thumb&v=2d9a2243809ff2c8)
+![Schneider Electric PanelSeT SFN Mounting plate fixing brackets: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/95/95f3a09a57a202ba5be2f2a171f24b10ada78145a27ca11e0b25eafb948aa967.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-sfn-mounting-plate-fixing-brackets-fd109fa5a9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYSFNPB\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - NSYSFNPB\_3D-Simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

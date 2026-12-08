@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+Use eaton-iec-contactors-mcad-3d-models-dil-m7-15-pi.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-iec-contactors-mcad-3d-models-dil-m7-15-pi.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-iec-contactors-mcad-3d-models-dil-m7-15-pi.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-iec-contactors-mcad-3d-models-dil-m7-15-pi.stp. Use eaton-iec-contactors-mcad-drawings-dil-m7-15-pi.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-iec-contactors-mcad-drawings-dil-m7-15-pi.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 199230 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for DILM9-10(110V50HZ,120V60HZ)-PI — Contactor, 3 pole, 380 V 400 V 4 kW, 1 N/O, 110 V 50 Hz, 120 V 60 Hz, AC operation, Push in terminals?
+
+2 inspected originals for Eaton DILM9-10(110V50HZ,120V60HZ)-PI — Contactor, 3 pole, 380 V 400 V 4 kW, 1 N/O, 110 V 50 Hz, 120 V 60 Hz, AC operation, Push in terminals: eaton-iec-contactors-mcad-3d-models-dil-m7-15-pi.stp (STEP); eaton-iec-contactors-mcad-drawings-dil-m7-15-pi.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/e70575c5-9da9-4bf8-8c8b-dc43debf57a7/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/e70575c5-9da9-4bf8-8c8b-dc43debf57a7/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 199230. The files above belong to Eaton's DILM9-10(110V50HZ,120V60HZ)-PI — Contactor, 3 pole, 380 V 400 V 4 kW, 1 N/O, 110 V 50 Hz, 120 V 60 Hz, AC operation, Push in terminals resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-iec-contactors-mcad-3d-models-dil-m7-15-pi.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-iec-contactors-mcad-3d-models-dil-m7-15-pi.stp. Use eaton-iec-contactors-mcad-drawings-dil-m7-15-pi.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-iec-contactors-mcad-drawings-dil-m7-15-pi.dwg.
 
 ## Preview
 
-![Eaton DILM9-10(110V50HZ,120V60HZ)-PI — Contactor, 3 pole, 380 V 400 V 4 kW, 1 N/O, 110 V 50 Hz, 120 V 60 Hz, AC operation, Push in terminals: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-199230/native-839254024370eefdb8599234-dwg?asset=839254024370eefdb859923423e051c17391e2094758494d50ee235886e07503)
+![Eaton DILM9-10(110V50HZ,120V60HZ)-PI — Contactor, 3 pole, 380 V 400 V 4 kW, 1 N/O, 110 V 50 Hz, 120 V 60 Hz, AC operation, Push in terminals: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3e/3e4bd2590039487cdef80c30fc6550aa81de35e0e3daa65ffb34d7d2e9e84307.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199230). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-iec-contactors-mcad-3d-models-dil-m7-15-pi.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-iec-contactors-mcad-drawings-dil-m7-15-pi.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

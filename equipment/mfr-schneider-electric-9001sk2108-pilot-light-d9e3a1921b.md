@@ -32,7 +32,7 @@ Use the manufacturer configuration named 9001SK2108 Pilot Light.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use 9001sk2108\_2D-front.DXF (revision 1.0) to insert the supplied editable draw
 
 ## Preview
 
-![Schneider Electric 9001SK2108 Pilot Light: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-9001sk2108-pilot-light-d9e3a1921b/se-1290b98807b97243a209?asset=436a3272eff0f65c5d5af2b531fa5072a8e5dc31d4836f4bbf320db0b9e7f04e&view=thumb&v=9f12fbde6375fc92)
+![Schneider Electric 9001SK2108 Pilot Light: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e3/e3235357e11f66a25d242145911a92985e76c11562c15f3c9e222fe4b2a45201.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-9001sk2108-pilot-light-d9e3a1921b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 9001sk2108\_2D-front.DXF: public (public\_original); delivered format DXF, contained formats DXF.
 - 9001sk2108\_3DCAD.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

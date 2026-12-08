@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A filter passes some signal frequencies more strongly than others. Its type identifies which changes it passes or reduces.
 
-Inside a substation measuring device, a low-pass filter can reduce rapid electrical noise before a sensor signal is sampled.
+8614770000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 8614770000\_back.DWG, 8614770000\_bottom.DWG, 8614770000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to WAVEFILTER 10A — Mains power filter / Mains power filter, Attenuation at 100 MHz: 40 dB before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+8614770000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 8614770000\_back.DWG, 8614770000\_bottom.DWG, 8614770000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to WAVEFILTER 10A — Mains power filter / Mains power filter, Attenuation at 100 MHz: 40 dB before placing it. Use 8614770000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 8614770000.stp. 8614770000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 8614770000\_back.DXF, 8614770000\_bottom.DXF, 8614770000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to WAVEFILTER 10A — Mains power filter / Mains power filter, Attenuation at 100 MHz: 40 dB before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 8614770000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for WAVEFILTER 10A — Mains power filter / Mains power filter, Attenuation at 100 MHz: 40 dB?
+
+3 inspected originals for Weidmüller WAVEFILTER 10A — Mains power filter / Mains power filter, Attenuation at 100 MHz: 40 dB: 8614770000\_DWG.zip (ZIP); 8614770000.stp (STEP); 8614770000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/wavefilter-10a/p/8614770000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/wavefilter-10a/p/8614770000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 8614770000. The files above belong to Weidmüller's WAVEFILTER 10A — Mains power filter / Mains power filter, Attenuation at 100 MHz: 40 dB resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+8614770000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 8614770000\_back.DWG, 8614770000\_bottom.DWG, 8614770000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to WAVEFILTER 10A — Mains power filter / Mains power filter, Attenuation at 100 MHz: 40 dB before placing it. Use 8614770000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 8614770000.stp. 8614770000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 8614770000\_back.DXF, 8614770000\_bottom.DXF, 8614770000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to WAVEFILTER 10A — Mains power filter / Mains power filter, Attenuation at 100 MHz: 40 dB before placing it.
 
 ## Preview
 
-![Weidmüller WAVEFILTER 10A — Mains power filter / Mains power filter, Attenuation at 100 MHz: 40 dB: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-8614770000/native-e6cce38d1513a95d5a8a2e3c-zip?asset=a1f73e440b0aa68f26393f51dd0240b93b129e61cc7f60641af659dbbd3209f5)
+![Weidmüller WAVEFILTER 10A — Mains power filter / Mains power filter, Attenuation at 100 MHz: 40 dB: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5a/5aaaaefa0bb90a9d5e14902dcca3e77470f2ae0eceab077a082ca6ef37a52ac2.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-8614770000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 8614770000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 8614770000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 8614770000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

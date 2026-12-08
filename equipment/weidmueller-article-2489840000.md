@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An input/output assembly connects field devices to a controller. Inputs report measurements or status; outputs pass the controller's commands to equipment.
 
-In a switchroom, a remote I/O station can collect fan-status contacts and send ventilation-control commands without every signal returning to the main controller rack.
+2489840000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2489840000\_back.DWG, 2489840000\_bottom.DWG, 2489840000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to UR20-1COM-CANOPEN — Field bus, decentralized peripheral - communications module / Communication module (I/O) before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2489840000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2489840000\_back.DWG, 2489840000\_bottom.DWG, 2489840000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to UR20-1COM-CANOPEN — Field bus, decentralized peripheral - communications module / Communication module (I/O) before placing it. 2489840000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2489840000\_back.DXF, 2489840000\_bottom.DXF, 2489840000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to UR20-1COM-CANOPEN — Field bus, decentralized peripheral - communications module / Communication module (I/O) before placing it. Use 2489840000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2489840000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2489840000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for UR20-1COM-CANOPEN — Field bus, decentralized peripheral - communications module / Communication module (I/O)?
+
+3 inspected originals for Weidmüller UR20-1COM-CANOPEN — Field bus, decentralized peripheral - communications module / Communication module (I/O): 2489840000\_DWG.zip (ZIP); 2489840000\_DXF.zip (ZIP); 2489840000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/ur20-1com-canopen/p/2489840000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/ur20-1com-canopen/p/2489840000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2489840000. The files above belong to Weidmüller's UR20-1COM-CANOPEN — Field bus, decentralized peripheral - communications module / Communication module (I/O) resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2489840000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2489840000\_back.DWG, 2489840000\_bottom.DWG, 2489840000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to UR20-1COM-CANOPEN — Field bus, decentralized peripheral - communications module / Communication module (I/O) before placing it. 2489840000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2489840000\_back.DXF, 2489840000\_bottom.DXF, 2489840000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to UR20-1COM-CANOPEN — Field bus, decentralized peripheral - communications module / Communication module (I/O) before placing it. Use 2489840000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2489840000.stp.
 
 ## Preview
 
-![Weidmüller UR20-1COM-CANOPEN — Field bus, decentralized peripheral - communications module / Communication module (I/O): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2489840000/native-3e6be0c66847eb5cfb8719e3-zip?asset=890b0626ee5ceead0407fed89fb5a9b0d32f113f4d7fb8897a678eec5c1f61dc)
+![Weidmüller UR20-1COM-CANOPEN — Field bus, decentralized peripheral - communications module / Communication module (I/O): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f2/f21db1fdd5bea90b66e7f03ba0d1ec5c97fae2162631deebbda80a6af386743a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2489840000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2489840000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2489840000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2489840000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

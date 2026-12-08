@@ -32,7 +32,7 @@ Use the manufacturer configuration named SMISSLINE TP Incoming block ZLS261 L2,N
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use SMISSLINE TP\_ZLS261\_2D.dxf (revision A) to insert the supplied editable dr
 
 ## Preview
 
-![ABB SMISSLINE TP Incoming block ZLS261 L2,N: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-smissline-tp-incoming-block-zls261-l2-n-424852d197/abb-d82ffe74ff0efab4eaf4?asset=f7ace442a7e89aa08f5c81d90198d4b8d06b923914cdf5d6afba2200d0a260b1&view=thumb&v=6d5c88ca5542ba6d)
+![ABB SMISSLINE TP Incoming block ZLS261 L2,N: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/81/813035f4251c1216f89f29afcd3cf95f42d25772f2c0e2abeee3eb95ffc56b08.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-smissline-tp-incoming-block-zls261-l2-n-424852d197). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SMISSLINE TP\_ZLS261\_2D.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - SMISSLINE INCOMING BLOCK 63A L2\_N.step: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

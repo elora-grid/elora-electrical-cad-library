@@ -32,41 +32,44 @@ The supplied configuration is “OT3200E04-135”. Keep those frame, mounting an
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: OT3200E04 ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT3200E04&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT3200E04&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OT3200E04-135 reference
+## What the equipment does
 
-ABB OT3200E04-135: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OT3200E04.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-OT3200E04.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OT3200E04.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-OT3200E04.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OT3200E04.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OT3200E04-135”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OT3200E04-135 reference for?
+- Match ABB 1SCA128479R1001, 1SCA163290R1001 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OT3200E04.igs — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OT3200E04-135”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OT3200E04-135?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OT3200E04-135: OT3200E04.igs (IGS).
 
-ABB reference OT3200E04. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OT3200E04&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OT3200E04&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OT3200E04&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-OT3200E04.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OT3200E04.igs (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OT3200E04-135: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ot3200e04-135-igs-file-bcab98b21f/570f4542742c8a380546?asset=570f4542742c8a38054665a7e5a7bf6581de9012848ee2f687153dd988d0d391&view=thumb&v=d91d486c624d8d21)
+![ABB OT3200E04-135: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4f/4f8c41146fb1b65e1b705dbe225c0449806aea6f2beee992e08ba706cd604eb3.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ot3200e04-135-igs-file-bcab98b21f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ot3200e04-135-igs-file-bcab98b21f)
 
 - OT3200E04.igs: public (public\_original); delivered format IGS, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

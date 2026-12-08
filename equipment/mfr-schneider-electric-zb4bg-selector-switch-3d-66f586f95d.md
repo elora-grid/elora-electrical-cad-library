@@ -32,7 +32,7 @@ Use the manufacturer configuration named ZB4BG selector switch 3D.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use ZB4BG\_2D-front.dxf (revision 1.0) to insert the supplied editable drawing i
 
 ## Preview
 
-![Schneider Electric ZB4BG selector switch 3D: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-zb4bg-selector-switch-3d-66f586f95d/se-19f3c8af62f687ed7d42?asset=616e6beaa92aee8ec1743ee3ced76ad98fccaac10fd1dba8613c8a9b3b084b61&view=thumb&v=cf9749c936572d47)
+![Schneider Electric ZB4BG selector switch 3D: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/43/435e85a3aba733736c2cb6854ac402633bb9ad299bbb8c3415742ef1a1804203.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-zb4bg-selector-switch-3d-66f586f95d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - ZB4BG\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - ZB4BG.STEP: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

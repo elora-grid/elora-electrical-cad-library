@@ -29,7 +29,7 @@ Use the manufacturer configuration named Countis QCT C 35.
 - Available previews: 7 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Socomec-Countis-QCT-C-35-2D-CAD-Block.zip is the original NHP Electrical Enginee
 
 ## Preview
 
-![Socomec Countis QCT C 35: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-socomec-countis-qct-c-35-1bbb4fb22b/nhp-181495?asset=320e095e2f99e38cb19b322cf3036fd2758fe9abdb71fc728c19f664b88ac7cd)
+![Socomec Countis QCT C 35: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5a/5a4e8bd0550c4c4bbd9e027a6d542b26a9216bd1bf0796eab2bd551c4460ad38.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-socomec-countis-qct-c-35-1bbb4fb22b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Socomec-Countis-QCT-C-35-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - Socomec-Countis-QCT-C-35-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

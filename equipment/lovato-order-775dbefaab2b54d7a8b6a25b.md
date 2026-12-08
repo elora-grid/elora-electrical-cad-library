@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_FALO\_014.dxf to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![LOVATO Electric VFPS14132KPCWP — VFPS1: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-775dbefaab2b54d7a8b6a25b/native-5079ab81c64efe1e5a0d1aa8-dxf?asset=5079ab81c64efe1e5a0d1aa8c2e8c617f945d1e9fcf491d10664221133dd2289)
+![LOVATO Electric VFPS14132KPCWP — VFPS1: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/67/677083720469c03202fbad50dcce7df3962f4a9d100933363667b5a62520dc00.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-775dbefaab2b54d7a8b6a25b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/lovato-order-775dbefaab2b54d7a8b6a25b)
 
 - 2D\_FALO\_014.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

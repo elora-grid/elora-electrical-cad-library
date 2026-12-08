@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-In a substation marshalling cabinet, the enclosure houses terminals and interfaces between switchyard cables and control-building wiring.
+1304240000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1304240000\_back.DXF, 1304240000\_bottom.DXF, 1304240000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to CH20M22 FC TYL 2083 — Enclosure upper part / Front element (Modular housing) Width: 22.5 , IP20 in installed state, Plastic, Traffic yellow before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1304240000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1304240000\_back.DXF, 1304240000\_bottom.DXF, 1304240000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to CH20M22 FC TYL 2083 — Enclosure upper part / Front element (Modular housing) Width: 22.5 , IP20 in installed state, Plastic, Traffic yellow before placing it. Use 1304240000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1304240000.stp. 1304240000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1304240000\_back.DWG, 1304240000\_bottom.DWG, 1304240000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to CH20M22 FC TYL 2083 — Enclosure upper part / Front element (Modular housing) Width: 22.5 , IP20 in installed state, Plastic, Traffic yellow before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1304240000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for CH20M22 FC TYL 2083 — Enclosure upper part / Front element (Modular housing) Width: 22.5 , IP20 in installed state, Plastic, Traffic yellow?
+
+3 inspected originals for Weidmüller CH20M22 FC TYL 2083 — Enclosure upper part / Front element (Modular housing) Width: 22.5 , IP20 in installed state, Plastic, Traffic yellow: 1304240000\_DXF.zip (ZIP); 1304240000.stp (STEP); 1304240000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/ch20m22-fc-tyl-2083/p/1304240000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/ch20m22-fc-tyl-2083/p/1304240000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1304240000. The files above belong to Weidmüller's CH20M22 FC TYL 2083 — Enclosure upper part / Front element (Modular housing) Width: 22.5 , IP20 in installed state, Plastic, Traffic yellow resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1304240000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1304240000\_back.DXF, 1304240000\_bottom.DXF, 1304240000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to CH20M22 FC TYL 2083 — Enclosure upper part / Front element (Modular housing) Width: 22.5 , IP20 in installed state, Plastic, Traffic yellow before placing it. Use 1304240000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1304240000.stp. 1304240000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1304240000\_back.DWG, 1304240000\_bottom.DWG, 1304240000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to CH20M22 FC TYL 2083 — Enclosure upper part / Front element (Modular housing) Width: 22.5 , IP20 in installed state, Plastic, Traffic yellow before placing it.
 
 ## Preview
 
-![Weidmüller CH20M22 FC TYL 2083 — Enclosure upper part / Front element (Modular housing) Width: 22.5 , IP20 in installed state, Plastic, Traffic yellow: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1304240000/native-5928732175e75d56313ca8d8-zip?asset=070f36896dd6f493a3b072276a43028d35e98af3fa117e73ca05ca6e1407e149)
+![Weidmüller CH20M22 FC TYL 2083 — Enclosure upper part / Front element (Modular housing) Width: 22.5 , IP20 in installed state, Plastic, Traffic yellow: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d1/d1dcb71ef96d0a83adbbcdb9f22ad7ab556d0333705213756c2170574b93253b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1304240000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -78,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 - 1304240000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1304240000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1304240000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

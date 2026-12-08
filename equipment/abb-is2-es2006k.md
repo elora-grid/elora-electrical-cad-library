@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ ES2006K.zip is the original ABB archive. Open ES2006K.stp inside it to place the
 
 ## Preview
 
-![ABB IS2 component ES2006K: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-is2-es2006k/native-1606e17d3e11a5cdc1e3705c-dwg?asset=1606e17d3e11a5cdc1e3705c3d0df9d1a66cdc343b1fea3d7eabdaa23cac326b)
+![ABB IS2 component ES2006K: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1c/1cdd3e0c1b0c23e678353fd3bb9b244e1c40e363283b56c904842f3c1c93e581.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-is2-es2006k). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - ES2006K.zip: public (public\_original); delivered format ZIP, contained formats STEP.
 - ES2006K.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

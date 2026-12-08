@@ -32,7 +32,7 @@ Manufacturer reference dcp2-3d-step-file.stp identifies this auxiliary-power ref
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,30 +40,33 @@ Manufacturer reference dcp2-3d-step-file.stp identifies this auxiliary-power ref
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
 - Model envelope: dcp2-3d-step-file.stp: 202 × 136.2 × 150.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://deif-cdn-umbraco.azureedge.net/media/jyfo5dx0/dcp2-3d-step-file.stp?rnd=133626785181770000&v=9))
 
-## Using the DCP2 (24V) reference
+## What the equipment does
 
-DEIF DCP2 (24V): auxiliary-power reference for auxiliary supply or transfer-system arrangement. Manufacturer reference dcp2-3d-step-file.stp.
+A power supply turns incoming electrical power into the voltage and form needed by connected equipment.
 
-Use dcp2-3d-step-file.stp for the supplied solid assembly in your 3D layout. Match the DCP2 (24V) configuration named by DEIF.
+Use dcp2-3d-step-file.stp to place the original solid geometry in your 3D assembly.
 
-Use dcp2-3d-step-file.stp for the supplied solid assembly in your 3D layout.
+Use dcp2-3d-step-file.stp to place the original solid geometry in your 3D assembly.
 
-- Distinguish the equipment outline from its electrical single-line or connection diagram. A one-line diagram does not provide cabinet dimensions, access space or cable bending clearances.
-- dcp2-3d-step-file.stp has approximate model bounds of 202 × 136.2 × 150.8 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the DCP2 (24V) reference for?
+- Match DEIF DCP2 (24V) and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-Use this auxiliary-power reference for auxiliary supply or transfer-system arrangement. Distinguish the equipment outline from its electrical single-line or connection diagram. A one-line diagram does not provide cabinet dimensions, access space or cable bending clearances.
+### Which original files are supplied for DCP2 (24V)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for DEIF DCP2 (24V): dcp2-3d-step-file.stp (STEP).
 
-DEIF reference dcp2-3d-step-file.stp. The file list retains the original source and recorded revision.
+### Where did these DEIF files come from?
 
-- [DEIF source](https://www.deif.com/documentation/dcp2-24v/)
+DEIF supplied the original files through https://www.deif.com/documentation/dcp2-24v/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [DEIF official source](https://www.deif.com/documentation/dcp2-24v/)
 
 ## Choosing a file
 
-Use dcp2-3d-step-file.stp for the supplied solid assembly in your 3D layout.
+Use dcp2-3d-step-file.stp to place the original solid geometry in your 3D assembly.
 
 ## Equipment references and drawing guides
 
@@ -78,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/deif-dcp2-24v-557e4ccc6d)
 
 - dcp2-3d-step-file.stp: public (official\_source); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

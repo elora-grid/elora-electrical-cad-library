@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-In a substation marshalling cabinet, the enclosure houses terminals and interfaces between switchyard cables and control-building wiring.
+Use eaton-aufbaugehaeuse-gr4-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-aufbaugehaeuse-gr4-3d-model.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-aufbaugehaeuse-gr4-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-aufbaugehaeuse-gr4-3d-model.stp. Use eaton-enclosure-mcad-drawings-aufbaugehaeuse-gr4.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-enclosure-mcad-drawings-aufbaugehaeuse-gr4.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 197635 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for M22-I4-\* — Surface-mounting enclosure, RAL 7035, Individually markable with pushbutton configurator, Number of locations: 4, Cable entry: rear: 2 x M20, at top: 2 x M20, lateral: 2 x M20/M25 (1 x each side)?
+
+2 inspected originals for Eaton M22-I4-\* — Surface-mounting enclosure, RAL 7035, Individually markable with pushbutton configurator, Number of locations: 4, Cable entry: rear: 2 x M20, at top: 2 x M20, lateral: 2 x M20/M25 (1 x each side): eaton-aufbaugehaeuse-gr4-3d-model.stp (STEP); eaton-enclosure-mcad-drawings-aufbaugehaeuse-gr4.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/e70575c5-9da9-4bf8-8c8b-dc43debf57a7/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/e70575c5-9da9-4bf8-8c8b-dc43debf57a7/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 197635. The files above belong to Eaton's M22-I4-\* — Surface-mounting enclosure, RAL 7035, Individually markable with pushbutton configurator, Number of locations: 4, Cable entry: rear: 2 x M20, at top: 2 x M20, lateral: 2 x M20/M25 (1 x each side) resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-aufbaugehaeuse-gr4-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-aufbaugehaeuse-gr4-3d-model.stp. Use eaton-enclosure-mcad-drawings-aufbaugehaeuse-gr4.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-enclosure-mcad-drawings-aufbaugehaeuse-gr4.dwg.
 
 ## Preview
 
-![Eaton M22-I4-\* — Surface-mounting enclosure, RAL 7035, Individually markable with pushbutton configurator, Number of locations: 4, Cable entry: rear: 2 x M20, at top: 2 x M20, lateral: 2 x M20/M25 (1 x each side): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-197635/native-53e503e90576844aa0a2d65a-dwg?asset=53e503e90576844aa0a2d65acdf64ad8791bdea8e6ae814e05c1dfdd842d8ef0)
+![Eaton M22-I4-\* — Surface-mounting enclosure, RAL 7035, Individually markable with pushbutton configurator, Number of locations: 4, Cable entry: rear: 2 x M20, at top: 2 x M20, lateral: 2 x M20/M25 (1 x each side): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f4/f4857db1dbc11dccefc74ebe9a5b3ca29f0b4d03349a15bd3ac8273567c8ab01.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197635). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-aufbaugehaeuse-gr4-3d-model.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-enclosure-mcad-drawings-aufbaugehaeuse-gr4.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

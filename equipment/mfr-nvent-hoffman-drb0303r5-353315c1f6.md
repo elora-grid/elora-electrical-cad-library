@@ -29,7 +29,7 @@ Use the manufacturer configuration named DRB0303R5.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Use NVENT-DRB0303R5-2D-CAD-Block.dxf to insert the supplied editable drawing int
 
 ## Preview
 
-![nVent HOFFMAN DRB0303R5: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-hoffman-drb0303r5-353315c1f6/nhp-178845?asset=b33e755d67f864d1bf0d2871f49e7def9ea33469afea37e43d2f1613be3d3979&view=thumb&v=be94c4dc448d7dee)
+![nVent HOFFMAN DRB0303R5: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2d/2dc732af84ac4c20dfaa087ea5a694e0c84a652d1029683e9c867e0de44f10c1.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-drb0303r5-353315c1f6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nvent-hoffman-drb0303r5-353315c1f6)
 
 - NVENT-DRB0303R5-2D-CAD-Block.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

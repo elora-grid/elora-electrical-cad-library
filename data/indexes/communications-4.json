@@ -4,6 +4,253 @@
   "page": 4,
   "entries": [
     {
+      "id": "eaton-article-199700",
+      "name": "XP-503-21-A10-A00-2B — Panel PC, Capacitive multitouch (PCT), 21.5\", 2 x Ethernet, 2 x USB 3.0, 1 x RS232, 1 x RS485, Windows 10, Galileo Runtime License",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199700",
+      "recordPath": "equipment/eaton-article-199700.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199700.json"
+    },
+    {
+      "id": "eaton-article-140043",
+      "name": "XNE-1SWIRE — ECO gateway for XI/ON I/O system, SmartWire",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-140043",
+      "recordPath": "equipment/eaton-article-140043.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-140043.json"
+    },
+    {
+      "id": "eaton-article-140045",
+      "name": "XNE-GWBR-PBDP — ECO gateway for XI/ON I/O system, PROFIBUS DP",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-140045",
+      "recordPath": "equipment/eaton-article-140045.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-140045.json"
+    },
+    {
+      "id": "eaton-article-140016",
+      "name": "XV-102-B6-35MQR-10-PLC — Touch panel, 24 V DC, 3.5z, TFTmono, ethernet, RS485, CAN, PLC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-140016",
+      "recordPath": "equipment/eaton-article-140016.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-140016.json"
+    },
+    {
+      "id": "eaton-article-142530",
+      "name": "XV-102-D0-57TVR-10 — Touch panel, 24 V DC, 5.7z, TFTcolor, ethernet, RS232, (PLC)",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-142530",
+      "recordPath": "equipment/eaton-article-142530.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-142530.json"
+    },
+    {
+      "id": "eaton-article-150620",
+      "name": "XV-102-D4-57TVR-10 — Touch panel, 24 V DC, 5.7z, TFTcolor, ethernet, RS232, RS485, (PLC)",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-150620",
+      "recordPath": "equipment/eaton-article-150620.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-150620.json"
+    },
+    {
+      "id": "eaton-article-150608",
+      "name": "XV-152-D4-10TVR-10 — Touch panel, 24 V DC, 10.4z, TFTcolor, ethernet, RS232, RS485, (PLC)",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-150608",
+      "recordPath": "equipment/eaton-article-150608.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-150608.json"
+    },
+    {
+      "id": "eaton-article-142532",
+      "name": "XV-102-D8-57TVR-10 — Touch panel, 24 V DC, 5.7z, TFTcolor, ethernet, RS232, RS485, profibus, (PLC)",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-142532",
+      "recordPath": "equipment/eaton-article-142532.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-142532.json"
+    },
+    {
+      "id": "eaton-article-140007",
+      "name": "XV-102-B0-35TQR-10 — Touch panel, 24 V DC, 3.5z, TFTcolor, ethernet, (PLC)",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-140007",
+      "recordPath": "equipment/eaton-article-140007.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-140007.json"
+    },
+    {
+      "id": "eaton-article-140012",
+      "name": "XV-102-B0-35MQR-10-PLC — Touch panel, 24 V DC, 3.5z, TFTmono, ethernet, PLC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-140012",
+      "recordPath": "equipment/eaton-article-140012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-140012.json"
+    },
+    {
+      "id": "eaton-article-142535",
+      "name": "XV-102-D0-70TWR-10 — Touch panel, 24 V DC, 7z, TFTcolor, ethernet, RS232, (PLC)",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-142535",
+      "recordPath": "equipment/eaton-article-142535.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-142535.json"
+    },
+    {
+      "id": "eaton-article-150601",
+      "name": "XV-152-D0-84TVR-10 — Touch panel, 24 V DC, 8.4z, TFTcolor, ethernet, RS232, (PLC)",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-150601",
+      "recordPath": "equipment/eaton-article-150601.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-150601.json"
+    },
+    {
+      "id": "eaton-article-171163",
+      "name": "XV-102-H4-70TWRL-10 — Control tableau, 24 VDC, human-machine interface, 7 inch, Ethernet, USB, RS485, CE50C",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-171163",
+      "recordPath": "equipment/eaton-article-171163.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-171163.json"
+    },
+    {
+      "id": "eaton-article-198513",
+      "name": "XV-102-A0-35TQRB-1E4 — Touch display for easyE4, 24 V DC, 3.5z, TFTcolor, ethernet",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198513",
+      "recordPath": "equipment/eaton-article-198513.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-198513.json"
+    },
+    {
+      "id": "eaton-article-179663",
+      "name": "XV-303-10-B02-A00-1B — User interface, 24VDC, 10.1-inch PCT display,1024x600 pixels,1xEthernet,1xRS232,1xRS485, 1xCAN, 1xProfibus, 1xSD card slot, PLC function can be added",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-179663",
+      "recordPath": "equipment/eaton-article-179663.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-179663.json"
+    },
+    {
+      "id": "eaton-article-179664",
+      "name": "XV-303-10-C02-A00-1B — User interface, 24VDC, 10.1-inch PCT display,1024x600 pixels,2xEthernet,1xRS232, 1xRS485, 1xCAN, 1xProfibus, 1xSD card slot, PLC function can be added",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-179664",
+      "recordPath": "equipment/eaton-article-179664.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-179664.json"
+    },
+    {
+      "id": "eaton-article-179657",
+      "name": "XV-303-70-BE2-A00-1C — Control panel with PLC as SWD coordinator, 24 VDC, 7 Inches PCT-Display, 1024x600, 1xEthernet, 1xRS232, 1xRS485, 1xCAN,1xSWD, 1xProfibus",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-179657",
+      "recordPath": "equipment/eaton-article-179657.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-179657.json"
+    },
+    {
+      "id": "eaton-article-179659",
+      "name": "XV-303-10-B00-A00-1B — Control panel, 24VDC, 10 Inches PCT-Display, 1024x600 pixels, 1xEthernet, 1xRS232, 1xRS485, 1xCAN, 1xSD card slot, PLC function can be fitted by user",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-179659",
+      "recordPath": "equipment/eaton-article-179659.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-179659.json"
+    },
+    {
+      "id": "eaton-article-150528",
+      "name": "XV-152-D8-57TVR-10 — Touch panel, 24 V DC, 5.7z, TFTcolor, ethernet, RS232, RS485, profibus, (PLC)",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-150528",
+      "recordPath": "equipment/eaton-article-150528.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-150528.json"
+    },
+    {
+      "id": "eaton-article-179672",
+      "name": "XV-313-10-B00-A00-1C — Rear mounting control panel; 24VDC;10 Inches PCT-Displ.;1024x600;2xEthernet;1xRS232;1xRS485;1xCAN;1xSD slot;PLC function can be fitted by user",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-179672",
+      "recordPath": "equipment/eaton-article-179672.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-179672.json"
+    },
+    {
+      "id": "eaton-article-166704",
+      "name": "XV-152-E6-10TVRC-10 — Touch panel, 24 V DC, 10.4z, TFTcolor, ethernet, RS485, CAN, SWDT, PLC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-166704",
+      "recordPath": "equipment/eaton-article-166704.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-166704.json"
+    },
+    {
       "id": "eaton-article-150604",
       "name": "XV-152-D8-84TVR-10 — Touch panel, 24 V DC, 8.4z, TFTcolor, ethernet, RS232, RS485, profibus, (PLC)",
       "manufacturer": "Eaton",
@@ -327,239 +574,51 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-179651.json"
     },
     {
-      "id": "victron-energy-article-bpp900450110",
-      "name": "BPP900450110 — Cerbo GX MK2",
-      "manufacturer": "Victron Energy",
+      "id": "deep-sea-electronics-article-dse857",
+      "name": "DSE857 — DSE 857 — USB to RS485 Communications Device",
+      "manufacturer": "Deep Sea Electronics",
       "formats": [
         "PDF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-bpp900450110",
-      "recordPath": "equipment/victron-energy-article-bpp900450110.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-bpp900450110.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/deep-sea-electronics-article-dse857",
+      "recordPath": "equipment/deep-sea-electronics-article-dse857.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/deep-sea-electronics-article-dse857.json"
     },
     {
-      "id": "victron-energy-article-bpp900451130",
-      "name": "BPP900451130 — Cerbo GX MK3",
-      "manufacturer": "Victron Energy",
+      "id": "deep-sea-electronics-article-dse890-mkii",
+      "name": "DSE890 MKII — DSE 890 MKII DSEWebNet® / IoT Gateway - 4G (GSM/Ethernet)",
+      "manufacturer": "Deep Sea Electronics",
       "formats": [
         "PDF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-bpp900451130",
-      "recordPath": "equipment/victron-energy-article-bpp900451130.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-bpp900451130.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/deep-sea-electronics-article-dse890-mkii",
+      "recordPath": "equipment/deep-sea-electronics-article-dse890-mkii.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/deep-sea-electronics-article-dse890-mkii.json"
     },
     {
-      "id": "victron-energy-article-bpp900451100",
-      "name": "BPP900451100 — Cerbo GX MK2",
-      "manufacturer": "Victron Energy",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-bpp900451100",
-      "recordPath": "equipment/victron-energy-article-bpp900451100.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-bpp900451100.json"
-    },
-    {
-      "id": "victron-energy-article-bpp900450100",
-      "name": "BPP900450100 — Cerbo GX",
-      "manufacturer": "Victron Energy",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-bpp900450100",
-      "recordPath": "equipment/victron-energy-article-bpp900450100.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-bpp900450100.json"
-    },
-    {
-      "id": "schneider-electric-article-lv850045",
-      "name": "LV850045 — Digital module, MasterPact MTZ, Modbus legacy dataset, MicroLogic X control unit",
-      "manufacturer": "Schneider Electric",
+      "id": "westermo-article-mcw-211-f1g-t1g",
+      "name": "MCW-211-F1G-T1G — Westermo industrial Ethernet media converter",
+      "manufacturer": "Westermo",
       "formats": [
         "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv850045",
-      "recordPath": "equipment/schneider-electric-article-lv850045.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv850045.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/westermo-article-mcw-211-f1g-t1g",
+      "recordPath": "equipment/westermo-article-mcw-211-f1g-t1g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/westermo-article-mcw-211-f1g-t1g.json"
     },
     {
-      "id": "schneider-electric-article-lv850061sp",
-      "name": "LV850061SP — ULP port module kit, MasterPact MTZ2/MTZ3 fixed, spare part",
-      "manufacturer": "Schneider Electric",
+      "id": "westermo-article-sandcat-mc-3502-f1g-t1g-lv",
+      "name": "SandCat-MC-3502-F1G-T1G-LV — Westermo industrial Ethernet media converter",
+      "manufacturer": "Westermo",
       "formats": [
+        "DWG",
         "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv850061sp",
-      "recordPath": "equipment/schneider-electric-article-lv850061sp.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv850061sp.json"
-    },
-    {
-      "id": "schneider-electric-article-lv434000",
-      "name": "LV434000 — IFM Modbus SL interface module, Enerlin'X",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434000",
-      "recordPath": "equipment/schneider-electric-article-lv434000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434000.json"
-    },
-    {
-      "id": "schneider-electric-article-lv434001",
-      "name": "LV434001 — IFE Ethernet interface, Enerlin'X",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434001",
-      "recordPath": "equipment/schneider-electric-article-lv434001.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434001.json"
-    },
-    {
-      "id": "schneider-electric-article-lv434002",
-      "name": "LV434002 — IFE Ethernet switchboard server, Enerlin'X",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434002",
-      "recordPath": "equipment/schneider-electric-article-lv434002.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434002.json"
-    },
-    {
-      "id": "schneider-electric-article-lv850062sp",
-      "name": "LV850062SP — ULP port module kit, MasterPact MTZ2/MTZ3 drawout, spare part",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv850062sp",
-      "recordPath": "equipment/schneider-electric-article-lv850062sp.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv850062sp.json"
-    },
-    {
-      "id": "schneider-electric-article-lv851001",
-      "name": "LV851001 — Embedded ethernet interface (EIFE), Enerlin'X, for MasterPact MTZ drawout",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv851001",
-      "recordPath": "equipment/schneider-electric-article-lv851001.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv851001.json"
-    },
-    {
-      "id": "schneider-electric-article-lv851100sp",
-      "name": "LV851100SP — Embedded Ethernet interface EIFE, MasterPact MTZ1 drawout, spare part",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv851100sp",
-      "recordPath": "equipment/schneider-electric-article-lv851100sp.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv851100sp.json"
-    },
-    {
-      "id": "schneider-electric-article-lv851200sp",
-      "name": "LV851200SP — Embedded Ethernet interface EIFE, MasterPact MTZ2/MTZ3 drawout, spare part",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv851200sp",
-      "recordPath": "equipment/schneider-electric-article-lv851200sp.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv851200sp.json"
-    },
-    {
-      "id": "danfoss-article-181b0492",
-      "name": "181B0492 — OPT-E9-V:2-port ethernet",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-181b0492",
-      "recordPath": "equipment/danfoss-article-181b0492.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-181b0492.json"
-    },
-    {
-      "id": "mennekes-article-310530",
-      "name": "310530 — eMobility-Gateway Professional+ gs",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-310530",
-      "recordPath": "equipment/mennekes-article-310530.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-310530.json"
-    },
-    {
-      "id": "mennekes-article-310531",
-      "name": "310531 — eMobility-Gateway Professional+ vl",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-310531",
-      "recordPath": "equipment/mennekes-article-310531.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-310531.json"
-    },
-    {
-      "id": "victron-energy-article-ass030140030",
-      "name": "ASS030140030 — Interface MK3-USB-C (VE.Bus to USB-C)",
-      "manufacturer": "Victron Energy",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-ass030140030",
-      "recordPath": "equipment/victron-energy-article-ass030140030.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-ass030140030.json"
-    },
-    {
-      "id": "mennekes-article-18625",
-      "name": "18625 — MENNEKES Konfigurationskabel",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18625",
-      "recordPath": "equipment/mennekes-article-18625.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18625.json"
-    },
-    {
-      "id": "mennekes-article-30711",
-      "name": "30711 — AMTRON® RFID Karten 5x Master",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-30711",
-      "recordPath": "equipment/mennekes-article-30711.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-30711.json"
-    },
-    {
-      "id": "mennekes-article-30712",
-      "name": "30712 — AMTRON® RFID Karten 10x User",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-30712",
-      "recordPath": "equipment/mennekes-article-30712.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-30712.json"
-    },
-    {
-      "id": "danfoss-article-130b1100",
-      "name": "130B1100 — VLT® Profibus DP V1 MCA 101",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1100",
-      "recordPath": "equipment/danfoss-article-130b1100.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1100.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/westermo-article-sandcat-mc-3502-f1g-t1g-lv",
+      "recordPath": "equipment/westermo-article-sandcat-mc-3502-f1g-t1g-lv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/westermo-article-sandcat-mc-3502-f1g-t1g-lv.json"
     }
   ]
 }

@@ -32,7 +32,7 @@ The supplied configuration is “OMZC04”. Keep those frame, mounting and acces
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,35 +40,37 @@ The supplied configuration is “OMZC04”. Keep those frame, mounting and acces
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OMZC04.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: omzc04.stp: 79.5 × 283.2 × 50.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OMZC04.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OMZC04 reference
+## What the equipment does
 
-ABB OMZC04: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OMZC04.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use omzc04.stp revision A for the supplied solid assembly in your 3D layout. Match the OMZC04 configuration named by ABB.
+Use omzc04.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use omzc04.stp revision A for the supplied solid assembly in your 3D layout.
+Use omzc04.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OMZC04”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- omzc04.stp has approximate model bounds of 79.5 × 283.2 × 50.5 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OMZC04 reference for?
+- Match ABB 1SCA117038R1001 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: omzc04.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OMZC04”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OMZC04?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OMZC04: omzc04.stp (STEP).
 
-ABB reference OMZC04.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OMZC04.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OMZC04.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OMZC04.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use omzc04.stp revision A for the supplied solid assembly in your 3D layout.
+Use omzc04.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OMZC04: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-omzc04-372702da9d/601d20f442e842327d7c?asset=601d20f442e842327d7c1ce81ef1b0492f778a461cc1e7a9bd75f4095cef5ede&view=thumb&v=4e3212f6335d0f6f)
+![ABB OMZC04: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c2/c2512f9d9d3a71353a672fca79e39f360837fe788306d4512e6204511e015026.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-omzc04-372702da9d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-omzc04-372702da9d)
 
 - omzc04.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

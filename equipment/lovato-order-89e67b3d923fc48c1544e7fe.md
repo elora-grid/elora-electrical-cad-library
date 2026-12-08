@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_WYKR\_023.dxf to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![LOVATO Electric KBM2L03 — Limit switch, wobble stick omnidirectional, bottom entry, single, plastic, semirigid stick, 3NC, slow break: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-89e67b3d923fc48c1544e7fe/native-2e7e16d2d728731cdbf2f4c7-dxf?asset=2e7e16d2d728731cdbf2f4c7fadbd59f6ea3201c98355190f131fad3046a6921)
+![LOVATO Electric KBM2L03 — Limit switch, wobble stick omnidirectional, bottom entry, single, plastic, semirigid stick, 3NC, slow break: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/56/56d246e99fb3b1c0506cc6d23648295b4e7ebb938fab010ed9061b3f52997b0c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-89e67b3d923fc48c1544e7fe). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/lovato-order-89e67b3d923fc48c1544e7fe)
 
 - 2D\_WYKR\_023.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Use the manufacturer configuration named Mini-contactors TeSys SK for use in mod
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use MCADPD0004537\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Mini-contactors TeSys SK for use in modular panels, width 45 mm, number of phases: 4P, auxiliary contacts: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-mini-contactors-tesys-sk-for-use-in-modular-panels-width-45-mm-number-of-phases-4p-aux-2574484c5b/se-04c6ac76c5525d995616?asset=3084ab8593bf0672d3e843a85f380b278c8533268f140dae47fa8b8a9709f969&view=thumb&v=2f0a00db16d6b7ae)
+![Schneider Electric Mini-contactors TeSys SK for use in modular panels, width 45 mm, number of phases: 4P, auxiliary contacts: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/33/330ee4707420a05fdd8e9412a7c20cfe2ec3a78880066cffb54afc5cae57923e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-mini-contactors-tesys-sk-for-use-in-modular-panels-width-45-mm-number-of-phases-4p-aux-2574484c5b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0004537\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0004537\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

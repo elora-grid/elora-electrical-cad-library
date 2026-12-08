@@ -32,7 +32,7 @@ CAD model
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use 1SQC088092D0201.stp (revision A) to place the original solid geometry in you
 
 ## Preview
 
-![ABB RG SWBD Frame 40X 35 Center IF4035C2U: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-rg-swbd-frame-40x-35-center-if4035c2u-2a9009ea31/abb-c43373d5abb37640db40?asset=3bed7d05990479379fe57ef496d7cfc8c8191566f543259c410cb78212417f72&view=thumb&v=3d78ed368cfa677e)
+![ABB RG SWBD Frame 40X 35 Center IF4035C2U: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d0/d0001f49489557dfb05a8f630d8acd815b5bad62b573504d7165a0fe7c71cc6d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-rg-swbd-frame-40x-35-center-if4035c2u-2a9009ea31). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-rg-swbd-frame-40x-35-center-if4035c2u-2a9009ea31)
 
 - 1SQC088092D0201.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

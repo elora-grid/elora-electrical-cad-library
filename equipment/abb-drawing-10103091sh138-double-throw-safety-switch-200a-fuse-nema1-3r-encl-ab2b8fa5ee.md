@@ -30,41 +30,44 @@ The supplied configuration is “Drawing 10103091SH138 - Double Throw Safety Swi
 - Available previews: 1 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SQC920035D0201 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920035D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920035D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
 
-## Using the Drawing 10103091SH138 - Double Throw Safety Switch-200A Fuse NEMA1&3R Encl reference
+## What the equipment does
 
-ABB Drawing 10103091SH138 - Double Throw Safety Switch-200A Fuse NEMA1&3R Encl: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 1SQC920035D0201.
+A fuse contains a small element that melts and breaks the circuit when excessive current meets its operating characteristic.
 
-Use 1SQC920035D0201.pdf revision C to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1SQC920035D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SQC920035D0201.pdf revision C to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1SQC920035D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “Drawing 10103091SH138 - Double Throw Safety Switch-200A Fuse NEMA1&3R Encl”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing 10103091SH138 - Double Throw Safety Switch-200A Fuse NEMA1&3R Encl reference for?
+- Match ABB Drawing 10103091SH138 - Double Throw Safety Switch-200A Fuse NEMA1&3R Encl and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SQC920035D0201.pdf — C. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “Drawing 10103091SH138 - Double Throw Safety Switch-200A Fuse NEMA1&3R Encl”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Drawing 10103091SH138 - Double Throw Safety Switch-200A Fuse NEMA1&3R Encl?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Drawing 10103091SH138 - Double Throw Safety Switch-200A Fuse NEMA1&3R Encl: 1SQC920035D0201.pdf (PDF).
 
-ABB reference 1SQC920035D0201. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920035D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SQC920035D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920035D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 1SQC920035D0201.pdf revision C to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1SQC920035D0201.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing 10103091SH138 - Double Throw Safety Switch-200A Fuse NEMA1&3R Encl: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-drawing-10103091sh138-double-throw-safety-switch-200a-fuse-nema1-3r-encl-ab2b8fa5ee/faef8d7e2b349520dd2f?asset=297bf91871b0b4602e35ca4ca149c895dc5f8ec25a3374f9cc5a6caa03658501)
+![ABB Drawing 10103091SH138 - Double Throw Safety Switch-200A Fuse NEMA1&3R Encl: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a8/a8909ad31429e373aa6e672427a8c730676bcb30b3a24580fd0604e85f193257.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-10103091sh138-double-throw-safety-switch-200a-fuse-nema1-3r-encl-ab2b8fa5ee). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-drawing-10103091sh138-double-throw-safety-switch-200a-fuse-nema1-3r-encl-ab2b8fa5ee)
 
 - 1SQC920035D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

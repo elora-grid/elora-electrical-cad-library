@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-In a substation, the feeder breaker opens when the protection system detects a fault on the outgoing circuit.
+Use eaton-molded-case-switches-mcad-3d-models-nzm1-3p-na-cna.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-molded-case-switches-mcad-3d-models-nzm1-3p-na-cna.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-molded-case-switches-mcad-3d-models-nzm1-3p-na-cna.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-molded-case-switches-mcad-3d-models-nzm1-3p-na-cna.stp. Use eaton-molded-case-switches-mcad-drawings-nzm1-3p-na-cna.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-molded-case-switches-mcad-drawings-nzm1-3p-na-cna.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 281277 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for NZMN1-S50-CNA — Circuit-breaker, 3p, 50A?
+
+2 inspected originals for Eaton NZMN1-S50-CNA — Circuit-breaker, 3p, 50A: eaton-molded-case-switches-mcad-3d-models-nzm1-3p-na-cna.stp (STEP); eaton-molded-case-switches-mcad-drawings-nzm1-3p-na-cna.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/1c24d41e-0890-4342-9e52-fe86188a25be/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/1c24d41e-0890-4342-9e52-fe86188a25be/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 281277. The files above belong to Eaton's NZMN1-S50-CNA — Circuit-breaker, 3p, 50A resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-molded-case-switches-mcad-3d-models-nzm1-3p-na-cna.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-molded-case-switches-mcad-3d-models-nzm1-3p-na-cna.stp. Use eaton-molded-case-switches-mcad-drawings-nzm1-3p-na-cna.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-molded-case-switches-mcad-drawings-nzm1-3p-na-cna.dwg.
 
 ## Preview
 
-![Eaton NZMN1-S50-CNA — Circuit-breaker, 3p, 50A: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-281277/native-51986bebc4d434d20f393c5c-dwg?asset=51986bebc4d434d20f393c5c605f33c1f920e3b98cd5240376e18a4b7cc13a53)
+![Eaton NZMN1-S50-CNA — Circuit-breaker, 3p, 50A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/be/beadeb7c85a51f2a01eca340b31d3f3c4f8655e264035c467528cfad88228b9c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-281277). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-molded-case-switches-mcad-3d-models-nzm1-3p-na-cna.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-molded-case-switches-mcad-drawings-nzm1-3p-na-cna.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use SCH4XA4P.dwg to insert the supplied editable drawing into your layout. The Z
 
 ## Preview
 
-![Fuji Electric SCH4XA: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/oem-native-e430bed33e2ebc2241c860ac/native-a2cd5c844a136f927fa2bfee-dwg?asset=a2cd5c844a136f927fa2bfee5a96a8a32f6b118dae28393d3f86c87bdc602d85)
+![Fuji Electric SCH4XA: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8d/8d6390d32da4b63f31c20e6269f2f680f5d5a14b6ee7e649be3fe98efcd18899.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/oem-native-e430bed33e2ebc2241c860ac). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SCH4XA4P.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - SCH4XA4P.step\_.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

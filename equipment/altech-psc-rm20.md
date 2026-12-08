@@ -27,29 +27,39 @@ Manufacturer legacy download source. The listed voltage variants share housing C
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-29
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A power-supply redundancy module combines suitable supply paths so the connected load can remain powered if one source is lost, within the designed arrangement.
 
-In a substation control panel, it can connect two independent DC supplies to a common supported load.
+Use PSC\_RM20.stp to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use PSC\_RM20.stp to place the original solid geometry in your 3D assembly. Use PSC\_RM20\_D.dwg to insert the supplied editable drawing into your layout. Use PSC\_RM20\_D.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Altech PSC-RM20 and the exact source filename shown above.
+- The source was checked on 2026-10-29. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for PSC-RM20 DIN rail redundancy module?
+
+3 inspected originals for Altech PSC-RM20 DIN rail redundancy module: PSC\_RM20.stp (STEP); PSC\_RM20\_D.dwg (DWG); PSC\_RM20\_D.dxf (DXF).
+
+### Where did these Altech files come from?
+
+Altech supplied the original files through https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Altech official source](https://legacy.altechcorp.com/CAD/1MasterSheet/WebsiteUSE/HTMLWebpages/PowerSupplyMasterSheet.htm)
 
 ## Choosing a file
 
-Start with PSC-RM20. The files above belong to Altech's PSC-RM20 DIN rail redundancy module resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG, DXF. The individual filenames above distinguish the supplied variants.
+Use PSC\_RM20.stp to place the original solid geometry in your 3D assembly. Use PSC\_RM20\_D.dwg to insert the supplied editable drawing into your layout. Use PSC\_RM20\_D.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![Altech PSC-RM20 DIN rail redundancy module: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/altech-psc-rm20/altech-psc-rm20-stp?asset=13e376ebae18d68ab126c9d6e3ccfda0f823b047f41532de8af781ccb63e268b&view=thumb&v=c1670559a2dc8dd5)
+![Altech PSC-RM20 DIN rail redundancy module: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f9/f994f3561255ead7d302141ade5cfea9d53d40e90560d0997930633c4dfdc2eb.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/altech-psc-rm20). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -69,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 - PSC\_RM20.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - PSC\_RM20\_D.dwg: public (official\_source); delivered format DWG, contained formats DWG.
 - PSC\_RM20\_D.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

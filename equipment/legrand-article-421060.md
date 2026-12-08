@@ -33,7 +33,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,19 +48,30 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A motor turns electrical energy into movement, usually rotation of a shaft.
 
-In a switchroom ventilation system, the motor turns the fan that moves cooling air through the room.
+Use Legrand 421060 AutoCAD file to insert the supplied editable drawing into your layout.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use Legrand 421060 AutoCAD file to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Legrand 421060 and the exact source filename shown above.
+- Maximum number of main contact poles: 4
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for 421060 — Commande motorisée latérale pour DPX³250 ou DPX³160?
+
+1 inspected original for Legrand 421060 — Commande motorisée latérale pour DPX³250 ou DPX³160: Legrand 421060 AutoCAD file (DWG).
+
+### Where did these Legrand files come from?
+
+Legrand supplied the original files through https://www.legrand.fr/pro/catalogue/commande-motorisee-laterale-pour-dpx3250-ou-dpx3160avec-moteur-24v-a-230v-et-24v-a-230v. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Legrand official source](https://www.legrand.fr/pro/catalogue/commande-motorisee-laterale-pour-dpx3250-ou-dpx3160avec-moteur-24v-a-230v-et-24v-a-230v)
 
 ## Choosing a file
 
-Start with 421060. The files above belong to Legrand's 421060 — Commande motorisée latérale pour DPX³250 ou DPX³160 resource; match any model or option suffix in the filename to your selected unit.
-Available here: DWG. The original filename is Legrand 421060 AutoCAD file.
+Use Legrand 421060 AutoCAD file to insert the supplied editable drawing into your layout.
 
 ## Equipment references and drawing guides
 
@@ -75,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/legrand-article-421060)
 
 - Legrand 421060 AutoCAD file: public (public\_original); delivered format DWG, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

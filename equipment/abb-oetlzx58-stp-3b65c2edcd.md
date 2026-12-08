@@ -32,7 +32,7 @@ The supplied configuration is “OETLZX58”. Keep those frame, mounting and acc
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,35 +40,37 @@ The supplied configuration is “OETLZX58”. Keep those frame, mounting and acc
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OETLZX58.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: OETLZX58.STP.stp: 165 × 118 × 20 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OETLZX58.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OETLZX58 reference
+## What the equipment does
 
-ABB OETLZX58: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OETLZX58.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OETLZX58.STP.stp revision A for the supplied solid assembly in your 3D layout. Match the OETLZX58.stp configuration named by ABB.
+Use OETLZX58.STP (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OETLZX58.STP.stp revision A for the supplied solid assembly in your 3D layout.
+Use OETLZX58.STP (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OETLZX58”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- OETLZX58.STP.stp has approximate model bounds of 165 × 118 × 20 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OETLZX58 reference for?
+- Match ABB 1SCA022068R8220 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OETLZX58.STP — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OETLZX58”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OETLZX58?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OETLZX58: OETLZX58.STP (STEP).
 
-ABB reference OETLZX58.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OETLZX58.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OETLZX58.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OETLZX58.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OETLZX58.STP.stp revision A for the supplied solid assembly in your 3D layout.
+Use OETLZX58.STP (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OETLZX58: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-oetlzx58-stp-3b65c2edcd/37bb374891bdf19acee1?asset=37bb374891bdf19acee1be90b8124d261e315ac6afde0bfb9dfd58fd92e9fa56&view=thumb&v=9ace74b4d31a11ba)
+![ABB OETLZX58: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/db/dbe4d2ee30cf7b928670c99de31536bbb3862878f1b71466c82819498b61ce8f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-oetlzx58-stp-3b65c2edcd). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-oetlzx58-stp-3b65c2edcd)
 
 - OETLZX58.STP: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

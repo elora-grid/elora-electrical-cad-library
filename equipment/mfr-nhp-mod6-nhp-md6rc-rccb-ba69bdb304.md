@@ -32,7 +32,7 @@ Use the manufacturer configuration named NHP MD6RC RCCB.
 - Available previews: 4 drawing previews; 2 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,7 +46,7 @@ A residual-current device compares the current leaving a circuit with the curren
 
 NHP-MD6RC-RCCB-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Its 2 indexed drawing/model members include NHP-MD6RC-RCCB-2D-CAD-Block/NHP-MD6RC2-RCCB-2D-CAD-Block.dwg, NHP-MD6RC-RCCB-2D-CAD-Block/NHP-MD6RC4-RCCB-2D-CAD-Block.dwg. Open the unmodified archive for its complete contents. Match the member to MOD6+ MD6RC RCCB before placing it.
 
-NHP-MD6RC-RCCB-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Its 2 indexed drawing/model members include NHP-MD6RC-RCCB-2D-CAD-Block/NHP-MD6RC2-RCCB-2D-CAD-Block.dwg, NHP-MD6RC-RCCB-2D-CAD-Block/NHP-MD6RC4-RCCB-2D-CAD-Block.dwg. Open the unmodified archive for its complete contents. Match the member to MOD6+ MD6RC RCCB before placing it. NHP-MD6RC-RCCB-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Its 2 indexed drawing/model members include NHP-MD6RC2-RCCB-3D-CAD-Block.stp, NHP-MD6RC4-RCCB-3D-CAD-Block.stp. Open the unmodified archive for its complete contents. Match the member to MOD6+ MD6RC RCCB before placing it.
+NHP-MD6RC-RCCB-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Its 2 indexed drawing/model members include NHP-MD6RC-RCCB-2D-CAD-Block/NHP-MD6RC2-RCCB-2D-CAD-Block.dwg, NHP-MD6RC-RCCB-2D-CAD-Block/NHP-MD6RC4-RCCB-2D-CAD-Block.dwg. Open the unmodified archive for its complete contents. Match the member to MOD6+ MD6RC RCCB before placing it. NHP-MD6RC-RCCB-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Its 2 indexed drawing/model members include NHP-MD6RC2-RCCB-3D-CAD-Block.stp, NHP-MD6RC4-RCCB-3D-CAD-Block.stp. Open the unmodified archive for its complete contents. Match the member to MOD6+ MD6RC RCCB before placing it. NHP-MD6RC-RCCB-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Its 2 indexed drawing/model members include NHP-MD6RC-RCCB-3D-CAD-Block/NHP-MD6RC2-RCCB-3D-CAD-Block.stp, NHP-MD6RC-RCCB-3D-CAD-Block/NHP-MD6RC4-RCCB-3D-CAD-Block.stp. Open the unmodified archive for its complete contents. Match the member to MOD6+ MD6RC RCCB before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -58,7 +58,7 @@ NHP-MD6RC-RCCB-2D-CAD-Block.zip is the original NHP Electrical Engineering Produ
 
 ### Which original files are supplied for MOD6+ MD6RC RCCB?
 
-2 inspected originals for NHP MOD6+ MD6RC RCCB: NHP-MD6RC-RCCB-2D-CAD-Block.zip (ZIP); NHP-MD6RC-RCCB-3D-CAD-Block.zip (ZIP).
+3 inspected originals for NHP MOD6+ MD6RC RCCB: NHP-MD6RC-RCCB-2D-CAD-Block.zip (ZIP); NHP-MD6RC-RCCB-3D-CAD-Block.zip (ZIP); NHP-MD6RC-RCCB-3D-CAD-Block.zip (ZIP).
 
 ### Where did these NHP files come from?
 
@@ -68,11 +68,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-NHP-MD6RC-RCCB-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Its 2 indexed drawing/model members include NHP-MD6RC-RCCB-2D-CAD-Block/NHP-MD6RC2-RCCB-2D-CAD-Block.dwg, NHP-MD6RC-RCCB-2D-CAD-Block/NHP-MD6RC4-RCCB-2D-CAD-Block.dwg. Open the unmodified archive for its complete contents. Match the member to MOD6+ MD6RC RCCB before placing it. NHP-MD6RC-RCCB-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Its 2 indexed drawing/model members include NHP-MD6RC2-RCCB-3D-CAD-Block.stp, NHP-MD6RC4-RCCB-3D-CAD-Block.stp. Open the unmodified archive for its complete contents. Match the member to MOD6+ MD6RC RCCB before placing it.
+NHP-MD6RC-RCCB-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Its 2 indexed drawing/model members include NHP-MD6RC-RCCB-2D-CAD-Block/NHP-MD6RC2-RCCB-2D-CAD-Block.dwg, NHP-MD6RC-RCCB-2D-CAD-Block/NHP-MD6RC4-RCCB-2D-CAD-Block.dwg. Open the unmodified archive for its complete contents. Match the member to MOD6+ MD6RC RCCB before placing it. NHP-MD6RC-RCCB-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Its 2 indexed drawing/model members include NHP-MD6RC2-RCCB-3D-CAD-Block.stp, NHP-MD6RC4-RCCB-3D-CAD-Block.stp. Open the unmodified archive for its complete contents. Match the member to MOD6+ MD6RC RCCB before placing it. NHP-MD6RC-RCCB-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Its 2 indexed drawing/model members include NHP-MD6RC-RCCB-3D-CAD-Block/NHP-MD6RC2-RCCB-3D-CAD-Block.stp, NHP-MD6RC-RCCB-3D-CAD-Block/NHP-MD6RC4-RCCB-3D-CAD-Block.stp. Open the unmodified archive for its complete contents. Match the member to MOD6+ MD6RC RCCB before placing it.
 
 ## Preview
 
-![NHP MOD6+ MD6RC RCCB: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nhp-mod6-nhp-md6rc-rccb-ba69bdb304/nhp-179707?asset=6e7c82b4c50560327747e978c2cb8d42d1a3ba6a4c1e8bd28784dbf33508e7fe&view=thumb&v=5432eed5ce30a419)
+![NHP MOD6+ MD6RC RCCB: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1a/1a53be384a46a623423d330d521005025bd5be7f129ae6eb02a5b7d898a30a92.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nhp-mod6-nhp-md6rc-rccb-ba69bdb304). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 - NHP-MD6RC-RCCB-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - NHP-MD6RC-RCCB-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
 - NHP-MD6RC-RCCB-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

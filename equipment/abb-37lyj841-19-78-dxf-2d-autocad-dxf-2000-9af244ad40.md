@@ -38,7 +38,7 @@ The supplied configuration is “37LYJ841\_19.78”. Keep those frame, mounting 
 - Available previews: 3 drawing previews; 2 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -70,42 +70,37 @@ The supplied configuration is “37LYJ841\_19.78”. Keep those frame, mounting 
 - Manufacturer reference: 37LYJ841\_21.26; 37LYJ841 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_21.26&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B))
 
-## Using the 37LYJ841\_19.78 reference
+## What the equipment does
 
-ABB 37LYJ841\_19.78: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 37LYJ841\_19.78; 37LYJ841.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 37LYJ841\_19.78.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 37LYJ841\_19.78.dxf (revision B) to insert the supplied editable drawing into your layout.
 
-Use 37LYJ841\_19.78.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 37LYJ841.pdf revision B to read the original manufacturer sheet and its annotations. Use 37LYJ841\_19.78.step revision B for the supplied solid assembly in your 3D layout. Use 37LYJ841\_21.26.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 37LYJ841\_21.26.step revision B for the supplied solid assembly in your 3D layout. Match the 37LYJ841\_21.26.DXF: 2D AutoCAD DXF \>=2000 configuration named by ABB. Use 37LYJ841\_18.63.step revision B for the supplied solid assembly in your 3D layout. Match the 37LYJ841\_18.63.STEP: 3D STEP configuration named by ABB. Use 37LYJ841\_21.26.step revision B for the supplied solid assembly in your 3D layout. Match the 37LYJ841\_21.26.STEP: 3D STEP configuration named by ABB. 37LYJ841\_18.63.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. Use 37LYJ841\_18.63.step revision B for the supplied solid assembly in your 3D layout. Match the 37LYJ841\_18.63.SLDPRT: 3D SOLIDWORKS 2018 configuration named by ABB. 37LYJ841\_19.78.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 37LYJ841\_19.78.sat is the manufacturer’s ACIS SAT solid file for “37LYJ841\_19.78”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 37LYJ841\_19.78.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. 37LYJ841\_21.26.sat is the manufacturer’s ACIS SAT solid file for “37LYJ841\_21.26”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. Use 37LYJ841\_21.26.step revision B for the supplied solid assembly in your 3D layout. Match the 37LYJ841\_21.26.sat: 3D ACIS configuration named by ABB. 37LYJ841\_21.26.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. Use 37LYJ841\_21.26.step revision B for the supplied solid assembly in your 3D layout. Match the 37LYJ841\_21.26.SLDPRT: 3D SOLIDWORKS 2018 configuration named by ABB.
+Use 37LYJ841\_19.78.dxf (revision B) to insert the supplied editable drawing into your layout. Use 37LYJ841.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions. Use 37LYJ841\_19.78.step (revision B) to place the original solid geometry in your 3D assembly. Use 37LYJ841\_21.26.dxf (revision B) to insert the supplied editable drawing into your layout. Use 37LYJ841\_21.26.step (revision B) to place the original solid geometry in your 3D assembly. Use 37LYJ841\_18.63.step (revision B) to place the original solid geometry in your 3D assembly. Use 37LYJ841\_18.63.sldprt (revision B) to open the manufacturer package and select its exact named drawing. Use 37LYJ841\_19.78.igs (revision B) to place the original solid geometry in your 3D assembly. Use 37LYJ841\_19.78.sat (revision B) to open the manufacturer package and select its exact named drawing. Use 37LYJ841\_19.78.sldprt (revision B) to open the manufacturer package and select its exact named drawing. Use 37LYJ841\_21.26.sat (revision B) to open the manufacturer package and select its exact named drawing. Use 37LYJ841\_21.26.sldprt (revision B) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “37LYJ841\_19.78”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 37LYJ841.pdf, page 1, includes drive end detail. Select the view matching your GA orientation.
-- The manufacturer sheet identifies motor drawing designation: HORZ 213-5TC TEFC M AEGIS INTERNAL SHAFT GROUND.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “37LYJ841\_21.26”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 37LYJ841\_21.26.step has approximate model bounds of 538.8 × 315.2 × 330.6 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “37LYJ841\_18.63”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 37LYJ841\_18.63.step has approximate model bounds of 472.1 × 315.2 × 330.6 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “37LYJ841: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 11 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 37LYJ841\_19.78 reference for?
+- Match ABB 37LYJ841\_19.78 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 37LYJ841\_19.78.dxf — B; 37LYJ841.pdf — B; 37LYJ841\_19.78.step — B; 37LYJ841\_21.26.dxf — B; 37LYJ841\_21.26.step — B; 37LYJ841\_18.63.step — B; 37LYJ841\_18.63.sldprt — B; 37LYJ841\_19.78.igs — B; 37LYJ841\_19.78.sat — B; 37LYJ841\_19.78.sldprt — B; 37LYJ841\_21.26.sat — B; 37LYJ841\_21.26.sldprt — B. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “37LYJ841\_19.78”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 37LYJ841\_19.78?
 
-### Which manufacturer reference identifies this drawing?
+12 inspected originals for ABB 37LYJ841\_19.78: 37LYJ841\_19.78.dxf (DXF); 37LYJ841.pdf (PDF); 37LYJ841\_19.78.step (STEP); 37LYJ841\_21.26.dxf (DXF); 37LYJ841\_21.26.step (STEP); 37LYJ841\_18.63.step (STEP); 37LYJ841\_18.63.sldprt (SLDPRT); 37LYJ841\_19.78.igs (IGS); 37LYJ841\_19.78.sat (SAT); 37LYJ841\_19.78.sldprt (SLDPRT); 37LYJ841\_21.26.sat (SAT); 37LYJ841\_21.26.sldprt (SLDPRT).
 
-ABB reference 37LYJ841\_19.78; 37LYJ841. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841\_19.78&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ841_19.78&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 37LYJ841\_19.78.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 37LYJ841.pdf revision B to read the original manufacturer sheet and its annotations. Use 37LYJ841\_19.78.step revision B for the supplied solid assembly in your 3D layout. Use 37LYJ841\_21.26.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 37LYJ841\_21.26.step revision B for the supplied solid assembly in your 3D layout. Match the 37LYJ841\_21.26.DXF: 2D AutoCAD DXF \>=2000 configuration named by ABB. Use 37LYJ841\_18.63.step revision B for the supplied solid assembly in your 3D layout. Match the 37LYJ841\_18.63.STEP: 3D STEP configuration named by ABB. Use 37LYJ841\_21.26.step revision B for the supplied solid assembly in your 3D layout. Match the 37LYJ841\_21.26.STEP: 3D STEP configuration named by ABB. 37LYJ841\_18.63.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. Use 37LYJ841\_18.63.step revision B for the supplied solid assembly in your 3D layout. Match the 37LYJ841\_18.63.SLDPRT: 3D SOLIDWORKS 2018 configuration named by ABB. 37LYJ841\_19.78.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 37LYJ841\_19.78.sat is the manufacturer’s ACIS SAT solid file for “37LYJ841\_19.78”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 37LYJ841\_19.78.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. 37LYJ841\_21.26.sat is the manufacturer’s ACIS SAT solid file for “37LYJ841\_21.26”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. Use 37LYJ841\_21.26.step revision B for the supplied solid assembly in your 3D layout. Match the 37LYJ841\_21.26.sat: 3D ACIS configuration named by ABB. 37LYJ841\_21.26.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. Use 37LYJ841\_21.26.step revision B for the supplied solid assembly in your 3D layout. Match the 37LYJ841\_21.26.SLDPRT: 3D SOLIDWORKS 2018 configuration named by ABB.
+Use 37LYJ841\_19.78.dxf (revision B) to insert the supplied editable drawing into your layout. Use 37LYJ841.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions. Use 37LYJ841\_19.78.step (revision B) to place the original solid geometry in your 3D assembly. Use 37LYJ841\_21.26.dxf (revision B) to insert the supplied editable drawing into your layout. Use 37LYJ841\_21.26.step (revision B) to place the original solid geometry in your 3D assembly. Use 37LYJ841\_18.63.step (revision B) to place the original solid geometry in your 3D assembly. Use 37LYJ841\_18.63.sldprt (revision B) to open the manufacturer package and select its exact named drawing. Use 37LYJ841\_19.78.igs (revision B) to place the original solid geometry in your 3D assembly. Use 37LYJ841\_19.78.sat (revision B) to open the manufacturer package and select its exact named drawing. Use 37LYJ841\_19.78.sldprt (revision B) to open the manufacturer package and select its exact named drawing. Use 37LYJ841\_21.26.sat (revision B) to open the manufacturer package and select its exact named drawing. Use 37LYJ841\_21.26.sldprt (revision B) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 37LYJ841\_19.78: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40/87dd6da78b00cee6fee1?asset=87dd6da78b00cee6fee1e7a2bfc9aaaf7b9000a5f0aec59fe7aeff1842a21ab7&view=thumb&v=0ff36bfd905f4298)
+![ABB 37LYJ841\_19.78: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/74/74d9a6b6ae0cb7111fafb3df268e082aaec465cb3222393e9fe1415c6918a106.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-37lyj841-19-78-dxf-2d-autocad-dxf-2000-9af244ad40). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -133,7 +128,7 @@ Related GA references provide equipment context; a related category does not est
 - 37LYJ841\_19.78.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 37LYJ841\_21.26.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 37LYJ841\_21.26.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

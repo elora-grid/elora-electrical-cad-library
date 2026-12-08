@@ -31,7 +31,7 @@ Use the manufacturer configuration named AZ1516B12053 HAE Actuator.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Steute-AZ1516B12053-HAE-Actuator-STEP-3D-CAD-Block.zip is the original NHP Elect
 
 ## Preview
 
-![Steute AZ1516B12053 HAE Actuator: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-az1516b12053-hae-actuator-047ade6688/nhp-185718?asset=687a93b60761e799b57b782597cb26bbb3a2b9157c1dcd31e8d2eb910f17d53f&view=thumb&v=7fd53d0971daf625)
+![Steute AZ1516B12053 HAE Actuator: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f4/f4776a0126019ba623be794a8b8d2be6a8077b870cb73e207870994698d338dd.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-az1516b12053-hae-actuator-047ade6688). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-az1516b12053-hae-actuator-047ade6688)
 
 - Steute-AZ1516B12053-HAE-Actuator-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

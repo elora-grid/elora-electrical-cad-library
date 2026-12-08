@@ -33,7 +33,7 @@ The supplied configuration is “44LYE227\_36.97”. Keep those frame, mounting 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: C
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -50,37 +50,37 @@ The supplied configuration is “44LYE227\_36.97”. Keep those frame, mounting 
 - Manufacturer reference: 44LYE227\_36.97; 44LYE227 ([source](https://search.abb.com/library/Download.aspx?DocumentID=44LYE227_36.97&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=44LYE227_36.97&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
 
-## Using the 44LYE227\_36.97 reference
+## What the equipment does
 
-ABB 44LYE227\_36.97: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 44LYE227\_36.97; 44LYE227.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 44LYE227\_36.97.dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 44LYE227\_36.97.dwg (revision C) to insert the supplied editable drawing into your layout.
 
-Use 44LYE227\_36.97.dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 44LYE227.pdf revision C to read the original manufacturer sheet and its annotations. 44LYE227\_36.97.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 44LYE227\_36.97.sat is the manufacturer’s ACIS SAT solid file for “44LYE227\_36.97”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 44LYE227\_36.97.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 44LYE227\_36.97.dwg (revision C) to insert the supplied editable drawing into your layout. Use 44LYE227\_36.97.dxf (revision C) to insert the supplied editable drawing into your layout. Use 44LYE227.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. Use 44LYE227\_36.97.igs (revision C) to place the original solid geometry in your 3D assembly. Use 44LYE227\_36.97.sat (revision C) to open the manufacturer package and select its exact named drawing. Use 44LYE227\_36.97.sldprt (revision C) to open the manufacturer package and select its exact named drawing. Use 44LYE227\_36.97.dxf (revision C) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “44LYE227\_36.97”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 44LYE227.pdf, page 1, includes drive end detail. Select the view matching your GA orientation.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “44LYE227: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 5 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 44LYE227\_36.97 reference for?
+- Match ABB 44LYE227\_36.97 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 44LYE227\_36.97.dwg — C; 44LYE227\_36.97.dxf — C; 44LYE227.pdf — C; 44LYE227\_36.97.igs — C; 44LYE227\_36.97.sat — C; 44LYE227\_36.97.sldprt — C; 44LYE227\_36.97.dxf — C. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “44LYE227\_36.97”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 44LYE227\_36.97?
 
-### Which manufacturer reference identifies this drawing?
+7 inspected originals for ABB 44LYE227\_36.97: 44LYE227\_36.97.dwg (DWG); 44LYE227\_36.97.dxf (DXF); 44LYE227.pdf (PDF); 44LYE227\_36.97.igs (IGS); 44LYE227\_36.97.sat (SAT); 44LYE227\_36.97.sldprt (SLDPRT); 44LYE227\_36.97.dxf (DXF).
 
-ABB reference 44LYE227\_36.97; 44LYE227. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=44LYE227_36.97&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=44LYE227\_36.97&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=44LYE227_36.97&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 44LYE227\_36.97.dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 44LYE227.pdf revision C to read the original manufacturer sheet and its annotations. 44LYE227\_36.97.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 44LYE227\_36.97.sat is the manufacturer’s ACIS SAT solid file for “44LYE227\_36.97”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 44LYE227\_36.97.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 44LYE227\_36.97.dwg (revision C) to insert the supplied editable drawing into your layout. Use 44LYE227\_36.97.dxf (revision C) to insert the supplied editable drawing into your layout. Use 44LYE227.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. Use 44LYE227\_36.97.igs (revision C) to place the original solid geometry in your 3D assembly. Use 44LYE227\_36.97.sat (revision C) to open the manufacturer package and select its exact named drawing. Use 44LYE227\_36.97.sldprt (revision C) to open the manufacturer package and select its exact named drawing. Use 44LYE227\_36.97.dxf (revision C) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 44LYE227\_36.97: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-44lye227-36-97-dwg-2d-autocad-dwg-2000-c2254de52f/44ab856d2beab95d5c39?asset=44ab856d2beab95d5c39eab697f75bbcc8cab6e304596107eedb954a8398a19d&view=thumb&v=ca7037b1113d5929)
+![ABB 44LYE227\_36.97: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0d/0d80da2336a9ac024a7860a24b3d66f2f1f83bfeef97f74214de123b6aeae911.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-44lye227-36-97-dwg-2d-autocad-dwg-2000-c2254de52f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -103,7 +103,7 @@ Related GA references provide equipment context; a related category does not est
 - 44LYE227\_36.97.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 44LYE227\_36.97.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 44LYE227\_36.97.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

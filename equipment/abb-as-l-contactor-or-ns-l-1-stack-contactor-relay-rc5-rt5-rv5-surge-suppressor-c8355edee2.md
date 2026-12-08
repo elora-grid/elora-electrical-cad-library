@@ -30,40 +30,44 @@ Manufacturer reference 1SBB900503D3501.PDF identifies this motor-control referen
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SBB900503D3501.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900503D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900503D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the AS(L).. Contactor or NS(L).. 1-stack Contactor Relay + RC5/RT5/RV5 Surge Suppressor reference
+## What the equipment does
 
-ABB AS(L).. Contactor or NS(L).. 1-stack Contactor Relay + RC5/RT5/RV5 Surge Suppressor: motor-control reference for control-panel wiring and component arrangement. Manufacturer reference 1SBB900503D3501.PDF.
+A surge protective device limits brief voltage spikes by providing a path for surge current under its designed conditions.
 
-Use 1SBB900503D3501.PDF.pdf revision - to read the original manufacturer sheet and its annotations.
+Use 1SBB900503D3501.PDF (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SBB900503D3501.PDF.pdf revision - to read the original manufacturer sheet and its annotations.
+Use 1SBB900503D3501.PDF (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the named starter size and control configuration with this reference. A connection diagram identifies circuit connections; it does not supply a panel cutout or a physical mounting footprint.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the AS(L).. Contactor or NS(L).. 1-stack Contactor Relay + RC5/RT5/RV5 Surge Suppressor reference for?
+- Match ABB AS(L).. Contactor or NS(L).. 1-stack Contactor Relay + RC5/RT5/RV5 Surge Suppressor and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SBB900503D3501.PDF — -. Use Documentation & sources to check for a newer issue.
 
-Use this motor-control reference for control-panel wiring and component arrangement. Keep the named starter size and control configuration with this reference. A connection diagram identifies circuit connections; it does not supply a panel cutout or a physical mounting footprint.
+### Which original files are supplied for AS(L).. Contactor or NS(L).. 1-stack Contactor Relay + RC5/RT5/RV5 Surge Suppressor?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB AS(L).. Contactor or NS(L).. 1-stack Contactor Relay + RC5/RT5/RV5 Surge Suppressor: 1SBB900503D3501.PDF (PDF).
 
-ABB reference 1SBB900503D3501.PDF. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900503D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SBB900503D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB900503D3501.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use 1SBB900503D3501.PDF.pdf revision - to read the original manufacturer sheet and its annotations.
+Use 1SBB900503D3501.PDF (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB AS(L).. Contactor or NS(L).. 1-stack Contactor Relay + RC5/RT5/RV5 Surge Suppressor: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-as-l-contactor-or-ns-l-1-stack-contactor-relay-rc5-rt5-rv5-surge-suppressor-c8355edee2/83e24417e685d6ce8e34?asset=2a43f5b3625958656d7ac597907ef5fc5f364dfd7dcbe526cac540f678a26b92)
+![ABB AS(L).. Contactor or NS(L).. 1-stack Contactor Relay + RC5/RT5/RV5 Surge Suppressor: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a2/a2d096752508dfdf12c2245d753f2696b4af232405e150f1e423aaf50c8dcaeb.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-as-l-contactor-or-ns-l-1-stack-contactor-relay-rc5-rt5-rv5-surge-suppressor-c8355edee2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-as-l-contactor-or-ns-l-1-stack-contactor-relay-rc5-rt5-rv5-surge-suppressor-c8355edee2)
 
 - 1SBB900503D3501.PDF: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named 1492-P16T.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Use Allen-Bradley-1492-P16T-DXF-2D-CAD-Block.dxf to insert the supplied editable
 
 ## Preview
 
-![Allen-Bradley 1492-P16T: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-1492-p16t-ebf87a7084/nhp-194451?asset=f48eb29e9b277f417f260652b313def43e9f91d0ec7bc634247563bba41d4a2b&view=thumb&v=5967dfd407097b9f)
+![Allen-Bradley 1492-P16T: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a3/a351ea21ea6c364a6aeb08d2f7c9f91b66e33ec3b1a980866a0da92c8c895775.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1492-p16t-ebf87a7084). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Allen-Bradley-1492-P16T-DXF-2D-CAD-Block.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - Allen-Bradley-1492-P16T-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

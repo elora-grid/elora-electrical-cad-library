@@ -31,7 +31,7 @@ The manufacturer lists this file as “CSV 170kV 3-Cycle 84" Phase Spacing Outli
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,30 +44,29 @@ The manufacturer lists this file as “CSV 170kV 3-Cycle 84" Phase Spacing Outli
 
 Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-For a switchyard bay using the CSV 161–169 kV 84-inch phase spacing arrangement, use the manufacturer’s proposal to discuss phase spacing and the operating arrangement, then request the project foundation, terminal and erection drawings.
+Use 684209cae1e49d2e901b1a5b\_CSV 170kV 3-Cycle 84in Phase Spacing Outline Drawing.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-The manufacturer lists this file as “CSV 170kV 3-Cycle 84" Phase Spacing Outline Drawing”; the actual drawing title reads 161–169 kV. This is a proposal PDF, not a fabrication or foundation drawing. Use the manufacturer source to inspect it; Request CAD retains your selected arrangement for follow-up.
+Use 684209cae1e49d2e901b1a5b\_CSV 170kV 3-Cycle 84in Phase Spacing Outline Drawing.pdf to read the original sheet, including its annotations and any marked dimensions.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- The manufacturer lists this file as “CSV 170kV 3-Cycle 84" Phase Spacing Outline Drawing”; the actual drawing title reads 161–169 kV.
-- Match the 84-inch phase spacing; other CSV arrangements in the catalogue have different spacings.
-- The outline is marked not for construction. Obtain the project-specific foundation, terminal and erection drawings before detailed coordination.
+- Match Southern States CSV 161–169 kV 84-inch phase spacing circuit-switcher proposal outline and the exact source filename shown above.
+- The source was checked on 2026-11-03. Use Documentation & sources to check for a newer issue.
 
-### Why does the listing voltage differ from the drawing title?
+### Which original files are supplied for CSV 161–169 kV 84-inch phase spacing circuit-switcher proposal outline?
 
-The manufacturer lists this file as “CSV 170kV 3-Cycle 84" Phase Spacing Outline Drawing”; the actual drawing title reads 161–169 kV. Confirm the manufacturer’s voltage-class designation for the exact order; the listing is not used to change the drawing’s title-block value.
+1 inspected original for Southern States CSV 161–169 kV 84-inch phase spacing circuit-switcher proposal outline: 684209cae1e49d2e901b1a5b\_CSV 170kV 3-Cycle 84in Phase Spacing Outline Drawing.pdf (PDF).
 
-### Can I request the construction drawings here?
+### Where did these Southern States files come from?
 
-Yes. Request CAD records the CSV 161–169 kV 84-inch phase spacing arrangement and your email for our team to follow up. Availability and timing are confirmed after the manufacturer responds.
+Southern States supplied the original files through https://www.southernstatesllc.com/document-category/all-documents. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Southern States official source](https://cdn.prod.website-files.com/67cc9ac512011e36ac8ceb9a/684209cae1e49d2e901b1a5b_CSV%20170kV%203-Cycle%2084in%20Phase%20Spacing%20Outline%20Drawing.pdf)
 
 ## Choosing a file
 
-The manufacturer lists this file as “CSV 170kV 3-Cycle 84" Phase Spacing Outline Drawing”; the actual drawing title reads 161–169 kV. This is a proposal PDF, not a fabrication or foundation drawing. Use the manufacturer source to inspect it; Request CAD retains your selected arrangement for follow-up.
+Use 684209cae1e49d2e901b1a5b\_CSV 170kV 3-Cycle 84in Phase Spacing Outline Drawing.pdf to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -83,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/southern-states-csv-161-169-kv-84-inch-phase-spacing)
 
 - 684209cae1e49d2e901b1a5b\_CSV 170kV 3-Cycle 84in Phase Spacing Outline Drawing.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

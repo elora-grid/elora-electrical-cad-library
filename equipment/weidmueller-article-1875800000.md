@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+Use 1875800000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1875800000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 1875800000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1875800000.stp. 1875800000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1875800000\_back.DWG, 1875800000\_bottom.DWG, 1875800000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to HDC HE 16 MP 17-32 — Contact insert for industrial connectors / Contact insert (industry plug-in connectors) Male, 500 V, 16 A, Number of poles: 16, PUSH IN, Size: 6 before placing it. 1875800000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1875800000\_back.DXF, 1875800000\_bottom.DXF, 1875800000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to HDC HE 16 MP 17-32 — Contact insert for industrial connectors / Contact insert (industry plug-in connectors) Male, 500 V, 16 A, Number of poles: 16, PUSH IN, Size: 6 before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1875800000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for HDC HE 16 MP 17-32 — Contact insert for industrial connectors / Contact insert (industry plug-in connectors) Male, 500 V, 16 A, Number of poles: 16, PUSH IN, Size: 6?
+
+3 inspected originals for Weidmüller HDC HE 16 MP 17-32 — Contact insert for industrial connectors / Contact insert (industry plug-in connectors) Male, 500 V, 16 A, Number of poles: 16, PUSH IN, Size: 6: 1875800000.stp (STEP); 1875800000\_DWG.zip (ZIP); 1875800000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/hdc-he-16-mp-17-32/p/1875800000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/hdc-he-16-mp-17-32/p/1875800000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1875800000. The files above belong to Weidmüller's HDC HE 16 MP 17-32 — Contact insert for industrial connectors / Contact insert (industry plug-in connectors) Male, 500 V, 16 A, Number of poles: 16, PUSH IN, Size: 6 resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 1875800000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1875800000.stp. 1875800000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1875800000\_back.DWG, 1875800000\_bottom.DWG, 1875800000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to HDC HE 16 MP 17-32 — Contact insert for industrial connectors / Contact insert (industry plug-in connectors) Male, 500 V, 16 A, Number of poles: 16, PUSH IN, Size: 6 before placing it. 1875800000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1875800000\_back.DXF, 1875800000\_bottom.DXF, 1875800000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to HDC HE 16 MP 17-32 — Contact insert for industrial connectors / Contact insert (industry plug-in connectors) Male, 500 V, 16 A, Number of poles: 16, PUSH IN, Size: 6 before placing it.
 
 ## Preview
 
-![Weidmüller HDC HE 16 MP 17-32 — Contact insert for industrial connectors / Contact insert (industry plug-in connectors) Male, 500 V, 16 A, Number of poles: 16, PUSH IN, Size: 6: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1875800000/native-35b490a8a89a1f54d3efa416-zip?asset=a82d4b1becf43950b9aaa0f59a8bfdb34a651011c98380b76d7125970286fe9b)
+![Weidmüller HDC HE 16 MP 17-32 — Contact insert for industrial connectors / Contact insert (industry plug-in connectors) Male, 500 V, 16 A, Number of poles: 16, PUSH IN, Size: 6: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3d/3df42980c39e158008c930716df1da1e0ec35b97cba1aa4f717155dc14529b0f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1875800000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1875800000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1875800000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1875800000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ CAD model
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB NEXT 5 XT1 MTG KT BLANK FILLER - SR5XBF: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-next-5-xt1-mtg-kt-blank-filler-sr5xbf-6ab11444ab/abb-61e6da53838b34c1b5cf?asset=76ff704a73a383ed72f27aaf96c310acb92af85707aab4adda8d3e38d1035c25&view=thumb&v=40babf9cdc385789)
+![ABB NEXT 5 XT1 MTG KT BLANK FILLER - SR5XBF: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c8/c8b48d1fd5f6a2da18b707f07d557a2443f0eb007e33f4cd2ed9c1907872e388.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-5-xt1-mtg-kt-blank-filler-sr5xbf-6ab11444ab). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-next-5-xt1-mtg-kt-blank-filler-sr5xbf-6ab11444ab)
 
 - 1SQC900594D0201.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

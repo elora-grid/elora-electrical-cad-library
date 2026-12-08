@@ -31,40 +31,44 @@ Manufacturer reference ODPS230.IGS identifies this auxiliary-power reference.
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: ODPS230.IGS ([source](https://search.abb.com/library/Download.aspx?DocumentID=ODPS230.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=ODPS230.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the ODPS230 reference
+## What the equipment does
 
-ABB ODPS230: auxiliary-power reference for auxiliary supply or transfer-system arrangement. Manufacturer reference ODPS230.IGS.
+A power supply turns incoming electrical power into the voltage and form needed by connected equipment.
 
-ODPS230.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use ODPS230.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-ODPS230.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use ODPS230.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-- Distinguish the equipment outline from its electrical single-line or connection diagram. A one-line diagram does not provide cabinet dimensions, access space or cable bending clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the ODPS230 reference for?
+- Match ABB 1SCA122946R1001 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: ODPS230.igs — A. Use Documentation & sources to check for a newer issue.
 
-Use this auxiliary-power reference for auxiliary supply or transfer-system arrangement. Distinguish the equipment outline from its electrical single-line or connection diagram. A one-line diagram does not provide cabinet dimensions, access space or cable bending clearances.
+### Which original files are supplied for ODPS230?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB ODPS230: ODPS230.igs (IGS).
 
-ABB reference ODPS230.IGS. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=ODPS230.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=ODPS230.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=ODPS230.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-ODPS230.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use ODPS230.igs (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB ODPS230: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-odps230-igs-file-c3dbab3128/659bb21ef6f212348fb1?asset=659bb21ef6f212348fb1140bd450111f81c1831d7a18b4d1d15a3bbbb44a55b0&view=thumb&v=396f82674aee3d40)
+![ABB ODPS230: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c9/c92110579590baf28db467ba80dc4b2400cc29868ef83f18078a96fa62a10f1d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-odps230-igs-file-c3dbab3128). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-odps230-igs-file-c3dbab3128)
 
 - ODPS230.igs: public (public\_original); delivered format IGS, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

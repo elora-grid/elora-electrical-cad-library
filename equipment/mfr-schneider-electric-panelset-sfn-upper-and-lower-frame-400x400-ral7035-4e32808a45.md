@@ -31,7 +31,7 @@ Use the manufacturer configuration named PanelSeT SFN Upper and lower frame 400x
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: V0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYSFNC44\_2D-front.dxf (revision V0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric PanelSeT SFN Upper and lower frame 400x400 RAL7035: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-sfn-upper-and-lower-frame-400x400-ral7035-4e32808a45/se-6484dab89bafee5be977?asset=67bf2d69e09c055d8711fb259fe94bbbace3d43dcc8e8d73e39d11b29e76480e&view=thumb&v=2c5aefceba13b4fa)
+![Schneider Electric PanelSeT SFN Upper and lower frame 400x400 RAL7035: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f4/f44b20e97acc02566d9b295e60ba5792b8bc357e468a7261d2dd61f3e26d703b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-sfn-upper-and-lower-frame-400x400-ral7035-4e32808a45). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYSFNC44\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYSFNC44\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

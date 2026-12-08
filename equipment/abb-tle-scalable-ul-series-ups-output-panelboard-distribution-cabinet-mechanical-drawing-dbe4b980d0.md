@@ -30,40 +30,44 @@ Manufacturer reference 90862-F-CONFIG 167 identifies this auxiliary-power refere
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 90862-F-CONFIG 167 ([source](https://search.abb.com/library/Download.aspx?DocumentID=90862-F-CONFIG%20167&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=90862-F-CONFIG%20167&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the TLE Scalable UL Series UPS Output Panelboard Distribution Cabinet - Mechanical Drawing reference
+## What the equipment does
 
-ABB TLE Scalable UL Series UPS Output Panelboard Distribution Cabinet - Mechanical Drawing: auxiliary-power reference for auxiliary supply or transfer-system arrangement. Manufacturer reference 90862-F-CONFIG 167.
+A UPS uses stored energy or another designed supply arrangement to keep selected loads powered when the normal supply is interrupted.
 
-Use 90862-F-CONFIG 167.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 90862-F-CONFIG 167.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 90862-F-CONFIG 167.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 90862-F-CONFIG 167.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Distinguish the equipment outline from its electrical single-line or connection diagram. A one-line diagram does not provide cabinet dimensions, access space or cable bending clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the TLE Scalable UL Series UPS Output Panelboard Distribution Cabinet - Mechanical Drawing reference for?
+- Match ABB TLE Scalable UL Series UPS Output Panelboard Distribution Cabinet - Mechanical Drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 90862-F-CONFIG 167.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this auxiliary-power reference for auxiliary supply or transfer-system arrangement. Distinguish the equipment outline from its electrical single-line or connection diagram. A one-line diagram does not provide cabinet dimensions, access space or cable bending clearances.
+### Which original files are supplied for TLE Scalable UL Series UPS Output Panelboard Distribution Cabinet - Mechanical Drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB TLE Scalable UL Series UPS Output Panelboard Distribution Cabinet - Mechanical Drawing: 90862-F-CONFIG 167.pdf (PDF).
 
-ABB reference 90862-F-CONFIG 167. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=90862-F-CONFIG%20167&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=90862-F-CONFIG%20167&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=90862-F-CONFIG%20167&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 90862-F-CONFIG 167.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 90862-F-CONFIG 167.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB TLE Scalable UL Series UPS Output Panelboard Distribution Cabinet - Mechanical Drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-tle-scalable-ul-series-ups-output-panelboard-distribution-cabinet-mechanical-drawing-dbe4b980d0/1094ce11f1fbe85de33c?asset=fd69739178f50826b5c4b69bb2e862365c6ddc626c2ee54323dd6534f05571c3)
+![ABB TLE Scalable UL Series UPS Output Panelboard Distribution Cabinet - Mechanical Drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/30/3012866a0d5b43b92da1059edd57b161fff516e1b3c536320d8af89fdbc85c2b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-tle-scalable-ul-series-ups-output-panelboard-distribution-cabinet-mechanical-drawing-dbe4b980d0). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-tle-scalable-ul-series-ups-output-panelboard-distribution-cabinet-mechanical-drawing-dbe4b980d0)
 
 - 90862-F-CONFIG 167.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

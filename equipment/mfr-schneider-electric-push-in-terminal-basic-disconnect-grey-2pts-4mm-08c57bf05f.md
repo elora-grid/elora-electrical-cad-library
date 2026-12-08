@@ -31,7 +31,7 @@ Use the manufacturer configuration named Push-in terminal, Basic Disconnect, gre
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPE0010484\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Push-in terminal, Basic Disconnect, grey, 2pts, 4mm²: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-push-in-terminal-basic-disconnect-grey-2pts-4mm-08c57bf05f/se-6beba01aff6bb1a50cd2?asset=a394932a704d378b3fa0cc7d62cf52eb4c6d437b2ac9686c95b5fd792ad3449d&view=thumb&v=e3c9d07772abcc5c)
+![Schneider Electric Push-in terminal, Basic Disconnect, grey, 2pts, 4mm²: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2f/2f914f03a66e067d9923ed755e025f36e685e04134007e36ee7c6143d0429fdd.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-push-in-terminal-basic-disconnect-grey-2pts-4mm-08c57bf05f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0010484\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0010484\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

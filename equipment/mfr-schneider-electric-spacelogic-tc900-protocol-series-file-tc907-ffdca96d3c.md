@@ -30,7 +30,7 @@ CAD file for the TC907 Protocol Series thermostat, DXF format
 - Available previews: 1 drawing previews
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use CAD\_TC900BACnet\_TC907\_231211.dxf (revision 1.0) to insert the supplied ed
 
 ## Preview
 
-![Schneider Electric SpaceLogic TC900 Protocol Series – File, TC907: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-spacelogic-tc900-protocol-series-file-tc907-ffdca96d3c/se-ca745aff14f73c6639af?asset=589f39109c8bb6ab541f7810e6c2d50ce95a0940067916a91f506fd4eb8f857d)
+![Schneider Electric SpaceLogic TC900 Protocol Series – File, TC907: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/60/602dd15c8c7d2b73aa4c2dca588edb96732f4c16374a016b2c50c5c80abadf74.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-spacelogic-tc900-protocol-series-file-tc907-ffdca96d3c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-spacelogic-tc900-protocol-series-file-tc907-ffdca96d3c)
 
 - CAD\_TC900BACnet\_TC907\_231211.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

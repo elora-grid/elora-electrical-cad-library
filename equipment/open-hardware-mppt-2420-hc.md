@@ -26,29 +26,39 @@ Native project CAD can depend on symbols and footprints in the official reposito
 - Available previews: 1 drawing previews
 - Recorded revisions: b1c11fee826d
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A solar charge controller controls power flowing from solar panels into a battery. Maximum power point tracking, or MPPT, adjusts the operating point to collect available solar power.
 
-In a microgrid, an MPPT controller charges a DC battery from a solar array as sunlight changes during the day.
+Use can.sch (revision b1c11fee826d) to open the manufacturer package and select its exact named drawing.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use can.sch (revision b1c11fee826d) to open the manufacturer package and select its exact named drawing. Use dcdc.sch (revision b1c11fee826d) to open the manufacturer package and select its exact named drawing. Use load-switch.sch (revision b1c11fee826d) to open the manufacturer package and select its exact named drawing. Use mcu.sch (revision b1c11fee826d) to open the manufacturer package and select its exact named drawing. Use mppt-2420-hc.kicad\_pcb (revision b1c11fee826d) to open the manufacturer package and select its exact named drawing. Use mppt-2420-hc.sch (revision b1c11fee826d) to open the manufacturer package and select its exact named drawing. Use power-supply.sch (revision b1c11fee826d) to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Libre Solar MPPT 2420 HC solar controller hardware and the exact source filename shown above.
+- The source was checked on 2026-10-14; recorded file revisions: can.sch — b1c11fee826d; dcdc.sch — b1c11fee826d; load-switch.sch — b1c11fee826d; mcu.sch — b1c11fee826d; mppt-2420-hc.kicad\_pcb — b1c11fee826d; mppt-2420-hc.sch — b1c11fee826d; power-supply.sch — b1c11fee826d. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for MPPT 2420 HC solar controller hardware?
+
+7 inspected originals for Libre Solar MPPT 2420 HC solar controller hardware: can.sch (SCH); dcdc.sch (SCH); load-switch.sch (SCH); mcu.sch (SCH); mppt-2420-hc.kicad\_pcb (KICAD\_PCB); mppt-2420-hc.sch (SCH); power-supply.sch (SCH).
+
+### Where did these Libre Solar files come from?
+
+Libre Solar supplied the original files through https://github.com/LibreSolar/mppt-2420-hc. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Libre Solar official source](https://github.com/LibreSolar/mppt-2420-hc)
 
 ## Choosing a file
 
-This is Libre Solar's MPPT 2420 HC solar controller hardware collection. Select the model or accessory named in each file, rather than choosing solely by format.
-Available here: SCH, KICAD\_PCB. The individual filenames above distinguish the supplied variants.
+Use can.sch (revision b1c11fee826d) to open the manufacturer package and select its exact named drawing. Use dcdc.sch (revision b1c11fee826d) to open the manufacturer package and select its exact named drawing. Use load-switch.sch (revision b1c11fee826d) to open the manufacturer package and select its exact named drawing. Use mcu.sch (revision b1c11fee826d) to open the manufacturer package and select its exact named drawing. Use mppt-2420-hc.kicad\_pcb (revision b1c11fee826d) to open the manufacturer package and select its exact named drawing. Use mppt-2420-hc.sch (revision b1c11fee826d) to open the manufacturer package and select its exact named drawing. Use power-supply.sch (revision b1c11fee826d) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![Libre Solar MPPT 2420 HC solar controller hardware: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/open-hardware-mppt-2420-hc/open-hardware-mppt-2420-hc-256454578649?asset=9cc787c4bf72e3a620f9054a10706196fd90bd5cfd4e7b544694c52b9341b28b)
+![Libre Solar MPPT 2420 HC solar controller hardware: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b2/b2b5deb0b0553ce5151b66127011bcd1b3db79e34aa440c42694ad7291e62495.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/open-hardware-mppt-2420-hc). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -72,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 - mppt-2420-hc.kicad\_pcb: public (public\_original); delivered format ZIP, contained formats KICAD\_PCB.
 - mppt-2420-hc.sch: public (public\_original); delivered format ZIP, contained formats SCH.
 - power-supply.sch: public (public\_original); delivered format ZIP, contained formats SCH.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

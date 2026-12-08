@@ -30,37 +30,40 @@ The supplied configuration is “OX\_260-400E\_2B\_HMI”. Keep those frame, mou
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SCC308283F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308283F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308283F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OX\_260-400E\_2B\_HMI reference
+## What the equipment does
 
-ABB OX\_260-400E\_2B\_HMI: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 1SCC308283F0001.
+An operator screen lets a person see equipment status, measurements and alarms, and use the controls provided by the system.
 
-Use OX\_260\_400E\_2B\_HMI\_1SCC308283F0001.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use OX\_260\_400E\_2B\_HMI\_1SCC308283F0001.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use OX\_260\_400E\_2B\_HMI\_1SCC308283F0001.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use OX\_260\_400E\_2B\_HMI\_1SCC308283F0001.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “OX\_260-400E\_2B\_HMI”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OX\_260-400E\_2B\_HMI reference for?
+- Match ABB OX\_260-400E\_2B\_HMI and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OX\_260\_400E\_2B\_HMI\_1SCC308283F0001.dwg — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OX\_260-400E\_2B\_HMI”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OX\_260-400E\_2B\_HMI?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OX\_260-400E\_2B\_HMI: OX\_260\_400E\_2B\_HMI\_1SCC308283F0001.dwg (DWG).
 
-ABB reference 1SCC308283F0001. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308283F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SCC308283F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC308283F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OX\_260\_400E\_2B\_HMI\_1SCC308283F0001.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use OX\_260\_400E\_2B\_HMI\_1SCC308283F0001.dwg (revision A) to insert the supplied editable drawing into your layout.
 
 ## Equipment references and drawing guides
 
@@ -76,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ox-260-400e-2b-hmi-e6bc0b4472)
 
 - OX\_260\_400E\_2B\_HMI\_1SCC308283F0001.dwg: public (official\_source); delivered format DWG, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

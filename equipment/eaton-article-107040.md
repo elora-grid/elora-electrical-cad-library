@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use nhi\_e\_10l\_pkz0.stp to place the original solid geometry in your 3D assemb
 
 ## Preview
 
-![Eaton NHI-E-10L-PKZ0 — Standard auxiliary contact, 1N/O, flush mounting, SmartWire-DT: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-107040/native-5b3eb8c0e2109ba32250e40b-dwg?asset=5b3eb8c0e2109ba32250e40b2f945cc21bd41015448cde780e229c2c2c574e69)
+![Eaton NHI-E-10L-PKZ0 — Standard auxiliary contact, 1N/O, flush mounting, SmartWire-DT: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f9/f990022c14fd99f179a24d9e88aa94bbc6964a71cc006c53b9e2fa6f2f774f02.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-107040). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - nhi\_e\_10l\_pkz0.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-contact-blocks-mcad-drawings-nhi-e-10l-pkz0.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

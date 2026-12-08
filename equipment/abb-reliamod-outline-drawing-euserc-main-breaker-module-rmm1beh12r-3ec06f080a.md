@@ -39,7 +39,7 @@ Confirm the exact regional configuration against the selected manufacturer drawi
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -55,36 +55,37 @@ Confirm the exact regional configuration against the selected manufacturer drawi
 - Drawing units (1TQC1333E0066.pdf, page 1): inches ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC1333E0066&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Drawing views (1TQC1333E0066.pdf, page 1): bottom view, front view, side view, top view ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC1333E0066&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the ReliaMod Outline Drawing, EUSERC Main Breaker Module, RMM1BEH12R reference
+## What the equipment does
 
-ABB ReliaMod Outline Drawing, EUSERC Main Breaker Module, RMM1BEH12R: switchboard or switchgear reference for panel arrangement and interfaces to adjacent equipment. Manufacturer reference 1TQC1333E0066.
+Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-Use 1TQC1333E0066.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1TQC1333E0066.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1TQC1333E0066.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1TQC1333E0066.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- 1TQC1333E0066.pdf, page 1, includes bottom view, front view, side view, top view. Select the view matching your GA orientation.
-- The unit note on 1TQC1333E0066.pdf, page 1, states inches. Use that unit setting when inserting or scaling the source.
-- The manufacturer sheet identifies phase: 1-Phase 3-Wire; incoming feed: Bottom Only BREAKER; voltage: 120/240V; amperage: 1200A - With Arc Reduction; incoming feed: Bottom Only.
-- Check enclosure arrangement, incoming connection position and the view used for the adjoining section. A single module drawing does not establish the dimensions or fault rating of an assembled board.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the ReliaMod Outline Drawing, EUSERC Main Breaker Module, RMM1BEH12R reference for?
+- Match ABB ReliaMod Outline Drawing, EUSERC Main Breaker Module, RMM1BEH12R and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1TQC1333E0066.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this switchboard or switchgear reference for panel arrangement and interfaces to adjacent equipment. 1TQC1333E0066.pdf, page 1, includes bottom view, front view, side view, top view. Select the view matching your GA orientation.
+### Which original files are supplied for ReliaMod Outline Drawing, EUSERC Main Breaker Module, RMM1BEH12R?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB ReliaMod Outline Drawing, EUSERC Main Breaker Module, RMM1BEH12R: 1TQC1333E0066.pdf (PDF).
 
-ABB reference 1TQC1333E0066. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC1333E0066&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1TQC1333E0066&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC1333E0066&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1TQC1333E0066.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1TQC1333E0066.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB ReliaMod Outline Drawing, EUSERC Main Breaker Module, RMM1BEH12R: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-reliamod-outline-drawing-euserc-main-breaker-module-rmm1beh12r-3ec06f080a/ba7af60f61e61e29f150?asset=0f62220ca9a4b2de1ad95860b3bfa9541a9dd04a961cbffc7c03669de05da3a7)
+![ABB ReliaMod Outline Drawing, EUSERC Main Breaker Module, RMM1BEH12R: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/62/62190c2b803f62bd9d5227342afd8ae5b48a61c326be05d3f380c48258906d05.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-reliamod-outline-drawing-euserc-main-breaker-module-rmm1beh12r-3ec06f080a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -102,7 +103,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-reliamod-outline-drawing-euserc-main-breaker-module-rmm1beh12r-3ec06f080a)
 
 - 1TQC1333E0066.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

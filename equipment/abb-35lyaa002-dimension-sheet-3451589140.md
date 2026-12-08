@@ -30,41 +30,44 @@ The supplied configuration is “35LYAA002: Dimension Sheet”. Keep those frame
 - Available previews: 1 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 35LYAA002 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYAA002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYAA002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 
-## Using the 35LYAA002 motor dimension drawing reference
+## What the equipment does
 
-ABB 35LYAA002 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 35LYAA002.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 35LYAA002.pdf revision E to read the original manufacturer sheet and its annotations.
+Use 35LYAA002.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 35LYAA002.pdf revision E to read the original manufacturer sheet and its annotations.
+Use 35LYAA002.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “35LYAA002: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 35LYAA002 motor dimension drawing reference for?
+- Match ABB 35LYAA002 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 35LYAA002.pdf — E. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “35LYAA002: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 35LYAA002 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 35LYAA002 motor dimension drawing: 35LYAA002.pdf (PDF).
 
-ABB reference 35LYAA002. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=35LYAA002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=35LYAA002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYAA002&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use 35LYAA002.pdf revision E to read the original manufacturer sheet and its annotations.
+Use 35LYAA002.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 35LYAA002 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-35lyaa002-dimension-sheet-3451589140/7a36f60ca9c055aba303?asset=3393d70ade6f53f68d5dfb4dab76f848fb3e907c3f9205392182eb369784e5ae)
+![ABB 35LYAA002 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bf/bfd63c7a0304b792858c0886bf22e30c26bd57c9ee411b7769a7c3f2f86e35cf.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-35lyaa002-dimension-sheet-3451589140). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-35lyaa002-dimension-sheet-3451589140)
 
 - 35LYAA002.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

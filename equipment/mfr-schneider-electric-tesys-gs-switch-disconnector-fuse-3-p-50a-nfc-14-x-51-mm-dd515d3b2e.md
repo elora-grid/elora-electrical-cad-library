@@ -32,7 +32,7 @@ Use the manufacturer configuration named TeSys GS - switch-disconnector-fuse - 3
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use MCADPD0003904\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys GS - switch-disconnector-fuse - 3 P - 50A - NFC 14 x 51 mm: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-3-p-50a-nfc-14-x-51-mm-dd515d3b2e/se-54a4f523bcdd79a5406e?asset=b997e80b6d40a1ed5573a529a830d42096be7dea60625e4c2e29fb4dd5f90b35&view=thumb&v=778b3b908c59171a)
+![Schneider Electric TeSys GS - switch-disconnector-fuse - 3 P - 50A - NFC 14 x 51 mm: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f3/f3b7cfd80b5814663b57fa2d7e109154ce82401a4c129bf507e37ae8d24c6bb4.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-gs-switch-disconnector-fuse-3-p-50a-nfc-14-x-51-mm-dd515d3b2e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0003904\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0003902\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

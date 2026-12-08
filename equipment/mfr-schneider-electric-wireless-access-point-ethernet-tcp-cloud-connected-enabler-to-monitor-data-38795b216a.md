@@ -31,7 +31,7 @@ Use the manufacturer configuration named Wireless access point Ethernet TCP clou
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0002829\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Wireless access point Ethernet TCP cloud connected enabler to monitor data: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-wireless-access-point-ethernet-tcp-cloud-connected-enabler-to-monitor-data-38795b216a/se-dd547dd8daa964506dd9?asset=51a67f4ba15d7803ce05a5b9a8cd32a7c10177c8a4c3cfdb7553612bc835b02d&view=thumb&v=0fae8aa4c60412c0)
+![Schneider Electric Wireless access point Ethernet TCP cloud connected enabler to monitor data: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2e/2ed8d2a424896aea58157065971182b538bfe13e70ef909668ebf6fc17af97b8.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-wireless-access-point-ethernet-tcp-cloud-connected-enabler-to-monitor-data-38795b216a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002829\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0002829\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

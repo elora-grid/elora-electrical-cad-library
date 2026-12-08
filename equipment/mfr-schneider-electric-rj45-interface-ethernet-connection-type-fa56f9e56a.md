@@ -32,7 +32,7 @@ Use the manufacturer configuration named RJ45 interface, Ethernet connection typ
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use MCADID0002202\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric RJ45 interface, Ethernet connection type: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-rj45-interface-ethernet-connection-type-fa56f9e56a/se-59215fffe37e71455dda?asset=c886a746ed954f4133ec67b3d140ba469f61b4fbafdf79008c8c1534498f21af&view=thumb&v=ddd33d9ff1797879)
+![Schneider Electric RJ45 interface, Ethernet connection type: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ad/ad0ab19a4bc6f1263bed8c550812f4c6ca3c223770b9aec2d618fb558ccfdb1e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-rj45-interface-ethernet-connection-type-fa56f9e56a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002202\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0002202\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

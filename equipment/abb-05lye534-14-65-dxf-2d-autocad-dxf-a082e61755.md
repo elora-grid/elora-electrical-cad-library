@@ -33,7 +33,7 @@ The supplied configuration is “05LYE534\_14.65”. Keep those frame, mounting 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: E
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,37 +48,37 @@ The supplied configuration is “05LYE534\_14.65”. Keep those frame, mounting 
 - Manufacturer reference: 05LYE534\_14.65; 05LYE534 ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534_14.65&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534_14.65&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E))
 
-## Using the 05LYE534\_14.65 reference
+## What the equipment does
 
-ABB 05LYE534\_14.65: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 05LYE534\_14.65; 05LYE534.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 05LYE534\_14.65.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 05LYE534\_14.65.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-Use 05LYE534\_14.65.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 05LYE534.pdf revision E to read the original manufacturer sheet and its annotations. Use 05LYE534\_14.65.step revision E for the supplied solid assembly in your 3D layout. 05LYE534\_14.65.sldprt is the manufacturer’s SOLIDWORKS part file for “05LYE534\_14.65”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 05LYE534\_14.65.dxf (revision E) to insert the supplied editable drawing into your layout. Use 05LYE534.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions. Use 05LYE534\_14.65.step (revision E) to place the original solid geometry in your 3D assembly. Use 05LYE534\_14.65.sldprt (revision E) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “05LYE534\_14.65”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: STD HORZ 143-5TC TENV INVERTER STD "BA" (THRU-SHAFT ENC).
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “05LYE534: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 4 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 05LYE534\_14.65 reference for?
+- Match ABB 05LYE534\_14.65 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 05LYE534\_14.65.dxf — E; 05LYE534.pdf — E; 05LYE534\_14.65.step — E; 05LYE534\_14.65.sldprt — E. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “05LYE534\_14.65”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 05LYE534\_14.65?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for ABB 05LYE534\_14.65: 05LYE534\_14.65.dxf (DXF); 05LYE534.pdf (PDF); 05LYE534\_14.65.step (STEP); 05LYE534\_14.65.sldprt (SLDPRT).
 
-ABB reference 05LYE534\_14.65; 05LYE534. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534_14.65&LanguageCode=en&DocumentPartId=dxf&Action=Launch&DocumentRevisionId=E)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=05LYE534\_14.65&LanguageCode=en&DocumentPartId=dxf&Action=Launch&DocumentRevisionId=E. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE534_14.65&LanguageCode=en&DocumentPartId=dxf&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use 05LYE534\_14.65.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 05LYE534.pdf revision E to read the original manufacturer sheet and its annotations. Use 05LYE534\_14.65.step revision E for the supplied solid assembly in your 3D layout. 05LYE534\_14.65.sldprt is the manufacturer’s SOLIDWORKS part file for “05LYE534\_14.65”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 05LYE534\_14.65.dxf (revision E) to insert the supplied editable drawing into your layout. Use 05LYE534.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions. Use 05LYE534\_14.65.step (revision E) to place the original solid geometry in your 3D assembly. Use 05LYE534\_14.65.sldprt (revision E) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 05LYE534\_14.65: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-05lye534-14-65-dxf-2d-autocad-dxf-a082e61755/21db63534cb22b90b8e4?asset=21db63534cb22b90b8e48b97df1fb068904b635c4f83a630c8becd9396459562&view=thumb&v=11afaaa7f125bcc7)
+![ABB 05LYE534\_14.65: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/16/1689a4feb4e8e6df557024c41a60ef43e67c00c6f0402c940c08b26c3eff6d50.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-05lye534-14-65-dxf-2d-autocad-dxf-a082e61755). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -98,7 +98,7 @@ Related GA references provide equipment context; a related category does not est
 - 05LYE534.pdf: public (public\_original); delivered format PDF, contained formats PDF.
 - 05LYE534\_14.65.step: public (public\_original); delivered format STEP, contained formats STEP.
 - 05LYE534\_14.65.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

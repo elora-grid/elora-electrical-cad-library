@@ -30,41 +30,44 @@ The supplied configuration is “XT6 4p Withdrawable Circuit Breaker+Fixed Part�
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH002065A1270 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1270&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1270&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the XT6 4p Withdrawable Circuit Breaker+Fixed Part reference
+## What the equipment does
 
-ABB XT6 4p Withdrawable Circuit Breaker+Fixed Part: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH002065A1270.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH002065A1270\_XT6\_4p\_Withdrawable\_Circuit\_Breaker\_and\_Fixed\_Part.stp revision A for the supplied solid assembly in your 3D layout. Match the XT6 4p Withdrawable Circuit Breaker+Fixed Part configuration named by ABB.
+Use 1SDH002065A1270\_XT6\_4p\_Withdrawable\_Circuit\_Breaker\_and\_Fixed\_Part.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH002065A1270\_XT6\_4p\_Withdrawable\_Circuit\_Breaker\_and\_Fixed\_Part.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A1270\_XT6\_4p\_Withdrawable\_Circuit\_Breaker\_and\_Fixed\_Part.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1270\_XT6\_4p\_Withdrawable\_Circuit\_Breaker\_and\_Fixed\_Part.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “XT6 4p Withdrawable Circuit Breaker+Fixed Part”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT6 4p Withdrawable Circuit Breaker+Fixed Part reference for?
+- Match ABB XT6 4p Withdrawable Circuit Breaker+Fixed Part and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SDH002065A1270\_XT6\_4p\_Withdrawable\_Circuit\_Breaker\_and\_Fixed\_Part.stp — A; 1SDH002065A1270\_XT6\_4p\_Withdrawable\_Circuit\_Breaker\_and\_Fixed\_Part.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “XT6 4p Withdrawable Circuit Breaker+Fixed Part”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XT6 4p Withdrawable Circuit Breaker+Fixed Part?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB XT6 4p Withdrawable Circuit Breaker+Fixed Part: 1SDH002065A1270\_XT6\_4p\_Withdrawable\_Circuit\_Breaker\_and\_Fixed\_Part.stp (STEP); 1SDH002065A1270\_XT6\_4p\_Withdrawable\_Circuit\_Breaker\_and\_Fixed\_Part.dxf (DXF).
 
-ABB reference 1SDH002065A1270. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1270&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1270&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1270&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH002065A1270\_XT6\_4p\_Withdrawable\_Circuit\_Breaker\_and\_Fixed\_Part.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A1270\_XT6\_4p\_Withdrawable\_Circuit\_Breaker\_and\_Fixed\_Part.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1270\_XT6\_4p\_Withdrawable\_Circuit\_Breaker\_and\_Fixed\_Part.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT6 4p Withdrawable Circuit Breaker+Fixed Part: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt6-4p-withdrawable-circuit-breaker-fixed-part-0bfd3f5c38/10f0ee1024fcf8318fbf?asset=10f0ee1024fcf8318fbf161663478716cfd48bc8331ad61f210960c55e0df68b&view=thumb&v=309635de445b14ae)
+![ABB XT6 4p Withdrawable Circuit Breaker+Fixed Part: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ba/ba21f7af1f1ce805ff1b3627a66a0c2001250b8400a331809728286d7195f5f0.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt6-4p-withdrawable-circuit-breaker-fixed-part-0bfd3f5c38). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH002065A1270\_XT6\_4p\_Withdrawable\_Circuit\_Breaker\_and\_Fixed\_Part.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH002065A1270\_XT6\_4p\_Withdrawable\_Circuit\_Breaker\_and\_Fixed\_Part.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

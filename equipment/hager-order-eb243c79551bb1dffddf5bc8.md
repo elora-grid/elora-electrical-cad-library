@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_HGR\_1594.dxf to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![Hager UM08K — univers Szyna pozioma Cu do rozl. listwowych NH1/2/3 4-pol. 40x10mm (3 szt): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/hager-order-eb243c79551bb1dffddf5bc8/native-4d03c86e3119220031557eb4-dxf?asset=4d03c86e3119220031557eb467b836144135d78253a20996d670c30e29a889dc)
+![Hager UM08K — univers Szyna pozioma Cu do rozl. listwowych NH1/2/3 4-pol. 40x10mm (3 szt): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/06/0628d6798517aa8e2e783d62f050c8dfa636580dc954c9fbad90608020c05177.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/hager-order-eb243c79551bb1dffddf5bc8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/hager-order-eb243c79551bb1dffddf5bc8)
 
 - 2D\_HGR\_1594.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

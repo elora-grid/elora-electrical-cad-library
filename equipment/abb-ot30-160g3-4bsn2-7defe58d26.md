@@ -32,41 +32,44 @@ The supplied configuration is “OT30...160G3-4BSN2”. Keep those frame, mounti
 - Available previews: 1 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: OT30\_160G3\_4BSN2.STP ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT30_160G3_4BSN2.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT30_160G3_4BSN2.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the OT30...160G3-4BSN2 reference
+## What the equipment does
 
-ABB OT30...160G3-4BSN2: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OT30\_160G3\_4BSN2.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OT30\_160G3\_4BSN2.stp revision B for the supplied solid assembly in your 3D layout. Match the OT30...160G3-4BSN2 configuration named by ABB.
+Use OT30\_160G3\_4BSN2.stp (revision B) to place the original solid geometry in your 3D assembly.
 
-Use OT30\_160G3\_4BSN2.stp revision B for the supplied solid assembly in your 3D layout.
+Use OT30\_160G3\_4BSN2.stp (revision B) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OT30...160G3-4BSN2”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OT30...160G3-4BSN2 reference for?
+- Match ABB 1SCA162513R1001, 1SCA162526R1001, 1SCA162528R1001, 1SCA162545R1001, 1SCA162546R1001, 1SCA162571R1001, 1SCA162572R1001 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OT30\_160G3\_4BSN2.stp — B. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OT30...160G3-4BSN2”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OT30...160G3-4BSN2?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OT30...160G3-4BSN2: OT30\_160G3\_4BSN2.stp (STEP).
 
-ABB reference OT30\_160G3\_4BSN2.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OT30_160G3_4BSN2.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OT30\_160G3\_4BSN2.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OT30_160G3_4BSN2.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use OT30\_160G3\_4BSN2.stp revision B for the supplied solid assembly in your 3D layout.
+Use OT30\_160G3\_4BSN2.stp (revision B) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OT30...160G3-4BSN2: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ot30-160g3-4bsn2-7defe58d26/b6a03d6938a141c11a6c?asset=b6a03d6938a141c11a6c28864abf73669d83ef0435a18b5aa644fd5d428cc059&view=thumb&v=19fa18451088111a)
+![ABB OT30...160G3-4BSN2: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e2/e2c05456c14885e4080acb1063905c999d5beac55117e4c1f4e3d632041934ca.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ot30-160g3-4bsn2-7defe58d26). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ot30-160g3-4bsn2-7defe58d26)
 
 - OT30\_160G3\_4BSN2.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

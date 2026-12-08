@@ -32,7 +32,7 @@ Use the manufacturer configuration named Acti9 Pro iC65 Vigi+ 2P C 16A 30mA RCBO
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use SB115450\_3D-simplified\_2D-front.dxf (revision 1.0) to insert the supplied 
 
 ## Preview
 
-![Schneider Electric Acti9 Pro iC65 Vigi+ 2P C 16A 30mA RCBO: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-acti9-pro-ic65-vigi-2p-c-16a-30ma-rcbo-a92722ce4c/se-b970646d5901b60eaeae?asset=fcae9f6871bb595864b665e8a5baee38f6481df8da3f74649f7bdbd9731a5a6c&view=thumb&v=510b226556bb2cd0)
+![Schneider Electric Acti9 Pro iC65 Vigi+ 2P C 16A 30mA RCBO: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/54/5419a15a44fa989959819fc6614aa9964180d02710de048aaef02cdf2b1ac532.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-acti9-pro-ic65-vigi-2p-c-16a-30ma-rcbo-a92722ce4c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SB115450\_3D-simplified\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - SB115450\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

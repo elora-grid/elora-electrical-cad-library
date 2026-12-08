@@ -30,41 +30,44 @@ This is an electrical connection reference. Use a separate equipment outline for
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 94-7300-00000130 ([source](https://search.abb.com/library/Download.aspx?DocumentID=94-7300-00000130&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=94-7300-00000130&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Cyberex® SuperSwitch®4 DSTS Oneline DWG 1600A reference
+## What the equipment does
 
-ABB Cyberex® SuperSwitch®4 DSTS Oneline DWG 1600A: electrical connection diagram for auxiliary supply or transfer-system arrangement. Use this sheet for circuit connections rather than a physical GA footprint.
+A power supply turns incoming electrical power into the voltage and form needed by connected equipment.
 
-Use 94-7300-00000130.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 94-7300-00000130.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 94-7300-00000130.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 94-7300-00000130.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
-- Distinguish the equipment outline from its electrical single-line or connection diagram. A one-line diagram does not provide cabinet dimensions, access space or cable bending clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Cyberex® SuperSwitch®4 DSTS Oneline DWG 1600A reference for?
+- Match ABB Cyberex® SuperSwitch®4 DSTS Oneline DWG 1600A and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 94-7300-00000130.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this electrical connection diagram for auxiliary supply or transfer-system arrangement. This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
+### Which original files are supplied for Cyberex® SuperSwitch®4 DSTS Oneline DWG 1600A?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Cyberex® SuperSwitch®4 DSTS Oneline DWG 1600A: 94-7300-00000130.pdf (PDF).
 
-ABB reference 94-7300-00000130. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=94-7300-00000130&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=94-7300-00000130&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=94-7300-00000130&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 94-7300-00000130.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 94-7300-00000130.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Cyberex® SuperSwitch®4 DSTS Oneline DWG 1600A: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-cyberex-superswitch-4-dsts-oneline-dwg-1600a-4e580850a4/2785f747f8e74dd1b850?asset=83ff631329a0e8796d4435f45bfa8db41d1d76286185366fe817012c8d613f9f)
+![ABB Cyberex® SuperSwitch®4 DSTS Oneline DWG 1600A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6a/6af0cb99b660c3723eaa4f110560e40373c0dde7aca747fbaadc0b860151dcc8.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-cyberex-superswitch-4-dsts-oneline-dwg-1600a-4e580850a4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-cyberex-superswitch-4-dsts-oneline-dwg-1600a-4e580850a4)
 
 - 94-7300-00000130.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

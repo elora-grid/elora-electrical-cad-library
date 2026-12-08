@@ -26,25 +26,35 @@ Confirm exact catalogue number, dimensional units, accessories, clearances, volt
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-In a substation marshalling cabinet, the enclosure houses terminals and interfaces between switchyard cables and control-building wiring.
+HENSEL\_ENYCASE\_gesamt.zip is the original Hensel archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to ENYCASE enclosure and distribution-system STEP before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+HENSEL\_ENYCASE\_gesamt.zip is the original Hensel archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to ENYCASE enclosure and distribution-system STEP before placing it. HENSEL\_ENYCASE\_DK\_KF\_Verschluesse.zip is the original Hensel archive. Its 8 indexed drawing/model members include ENYCASE\_KF\_Verschluesse/Verschluss-DK-01xx.stp, ENYCASE\_KF\_Verschluesse/Verschluss\_DK\_KF\_02xx.stp, ENYCASE\_KF\_Verschluesse/Verschluss\_DK\_KF\_04xx.stp. Open the unmodified archive for its complete contents. Match the member to ENYCASE enclosure and distribution-system STEP before placing it. HENSEL\_ENYCASE\_DK\_KF\_Unterteile.zip is the original Hensel archive. Its 18 indexed drawing/model members include Außenlasche.stp, ENYCASE\_DK\_Unterteile/Unterteil-DK-01xx.stp, ENYCASE\_DK\_Unterteile/Unterteil\_DK 02xx.stp. Open the unmodified archive for its complete contents. Match the member to ENYCASE enclosure and distribution-system STEP before placing it. HENSEL\_ENYCASE\_DK\_KF\_Gehaeuse.zip is the original Hensel archive. Its 16 indexed drawing/model members include ENYCASE\_DK\_Gehäuse/DK\_02xx.stp, ENYCASE\_DK\_Gehäuse/DK\_04xx.stp, ENYCASE\_DK\_Gehäuse/DK\_06xx.stp. Open the unmodified archive for its complete contents. Match the member to ENYCASE enclosure and distribution-system STEP before placing it. HENSEL\_ENYCASE\_DK\_KF\_Deckel.zip is the original Hensel archive. Its 17 indexed drawing/model members include ENYCASE\_DK\_Deckel/Deckel-DK-01xx.stp, ENYCASE\_DK\_Deckel/Deckel\_DK\_02xx.stp, ENYCASE\_DK\_Deckel/Deckel\_DK\_04xx.stp. Open the unmodified archive for its complete contents. Match the member to ENYCASE enclosure and distribution-system STEP before placing it. ENYCASE\_DE-Serie.zip is the original Hensel archive. Its 2 indexed drawing/model members include DE-Serie/DE 932.stp, DE-Serie/DE 934.stp. Open the unmodified archive for its complete contents. Match the member to ENYCASE enclosure and distribution-system STEP before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Hensel ENYCASE enclosure and distribution-system STEP and the exact source filename shown above.
+- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for ENYCASE enclosure and distribution-system STEP?
+
+6 inspected originals for Hensel ENYCASE enclosure and distribution-system STEP: HENSEL\_ENYCASE\_gesamt.zip (ZIP); HENSEL\_ENYCASE\_DK\_KF\_Verschluesse.zip (ZIP); HENSEL\_ENYCASE\_DK\_KF\_Unterteile.zip (ZIP); HENSEL\_ENYCASE\_DK\_KF\_Gehaeuse.zip (ZIP); HENSEL\_ENYCASE\_DK\_KF\_Deckel.zip (ZIP); ENYCASE\_DE-Serie.zip (ZIP).
+
+### Where did these Hensel files come from?
+
+Hensel supplied the original files through https://www.hensel-electric.de/de-de/service/downloads/digitale-produktdaten/3d-step.php. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Hensel official source](https://www.hensel-electric.de/de-de/service/downloads/digitale-produktdaten/3d-step.php)
 
 ## Choosing a file
 
-This is Hensel's ENYCASE enclosure and distribution-system STEP collection. Select the model or accessory named in each file, rather than choosing solely by format.
-Available here: ZIP. The individual filenames above distinguish the supplied variants.
+HENSEL\_ENYCASE\_gesamt.zip is the original Hensel archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to ENYCASE enclosure and distribution-system STEP before placing it. HENSEL\_ENYCASE\_DK\_KF\_Verschluesse.zip is the original Hensel archive. Its 8 indexed drawing/model members include ENYCASE\_KF\_Verschluesse/Verschluss-DK-01xx.stp, ENYCASE\_KF\_Verschluesse/Verschluss\_DK\_KF\_02xx.stp, ENYCASE\_KF\_Verschluesse/Verschluss\_DK\_KF\_04xx.stp. Open the unmodified archive for its complete contents. Match the member to ENYCASE enclosure and distribution-system STEP before placing it. HENSEL\_ENYCASE\_DK\_KF\_Unterteile.zip is the original Hensel archive. Its 18 indexed drawing/model members include Außenlasche.stp, ENYCASE\_DK\_Unterteile/Unterteil-DK-01xx.stp, ENYCASE\_DK\_Unterteile/Unterteil\_DK 02xx.stp. Open the unmodified archive for its complete contents. Match the member to ENYCASE enclosure and distribution-system STEP before placing it. HENSEL\_ENYCASE\_DK\_KF\_Gehaeuse.zip is the original Hensel archive. Its 16 indexed drawing/model members include ENYCASE\_DK\_Gehäuse/DK\_02xx.stp, ENYCASE\_DK\_Gehäuse/DK\_04xx.stp, ENYCASE\_DK\_Gehäuse/DK\_06xx.stp. Open the unmodified archive for its complete contents. Match the member to ENYCASE enclosure and distribution-system STEP before placing it. HENSEL\_ENYCASE\_DK\_KF\_Deckel.zip is the original Hensel archive. Its 17 indexed drawing/model members include ENYCASE\_DK\_Deckel/Deckel-DK-01xx.stp, ENYCASE\_DK\_Deckel/Deckel\_DK\_02xx.stp, ENYCASE\_DK\_Deckel/Deckel\_DK\_04xx.stp. Open the unmodified archive for its complete contents. Match the member to ENYCASE enclosure and distribution-system STEP before placing it. ENYCASE\_DE-Serie.zip is the original Hensel archive. Its 2 indexed drawing/model members include DE-Serie/DE 932.stp, DE-Serie/DE 934.stp. Open the unmodified archive for its complete contents. Match the member to ENYCASE enclosure and distribution-system STEP before placing it.
 
 ## Equipment references and drawing guides
 
@@ -66,7 +76,7 @@ Related GA references provide equipment context; a related category does not est
 - HENSEL\_ENYCASE\_DK\_KF\_Gehaeuse.zip: public (official\_source); delivered format ZIP, contained formats STEP.
 - HENSEL\_ENYCASE\_DK\_KF\_Deckel.zip: public (official\_source); delivered format ZIP, contained formats STEP.
 - ENYCASE\_DE-Serie.zip: public (official\_source); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

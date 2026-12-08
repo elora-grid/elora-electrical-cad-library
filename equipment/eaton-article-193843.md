@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use eaton-rcd-with-overcurrent-protection-3d-models-frbm-3n-rcbo.stp to place th
 
 ## Preview
 
-![Eaton NmRB6-10/3N/C/003-A — RCD/MCB combination, 10 A, 30 mA, MCB trip characteristic: C, 3p+N, RCD trip characteristic: A: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-193843/native-5be491ecbef20cf7bcc9c1f7-dwg?asset=5be491ecbef20cf7bcc9c1f7d4f8347291cf80d97e59b60c1c97c462402784bb)
+![Eaton NmRB6-10/3N/C/003-A — RCD/MCB combination, 10 A, 30 mA, MCB trip characteristic: C, 3p+N, RCD trip characteristic: A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b8/b88d8da49aff349c46da4e2d7152b16a682066c23059ae5825a948de1fffd656.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-193843). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-rcd-with-overcurrent-protection-3d-models-frbm-3n-rcbo.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-rcbo-mcad-drawings-frbm-3n-rcbo.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

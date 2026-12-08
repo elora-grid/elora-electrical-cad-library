@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2d\_SM1X3141R.dwg to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![LOVATO Electric SM1X3141R — Rigid SM1 breaker-contactor connection. For motor protection breaker SM1R... with BF09...25A contactors: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-640c62e9ef583f9c51b486cf/native-9ee255280c71bae72229e73a-dxf?asset=9ee255280c71bae72229e73a4ce94c16b88c895f2fee0f0bf30481d9a4a233e1)
+![LOVATO Electric SM1X3141R — Rigid SM1 breaker-contactor connection. For motor protection breaker SM1R... with BF09...25A contactors: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c6/c618df3706e2e97c936786dc3c93cb9d2178d22e28e6e792870c816dde204da2.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-640c62e9ef583f9c51b486cf). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 - 2d\_SM1X3141R.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 3d\_SM1X3141R.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2D\_WYS\_44.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

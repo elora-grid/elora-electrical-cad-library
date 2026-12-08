@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use MCADDE0000211\_2D-front.dxf to insert the supplied editable drawing into you
 
 ## Preview
 
-![Schneider Electric EasyLogic PM2225, Power & Energy meter, up to the 15th harmonic - lcd with IO module: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-easylogic-pm2225-power-energy-meter-up-to-the-15th-harmonic-lcd-with-io-module-0d83e36840/native-d16833d8f7abd85f7eb00c5b-dxf?asset=d16833d8f7abd85f7eb00c5bf132aa674680b38989a86113b1d56277734d9dbc)
+![Schneider Electric EasyLogic PM2225, Power & Energy meter, up to the 15th harmonic - lcd with IO module: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/46/46120d556eb5061be7d02b9b31f4512dc5d23b4b3e1f362148e210ddde9fb77b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-easylogic-pm2225-power-energy-meter-up-to-the-15th-harmonic-lcd-with-io-module-0d83e36840). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADDE0000211\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - MCADDE0000211\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

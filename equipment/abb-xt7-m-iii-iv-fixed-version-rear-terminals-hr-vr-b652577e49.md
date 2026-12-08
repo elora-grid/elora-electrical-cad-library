@@ -30,42 +30,44 @@ This reference covers the connection or accessory named in “XT7 M III-IV fixed
 - Available previews: 1 drawing previews; 9 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH002013A1110 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the XT7 M III-IV fixed version rear terminals HR/VR reference
+## What the equipment does
 
-ABB XT7 M III-IV fixed version rear terminals HR/VR: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH002013A1110.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH002013A1110.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH002013A1110.dxf (revision B) to insert the supplied editable drawing into your layout.
 
-Use 1SDH002013A1110.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH002013A1110.dxf (revision B) to insert the supplied editable drawing into your layout. Use 1SDH002065A1337 XT7M 3p Fixed Circuit Breaker.stp to place the original solid geometry in your 3D assembly. Use 1SDH002065A1437\_XT7M\_4p\_Fixed\_Circuit Breaker.stp to place the original solid geometry in your 3D assembly. Use 1SDH002065A1479\_XT7-XT7M\_3P\_Fixed\_HR\_top.stp to place the original solid geometry in your 3D assembly. Use 1SDH002065A1481\_XT7-XT7M\_3P\_Fixed\_HR\_bottom.stp to place the original solid geometry in your 3D assembly. Use 1SDH002065A1482\_XT7-XT7M\_4P\_Fixed\_HR\_top.stp to place the original solid geometry in your 3D assembly. Use 1SDH002065A1484\_XT7-XT7M\_4P\_Fixed\_HR\_bottom.stp to place the original solid geometry in your 3D assembly. Use 1SDH002065A1488\_XT7-XT7M\_3P\_Fixed\_VR\_top.stp to place the original solid geometry in your 3D assembly. Use 1SDH002065A1507\_XT7-XT7M\_3P\_Fixed\_VR\_bottom.stp to place the original solid geometry in your 3D assembly. Use 1SDH002065A1509\_XT7-XT7M\_4P\_Fixed\_VR\_top.stp to place the original solid geometry in your 3D assembly. Use 1SDH002065A1511\_XT7-XT7M\_4P\_Fixed\_VR\_bottom.stp to place the original solid geometry in your 3D assembly.
 
-- This reference covers the connection or accessory named in “XT7 M III-IV fixed version rear terminals HR/VR”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “XT7 M III-IV fixed version rear terminals HR/VR”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT7 M III-IV fixed version rear terminals HR/VR reference for?
+- Match ABB XT7 M III-IV fixed version rear terminals HR/VR and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH002013A1110.dxf — B. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “XT7 M III-IV fixed version rear terminals HR/VR”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for XT7 M III-IV fixed version rear terminals HR/VR?
 
-### Which manufacturer reference identifies this drawing?
+11 inspected originals for ABB XT7 M III-IV fixed version rear terminals HR/VR: 1SDH002013A1110.dxf (DXF); 1SDH002065A1337 XT7M 3p Fixed Circuit Breaker.stp (STEP); 1SDH002065A1437\_XT7M\_4p\_Fixed\_Circuit Breaker.stp (STEP); 1SDH002065A1479\_XT7-XT7M\_3P\_Fixed\_HR\_top.stp (STEP); 1SDH002065A1481\_XT7-XT7M\_3P\_Fixed\_HR\_bottom.stp (STEP); 1SDH002065A1482\_XT7-XT7M\_4P\_Fixed\_HR\_top.stp (STEP); 1SDH002065A1484\_XT7-XT7M\_4P\_Fixed\_HR\_bottom.stp (STEP); 1SDH002065A1488\_XT7-XT7M\_3P\_Fixed\_VR\_top.stp (STEP); 1SDH002065A1507\_XT7-XT7M\_3P\_Fixed\_VR\_bottom.stp (STEP); 1SDH002065A1509\_XT7-XT7M\_4P\_Fixed\_VR\_top.stp (STEP); 1SDH002065A1511\_XT7-XT7M\_4P\_Fixed\_VR\_bottom.stp (STEP).
 
-ABB reference 1SDH002013A1110. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002013A1110&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 1SDH002013A1110.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH002013A1110.dxf (revision B) to insert the supplied editable drawing into your layout. Use 1SDH002065A1337 XT7M 3p Fixed Circuit Breaker.stp to place the original solid geometry in your 3D assembly. Use 1SDH002065A1437\_XT7M\_4p\_Fixed\_Circuit Breaker.stp to place the original solid geometry in your 3D assembly. Use 1SDH002065A1479\_XT7-XT7M\_3P\_Fixed\_HR\_top.stp to place the original solid geometry in your 3D assembly. Use 1SDH002065A1481\_XT7-XT7M\_3P\_Fixed\_HR\_bottom.stp to place the original solid geometry in your 3D assembly. Use 1SDH002065A1482\_XT7-XT7M\_4P\_Fixed\_HR\_top.stp to place the original solid geometry in your 3D assembly. Use 1SDH002065A1484\_XT7-XT7M\_4P\_Fixed\_HR\_bottom.stp to place the original solid geometry in your 3D assembly. Use 1SDH002065A1488\_XT7-XT7M\_3P\_Fixed\_VR\_top.stp to place the original solid geometry in your 3D assembly. Use 1SDH002065A1507\_XT7-XT7M\_3P\_Fixed\_VR\_bottom.stp to place the original solid geometry in your 3D assembly. Use 1SDH002065A1509\_XT7-XT7M\_4P\_Fixed\_VR\_top.stp to place the original solid geometry in your 3D assembly. Use 1SDH002065A1511\_XT7-XT7M\_4P\_Fixed\_VR\_bottom.stp to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB XT7 M III-IV fixed version rear terminals HR/VR: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49/native-e7c31d66d22c797fc7b315d2-step?asset=e7c31d66d22c797fc7b315d276706548ad8210d26c864b3bbf6c732fa61e30f8&view=thumb&v=6eeec49a26d079a2)
+![ABB XT7 M III-IV fixed version rear terminals HR/VR: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0c/0c51918d7bf5dc96273b9c9a034b1ce0aa0db42285db4d4146c37365a45fa43e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt7-m-iii-iv-fixed-version-rear-terminals-hr-vr-b652577e49). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SDH002065A1507\_XT7-XT7M\_3P\_Fixed\_VR\_bottom.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH002065A1509\_XT7-XT7M\_4P\_Fixed\_VR\_top.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH002065A1511\_XT7-XT7M\_4P\_Fixed\_VR\_bottom.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

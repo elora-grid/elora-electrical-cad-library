@@ -32,7 +32,7 @@ Use the manufacturer configuration named EEXES98SR02 HAE Belt Alignment Switch.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Steute-EEXES98SR02-HAE-Belt-Alignment-Switch-STEP-3D-CAD-Block.zip is the origin
 
 ## Preview
 
-![Steute EEXES98SR02 HAE Belt Alignment Switch: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-eexes98sr02-hae-belt-alignment-switch-b455bfe4d1/nhp-185791?asset=28877554fb21d98d2c982d65eabd0c9b5961043db29c86f288f37887d26ef968&view=thumb&v=039c72d4ccf9d9f7)
+![Steute EEXES98SR02 HAE Belt Alignment Switch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0f/0fc474a1e1099fdbb3b9a88c4b7bcc3eca012aad8f68595c556357a6b22d2898.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-eexes98sr02-hae-belt-alignment-switch-b455bfe4d1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-eexes98sr02-hae-belt-alignment-switch-b455bfe4d1)
 
 - Steute-EEXES98SR02-HAE-Belt-Alignment-Switch-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

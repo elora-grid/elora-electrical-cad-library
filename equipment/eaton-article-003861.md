@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use t3\_11\_e.stp to place the original solid geometry in your 3D assembly. The 
 
 ## Preview
 
-![Eaton T3-11-15021/E — Step switch, 32 A, Flush mounting, 1 contact unit(s), Contacts: 21, Maintained, 1-7, Design: 15021: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-003861/native-f99e39494ddb5e5bdad3bfac-dwg?asset=f99e39494ddb5e5bdad3bfacc8ae2bd7abd8473a3bb39eef8cadb7eca69f04ca)
+![Eaton T3-11-15021/E — Step switch, 32 A, Flush mounting, 1 contact unit(s), Contacts: 21, Maintained, 1-7, Design: 15021: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2a/2ad6f25fff5b83dd27ec0e0a67ac83429dc9fe454569e3386b623bee139bc07b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-003861). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - t3\_11\_e.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-modular-i-o-system-digital-mcad-drawings-t3-11-e.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

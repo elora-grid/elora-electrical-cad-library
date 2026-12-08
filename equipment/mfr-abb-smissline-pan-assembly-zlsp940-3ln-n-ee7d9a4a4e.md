@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use 2CCC451315Z0001.dxf to insert the supplied editable drawing into your layout
 
 ## Preview
 
-![ABB SMISSLINE Pan Assembly ZLSP940-3LN-N: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-smissline-pan-assembly-zlsp940-3ln-n-ee7d9a4a4e/native-e915a4e4b99adc34f73fc114-dxf?asset=e915a4e4b99adc34f73fc1147275471642fdcbe74c376c0efd09a9d05488056b)
+![ABB SMISSLINE Pan Assembly ZLSP940-3LN-N: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/58/58587017e639be7ff56b3bbedb0190137627f41d7505349610abf37629833ef6.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-smissline-pan-assembly-zlsp940-3ln-n-ee7d9a4a4e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 2CCC451315Z0001.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - 9AKK108468A4819.step: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

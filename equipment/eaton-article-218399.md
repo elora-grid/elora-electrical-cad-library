@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A lamp provides illumination or a visible indication. An indicator lamp shows a control state; an inspection light helps someone see equipment.
 
-In a switchroom, a panel lamp can show that a feeder is running while a separate panel light illuminates the wiring compartment.
+Use linse\_flach.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified linse\_flach.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use linse\_flach.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified linse\_flach.stp. Use linse\_flach.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified linse\_flach.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 218399 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for M22-XL-W-X14 — Lens, indicator light white, flush, clamp symbol?
+
+2 inspected originals for Eaton M22-XL-W-X14 — Lens, indicator light white, flush, clamp symbol: linse\_flach.stp (STEP); linse\_flach.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/7049b4fd-ab03-44a2-9620-105d9b406b83/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/7049b4fd-ab03-44a2-9620-105d9b406b83/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 218399. The files above belong to Eaton's M22-XL-W-X14 — Lens, indicator light white, flush, clamp symbol resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use linse\_flach.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified linse\_flach.stp. Use linse\_flach.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified linse\_flach.dwg.
 
 ## Preview
 
-![Eaton M22-XL-W-X14 — Lens, indicator light white, flush, clamp symbol: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-218399/native-d57d22b1e47d80de65552ded-dwg?asset=d57d22b1e47d80de65552ded34cc4a24397e8b3bb4d1f4f0a785ad00c20be3e8)
+![Eaton M22-XL-W-X14 — Lens, indicator light white, flush, clamp symbol: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/70/7061626ca4b1f9afdf8749e9300711e90138f3568815880c1ee5b877f29f0a4f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-218399). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - linse\_flach.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - linse\_flach.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

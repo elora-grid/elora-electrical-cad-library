@@ -30,41 +30,44 @@ The supplied configuration is “1sep204480r7700\_XRG00-50/10-4P\_2d\_dxf\_drawi
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK108472A2224 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A2224&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A2224&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the 1sep204480r7700\_XRG00-50/10-4P\_2d\_dxf\_drawing reference
+## What the equipment does
 
-ABB 1sep204480r7700\_XRG00-50/10-4P\_2d\_dxf\_drawing: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 9AKK108472A2224.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use 1sep204480r7700\_2d\_dimension.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1sep204480r7700\_2d\_dimension.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-Use 1sep204480r7700\_2d\_dimension.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1sep204480r7700\_2d\_dimension.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “1sep204480r7700\_XRG00-50/10-4P\_2d\_dxf\_drawing”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 1sep204480r7700\_XRG00-50/10-4P\_2d\_dxf\_drawing reference for?
+- Match ABB 1sep204480r7700\_XRG00-50/10-4P\_2d\_dxf\_drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1sep204480r7700\_2d\_dimension.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “1sep204480r7700\_XRG00-50/10-4P\_2d\_dxf\_drawing”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 1sep204480r7700\_XRG00-50/10-4P\_2d\_dxf\_drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 1sep204480r7700\_XRG00-50/10-4P\_2d\_dxf\_drawing: 1sep204480r7700\_2d\_dimension.dxf (DXF).
 
-ABB reference 9AKK108472A2224. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A2224&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A2224&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A2224&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1sep204480r7700\_2d\_dimension.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1sep204480r7700\_2d\_dimension.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 1sep204480r7700\_XRG00-50/10-4P\_2d\_dxf\_drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-1sep204480r7700-xrg00-50-10-4p-2d-dxf-drawing-5e8f6a6f61/e31b2be5d39665b8e372?asset=e31b2be5d39665b8e372eb640c6c170d70ac97b80ed1893e839e54deb8740ccd)
+![ABB 1sep204480r7700\_XRG00-50/10-4P\_2d\_dxf\_drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5e/5e160254bc8f2b5d4b5421dc41bdd06015636c5b572666c0aa1e790c11ad6eef.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-1sep204480r7700-xrg00-50-10-4p-2d-dxf-drawing-5e8f6a6f61). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-1sep204480r7700-xrg00-50-10-4p-2d-dxf-drawing-5e8f6a6f61)
 
 - 1sep204480r7700\_2d\_dimension.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -35,7 +35,7 @@ The supplied configuration is “35LYZ946\_11.57”. Keep those frame, mounting 
 - Available previews: 3 drawing previews; 2 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -61,39 +61,37 @@ The supplied configuration is “35LYZ946\_11.57”. Keep those frame, mounting 
 - Manufacturer reference: 35LYZ946\_12.95 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ946_12.95&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ946_12.95&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=B))
 
-## Using the 35LYZ946\_11.57 reference
+## What the equipment does
 
-ABB 35LYZ946\_11.57: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 35LYZ946\_11.57.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 35LYZ946\_11.57.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 35LYZ946\_11.57.dxf (revision B) to insert the supplied editable drawing into your layout.
 
-Use 35LYZ946\_11.57.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 35LYZ946\_11.57.step revision B for the supplied solid assembly in your 3D layout. Use 35LYZ946\_12.07.dwg revision B for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 35LYZ946\_12.07.step revision B for the supplied solid assembly in your 3D layout. Match the 35LYZ946\_12.07.DWG: 2D AutoCAD DWG \>=2000 configuration named by ABB. Use 35LYZ946\_12.95.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 35LYZ946\_12.95.step revision B for the supplied solid assembly in your 3D layout. Match the 35LYZ946\_12.95.DXF: 2D AutoCAD DXF \>=2000 configuration named by ABB. Use 35LYZ946\_12.07.step revision B for the supplied solid assembly in your 3D layout. Match the 35LYZ946\_12.07.STEP: 3D STEP configuration named by ABB. Use 35LYZ946\_12.95.step revision B for the supplied solid assembly in your 3D layout. Match the 35LYZ946\_12.95.STEP: 3D STEP configuration named by ABB. 35LYZ946\_11.57.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 35LYZ946\_11.57.sldprt is the manufacturer’s SOLIDWORKS part file for “35LYZ946\_11.57”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 35LYZ946\_12.07.sat is the manufacturer’s ACIS SAT solid file for “35LYZ946\_12.07”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. Use 35LYZ946\_12.07.step revision B for the supplied solid assembly in your 3D layout. Match the 35LYZ946\_12.07.sat: 3D ACIS configuration named by ABB. 35LYZ946\_12.95.sat is the manufacturer’s ACIS SAT solid file for “35LYZ946\_12.95”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. Use 35LYZ946\_12.95.step revision B for the supplied solid assembly in your 3D layout. Match the 35LYZ946\_12.95.sat: 3D ACIS configuration named by ABB.
+Use 35LYZ946\_11.57.dxf (revision B) to insert the supplied editable drawing into your layout. Use 35LYZ946\_11.57.step (revision B) to place the original solid geometry in your 3D assembly. Use 35LYZ946\_12.07.dwg (revision B) to insert the supplied editable drawing into your layout. Use 35LYZ946\_12.07.step (revision B) to place the original solid geometry in your 3D assembly. Use 35LYZ946\_12.95.dxf (revision B) to insert the supplied editable drawing into your layout. Use 35LYZ946\_12.95.step (revision B) to place the original solid geometry in your 3D assembly. Use 35LYZ946\_11.57.igs (revision B) to place the original solid geometry in your 3D assembly. Use 35LYZ946\_11.57.sldprt (revision B) to open the manufacturer package and select its exact named drawing. Use 35LYZ946\_12.07.sat (revision B) to open the manufacturer package and select its exact named drawing. Use 35LYZ946\_12.95.sat (revision B) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “35LYZ946\_11.57”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “35LYZ946\_12.07”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 35LYZ946\_12.07.step has approximate model bounds of 306.5 × 172.6 × 226 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “35LYZ946\_12.95”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 35LYZ946\_12.95.step has approximate model bounds of 328.9 × 172.6 × 226 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- This page groups 9 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 35LYZ946\_11.57 reference for?
+- Match ABB 35LYZ946\_11.57 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 35LYZ946\_11.57.dxf — B; 35LYZ946\_11.57.step — B; 35LYZ946\_12.07.dwg — B; 35LYZ946\_12.07.step — B; 35LYZ946\_12.95.dxf — B; 35LYZ946\_12.95.step — B; 35LYZ946\_11.57.igs — B; 35LYZ946\_11.57.sldprt — B; 35LYZ946\_12.07.sat — B; 35LYZ946\_12.95.sat — B. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “35LYZ946\_11.57”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 35LYZ946\_11.57?
 
-### Which manufacturer reference identifies this drawing?
+10 inspected originals for ABB 35LYZ946\_11.57: 35LYZ946\_11.57.dxf (DXF); 35LYZ946\_11.57.step (STEP); 35LYZ946\_12.07.dwg (DWG); 35LYZ946\_12.07.step (STEP); 35LYZ946\_12.95.dxf (DXF); 35LYZ946\_12.95.step (STEP); 35LYZ946\_11.57.igs (IGS); 35LYZ946\_11.57.sldprt (SLDPRT); 35LYZ946\_12.07.sat (SAT); 35LYZ946\_12.95.sat (SAT).
 
-ABB reference 35LYZ946\_11.57. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ946_11.57&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=35LYZ946\_11.57&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYZ946_11.57&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 35LYZ946\_11.57.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 35LYZ946\_11.57.step revision B for the supplied solid assembly in your 3D layout. Use 35LYZ946\_12.07.dwg revision B for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 35LYZ946\_12.07.step revision B for the supplied solid assembly in your 3D layout. Match the 35LYZ946\_12.07.DWG: 2D AutoCAD DWG \>=2000 configuration named by ABB. Use 35LYZ946\_12.95.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 35LYZ946\_12.95.step revision B for the supplied solid assembly in your 3D layout. Match the 35LYZ946\_12.95.DXF: 2D AutoCAD DXF \>=2000 configuration named by ABB. Use 35LYZ946\_12.07.step revision B for the supplied solid assembly in your 3D layout. Match the 35LYZ946\_12.07.STEP: 3D STEP configuration named by ABB. Use 35LYZ946\_12.95.step revision B for the supplied solid assembly in your 3D layout. Match the 35LYZ946\_12.95.STEP: 3D STEP configuration named by ABB. 35LYZ946\_11.57.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 35LYZ946\_11.57.sldprt is the manufacturer’s SOLIDWORKS part file for “35LYZ946\_11.57”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 35LYZ946\_12.07.sat is the manufacturer’s ACIS SAT solid file for “35LYZ946\_12.07”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. Use 35LYZ946\_12.07.step revision B for the supplied solid assembly in your 3D layout. Match the 35LYZ946\_12.07.sat: 3D ACIS configuration named by ABB. 35LYZ946\_12.95.sat is the manufacturer’s ACIS SAT solid file for “35LYZ946\_12.95”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. Use 35LYZ946\_12.95.step revision B for the supplied solid assembly in your 3D layout. Match the 35LYZ946\_12.95.sat: 3D ACIS configuration named by ABB.
+Use 35LYZ946\_11.57.dxf (revision B) to insert the supplied editable drawing into your layout. Use 35LYZ946\_11.57.step (revision B) to place the original solid geometry in your 3D assembly. Use 35LYZ946\_12.07.dwg (revision B) to insert the supplied editable drawing into your layout. Use 35LYZ946\_12.07.step (revision B) to place the original solid geometry in your 3D assembly. Use 35LYZ946\_12.95.dxf (revision B) to insert the supplied editable drawing into your layout. Use 35LYZ946\_12.95.step (revision B) to place the original solid geometry in your 3D assembly. Use 35LYZ946\_11.57.igs (revision B) to place the original solid geometry in your 3D assembly. Use 35LYZ946\_11.57.sldprt (revision B) to open the manufacturer package and select its exact named drawing. Use 35LYZ946\_12.07.sat (revision B) to open the manufacturer package and select its exact named drawing. Use 35LYZ946\_12.95.sat (revision B) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 35LYZ946\_11.57: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-35lyz946-11-57-dxf-2d-autocad-dxf-2000-414e9e0c4f/38e4cd2868f38f11f579?asset=38e4cd2868f38f11f5799111aad1b7be6cbb5b38a113d3b0a2b879c6d496c750&view=thumb&v=1cc963ea4e58beca)
+![ABB 35LYZ946\_11.57: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/45/45f773c540a795605b2f378ec70b670cfcc8f99ef000353da1462fdde316621a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-35lyz946-11-57-dxf-2d-autocad-dxf-2000-414e9e0c4f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -119,7 +117,7 @@ Related GA references provide equipment context; a related category does not est
 - 35LYZ946\_11.57.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 35LYZ946\_12.07.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 35LYZ946\_12.95.sat: public (public\_original); delivered format SAT, contained formats SAT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+1296770030\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1296770030\_back.DXF, 1296770030\_bottom.DXF, 1296770030\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAIL-M8GM8G-4S0.3UIE — Copper data cable (Assembled) / Copper data cable (Assembled), Connecting line, Number of poles: 4, Cable length: 0.3 m, pin, straight - socket, straight before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1296770030\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1296770030\_back.DXF, 1296770030\_bottom.DXF, 1296770030\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAIL-M8GM8G-4S0.3UIE — Copper data cable (Assembled) / Copper data cable (Assembled), Connecting line, Number of poles: 4, Cable length: 0.3 m, pin, straight - socket, straight before placing it. 1296770030\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1296770030\_back.DWG, 1296770030\_bottom.DWG, 1296770030\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAIL-M8GM8G-4S0.3UIE — Copper data cable (Assembled) / Copper data cable (Assembled), Connecting line, Number of poles: 4, Cable length: 0.3 m, pin, straight - socket, straight before placing it. Use 1296771000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1296771000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1296770030 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SAIL-M8GM8G-4S0.3UIE — Copper data cable (Assembled) / Copper data cable (Assembled), Connecting line, Number of poles: 4, Cable length: 0.3 m, pin, straight - socket, straight?
+
+3 inspected originals for Weidmüller SAIL-M8GM8G-4S0.3UIE — Copper data cable (Assembled) / Copper data cable (Assembled), Connecting line, Number of poles: 4, Cable length: 0.3 m, pin, straight - socket, straight: 1296770030\_DXF.zip (ZIP); 1296770030\_DWG.zip (ZIP); 1296771000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/sail-m8gm8g-4s0-3uie/p/1296770030/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/sail-m8gm8g-4s0-3uie/p/1296770030/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1296770030. The files above belong to Weidmüller's SAIL-M8GM8G-4S0.3UIE — Copper data cable (Assembled) / Copper data cable (Assembled), Connecting line, Number of poles: 4, Cable length: 0.3 m, pin, straight - socket, straight resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1296770030\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1296770030\_back.DXF, 1296770030\_bottom.DXF, 1296770030\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAIL-M8GM8G-4S0.3UIE — Copper data cable (Assembled) / Copper data cable (Assembled), Connecting line, Number of poles: 4, Cable length: 0.3 m, pin, straight - socket, straight before placing it. 1296770030\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1296770030\_back.DWG, 1296770030\_bottom.DWG, 1296770030\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAIL-M8GM8G-4S0.3UIE — Copper data cable (Assembled) / Copper data cable (Assembled), Connecting line, Number of poles: 4, Cable length: 0.3 m, pin, straight - socket, straight before placing it. Use 1296771000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1296771000.stp.
 
 ## Preview
 
-![Weidmüller SAIL-M8GM8G-4S0.3UIE — Copper data cable (Assembled) / Copper data cable (Assembled), Connecting line, Number of poles: 4, Cable length: 0.3 m, pin, straight - socket, straight: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1296770030/native-71d65da820557c7f3da038ba-zip?asset=fd8b6d7ec09788b21cc7a40f531c3786268fcd37bb900ebfb77cda1a43fb181b)
+![Weidmüller SAIL-M8GM8G-4S0.3UIE — Copper data cable (Assembled) / Copper data cable (Assembled), Connecting line, Number of poles: 4, Cable length: 0.3 m, pin, straight - socket, straight: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cb/cb93f9daae9af2dda471c7b6dcda85871ba74b2c6ffbae9764d349e6fb88d3b4.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1296770030). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1296770030\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1296770030\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1296771000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

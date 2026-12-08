@@ -31,7 +31,7 @@ Keep the terminal-box side, mounting code and accessories stated in “M3BN 5012
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -41,37 +41,37 @@ Keep the terminal-box side, mounting code and accessories stated in “M3BN 5012
 - Manufacturer reference: 3GZF500795-90 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500795-90&LanguageCode=en&DocumentPartId=3D&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500795-90&LanguageCode=en&DocumentPartId=3D&Action=Launch&DocumentRevisionId=A))
 
-## Using the M3BN 5012LG4 B35, V15, V35, Option 566 - terminal box adapter LHS reference
+## What the equipment does
 
-ABB M3BN 5012LG4 B35, V15, V35, Option 566 - terminal box adapter LHS: motor configuration or accessory outline for motor footprint and drive-end arrangement. Manufacturer reference 3GZF500795-90.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-Use 3GZF500795-90.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 3GZF500795-90.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 3GZF500795-90.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document. 3GZF500795-90.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+Use 3GZF500795-90.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. 3GZF500795-90.zip (revision A) is the original ABB archive. Open 3GZF500795-90\_STEP.stp inside it to place the original solid geometry in your 3D assembly.
 
-- Keep the terminal-box side, mounting code and accessories stated in “M3BN 5012LG4 B35, V15, V35, Option 566 - terminal box adapter LHS” with this outline. Another arrangement of the same motor frame may occupy different space.
-- The supplied configuration is “M3BN 5012LG4 B35, V15, V35, Option 566 - terminal box adapter LHS”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The unit note on 3GZF500795-90.pdf, page 1, states inches. Use that unit setting when inserting or scaling the source.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- This page groups 2 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the M3BN 5012LG4 B35, V15, V35, Option 566 - terminal box adapter LHS reference for?
+- Match ABB M3BN 5012LG4 B35, V15, V35, Option 566 - terminal box adapter LHS and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 3GZF500795-90.pdf — A; 3GZF500795-90.zip — A. Use Documentation & sources to check for a newer issue.
 
-Use this motor configuration or accessory outline for motor footprint and drive-end arrangement. Keep the terminal-box side, mounting code and accessories stated in “M3BN 5012LG4 B35, V15, V35, Option 566 - terminal box adapter LHS” with this outline. Another arrangement of the same motor frame may occupy different space.
+### Which original files are supplied for M3BN 5012LG4 B35, V15, V35, Option 566 - terminal box adapter LHS?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB M3BN 5012LG4 B35, V15, V35, Option 566 - terminal box adapter LHS: 3GZF500795-90.pdf (PDF); 3GZF500795-90.zip (ZIP).
 
-ABB reference 3GZF500795-90. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500795-90&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=3GZF500795-90&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500795-90&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 3GZF500795-90.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document. 3GZF500795-90.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+Use 3GZF500795-90.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. 3GZF500795-90.zip (revision A) is the original ABB archive. Open 3GZF500795-90\_STEP.stp inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB M3BN 5012LG4 B35, V15, V35, Option 566 - terminal box adapter LHS: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-m3bn-5012lg4-b35-v15-v35-option-566-terminal-box-adapter-lhs-45e3962bc7/5e74009a11972b403f07?asset=161811e6882fe8eceee8dce1a6a7f6e322ff8c8a7c66663f7eeb16f4eb1b1cf5)
+![ABB M3BN 5012LG4 B35, V15, V35, Option 566 - terminal box adapter LHS: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8a/8aa0b0e8665221895fa6813ed373b7ac9d1e8c26819a0feddc6b412d11ba5992.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-m3bn-5012lg4-b35-v15-v35-option-566-terminal-box-adapter-lhs-45e3962bc7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 3GZF500795-90.pdf: public (public\_original); delivered format PDF, contained formats PDF.
 - 3GZF500795-90.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

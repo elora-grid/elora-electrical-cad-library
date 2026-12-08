@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An interlock prevents a specified action unless the required conditions are satisfied. Its mechanical or electrical arrangement determines what it supervises.
 
-In switchgear, an interlock can prevent a particular switching operation while the associated equipment is in an incompatible position.
+Use dil\_m12\_xev.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified dil\_m12\_xev.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use dil\_m12\_xev.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified dil\_m12\_xev.stp. Use eaton-accessories-mcad-drawings-dil-m12-xev.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-accessories-mcad-drawings-dil-m12-xev.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 239374 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for DILM12-XEV — Link, electrical interlock, for DILM7-M12?
+
+2 inspected originals for Eaton DILM12-XEV — Link, electrical interlock, for DILM7-M12: dil\_m12\_xev.stp (STEP); eaton-accessories-mcad-drawings-dil-m12-xev.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/d355461d-0811-4156-b225-a52729dc55d0/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/d355461d-0811-4156-b225-a52729dc55d0/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 239374. The files above belong to Eaton's DILM12-XEV — Link, electrical interlock, for DILM7-M12 resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use dil\_m12\_xev.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified dil\_m12\_xev.stp. Use eaton-accessories-mcad-drawings-dil-m12-xev.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-accessories-mcad-drawings-dil-m12-xev.dwg.
 
 ## Preview
 
-![Eaton DILM12-XEV — Link, electrical interlock, for DILM7-M12: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-239374/native-9c51825339d495326cf8ebef-dwg?asset=9c51825339d495326cf8ebef1d95a69a8edf44cd5af58c4157c09b0ef0a9c8b6)
+![Eaton DILM12-XEV — Link, electrical interlock, for DILM7-M12: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8f/8fb27975943d055f35987b2419101436e2135ae36fad2289d80927b5078ad3a8.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-239374). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - dil\_m12\_xev.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-accessories-mcad-drawings-dil-m12-xev.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

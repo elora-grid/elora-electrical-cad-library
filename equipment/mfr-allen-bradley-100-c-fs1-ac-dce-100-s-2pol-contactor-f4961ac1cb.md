@@ -31,7 +31,7 @@ Use the manufacturer configuration named 100-C FS1 AC DCE 100 S 2POL Contactor.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Use Allen-Bradley-100-C-FS1-AC-DCE-100-S-2POL-Contactor-DXF-2D-CAD-Block.dxf to 
 
 ## Preview
 
-![Allen-Bradley 100-C FS1 AC DCE 100 S 2POL Contactor: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-100-c-fs1-ac-dce-100-s-2pol-contactor-f4961ac1cb/nhp-197721?asset=799ccd5c20d7ecbc4959eb0596f88d1a5d64ef7f4721a922bee7691e7120f5d3&view=thumb&v=3ae96f9fa9e1ce8a)
+![Allen-Bradley 100-C FS1 AC DCE 100 S 2POL Contactor: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f6/f6f508d21bd8d9c6724dc4e43ed897a5ea4b44e98fb30b4e4a34d87ba9abaaf6.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-100-c-fs1-ac-dce-100-s-2pol-contactor-f4961ac1cb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Allen-Bradley-100-C-FS1-AC-DCE-100-S-2POL-Contactor-DXF-2D-CAD-Block.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - Allen-Bradley-100-C-FS1-AC-DCE-100-S-2POL-Contactor-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

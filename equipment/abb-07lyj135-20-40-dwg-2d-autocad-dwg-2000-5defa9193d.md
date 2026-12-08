@@ -33,7 +33,7 @@ The supplied configuration is “07LYJ135\_20.40”. Keep those frame, mounting 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: E
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -50,37 +50,37 @@ The supplied configuration is “07LYJ135\_20.40”. Keep those frame, mounting 
 - Manufacturer reference: 07LYJ135\_20.40; 07LYJ135 ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ135_20.40&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ135_20.40&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E))
 
-## Using the 07LYJ135\_20.40 reference
+## What the equipment does
 
-ABB 07LYJ135\_20.40: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 07LYJ135\_20.40; 07LYJ135.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 07LYJ135\_20.40.dwg revision E for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 07LYJ135\_20.40.dwg (revision E) to insert the supplied editable drawing into your layout.
 
-Use 07LYJ135\_20.40.dwg revision E for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 07LYJ135.pdf revision E to read the original manufacturer sheet and its annotations. Use 07LYJ135\_20.40.step revision E for the supplied solid assembly in your 3D layout. 07LYJ135\_20.40.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 07LYJ135\_20.40.sat is the manufacturer’s ACIS SAT solid file for “07LYJ135\_20.40”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 07LYJ135\_20.40.sldprt is the manufacturer’s SOLIDWORKS part file for “07LYJ135\_20.40”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 07LYJ135\_20.40.dwg (revision E) to insert the supplied editable drawing into your layout. Use 07LYJ135\_20.40.dxf (revision E) to insert the supplied editable drawing into your layout. Use 07LYJ135.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions. Use 07LYJ135\_20.40.step (revision E) to place the original solid geometry in your 3D assembly. Use 07LYJ135\_20.40.igs (revision E) to place the original solid geometry in your 3D assembly. Use 07LYJ135\_20.40.sat (revision E) to open the manufacturer package and select its exact named drawing. Use 07LYJ135\_20.40.sldprt (revision E) to open the manufacturer package and select its exact named drawing. Use 07LYJ135\_20.40.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “07LYJ135\_20.40”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: STD HORZ 213-5TC TENV 307M INVERTER (THRU-SHAFT ENCODER).
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “07LYJ135: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 5 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 07LYJ135\_20.40 reference for?
+- Match ABB 07LYJ135\_20.40 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 07LYJ135\_20.40.dwg — E; 07LYJ135\_20.40.dxf — E; 07LYJ135.pdf — E; 07LYJ135\_20.40.step — E; 07LYJ135\_20.40.igs — E; 07LYJ135\_20.40.sat — E; 07LYJ135\_20.40.sldprt — E; 07LYJ135\_20.40.dxf — E. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “07LYJ135\_20.40”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 07LYJ135\_20.40?
 
-### Which manufacturer reference identifies this drawing?
+8 inspected originals for ABB 07LYJ135\_20.40: 07LYJ135\_20.40.dwg (DWG); 07LYJ135\_20.40.dxf (DXF); 07LYJ135.pdf (PDF); 07LYJ135\_20.40.step (STEP); 07LYJ135\_20.40.igs (IGS); 07LYJ135\_20.40.sat (SAT); 07LYJ135\_20.40.sldprt (SLDPRT); 07LYJ135\_20.40.dxf (DXF).
 
-ABB reference 07LYJ135\_20.40; 07LYJ135. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ135_20.40&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=07LYJ135\_20.40&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYJ135_20.40&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use 07LYJ135\_20.40.dwg revision E for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 07LYJ135.pdf revision E to read the original manufacturer sheet and its annotations. Use 07LYJ135\_20.40.step revision E for the supplied solid assembly in your 3D layout. 07LYJ135\_20.40.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 07LYJ135\_20.40.sat is the manufacturer’s ACIS SAT solid file for “07LYJ135\_20.40”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 07LYJ135\_20.40.sldprt is the manufacturer’s SOLIDWORKS part file for “07LYJ135\_20.40”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 07LYJ135\_20.40.dwg (revision E) to insert the supplied editable drawing into your layout. Use 07LYJ135\_20.40.dxf (revision E) to insert the supplied editable drawing into your layout. Use 07LYJ135.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions. Use 07LYJ135\_20.40.step (revision E) to place the original solid geometry in your 3D assembly. Use 07LYJ135\_20.40.igs (revision E) to place the original solid geometry in your 3D assembly. Use 07LYJ135\_20.40.sat (revision E) to open the manufacturer package and select its exact named drawing. Use 07LYJ135\_20.40.sldprt (revision E) to open the manufacturer package and select its exact named drawing. Use 07LYJ135\_20.40.dxf (revision E) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 07LYJ135\_20.40: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-07lyj135-20-40-dwg-2d-autocad-dwg-2000-5defa9193d/15a7b50ea37cb038d05f?asset=15a7b50ea37cb038d05f7215a099c3dfd8b1cd55739b620628fbeeac7f520166&view=thumb&v=fd2d0667fbaf7a35)
+![ABB 07LYJ135\_20.40: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8f/8ff273ff230fb45b0f7e7dd78ec0a9674e3504ae5bd5c380665a6f3009129d59.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-07lyj135-20-40-dwg-2d-autocad-dwg-2000-5defa9193d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -104,7 +104,7 @@ Related GA references provide equipment context; a related category does not est
 - 07LYJ135\_20.40.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 07LYJ135\_20.40.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 07LYJ135\_20.40.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

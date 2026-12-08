@@ -29,40 +29,39 @@ Original PDF drawing for REF615 ANSI 5.1 configuration P; ABB document 9AKK10846
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A relay uses an electrical input or measured condition to change its contacts or output. This lets one circuit pass a command or indication to another.
 
-When coordinating REF615 ANSI 5.1 configuration P in substations, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 9AKK108469A3616\_pdf.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 9AKK108469A3616\_pdf.pdf for REF615 ANSI 5.1 configuration P. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 9AKK108469A3616 revision A when checking a replacement.
+Use 9AKK108469A3616\_pdf.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “REF615 ANSI 5.1 configuration P”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 9AKK108469A3616, revision A, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in 9AKK108469A3616\_pdf.pdf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB REF615 ANSI 5.1 configuration P and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 9AKK108469A3616\_pdf.pdf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies REF615 ANSI 5.1 configuration P?
+### Which original files are supplied for REF615 ANSI 5.1 configuration P?
 
-The acquired file is 9AKK108469A3616\_pdf.pdf, document 9AKK108469A3616, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB REF615 ANSI 5.1 configuration P: 9AKK108469A3616\_pdf.pdf (PDF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for REF615 ANSI 5.1 configuration P and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3616&LanguageCode=en&DocumentPartId=pdf&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108469A3616&LanguageCode=en&DocumentPartId=pdf&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK108469A3616\_pdf.pdf for REF615 ANSI 5.1 configuration P. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 9AKK108469A3616 revision A when checking a replacement.
+Use 9AKK108469A3616\_pdf.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB REF615 ANSI 5.1 configuration P: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-ref615-ansi-5-1-configuration-p-d157fc50/original?asset=5277dd5aedbd823e1a09c767570045537cf2c03a5457d85287680a4808d10f68)
+![ABB REF615 ANSI 5.1 configuration P: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a9/a9524f6a7bbf76d5b3cea27a20da65defe6ffcbb798a4545985e56be7ea1a9f8.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ref615-ansi-5-1-configuration-p-d157fc50). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ref615-ansi-5-1-configuration-p-d157fc50)
 
 - 9AKK108469A3616\_pdf.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

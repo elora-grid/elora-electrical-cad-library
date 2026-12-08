@@ -29,7 +29,7 @@ Use the manufacturer configuration named AMP08120.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Use NVENT-AMP08120-2D-CAD-Block.dxf to insert the supplied editable drawing into
 
 ## Preview
 
-![nVent HOFFMAN AMP08120: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-hoffman-amp08120-9e72c55f7f/nhp-178673?asset=ca47960acb7c5924cbff175d57f2e314643fbc4377fbe7b5c37e862a486d98e5&view=thumb&v=bd0fa560d20be4f4)
+![nVent HOFFMAN AMP08120: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5f/5f74c12d7124f11f36e19df473b92f88e749920f24ec813240fc175ec242f8eb.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-amp08120-9e72c55f7f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nvent-hoffman-amp08120-9e72c55f7f)
 
 - NVENT-AMP08120-2D-CAD-Block.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Use the manufacturer configuration named Contactor TeSysG265 4P Adv 200-500V ACD
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 01
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use LC1G2654BEEA\_2D-front.dxf (revision 01) to insert the supplied editable dra
 
 ## Preview
 
-![Schneider Electric Contactor TeSysG265 4P Adv 200-500V ACDC: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-contactor-tesysg265-4p-adv-200-500v-acdc-f5a62467e7/se-55743e18d1321ef3545e?asset=250a40f9195b2a544e6c85113f2c8960407aeea7f1752c72ef38d881f361640b&view=thumb&v=3252505bac32b3e2)
+![Schneider Electric Contactor TeSysG265 4P Adv 200-500V ACDC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d6/d6cf0c5f1dd88954cc8a5881cf15521e761840c1bb8a7d43d2279224f4fa1201.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-contactor-tesysg265-4p-adv-200-500v-acdc-f5a62467e7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LC1G2654BEEA\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - FR6\_4P\_ADV\_simplified\_00.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

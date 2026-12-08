@@ -26,41 +26,35 @@ The exact supplied files are ZP 7 asm.STEP, ZP7.dwg. Use STEP for placing the en
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-For a layout that specifies ZP 7, place its STEP model beside the other equipment and check cover access before committing the mounting position. Use the matching DWG when preparing the panel elevation.
+ZP 7.zip is the original Abtech archive. Open ZP 7 asm.STEP inside it to place the original solid geometry in your 3D assembly.
 
-The exact supplied files are ZP 7 asm.STEP, ZP7.dwg. Use STEP for placing the enclosure in a 3D layout and DWG for a 2D drawing. Keep the manufacturer model suffix when comparing it with another size in the same range.
+ZP 7.zip is the original Abtech archive. Open ZP 7 asm.STEP inside it to place the original solid geometry in your 3D assembly. zp\_2d.zip is the original Abtech archive. Open ZP7.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the ZP 7 size and suffix to the selected Abtech enclosure or accessory.
-- Find ZP 7 asm.STEP in the archive path shown above.
-- Check cable-entry locations, mounting features and cover access against the selected product documentation.
-- Confirm material and any hazardous-area approval from the selected product documentation; the CAD filename does not establish these.
+- Match Abtech Abtech ZP 7 enclosure CAD files and the exact source filename shown above.
+- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
 
-### Which CAD formats are available for ZP 7?
+### Which original files are supplied for Abtech ZP 7 enclosure CAD files?
 
-This page lists STEP and DWG geometry. The exact native filenames are ZP 7 asm.STEP, ZP7.dwg. Downloads retain the original manufacturer ZIPs.
+2 inspected originals for Abtech Abtech ZP 7 enclosure CAD files: ZP 7.zip (ZIP); zp\_2d.zip (ZIP).
 
-### Does the ZP 7 CAD file establish an enclosure approval?
+### Where did these Abtech files come from?
 
-The geometry helps with placement and mounting coordination. Material, environmental rating and any hazardous-area certification belong to the selected product documentation and configuration.
-
-### How do I find the ZP 7 drawing inside the download?
-
-Use the exact archive path printed under each download. A 2D range archive can include other enclosure sizes; a 3D archive can contain the selected assembly. This page keeps the matching model filenames together.
+Abtech supplied the original files through https://www.abtech-inc.com/resources/cad-2d-3d. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Abtech official source](https://www.abtech-inc.com/resources/cad-2d-3d)
 
 ## Choosing a file
 
-The exact supplied files are ZP 7 asm.STEP, ZP7.dwg. Use STEP for placing the enclosure in a 3D layout and DWG for a 2D drawing. Keep the manufacturer model suffix when comparing it with another size in the same range.
+ZP 7.zip is the original Abtech archive. Open ZP 7 asm.STEP inside it to place the original solid geometry in your 3D assembly. zp\_2d.zip is the original Abtech archive. Open ZP7.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -71,7 +65,7 @@ The exact supplied files are ZP 7 asm.STEP, ZP7.dwg. Use STEP for placing the en
 
 ## Preview
 
-![Abtech Abtech ZP 7 enclosure CAD files: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/drawing-zp-7-asm-01c4ca996594/reviewed-85d2dd3f44f1c2f43431?asset=5a12e9ae74e2bd96ba7be6b3c1a2a390f4c08a623861e9f748c5b7b4a57bf3c3-b085760aeb4d856b&view=thumb&v=349a1d3980eaae14)
+![Abtech Abtech ZP 7 enclosure CAD files: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/09/09861dc6ff8d6baf7c382fcd1d9f9abf0a326df930563560132e49330ded0600.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/drawing-zp-7-asm-01c4ca996594). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,31 +79,13 @@ The exact supplied files are ZP 7 asm.STEP, ZP7.dwg. Use STEP for placing the en
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### ZP 7 asm.STEP
-
-- Format: STEP
-- Original bytes: 2480480
-- Original SHA-256: e364465a7df63a4805def00ce6f77572e5c8a33f3bfe7e898325a57be06101ab
-- Containing archive SHA-256: 5a12e9ae74e2bd96ba7be6b3c1a2a390f4c08a623861e9f748c5b7b4a57bf3c3
-- [Original publisher source](https://www.abtech-inc.com/downloads/452/ZP%207.zip)
-
-### ZP7.dwg
-
-- Format: DWG
-- Original bytes: 47446
-- Original SHA-256: b0e21dcb132187bec98b530c54a21ef5adfd5bdea6d1ca217d7209e112b0980d
-- Containing archive SHA-256: a370a89a2f4cbec84763c6c1ce74da54c105033038eedd3021468b000191f782
-- [Original publisher source](https://www.abtech-inc.com/downloads/130/zp_2d.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-zp-7-asm-01c4ca996594)
 
 - ZP 7.zip: public (public\_original); delivered format ZIP, contained formats STEP.
 - zp\_2d.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

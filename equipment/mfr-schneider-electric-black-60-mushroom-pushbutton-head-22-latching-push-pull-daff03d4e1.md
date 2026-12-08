@@ -31,7 +31,7 @@ Use the manufacturer configuration named black Ø60 mushroom pushbutton head Ø2
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0002448\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric black Ø60 mushroom pushbutton head Ø22 latching push-pull: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-black-60-mushroom-pushbutton-head-22-latching-push-pull-daff03d4e1/se-ebbd5fb3744ab29950b3?asset=c952927a1e4f22c3a04c31e0a02fb3a6b5f1743f19329efb13e013bf4c97bb7e&view=thumb&v=a4c29f5320e75b98)
+![Schneider Electric black Ø60 mushroom pushbutton head Ø22 latching push-pull: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/57/57101b2563f569510845f8f7a3ceb6f8b677c8937d69bd2cd15610aad0b5743a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-black-60-mushroom-pushbutton-head-22-latching-push-pull-daff03d4e1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002448\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0002448\_3D-simplified.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

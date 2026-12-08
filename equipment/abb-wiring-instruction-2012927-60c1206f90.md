@@ -30,41 +30,44 @@ This is an electrical connection reference. Use a separate equipment outline for
 - Available previews: 1 drawing previews
 - Recorded revisions: N
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: WI/2012927 ([source](https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2012927&LanguageCode=en&DocumentPartId=WI&Action=Launch&DocumentRevisionId=N))
 - Document revision: N ([source](https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2012927&LanguageCode=en&DocumentPartId=WI&Action=Launch&DocumentRevisionId=N))
 
-## Using the Wiring instruction - 2012927 reference
+## What the equipment does
 
-ABB Wiring instruction - 2012927: electrical connection diagram for terminal and conductor routing. Use this sheet for circuit connections rather than a physical GA footprint.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-Use WI/2012927.pdf revision N to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use WI/2012927.pdf (revision N) to read the original sheet, including its annotations and any marked dimensions.
 
-Use WI/2012927.pdf revision N to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use WI/2012927.pdf (revision N) to read the original sheet, including its annotations and any marked dimensions.
 
-- This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
-- Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Wiring instruction - 2012927 reference for?
+- Match ABB Wiring instruction - 2012927 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: WI/2012927.pdf — N. Use Documentation & sources to check for a newer issue.
 
-Use this electrical connection diagram for terminal and conductor routing. This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
+### Which original files are supplied for Wiring instruction - 2012927?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Wiring instruction - 2012927: WI/2012927.pdf (PDF).
 
-ABB reference WI/2012927. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2012927&LanguageCode=en&DocumentPartId=WI&Action=Launch&DocumentRevisionId=N)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2012927&LanguageCode=en&DocumentPartId=WI&Action=Launch&DocumentRevisionId=N. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2012927&LanguageCode=en&DocumentPartId=WI&Action=Launch&DocumentRevisionId=N)
 
 ## Choosing a file
 
-Use WI/2012927.pdf revision N to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use WI/2012927.pdf (revision N) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Wiring instruction - 2012927: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-wiring-instruction-2012927-60c1206f90/93ea31818d096f39e2ba?asset=de50998873d37aacca9d9ccef4693cc267d8b43452ebf5110d5c16fdaeb3d96d)
+![ABB Wiring instruction - 2012927: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b4/b4db1bc0ba1f02ac21fb5fde47d12b600f69e5e1e548a07086e9c5f40a48a814.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-wiring-instruction-2012927-60c1206f90). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-wiring-instruction-2012927-60c1206f90)
 
 - WI/2012927.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

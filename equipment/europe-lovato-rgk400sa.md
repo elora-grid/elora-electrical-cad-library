@@ -28,29 +28,39 @@ Confirm exact catalogue number, dimensional units, accessories, clearances, volt
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A generator controller monitors and manages a generating set, including starting, stopping and reporting alarms.
 
-In a microgrid, the controller can start a standby generator when the site's control system requests more generation.
+Use 2d\_RGK400SA.dwg to insert the supplied editable drawing into your layout.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 2d\_RGK400SA.dwg to insert the supplied editable drawing into your layout. Use 2d\_RGK400SA.dxf to insert the supplied editable drawing into your layout. Use 3d\_RGK400SA.stp to place the original solid geometry in your 3D assembly. Use 2D\_STGE\_008.dxf to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2D\_STGE\_008.dxf. This is a CAD-library source view. Hide application setup dimensions and unfilled attribute templates when placing it; the original file retains these helpers.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match LOVATO Electric RGK400SA and the exact source filename shown above.
+- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for RGK400SA stand-alone generator controller?
+
+4 inspected originals for LOVATO Electric RGK400SA stand-alone generator controller: 2d\_RGK400SA.dwg (DWG); 2d\_RGK400SA.dxf (DXF); 3d\_RGK400SA.stp (STP); 2D\_STGE\_008.dxf (DXF).
+
+### Where did these LOVATO Electric files come from?
+
+LOVATO Electric supplied the original files through https://catalogue.lovatoelectric.com/gb\_en/Stand-alone-gen-set-controller-12-24VDC-USB-optical-and-Wi-Fi-point-programming-port-on-front/RGK400SA/snp. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [LOVATO Electric official source](https://catalogue.lovatoelectric.com/gb_en/Stand-alone-gen-set-controller-12-24VDC-USB-optical-and-Wi-Fi-point-programming-port-on-front/RGK400SA/snp)
 
 ## Choosing a file
 
-Start with RGK400SA. The files above belong to LOVATO Electric's RGK400SA stand-alone generator controller resource; match any model or option suffix in the filename to your selected unit.
-Available here: DWG, DXF, STP. The individual filenames above distinguish the supplied variants.
+Use 2d\_RGK400SA.dwg to insert the supplied editable drawing into your layout. Use 2d\_RGK400SA.dxf to insert the supplied editable drawing into your layout. Use 3d\_RGK400SA.stp to place the original solid geometry in your 3D assembly. Use 2D\_STGE\_008.dxf to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2D\_STGE\_008.dxf. This is a CAD-library source view. Hide application setup dimensions and unfilled attribute templates when placing it; the original file retains these helpers.
 
 ## Preview
 
-![LOVATO Electric RGK400SA stand-alone generator controller: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/europe-lovato-rgk400sa/europe-lovato-rgk400sa-de1fc35cadf7?asset=e26d0c5dfc7f123e02428235845a5af324825c7530b72a7a18ba1f7ece69ac93&view=thumb&v=88a45d7d1db71dd3)
+![LOVATO Electric RGK400SA stand-alone generator controller: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2f/2f650404d31df4a15f5ba5166a841f37eb7975bcf8b5e01d5bd3dc83281c2985.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/europe-lovato-rgk400sa). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -71,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 - 2d\_RGK400SA.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - 3d\_RGK400SA.stp: public (public\_original); delivered format STP, contained formats STEP.
 - 2D\_STGE\_008.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

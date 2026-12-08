@@ -32,7 +32,7 @@ Use the manufacturer configuration named Contactor TeSysGiga - 400 3P Std.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 01
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use LC1G400EHES207N\_2D-front.dxf (revision 01) to insert the supplied editable 
 
 ## Preview
 
-![Schneider Electric Contactor TeSysGiga - 400 3P Std: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-contactor-tesysgiga-400-3p-std-d96acbf4a3/se-29504cbeee30ada1028d?asset=bdd7c3592553b062d87e51ae7436d32ff16b8765222e202770b65d310794873e&view=thumb&v=93efa2daea7400a7)
+![Schneider Electric Contactor TeSysGiga - 400 3P Std: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1a/1ac0ef88d5f505ef7becd717159c84efc5448e678978655dd4c33fb03d4d6bf7.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-contactor-tesysgiga-400-3p-std-d96acbf4a3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LC1G400EHES207N\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - FR5\_3P\_KCM\_simplified\_00.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

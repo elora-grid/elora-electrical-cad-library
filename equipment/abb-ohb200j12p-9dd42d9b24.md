@@ -32,7 +32,7 @@ The supplied configuration is “OHB200J12P”. Keep those frame, mounting and a
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,35 +40,37 @@ The supplied configuration is “OHB200J12P”. Keep those frame, mounting and a
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OHB200J12P.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: OHB200J12P.stp: 399 × 76.5 × 69.3 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OHB200J12P.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OHB200J12P reference
+## What the equipment does
 
-ABB OHB200J12P: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OHB200J12P.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OHB200J12P.stp revision A for the supplied solid assembly in your 3D layout. Match the OHB200J12P configuration named by ABB.
+Use OHB200J12P.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OHB200J12P.stp revision A for the supplied solid assembly in your 3D layout.
+Use OHB200J12P.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OHB200J12P”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- OHB200J12P.stp has approximate model bounds of 399 × 76.5 × 69.3 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OHB200J12P reference for?
+- Match ABB 1SCA022865R9510, 1SCA022873R4230, 1SCA102574R1001, 1SCA104685R1001, 1SCA106288R1001, 1SCA106510R1001, 1SCA111211R1001, 1SCA112078R1001 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: OHB200J12P.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OHB200J12P”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OHB200J12P?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OHB200J12P: OHB200J12P.stp (STEP).
 
-ABB reference OHB200J12P.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OHB200J12P.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OHB200J12P.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OHB200J12P.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OHB200J12P.stp revision A for the supplied solid assembly in your 3D layout.
+Use OHB200J12P.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OHB200J12P: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ohb200j12p-9dd42d9b24/9a8c6a419449e10d115c?asset=9a8c6a419449e10d115c723fbc6cc924b8315ac0235d66889b5f49da3986fb56&view=thumb&v=7f8eb0715e7050ec)
+![ABB OHB200J12P: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ef/ef85fd1510fe6a8d0f90ebd20b96afbbf3fda5e5c4fdd79aff2180178d024044.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ohb200j12p-9dd42d9b24). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ohb200j12p-9dd42d9b24)
 
 - OHB200J12P.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

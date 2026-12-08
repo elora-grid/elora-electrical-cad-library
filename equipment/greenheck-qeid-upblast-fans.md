@@ -27,29 +27,39 @@ Confirm selected size, mounting orientation, revision and installation clearance
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-29
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A fan moves air. In an electrical installation it can supply cooler air, exhaust warm air or support another planned ventilation duty.
 
-In a switchroom, an exhaust fan can remove warm air produced by switchgear and other equipment.
+Use QEID-UB-3D.dwg to insert the supplied editable drawing into your layout.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use QEID-UB-3D.dwg to insert the supplied editable drawing into your layout. Use QEID-UB-3D.dxf to insert the supplied editable drawing into your layout. Use QEID-UB-33-300.dwg to insert the supplied editable drawing into your layout. Use QEID-UB-33-300.dxf to insert the supplied editable drawing into your layout. QEID\_UB\_LOD200\_AllSizes.zip is the original Greenheck archive. Open README\_Revit.pdf inside it to read the original sheet, including its annotations and any marked dimensions.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Greenheck QEID-UPBLAST and the exact source filename shown above.
+- The source was checked on 2026-10-29. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for QEID-UPBLAST direct-drive mixed-flow fan?
+
+5 inspected originals for Greenheck QEID-UPBLAST direct-drive mixed-flow fan: QEID-UB-3D.dwg (DWG); QEID-UB-3D.dxf (DXF); QEID-UB-33-300.dwg (DWG); QEID-UB-33-300.dxf (DXF); QEID\_UB\_LOD200\_AllSizes.zip (ZIP).
+
+### Where did these Greenheck files come from?
+
+Greenheck supplied the original files through https://www.greenheck.com/resources/drawings/fans. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Greenheck official source](https://www.greenheck.com/resources/drawings/fans)
 
 ## Choosing a file
 
-Start with QEID-UPBLAST. The files above belong to Greenheck's QEID-UPBLAST direct-drive mixed-flow fan resource; match any model or option suffix in the filename to your selected unit.
-Available here: DWG, DXF, ZIP. The individual filenames above distinguish the supplied variants.
+Use QEID-UB-3D.dwg to insert the supplied editable drawing into your layout. Use QEID-UB-3D.dxf to insert the supplied editable drawing into your layout. Use QEID-UB-33-300.dwg to insert the supplied editable drawing into your layout. Use QEID-UB-33-300.dxf to insert the supplied editable drawing into your layout. QEID\_UB\_LOD200\_AllSizes.zip is the original Greenheck archive. Open README\_Revit.pdf inside it to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![Greenheck QEID-UPBLAST direct-drive mixed-flow fan: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/greenheck-qeid-upblast-fans/greenheck-qeid-ub-33-300-dwg?asset=24b53eaa0d8904d8c18f7069fd51f3942496d7ff5b9d19ea56cae04015764370)
+![Greenheck QEID-UPBLAST direct-drive mixed-flow fan: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ad/ad7f4d436fa0137f68ca85bd469b0e646f843b7968de948d3391207acf6fa4bd.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/greenheck-qeid-upblast-fans). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -71,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 - QEID-UB-33-300.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - QEID-UB-33-300.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - QEID\_UB\_LOD200\_AllSizes.zip: public (public\_original); delivered format ZIP, contained formats PDF, RFA.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

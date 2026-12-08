@@ -31,7 +31,7 @@ The supplied configuration is “OZ331\_, stp-file, OZ331”. Keep those frame, 
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “OZ331\_, stp-file, OZ331”. Keep those frame, 
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OZ331_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: OZ331\_.STP.stp: 66.6 × 66.6 × 59 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OZ331_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OZ331\_, stp-file, OZ331 reference
+## What the equipment does
 
-ABB OZ331\_, stp-file, OZ331: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OZ331\_.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OZ331\_.STP.stp revision A for the supplied solid assembly in your 3D layout. Match the OZ331\_, stp-file, OZ331\_.stp configuration named by ABB.
+Use OZ331\_.STP (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OZ331\_.STP.stp revision A for the supplied solid assembly in your 3D layout.
+Use OZ331\_.STP (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OZ331\_, stp-file, OZ331”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- OZ331\_.STP.stp has approximate model bounds of 66.6 × 66.6 × 59 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OZ331\_, stp-file, OZ331 reference for?
+- Match ABB OZ331\_, stp-file, OZ331 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OZ331\_.STP — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OZ331\_, stp-file, OZ331”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OZ331\_, stp-file, OZ331?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OZ331\_, stp-file, OZ331: OZ331\_.STP (STEP).
 
-ABB reference OZ331\_.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OZ331_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OZ331\_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OZ331_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OZ331\_.STP.stp revision A for the supplied solid assembly in your 3D layout.
+Use OZ331\_.STP (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OZ331\_, stp-file, OZ331: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-oz331-stp-file-oz331-stp-bae1d78d5c/5bc704deea9e0144368d?asset=5bc704deea9e0144368d808196d1dc8d70287719274d254165bc4f2cf2a7be6f&view=thumb&v=82a2d9537f85a641)
+![ABB OZ331\_, stp-file, OZ331: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5c/5c553425fe4dcf4f69cb2f114a596891e6531adbc8876dd2ab799db5e8825314.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-oz331-stp-file-oz331-stp-bae1d78d5c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-oz331-stp-file-oz331-stp-bae1d78d5c)
 
 - OZ331\_.STP: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

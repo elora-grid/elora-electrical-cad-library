@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use HMS-Anybus-Communicator-EtherIP-to-PROFIBUS-DP-DXF-2D-CAD-Block.dxf to inser
 
 ## Preview
 
-![Anybus HMS Anybus Communicator EtherNet/IP to PROFIBUS DP: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-profibus-dp-401339a3af/native-9738a75320f9ee95f755829f-dxf?asset=9738a75320f9ee95f755829f8f57b556c750f48a4cc6d5838c9c2a67d6a9f157)
+![Anybus HMS Anybus Communicator EtherNet/IP to PROFIBUS DP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fa/fa300e1584db72be33c3ae403792dd2e9c17188f83e142b1f600c84103093900.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-anybus-hms-anybus-communicator-ethernet-ip-to-profibus-dp-401339a3af). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - HMS-Anybus-Communicator-EtherIP-to-PROFIBUS-DP-DXF-2D-CAD-Block.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - HMS-Anybus-Communicator-EtherIP-to-PROFIBUS-DP-STEP-3D-CAD-Block.step: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

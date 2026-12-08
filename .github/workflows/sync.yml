@@ -1,8 +1,9 @@
 name: Refresh public catalogue
-# Manual only: run from the Actions tab (or `gh workflow run sync.yml`) after an
-# equipment release. Nothing reads this mirror at runtime, so it has no schedule.
+# The live API remains authoritative; refresh this discovery mirror after publication.
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
 permissions:
   contents: write
 concurrency:
@@ -16,20 +17,29 @@ jobs:
       refresh: ${{ steps.compare.outputs.refresh }}
     steps:
       - id: compare
-        name: Compare live public equipment count with the published GitHub index
+        name: Compare live catalogue version and API contracts
         env:
           FORCE: ${{ github.event_name == 'workflow_dispatch' }}
         run: |
           python3 - <<'PYTHON'
-          import json, os, urllib.request
+          import json, os, urllib.request, urllib.error
           def read(url):
               with urllib.request.urlopen(url, timeout=30) as response:
                   return json.load(response)
           refresh = os.environ["FORCE"] == "true"
           if not refresh:
-              live = read("https://eloragrid.ai/api/cad/v1/capabilities")["published_items"]
-              stored = read("https://raw.githubusercontent.com/elora-grid/elora-electrical-cad-library/main/data/index.json")["counts"]["entries"]
-              refresh = live != stored
+              live = read("https://eloragrid.ai/api/cad/v1/capabilities")
+              root = "https://raw.githubusercontent.com/elora-grid/elora-electrical-cad-library/main/"
+              try:
+                  stored = read(root + "data/catalogue-version.json")
+              except urllib.error.HTTPError as error:
+                  if error.code != 404:
+                      raise
+                  stored = {}
+              refresh = live["catalogue_version"] != stored.get("catalogue_version") or live["published_items"] != stored.get("published_items")
+              for name, url in [("openapi.json", "https://eloragrid.ai/tools/cad-library/openapi.json"), ("openapi-v1.json", "https://eloragrid.ai/api/cad/v1/openapi.json")]:
+                  if read(root + name) != read(url):
+                      refresh = True
           with open(os.environ["GITHUB_OUTPUT"], "a") as out:
               print("refresh="+str(refresh).lower(), file=out)
           PYTHON
@@ -38,6 +48,8 @@ jobs:
     if: needs.check.outputs.refresh == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      NODE_OPTIONS: --max-old-space-size=8192
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
@@ -55,5 +67,5 @@ jobs:
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m "Refresh public CAD catalogue from Elora"
+          git commit --quiet -m "Refresh public Equipment Library catalogue from Elora"
           git push origin HEAD:main

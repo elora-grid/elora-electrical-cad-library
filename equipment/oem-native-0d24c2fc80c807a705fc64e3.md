@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use SC20\_38XG.dwg to insert the supplied editable drawing into your layout. The
 
 ## Preview
 
-![Fuji Electric SC20XG, SC26XG, SC32XG, SC38XG: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/oem-native-0d24c2fc80c807a705fc64e3/native-51e2e197bef821a087ec1685-dwg?asset=51e2e197bef821a087ec1685a7dfa945b8eb2319a2939188f12920cb45791e3b)
+![Fuji Electric SC20XG, SC26XG, SC32XG, SC38XG: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3f/3f68960af41a046f428a704652c8e6a471828220bd29f32a756f249a565eb5b5.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/oem-native-0d24c2fc80c807a705fc64e3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SC20\_38XG.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - SC20\_38XG.step\_.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

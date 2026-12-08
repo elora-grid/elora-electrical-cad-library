@@ -30,41 +30,44 @@ The supplied configuration is “PAC2012FWM Outline”. Keep those frame, mounti
 - Available previews: 1 drawing previews
 - Recorded revisions: D
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1TQC163300E0731 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0731&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0731&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 
-## Using the PAC2012FWM Outline reference
+## What the equipment does
 
-ABB PAC2012FWM Outline: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1TQC163300E0731.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1TQC163300E0731.pdf revision D to read the original manufacturer sheet and its annotations.
+Use 1TQC163300E0731.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1TQC163300E0731.pdf revision D to read the original manufacturer sheet and its annotations.
+Use 1TQC163300E0731.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “PAC2012FWM Outline”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the PAC2012FWM Outline reference for?
+- Match ABB PAC2012FWM Outline and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1TQC163300E0731.pdf — D. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “PAC2012FWM Outline”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for PAC2012FWM Outline?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB PAC2012FWM Outline: 1TQC163300E0731.pdf (PDF).
 
-ABB reference 1TQC163300E0731. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0731&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0731&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0731&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
 
 ## Choosing a file
 
-Use 1TQC163300E0731.pdf revision D to read the original manufacturer sheet and its annotations.
+Use 1TQC163300E0731.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB PAC2012FWM Outline: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-pac2012fwm-outline-cabc60dab3/5714df6c1d4cd5db5944?asset=d90ceb562b065ff84533054befa377bc8b30d6c53e0c245a3e351b5d4fcec5f4)
+![ABB PAC2012FWM Outline: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/61/61a4ccdbeeabc3eeb0b9044d10aa5961d780ef82239744e503b51abfc53545e0.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-pac2012fwm-outline-cabc60dab3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-pac2012fwm-outline-cabc60dab3)
 
 - 1TQC163300E0731.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

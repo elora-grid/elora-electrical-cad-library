@@ -29,40 +29,39 @@ Original DWG drawing for OTDC250...600UF20S, OTDC250...600UFV20S, OTDC315...630F
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-When coordinating OTDC250...600UF20S, OTDC250...600UFV20S, OTDC315...630F20S, OTDC315...630FV20S in microgrids, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use otdc250\_630\_f\_20s\_1SCC307773F0201.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use otdc250\_630\_f\_20s\_1SCC307773F0201.dwg for OTDC250...600UF20S, OTDC250...600UFV20S, OTDC315...630F20S, OTDC315...630FV20S. DWG is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SCC307773F0201 revision A when checking a replacement.
+Use otdc250\_630\_f\_20s\_1SCC307773F0201.dwg (revision A) to insert the supplied editable drawing into your layout. Use otdc250\_630\_f\_20s\_1SCC307773F0201.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “OTDC250...600UF20S, OTDC250...600UFV20S, OTDC315...630F20S, OTDC315...630FV20S”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SCC307773F0201, revision A, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in otdc250\_630\_f\_20s\_1SCC307773F0201.dwg; a 2D outline does not provide a complete 3D assembly.
+- Match ABB OTDC250...600UF20S, OTDC250...600UFV20S, OTDC315...630F20S, OTDC315...630FV20S and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: otdc250\_630\_f\_20s\_1SCC307773F0201.dwg — A; otdc250\_630\_f\_20s\_1SCC307773F0201.dxf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies OTDC250...600UF20S, OTDC250...600UFV20S, OTDC315...630F20S, OTDC315...630FV20S?
+### Which original files are supplied for OTDC250...600UF20S, OTDC250...600UFV20S, OTDC315...630F20S, OTDC315...630FV20S?
 
-The acquired file is otdc250\_630\_f\_20s\_1SCC307773F0201.dwg, document 1SCC307773F0201, revision A. The manufacturer source and pinned original link appear below.
+2 inspected originals for ABB OTDC250...600UF20S, OTDC250...600UFV20S, OTDC315...630F20S, OTDC315...630FV20S: otdc250\_630\_f\_20s\_1SCC307773F0201.dwg (DWG); otdc250\_630\_f\_20s\_1SCC307773F0201.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for OTDC250...600UF20S, OTDC250...600UFV20S, OTDC315...630F20S, OTDC315...630FV20S and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SCC307773F0201&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC307773F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use otdc250\_630\_f\_20s\_1SCC307773F0201.dwg for OTDC250...600UF20S, OTDC250...600UFV20S, OTDC315...630F20S, OTDC315...630FV20S. DWG is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SCC307773F0201 revision A when checking a replacement.
+Use otdc250\_630\_f\_20s\_1SCC307773F0201.dwg (revision A) to insert the supplied editable drawing into your layout. Use otdc250\_630\_f\_20s\_1SCC307773F0201.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB OTDC250...600UF20S, OTDC250...600UFV20S, OTDC315...630F20S, OTDC315...630FV20S: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-otdc250-600uf20s-otdc250-600ufv20s-otdc315-630f20s-otdc315-630fv20s-1db0dab9/original?asset=bb7cbc68006945cde137b3e928ce6811adeed965f16b6d7ab5e60f5c967fbf45)
+![ABB OTDC250...600UF20S, OTDC250...600UFV20S, OTDC315...630F20S, OTDC315...630FV20S: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/db/db5c2be77f0f5a4bcb581832b2fc25f7b520d3c5445b1473eebf017ee0aad7ed.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-otdc250-600uf20s-otdc250-600ufv20s-otdc315-630f20s-otdc315-630fv20s-1db0dab9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +80,7 @@ Related GA references provide equipment context; a related category does not est
 
 - otdc250\_630\_f\_20s\_1SCC307773F0201.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - otdc250\_630\_f\_20s\_1SCC307773F0201.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

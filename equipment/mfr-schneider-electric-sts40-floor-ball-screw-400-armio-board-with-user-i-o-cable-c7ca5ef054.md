@@ -32,7 +32,7 @@ Use the manufacturer configuration named STS40 - Floor - Ball screw 400 - ARMIO 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use MCADID0001267\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric STS40 - Floor - Ball screw 400 - ARMIO Board with user I/O cable: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-sts40-floor-ball-screw-400-armio-board-with-user-i-o-cable-c7ca5ef054/se-d09c09a32afa91adcbb6?asset=48cf4b3c9c851647857237b5c339ccb5dbc9cf9809a1141865305b8ce49aa127&view=thumb&v=e9c3422209abea05)
+![Schneider Electric STS40 - Floor - Ball screw 400 - ARMIO Board with user I/O cable: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a5/a5ba9747e7db94b47bb0a2c92b354352c57cd48e59a0def5af8c7e996881b5d7.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-sts40-floor-ball-screw-400-armio-board-with-user-i-o-cable-c7ca5ef054). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0001267\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0001267\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

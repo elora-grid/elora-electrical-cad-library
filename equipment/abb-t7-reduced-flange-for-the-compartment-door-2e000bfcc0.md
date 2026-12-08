@@ -30,42 +30,44 @@ This reference locates the door opening or drilling for “T7 - Reduced flange f
 - Available previews: 1 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH001291R0194 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0194&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0194&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the T7 - Reduced flange for the compartment door reference
+## What the equipment does
 
-ABB T7 - Reduced flange for the compartment door: breaker-compartment door drilling reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001291R0194.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-1SDH001291R0194.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+1SDH001291R0194.zip (revision -) is the original ABB archive. Open T7 - Reduced flange for the compartment door.igs inside it to place the original solid geometry in your 3D assembly.
 
-1SDH001291R0194.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+1SDH001291R0194.zip (revision -) is the original ABB archive. Open T7 - Reduced flange for the compartment door.igs inside it to place the original solid geometry in your 3D assembly.
 
-- This reference locates the door opening or drilling for “T7 - Reduced flange for the compartment door”. Use it for the compartment front interface; obtain the matching breaker outline for the device envelope.
-- The supplied configuration is “T7 - Reduced flange for the compartment door”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the T7 - Reduced flange for the compartment door reference for?
+- Match ABB T7 - Reduced flange for the compartment door and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SDH001291R0194.zip — -. Use Documentation & sources to check for a newer issue.
 
-Use this breaker-compartment door drilling reference for breaker compartment and mounting interfaces. This reference locates the door opening or drilling for “T7 - Reduced flange for the compartment door”. Use it for the compartment front interface; obtain the matching breaker outline for the device envelope.
+### Which original files are supplied for T7 - Reduced flange for the compartment door?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB T7 - Reduced flange for the compartment door: 1SDH001291R0194.zip (ZIP).
 
-ABB reference 1SDH001291R0194. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0194&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0194&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001291R0194&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-1SDH001291R0194.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+1SDH001291R0194.zip (revision -) is the original ABB archive. Open T7 - Reduced flange for the compartment door.igs inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB T7 - Reduced flange for the compartment door: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-t7-reduced-flange-for-the-compartment-door-2e000bfcc0/39266e7ed108dd0c4684?asset=464e5ebd68e8952025562c39c2207de2fe5e3600414a81ad770df574c3860831&view=thumb&v=31950f1955b5b245)
+![ABB T7 - Reduced flange for the compartment door: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5d/5d83a20d1cf930cc5f166e7e5da24adae829b84fc765b439f85b6be5ceeec496.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-t7-reduced-flange-for-the-compartment-door-2e000bfcc0). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-t7-reduced-flange-for-the-compartment-door-2e000bfcc0)
 
 - 1SDH001291R0194.zip: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

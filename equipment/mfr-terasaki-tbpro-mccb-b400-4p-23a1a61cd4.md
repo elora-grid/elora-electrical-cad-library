@@ -30,7 +30,7 @@ Use the manufacturer configuration named TBPRO MCCB B400 4P.
 - Available previews: 4 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Terasaki-TBPRO-MCCB-B400-4P-2D-CAD-Block.zip is the original NHP Electrical Engi
 
 ## Preview
 
-![Terasaki TBPRO MCCB B400 4P: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-terasaki-tbpro-mccb-b400-4p-23a1a61cd4/nhp-155812?asset=5dfdabaabf129c7d53998d508f4a06d45c4b14fd6f1aa79ab5501b24594b02a2)
+![Terasaki TBPRO MCCB B400 4P: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c6/c6d88a2254d6385a8be54e5e252c44b212f6ba714728f26264a333a8bf4f6228.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-terasaki-tbpro-mccb-b400-4p-23a1a61cd4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-terasaki-tbpro-mccb-b400-4p-23a1a61cd4)
 
 - Terasaki-TBPRO-MCCB-B400-4P-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

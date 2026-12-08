@@ -26,25 +26,35 @@ Choose the exact drawing configuration and revision; related files are not inter
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What this resource helps you do
 
 This manufacturer resource helps you find drawings or select versions of PCS, BESS, solar inverter. Use it to locate the matching equipment outline or model for your design.
 
-When planning a microgrid installation, you can use this collection to find the selected PCS drawing before reserving its space, mounting points and cable routes in the layout.
+Use SG75CX-lower-voltage-QIMUL-Ver13-202501\_compress.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use SG75CX-lower-voltage-QIMUL-Ver13-202501\_compress.pdf to read the original sheet, including its annotations and any marked dimensions.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Sungrow Sungrow inverter and storage official documents and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for Sungrow inverter and storage official documents?
+
+1 inspected original for Sungrow Sungrow inverter and storage official documents: SG75CX-LV-QIMUL-Ver13-202501\_compress.pdf (PDF).
+
+### Where did these Sungrow files come from?
+
+Sungrow supplied the original files through https://us.sungrowpower.com/downloads. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Sungrow official source](https://us.sungrowpower.com/downloads)
 
 ## Choosing a file
 
-This is Sungrow's Sungrow inverter and storage official documents collection. Select the model or accessory named in each file, rather than choosing solely by format.
-Available here: PDF. The original filename is SG75CX-LV-QIMUL-Ver13-202501\_compress.pdf.
+Use SG75CX-LV-QIMUL-Ver13-202501\_compress.pdf to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -60,7 +70,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/sungrow-sungrow-inverter-and-storage-official-documents)
 
 - SG75CX-LV-QIMUL-Ver13-202501\_compress.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

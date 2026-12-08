@@ -41,7 +41,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -64,23 +64,34 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+STEP model – 3333 is the original MENNEKES archive. Open 3333.stp inside it to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+STEP model – 3333 is the original MENNEKES archive. Open 3333.stp inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match MENNEKES 3333 and the exact source filename shown above.
+- Poles: 5
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for Anbausteckdose 3333?
+
+1 inspected original for MENNEKES Anbausteckdose 3333: STEP model – 3333 (ZIP).
+
+### Where did these MENNEKES files come from?
+
+MENNEKES supplied the original files through https://www.mennekes.de/industry/produkt-details/3333//. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [MENNEKES official source](https://www.mennekes.de/industry/produkt-details/3333//)
 
 ## Choosing a file
 
-Start with 3333. The files above belong to MENNEKES's Anbausteckdose 3333 resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP. The original filename is STEP model – 3333.
+STEP model – 3333 is the original MENNEKES archive. Open 3333.stp inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![MENNEKES Anbausteckdose 3333: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mennekes-article-3333/native-a4a7179d40786096d2fab037-zip?asset=31a975554f1a5225a438c81c14b9d0452ad55f42049885d5f5342fb268766ab9&view=thumb&v=e30ad1a78e5516a6)
+![MENNEKES Anbausteckdose 3333: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/33/33155d6402742ba847b2a3f0c17f9f7d5be0e599a7d5daab29f08ee1dfe8e15e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/mennekes-article-3333). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -97,7 +108,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mennekes-article-3333)
 
 - STEP model – 3333: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

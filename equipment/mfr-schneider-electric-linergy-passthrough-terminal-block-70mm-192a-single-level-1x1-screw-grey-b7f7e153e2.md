@@ -31,7 +31,7 @@ Use the manufacturer configuration named Linergy passthrough terminal block - 70
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPE0011033\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Linergy passthrough terminal block - 70mm² 192A single-level 1x1 screw - grey: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-linergy-passthrough-terminal-block-70mm-192a-single-level-1x1-screw-grey-b7f7e153e2/se-e8cc6231f80854fd2dc5?asset=75a485150a7866eb307ab47c348873e9ac6700afdedea90aa3f6b6b20f1c067c&view=thumb&v=229af4fe0f91654d)
+![Schneider Electric Linergy passthrough terminal block - 70mm² 192A single-level 1x1 screw - grey: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/75/75e0e67fdf3c5d3b12953598fc8700a215e3f7c9e4e651c47e5b5858e563e5d7.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-linergy-passthrough-terminal-block-70mm-192a-single-level-1x1-screw-grey-b7f7e153e2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0011033\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0011033\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

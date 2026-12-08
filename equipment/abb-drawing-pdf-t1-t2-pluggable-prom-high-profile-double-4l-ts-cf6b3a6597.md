@@ -30,41 +30,44 @@ The supplied configuration is “Drawing PDF T1-T2 Pluggable ProM High Profile D
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 2CTC800015F2900.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F2900.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F2900.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Drawing PDF T1-T2 Pluggable ProM High Profile Double 4L TS reference
+## What the equipment does
 
-ABB Drawing PDF T1-T2 Pluggable ProM High Profile Double 4L TS: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 2CTC800015F2900.PDF.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 2CTC800015F2900.PDF.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 2CTC800015F2900.PDF (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 2CTC800015F2900.PDF.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 2CTC800015F2900.PDF (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “Drawing PDF T1-T2 Pluggable ProM High Profile Double 4L TS”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing PDF T1-T2 Pluggable ProM High Profile Double 4L TS reference for?
+- Match ABB Drawing PDF T1-T2 Pluggable ProM High Profile Double 4L TS and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 2CTC800015F2900.PDF — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “Drawing PDF T1-T2 Pluggable ProM High Profile Double 4L TS”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Drawing PDF T1-T2 Pluggable ProM High Profile Double 4L TS?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Drawing PDF T1-T2 Pluggable ProM High Profile Double 4L TS: 2CTC800015F2900.PDF (PDF).
 
-ABB reference 2CTC800015F2900.PDF. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F2900.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F2900.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800015F2900.PDF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 2CTC800015F2900.PDF.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 2CTC800015F2900.PDF (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing PDF T1-T2 Pluggable ProM High Profile Double 4L TS: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-drawing-pdf-t1-t2-pluggable-prom-high-profile-double-4l-ts-cf6b3a6597/810249ae37eea2dac73e?asset=43eef3f8d0d9956a51b64d8e03b3bb4a50f2e394a8d466f241f6d23e38312262)
+![ABB Drawing PDF T1-T2 Pluggable ProM High Profile Double 4L TS: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/21/211e12a6c4626e9793ec7330b672e2d7814210a040582e9bc608b8a8ee423bb0.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-pdf-t1-t2-pluggable-prom-high-profile-double-4l-ts-cf6b3a6597). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-drawing-pdf-t1-t2-pluggable-prom-high-profile-double-4l-ts-cf6b3a6597)
 
 - 2CTC800015F2900.PDF: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

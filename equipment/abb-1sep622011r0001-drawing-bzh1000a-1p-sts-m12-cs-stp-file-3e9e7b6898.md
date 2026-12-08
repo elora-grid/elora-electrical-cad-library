@@ -30,40 +30,44 @@ Manufacturer reference 9AKK108468A1065 identifies this auxiliary-power reference
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK108468A1065 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1065&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1065&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the 1SEP622011R0001\_drawing\_BZH1000A-1P-STS-M12-CS(STP-file) reference
+## What the equipment does
 
-ABB 1SEP622011R0001\_drawing\_BZH1000A-1P-STS-M12-CS(STP-file): auxiliary-power reference for auxiliary supply or transfer-system arrangement. Manufacturer reference 9AKK108468A1065.
+A power supply turns incoming electrical power into the voltage and form needed by connected equipment.
 
-Use 9AKK108468A1065.stp revision A for the supplied solid assembly in your 3D layout. Match the 1SEP622011R0001\_drawing\_BZH1000A-1P-STS-M12-CS(STP-file) configuration named by ABB.
+Use 9AKK108468A1065.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 9AKK108468A1065.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK108468A1065.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- Distinguish the equipment outline from its electrical single-line or connection diagram. A one-line diagram does not provide cabinet dimensions, access space or cable bending clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 1SEP622011R0001\_drawing\_BZH1000A-1P-STS-M12-CS(STP-file) reference for?
+- Match ABB 1SEP622011R0001\_drawing\_BZH1000A-1P-STS-M12-CS(STP-file) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK108468A1065.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this auxiliary-power reference for auxiliary supply or transfer-system arrangement. Distinguish the equipment outline from its electrical single-line or connection diagram. A one-line diagram does not provide cabinet dimensions, access space or cable bending clearances.
+### Which original files are supplied for 1SEP622011R0001\_drawing\_BZH1000A-1P-STS-M12-CS(STP-file)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 1SEP622011R0001\_drawing\_BZH1000A-1P-STS-M12-CS(STP-file): 9AKK108468A1065.stp (STEP).
 
-ABB reference 9AKK108468A1065. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1065&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1065&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1065&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK108468A1065.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK108468A1065.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB 1SEP622011R0001\_drawing\_BZH1000A-1P-STS-M12-CS(STP-file): drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-1sep622011r0001-drawing-bzh1000a-1p-sts-m12-cs-stp-file-3e9e7b6898/e4b92d1533661fbbecde?asset=e4b92d1533661fbbecde843aa8460c8ab0e32e1bf58d670b20161bf314e50b53&view=thumb&v=ab7db557274830e4)
+![ABB 1SEP622011R0001\_drawing\_BZH1000A-1P-STS-M12-CS(STP-file): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/db/db8c943dc84c99b5e004fd2e0f5bdfc58c90f1d5ef69c4f159901c3d79993f79.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-1sep622011r0001-drawing-bzh1000a-1p-sts-m12-cs-stp-file-3e9e7b6898). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-1sep622011r0001-drawing-bzh1000a-1p-sts-m12-cs-stp-file-3e9e7b6898)
 
 - 9AKK108468A1065.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

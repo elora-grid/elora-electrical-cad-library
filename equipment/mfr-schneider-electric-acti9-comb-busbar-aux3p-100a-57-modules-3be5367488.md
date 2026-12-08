@@ -31,7 +31,7 @@ Use the manufacturer configuration named Acti9 COMB BUSBAR AUX3P 100A 57 MODULES
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADFD0001767\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Acti9 COMB BUSBAR AUX3P 100A 57 MODULES: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-acti9-comb-busbar-aux3p-100a-57-modules-3be5367488/se-41d2d4b23950261a0e6e?asset=c0e7a6357beca3acd0c7e34ec133dc6a2bfe3c6a12d00e26bf88127be86bc424&view=thumb&v=7e29fa7501fe7f1c)
+![Schneider Electric Acti9 COMB BUSBAR AUX3P 100A 57 MODULES: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/81/81693f327d7154af8e21edf16fd86739763b03e6a19a25a6b95b5a4765e593ca.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-acti9-comb-busbar-aux3p-100a-57-modules-3be5367488). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADFD0001767\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADFD0001767\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

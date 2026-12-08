@@ -34,7 +34,7 @@ The supplied configuration is “10LYF679\_27.36”. Keep those frame, mounting 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: F
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -52,38 +52,37 @@ The supplied configuration is “10LYF679\_27.36”. Keep those frame, mounting 
 - Manufacturer reference: 10LYF679\_27.36; 10LYF679 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYF679_27.36&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F))
 - Document revision: F ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYF679_27.36&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=F))
 
-## Using the 10LYF679\_27.36 reference
+## What the equipment does
 
-ABB 10LYF679\_27.36: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 10LYF679\_27.36; 10LYF679.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 10LYF679\_27.36.dwg revision F for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 10LYF679\_27.36.dwg (revision F) to insert the supplied editable drawing into your layout.
 
-Use 10LYF679\_27.36.dwg revision F for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 10LYF679.pdf revision F to read the original manufacturer sheet and its annotations. Use 10LYF679\_27.36.step revision F for the supplied solid assembly in your 3D layout. 10LYF679\_27.36.sat is the manufacturer’s ACIS SAT solid file for “10LYF679\_27.36”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 10LYF679\_27.36.sldprt is the manufacturer’s SOLIDWORKS part file for “10LYF679\_27.36”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 10LYF679\_27.36.dwg (revision F) to insert the supplied editable drawing into your layout. Use 10LYF679\_27.36.dxf (revision F) to insert the supplied editable drawing into your layout. Use 10LYF679.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions. Use 10LYF679\_27.36.step (revision F) to place the original solid geometry in your 3D assembly. Use 10LYF679\_27.36.sat (revision F) to open the manufacturer package and select its exact named drawing. Use 10LYF679\_27.36.sldprt (revision F) to open the manufacturer package and select its exact named drawing. Use 10LYF679\_27.36.dxf (revision F) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “10LYF679\_27.36”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: HORZ TENV 284-6T VECT W/THRU SH. ENCODER DESIGN & COVER.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- 10LYF679\_27.36.step has approximate model bounds of 695 × 433.5 × 520.9 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “10LYF679: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 5 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 10LYF679\_27.36 reference for?
+- Match ABB 10LYF679\_27.36 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 10LYF679\_27.36.dwg — F; 10LYF679\_27.36.dxf — F; 10LYF679.pdf — F; 10LYF679\_27.36.step — F; 10LYF679\_27.36.sat — F; 10LYF679\_27.36.sldprt — F; 10LYF679\_27.36.dxf — F. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “10LYF679\_27.36”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 10LYF679\_27.36?
 
-### Which manufacturer reference identifies this drawing?
+7 inspected originals for ABB 10LYF679\_27.36: 10LYF679\_27.36.dwg (DWG); 10LYF679\_27.36.dxf (DXF); 10LYF679.pdf (PDF); 10LYF679\_27.36.step (STEP); 10LYF679\_27.36.sat (SAT); 10LYF679\_27.36.sldprt (SLDPRT); 10LYF679\_27.36.dxf (DXF).
 
-ABB reference 10LYF679\_27.36; 10LYF679. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=10LYF679_27.36&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=10LYF679\_27.36&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYF679_27.36&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=F)
 
 ## Choosing a file
 
-Use 10LYF679\_27.36.dwg revision F for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 10LYF679.pdf revision F to read the original manufacturer sheet and its annotations. Use 10LYF679\_27.36.step revision F for the supplied solid assembly in your 3D layout. 10LYF679\_27.36.sat is the manufacturer’s ACIS SAT solid file for “10LYF679\_27.36”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 10LYF679\_27.36.sldprt is the manufacturer’s SOLIDWORKS part file for “10LYF679\_27.36”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 10LYF679\_27.36.dwg (revision F) to insert the supplied editable drawing into your layout. Use 10LYF679\_27.36.dxf (revision F) to insert the supplied editable drawing into your layout. Use 10LYF679.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions. Use 10LYF679\_27.36.step (revision F) to place the original solid geometry in your 3D assembly. Use 10LYF679\_27.36.sat (revision F) to open the manufacturer package and select its exact named drawing. Use 10LYF679\_27.36.sldprt (revision F) to open the manufacturer package and select its exact named drawing. Use 10LYF679\_27.36.dxf (revision F) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 10LYF679\_27.36: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-10lyf679-27-36-dwg-2d-autocad-dwg-2000-a2cddff4e8/593cac16566573d7e017?asset=593cac16566573d7e017b25a16b7661547e711f497949a7f7da11a66ebc48218&view=thumb&v=dcdc9f010092f492)
+![ABB 10LYF679\_27.36: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/87/8708cc1ba54642959f7882bab64430957370ccc99bfd1e44b8750d1d7840abbc.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-10lyf679-27-36-dwg-2d-autocad-dwg-2000-a2cddff4e8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -106,7 +105,7 @@ Related GA references provide equipment context; a related category does not est
 - 10LYF679\_27.36.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 10LYF679\_27.36.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 10LYF679\_27.36.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

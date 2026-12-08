@@ -26,29 +26,39 @@ Choose the exact drawing configuration and revision; related files are not inter
 - Available previews: 2 interactive model variants
 - Recorded revisions: 00
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A busbar is a common electrical connection that distributes power to several circuits. Its supports and enclosure keep the conductors in their intended positions.
 
-Inside a switchgear lineup, the incoming breaker can feed busbars that supply the outgoing feeder breakers.
+Use Dimension-Drawing-Distributor-(M10)-3D.STEP to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use Dimension-Drawing-Distributor-(M10)-3D.STEP to place the original solid geometry in your 3D assembly. Use Lynx-Distributor-(stp).STEP to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Victron Energy Lynx Distributor and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for Lynx Distributor?
+
+2 inspected originals for Victron Energy Lynx Distributor: Dimension-Drawing-Distributor-(M10)-3D.STEP (STEP); Lynx-Distributor-(stp).STEP (STEP).
+
+### Where did these Victron Energy files come from?
+
+Victron Energy supplied the original files through https://www.victronenergy.com/dc-distribution-systems/lynx-distributor. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Victron Energy official source](https://www.victronenergy.com/dc-distribution-systems/lynx-distributor)
 
 ## Choosing a file
 
-This is Victron Energy's Lynx Distributor collection. Select the model or accessory named in each file, rather than choosing solely by format.
-Available here: STEP. The individual filenames above distinguish the supplied variants.
+Use Dimension-Drawing-Distributor-(M10)-3D.STEP to place the original solid geometry in your 3D assembly. Use Lynx-Distributor-(stp).STEP to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![Victron Energy Lynx Distributor: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/victron-energy-lynx-distributor/victron-energy-dimension-drawing-distributor-m10-3d-step?asset=40597c9e7da8bad6e51e8608a3dc8b838b637f5046f1bc12fddfe0ba275eef51&view=thumb&v=7652c6d756700337)
+![Victron Energy Lynx Distributor: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/81/811d4f886d56686bdb7a07baac99daa07a5d91cb79ff25010e67a3c1c702e378.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-lynx-distributor). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -68,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Dimension-Drawing-Distributor-(M10)-3D.STEP: public (public\_original); delivered format STEP, contained formats STEP.
 - Lynx-Distributor-(stp).STEP: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

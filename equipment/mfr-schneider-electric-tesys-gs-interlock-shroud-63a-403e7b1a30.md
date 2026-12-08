@@ -31,7 +31,7 @@ Use the manufacturer configuration named TeSys GS - INTERLOCK SHROUD 63A.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0003817\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys GS - INTERLOCK SHROUD 63A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-gs-interlock-shroud-63a-403e7b1a30/se-847a9bebf5a2ea7b448a?asset=dc00c7b6f0f9596b31025e41a7f34b2b56a10c9d5392c72f05246c8d5cb8404c&view=thumb&v=8d7581df5c340ea8)
+![Schneider Electric TeSys GS - INTERLOCK SHROUD 63A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/63/63e476beef0c0daf77fab38cfa77a27d49d08e410fad96ce4337218132a6bde0.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-gs-interlock-shroud-63a-403e7b1a30). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0003817\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0003817\_3D-simplified.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

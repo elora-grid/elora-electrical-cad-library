@@ -30,42 +30,44 @@ The supplied configuration is “Circuit diagram for transfer switching - ABB XT
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK106103A3905 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A3905&LanguageCode=pl&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A3905&LanguageCode=pl&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the Circuit diagram for transfer switching - ABB XT2/XT4 - 3 apparatus reference
+## What the equipment does
 
-ABB Circuit diagram for transfer switching - ABB XT2/XT4 - 3 apparatus: electrical connection diagram for breaker compartment and mounting interfaces. Use this sheet for circuit connections rather than a physical GA footprint.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use ABB\_SZR\_3xXT2\_XT4.dwg revision - for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use ABB\_SZR\_3xXT2\_XT4.dwg (revision -) to insert the supplied editable drawing into your layout.
 
-Use ABB\_SZR\_3xXT2\_XT4.dwg revision - for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use ABB\_SZR\_3xXT2\_XT4.dwg (revision -) to insert the supplied editable drawing into your layout. Use ABB\_SZR\_3xXT2\_XT4.dxf (revision -) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “Circuit diagram for transfer switching - ABB XT2/XT4 - 3 apparatus”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Circuit diagram for transfer switching - ABB XT2/XT4 - 3 apparatus reference for?
+- Match ABB Circuit diagram for transfer switching - ABB XT2/XT4 - 3 apparatus and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: ABB\_SZR\_3xXT2\_XT4.dwg — -; ABB\_SZR\_3xXT2\_XT4.dxf — -. Use Documentation & sources to check for a newer issue.
 
-Use this electrical connection diagram for breaker compartment and mounting interfaces. The supplied configuration is “Circuit diagram for transfer switching - ABB XT2/XT4 - 3 apparatus”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Circuit diagram for transfer switching - ABB XT2/XT4 - 3 apparatus?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB Circuit diagram for transfer switching - ABB XT2/XT4 - 3 apparatus: ABB\_SZR\_3xXT2\_XT4.dwg (DWG); ABB\_SZR\_3xXT2\_XT4.dxf (DXF).
 
-ABB reference 9AKK106103A3905. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A3905&LanguageCode=pl&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A3905&LanguageCode=pl&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106103A3905&LanguageCode=pl&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use ABB\_SZR\_3xXT2\_XT4.dwg revision - for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use ABB\_SZR\_3xXT2\_XT4.dwg (revision -) to insert the supplied editable drawing into your layout. Use ABB\_SZR\_3xXT2\_XT4.dxf (revision -) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB Circuit diagram for transfer switching - ABB XT2/XT4 - 3 apparatus: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-circuit-diagram-for-transfer-switching-abb-xt2-xt4-3-apparatus-7ca98c80e0/5739392714c394de8777?asset=5739392714c394de8777b7da204f76165cb6b7603f92348e2d338ec12835bcb6)
+![ABB Circuit diagram for transfer switching - ABB XT2/XT4 - 3 apparatus: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a2/a2bc3e2a002ba7873b6aab1d0901ec6a972ce4196712a1f724a12b9c046be7f9.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-circuit-diagram-for-transfer-switching-abb-xt2-xt4-3-apparatus-7ca98c80e0). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - ABB\_SZR\_3xXT2\_XT4.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - ABB\_SZR\_3xXT2\_XT4.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

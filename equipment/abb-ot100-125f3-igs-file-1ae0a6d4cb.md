@@ -33,7 +33,7 @@ The supplied configuration is “OT100-125F3”. Keep those frame, mounting and 
 - Available previews: 1 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -41,35 +41,37 @@ The supplied configuration is “OT100-125F3”. Keep those frame, mounting and 
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT100-125F3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Model envelope: OT100-125F3.IGS.stp: 70 × 100 × 74 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT100-125F3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the OT100-125F3 reference
+## What the equipment does
 
-ABB OT100-125F3: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OT100-125F3.IGS.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OT100-125F3.IGS.stp revision - for the supplied solid assembly in your 3D layout. Match the OT100-125F3, igs-file configuration named by ABB.
+Use OT100-125F3.IGS.stp (revision -) to place the original solid geometry in your 3D assembly.
 
-Use OT100-125F3.IGS.stp revision - for the supplied solid assembly in your 3D layout.
+Use OT100-125F3.IGS.stp (revision -) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OT100-125F3”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- OT100-125F3.IGS.stp has approximate model bounds of 70 × 100 × 74 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OT100-125F3 reference for?
+- Match ABB 1SCA105004R1001, 1SCA105033R1001 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: OT100-125F3.IGS.stp — -. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OT100-125F3”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OT100-125F3?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OT100-125F3: OT100-125F3.IGS.stp (STEP).
 
-ABB reference OT100-125F3.IGS. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OT100-125F3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OT100-125F3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OT100-125F3.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use OT100-125F3.IGS.stp revision - for the supplied solid assembly in your 3D layout.
+Use OT100-125F3.IGS.stp (revision -) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OT100-125F3: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ot100-125f3-igs-file-1ae0a6d4cb/600c7b4ceda0e3ed0ceb?asset=600c7b4ceda0e3ed0ceba3c5ea29032c44c7cff025d771f0804594303286a596&view=thumb&v=c2c7c114b85927e8)
+![ABB OT100-125F3: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a4/a4bd450c9ab9da0ddd57339b4ba78740c41f5ae0d476bd996390a5f18bb497b6.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ot100-125f3-igs-file-1ae0a6d4cb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ot100-125f3-igs-file-1ae0a6d4cb)
 
 - OT100-125F3.IGS.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

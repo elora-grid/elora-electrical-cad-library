@@ -31,7 +31,7 @@ Use the manufacturer configuration named 440PAALS11C Limit Switch.
 - Available previews: 2 drawing previews; 2 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Preview
 
-![Allen-Bradley 440PAALS11C Limit Switch: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-440paals11c-limit-switch-ad432165e5/nhp-189037?asset=4295f6a5950e2533bb4e7649409bbd42775989bc69bc31437116525025e1aab1&view=thumb&v=da593f156e2f00e3)
+![Allen-Bradley 440PAALS11C Limit Switch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ed/edee2cd56c23dee0b3e30aae18125b854ee5a5b8e4a71dd68858d9376b1d60fb.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-440paals11c-limit-switch-ad432165e5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-440paals11c-limit-switch-ad432165e5)
 
 - 440PAALS11C-Limit-Switch-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

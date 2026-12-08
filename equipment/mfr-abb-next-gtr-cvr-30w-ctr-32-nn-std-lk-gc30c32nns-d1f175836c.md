@@ -32,7 +32,7 @@ CAD model
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB NEXT GTR CVR 30W CTR 32 NN STD LK - GC30C32NNS: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-next-gtr-cvr-30w-ctr-32-nn-std-lk-gc30c32nns-d1f175836c/abb-f486a9e54919286584d4?asset=5fcf8ba13037d2c726bf29cb9b068e282f47aa455150d80cba679a0feda03098&view=thumb&v=97df744c0312ff1b)
+![ABB NEXT GTR CVR 30W CTR 32 NN STD LK - GC30C32NNS: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a9/a96ffcf3abb8ba9e8b599f30c1a7a4264f207224777748d4511780beddd45c08.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-gtr-cvr-30w-ctr-32-nn-std-lk-gc30c32nns-d1f175836c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-next-gtr-cvr-30w-ctr-32-nn-std-lk-gc30c32nns-d1f175836c)
 
 - 1SQC900365D0201.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

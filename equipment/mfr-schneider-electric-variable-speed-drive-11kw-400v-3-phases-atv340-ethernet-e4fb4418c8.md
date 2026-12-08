@@ -31,7 +31,7 @@ Use the manufacturer configuration named Variable speed drive - 11kW- 400V 3 pha
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use mcadid0005958\_3d-simplified\_2D-front.dxf (revision 1.0) to insert the supp
 
 ## Preview
 
-![Schneider Electric Variable speed drive - 11kW- 400V 3 phases - ATV340 Ethernet: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-variable-speed-drive-11kw-400v-3-phases-atv340-ethernet-e4fb4418c8/se-6e316da6f4125958d204?asset=89e78016acf9ee2fd0f9bd27941222e7520858f57d01ecfc82b36281f761dcde&view=thumb&v=9ad2bc68395b7359)
+![Schneider Electric Variable speed drive - 11kW- 400V 3 phases - ATV340 Ethernet: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bf/bf8c018e4147491ac5784fad2054bc7931be538c84101bdcc319ba80ede6d0bc.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-variable-speed-drive-11kw-400v-3-phases-atv340-ethernet-e4fb4418c8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - mcadid0005958\_3d-simplified\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0005958\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -38,7 +38,7 @@ The supplied configuration is “37LYJ838\_17.89”. Keep those frame, mounting 
 - Available previews: 3 drawing previews; 2 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,42 +63,37 @@ The supplied configuration is “37LYJ838\_17.89”. Keep those frame, mounting 
 - Manufacturer reference: 37LYJ838\_19.01; 37LYJ838 ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_19.01&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_19.01&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=B))
 
-## Using the 37LYJ838\_17.89 reference
+## What the equipment does
 
-ABB 37LYJ838\_17.89: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 37LYJ838\_17.89; 37LYJ838.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 37LYJ838\_17.89.dwg revision B for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 37LYJ838\_17.89.dwg (revision B) to insert the supplied editable drawing into your layout.
 
-Use 37LYJ838\_17.89.dwg revision B for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 37LYJ838.pdf revision B to read the original manufacturer sheet and its annotations. Use 37LYJ838\_17.89.step revision B for the supplied solid assembly in your 3D layout. Use 37LYJ838\_20.51.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 37LYJ838\_20.52.step revision B for the supplied solid assembly in your 3D layout. Match the 37LYJ838\_20.52.STEP: 3D STEP configuration named by ABB. 37LYJ838\_17.89.sldprt is the manufacturer’s SOLIDWORKS part file for “37LYJ838\_17.89”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 37LYJ838\_19.01.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. Use 37LYJ838\_19.01.step revision B for the supplied solid assembly in your 3D layout. Match the 37LYJ838\_19.01.IGS: 3D IGES configuration named by ABB. 37LYJ838\_19.01.sldprt is the manufacturer’s SOLIDWORKS part file for “37LYJ838\_19.01”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. Use 37LYJ838\_19.01.step revision B for the supplied solid assembly in your 3D layout. Match the 37LYJ838\_19.01.sldprt: 3D SOLIDWORKS 2012 configuration named by ABB.
+Use 37LYJ838\_17.89.dwg (revision B) to insert the supplied editable drawing into your layout. Use 37LYJ838.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions. Use 37LYJ838\_17.89.step (revision B) to place the original solid geometry in your 3D assembly. Use 37LYJ838\_20.51.dxf (revision B) to insert the supplied editable drawing into your layout. Use 37LYJ838\_20.52.step (revision B) to place the original solid geometry in your 3D assembly. Use 37LYJ838\_17.89.sldprt (revision B) to open the manufacturer package and select its exact named drawing. Use 37LYJ838\_19.01.igs (revision B) to place the original solid geometry in your 3D assembly. Use 37LYJ838\_19.01.step (revision B) to place the original solid geometry in your 3D assembly. Use 37LYJ838\_19.01.sldprt (revision B) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “37LYJ838\_17.89”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: HOR 213-5T TEFC M, AEGIS INT SHAFT GND.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- 37LYJ838\_17.89.step has approximate model bounds of 454.4 × 309.1 × 331.7 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “37LYJ838\_20.51”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The supplied configuration is “37LYJ838\_20.52”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 37LYJ838\_20.52.step has approximate model bounds of 521.4 × 311.8 × 332.3 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “37LYJ838: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The supplied configuration is “37LYJ838\_19.01”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 8 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 37LYJ838\_17.89 reference for?
+- Match ABB 37LYJ838\_17.89 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 37LYJ838\_17.89.dwg — B; 37LYJ838.pdf — B; 37LYJ838\_17.89.step — B; 37LYJ838\_20.51.dxf — B; 37LYJ838\_20.52.step — B; 37LYJ838\_17.89.sldprt — B; 37LYJ838\_19.01.igs — B; 37LYJ838\_19.01.step — B; 37LYJ838\_19.01.sldprt — B. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “37LYJ838\_17.89”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 37LYJ838\_17.89?
 
-### Which manufacturer reference identifies this drawing?
+9 inspected originals for ABB 37LYJ838\_17.89: 37LYJ838\_17.89.dwg (DWG); 37LYJ838.pdf (PDF); 37LYJ838\_17.89.step (STEP); 37LYJ838\_20.51.dxf (DXF); 37LYJ838\_20.52.step (STEP); 37LYJ838\_17.89.sldprt (SLDPRT); 37LYJ838\_19.01.igs (IGS); 37LYJ838\_19.01.step (STEP); 37LYJ838\_19.01.sldprt (SLDPRT).
 
-ABB reference 37LYJ838\_17.89; 37LYJ838. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_17.89&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838\_17.89&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=37LYJ838_17.89&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 37LYJ838\_17.89.dwg revision B for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 37LYJ838.pdf revision B to read the original manufacturer sheet and its annotations. Use 37LYJ838\_17.89.step revision B for the supplied solid assembly in your 3D layout. Use 37LYJ838\_20.51.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 37LYJ838\_20.52.step revision B for the supplied solid assembly in your 3D layout. Match the 37LYJ838\_20.52.STEP: 3D STEP configuration named by ABB. 37LYJ838\_17.89.sldprt is the manufacturer’s SOLIDWORKS part file for “37LYJ838\_17.89”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 37LYJ838\_19.01.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. Use 37LYJ838\_19.01.step revision B for the supplied solid assembly in your 3D layout. Match the 37LYJ838\_19.01.IGS: 3D IGES configuration named by ABB. 37LYJ838\_19.01.sldprt is the manufacturer’s SOLIDWORKS part file for “37LYJ838\_19.01”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. Use 37LYJ838\_19.01.step revision B for the supplied solid assembly in your 3D layout. Match the 37LYJ838\_19.01.sldprt: 3D SOLIDWORKS 2012 configuration named by ABB.
+Use 37LYJ838\_17.89.dwg (revision B) to insert the supplied editable drawing into your layout. Use 37LYJ838.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions. Use 37LYJ838\_17.89.step (revision B) to place the original solid geometry in your 3D assembly. Use 37LYJ838\_20.51.dxf (revision B) to insert the supplied editable drawing into your layout. Use 37LYJ838\_20.52.step (revision B) to place the original solid geometry in your 3D assembly. Use 37LYJ838\_17.89.sldprt (revision B) to open the manufacturer package and select its exact named drawing. Use 37LYJ838\_19.01.igs (revision B) to place the original solid geometry in your 3D assembly. Use 37LYJ838\_19.01.step (revision B) to place the original solid geometry in your 3D assembly. Use 37LYJ838\_19.01.sldprt (revision B) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 37LYJ838\_17.89: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60/e853928bc6d04489c77f?asset=e853928bc6d04489c77f4a8db6ad8171fce33e88169f6deb7f47586e41887492&view=thumb&v=c52f296de62b7ceb)
+![ABB 37LYJ838\_17.89: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2b/2b40d9719b067e18f018335907b8ae070aea7124aed2096597b49dfb95ae90ee.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-37lyj838-17-89-dwg-2d-autocad-dwg-2000-f737de3d60). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -123,7 +118,7 @@ Related GA references provide equipment context; a related category does not est
 - 37LYJ838\_19.01.igs: public (public\_original); delivered format IGS, contained formats IGES.
 - 37LYJ838\_19.01.step: public (public\_original); delivered format STEP, contained formats STEP.
 - 37LYJ838\_19.01.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

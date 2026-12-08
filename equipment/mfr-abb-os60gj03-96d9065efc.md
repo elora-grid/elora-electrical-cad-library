@@ -33,7 +33,7 @@ OS60GJ03, OS60GJ03P, dxf-file, 1SCC301790F0001
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use 1SCC301790F0001.dxf (revision A) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB OS60GJ03: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os60gj03-96d9065efc/abb-088f90d8f47f92f31748?asset=c5668aac86971b1a017302bae9fe14f8e4869dd9667eac92c6594d1b0e40655c&view=thumb&v=7b09eca725122801)
+![ABB OS60GJ03: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/68/68726f4c738d189a069e7dc157662ec4cf82b9b15b6659ee4cd98f183a331a1f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os60gj03-96d9065efc). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SCC301790F0001.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - OS60GJ03.IGS.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

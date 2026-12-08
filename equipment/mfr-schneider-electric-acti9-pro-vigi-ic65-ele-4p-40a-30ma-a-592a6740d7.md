@@ -32,7 +32,7 @@ Use the manufacturer configuration named Acti9 Pro Vigi iC65 ELE 4P 40A 30mA A.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use SB115462\_3D-simplified\_2D-front.dxf (revision 1.0) to insert the supplied 
 
 ## Preview
 
-![Schneider Electric Acti9 Pro Vigi iC65 ELE 4P 40A 30mA A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-acti9-pro-vigi-ic65-ele-4p-40a-30ma-a-592a6740d7/se-f98b20eebac64e2c7a22?asset=a5b65d8dbb633732b84ef32ee8d5d7023f0f9780bc23116a50bccd278f0eaa3d&view=thumb&v=8e0950f276f3f6bc)
+![Schneider Electric Acti9 Pro Vigi iC65 ELE 4P 40A 30mA A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cc/cc9fb991585e6def37fb20dfc2824e60ca3262e34ca58b83591a698529fcc1f3.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-acti9-pro-vigi-ic65-ele-4p-40a-30ma-a-592a6740d7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SB115462\_3D-simplified\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - SB115462\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

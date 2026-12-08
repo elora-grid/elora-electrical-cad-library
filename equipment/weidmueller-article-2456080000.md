@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A normally open contact has a gap in the drawing's defined normal state. Operating the device closes that gap so the connected control circuit can conduct.
 
-In a switchroom fan starter, pressing a start button can close a normally open contact and send a start request.
+2456080000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2456080000\_back.DWG, 2456080000\_bottom.DWG, 2456080000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to ACT20X-2HDI-2SDO-RNO-P — Input isolator / Signal converter/insulator, Ex-input: NAMUR sensor/switch, Safe-output: relay, normally open contact, 2-channel, Input: EX, Pulse, Output: Pulse before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2456080000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2456080000\_back.DWG, 2456080000\_bottom.DWG, 2456080000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to ACT20X-2HDI-2SDO-RNO-P — Input isolator / Signal converter/insulator, Ex-input: NAMUR sensor/switch, Safe-output: relay, normally open contact, 2-channel, Input: EX, Pulse, Output: Pulse before placing it. 2456080000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2456080000\_back.DXF, 2456080000\_bottom.DXF, 2456080000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to ACT20X-2HDI-2SDO-RNO-P — Input isolator / Signal converter/insulator, Ex-input: NAMUR sensor/switch, Safe-output: relay, normally open contact, 2-channel, Input: EX, Pulse, Output: Pulse before placing it. Use 2456170000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2456170000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2456080000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for ACT20X-2HDI-2SDO-RNO-P — Input isolator / Signal converter/insulator, Ex-input: NAMUR sensor/switch, Safe-output: relay, NO contact, 2-channel, Input: EX, Pulse, Output: Pulse?
+
+3 inspected originals for Weidmüller ACT20X-2HDI-2SDO-RNO-P — Input isolator / Signal converter/insulator, Ex-input: NAMUR sensor/switch, Safe-output: relay, NO contact, 2-channel, Input: EX, Pulse, Output: Pulse: 2456080000\_DWG.zip (ZIP); 2456080000\_DXF.zip (ZIP); 2456170000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/act20x-2hdi-2sdo-rno-p/p/2456080000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/act20x-2hdi-2sdo-rno-p/p/2456080000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2456080000. The files above belong to Weidmüller's ACT20X-2HDI-2SDO-RNO-P — Input isolator / Signal converter/insulator, Ex-input: NAMUR sensor/switch, Safe-output: relay, NO contact, 2-channel, Input: EX, Pulse, Output: Pulse resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2456080000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2456080000\_back.DWG, 2456080000\_bottom.DWG, 2456080000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to ACT20X-2HDI-2SDO-RNO-P — Input isolator / Signal converter/insulator, Ex-input: NAMUR sensor/switch, Safe-output: relay, NO contact, 2-channel, Input: EX, Pulse, Output: Pulse before placing it. 2456080000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2456080000\_back.DXF, 2456080000\_bottom.DXF, 2456080000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to ACT20X-2HDI-2SDO-RNO-P — Input isolator / Signal converter/insulator, Ex-input: NAMUR sensor/switch, Safe-output: relay, NO contact, 2-channel, Input: EX, Pulse, Output: Pulse before placing it. Use 2456170000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2456170000.stp.
 
 ## Preview
 
-![Weidmüller ACT20X-2HDI-2SDO-RNO-P — Input isolator / Signal converter/insulator, Ex-input: NAMUR sensor/switch, Safe-output: relay, NO contact, 2-channel, Input: EX, Pulse, Output: Pulse: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2456080000/native-21946a73ac4d32876ec635e4-zip?asset=a3be0f1423a665ab260eeff0ea2d3491e995c27e684924b09628a26a23d61a68)
+![Weidmüller ACT20X-2HDI-2SDO-RNO-P — Input isolator / Signal converter/insulator, Ex-input: NAMUR sensor/switch, Safe-output: relay, NO contact, 2-channel, Input: EX, Pulse, Output: Pulse: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d3/d3f14701ce0fe031ff559e44a4b63084c07b19f1e122cf6ac6dc24664c633bb3.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2456080000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2456080000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2456080000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2456170000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

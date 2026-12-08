@@ -26,41 +26,35 @@ The exact supplied files are ZP 2 asm.STEP, ZP2.dwg. Use STEP for placing the en
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-For a layout that specifies ZP 2, place its STEP model beside the other equipment and check cover access before committing the mounting position. Use the matching DWG when preparing the panel elevation.
+ZP 2.zip is the original Abtech archive. Open ZP 2 asm.STEP inside it to place the original solid geometry in your 3D assembly.
 
-The exact supplied files are ZP 2 asm.STEP, ZP2.dwg. Use STEP for placing the enclosure in a 3D layout and DWG for a 2D drawing. Keep the manufacturer model suffix when comparing it with another size in the same range.
+ZP 2.zip is the original Abtech archive. Open ZP 2 asm.STEP inside it to place the original solid geometry in your 3D assembly. zp\_2d.zip is the original Abtech archive. Open ZP2.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the ZP 2 size and suffix to the selected Abtech enclosure or accessory.
-- Find ZP 2 asm.STEP in the archive path shown above.
-- Check cable-entry locations, mounting features and cover access against the selected product documentation.
-- Confirm material and any hazardous-area approval from the selected product documentation; the CAD filename does not establish these.
+- Match Abtech Abtech ZP 2 enclosure CAD files and the exact source filename shown above.
+- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
 
-### Which CAD formats are available for ZP 2?
+### Which original files are supplied for Abtech ZP 2 enclosure CAD files?
 
-This page lists STEP and DWG geometry. The exact native filenames are ZP 2 asm.STEP, ZP2.dwg. Downloads retain the original manufacturer ZIPs.
+2 inspected originals for Abtech Abtech ZP 2 enclosure CAD files: ZP 2.zip (ZIP); zp\_2d.zip (ZIP).
 
-### Does the ZP 2 CAD file establish an enclosure approval?
+### Where did these Abtech files come from?
 
-The geometry helps with placement and mounting coordination. Material, environmental rating and any hazardous-area certification belong to the selected product documentation and configuration.
-
-### How do I find the ZP 2 drawing inside the download?
-
-Use the exact archive path printed under each download. A 2D range archive can include other enclosure sizes; a 3D archive can contain the selected assembly. This page keeps the matching model filenames together.
+Abtech supplied the original files through https://www.abtech-inc.com/resources/cad-2d-3d. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Abtech official source](https://www.abtech-inc.com/resources/cad-2d-3d)
 
 ## Choosing a file
 
-The exact supplied files are ZP 2 asm.STEP, ZP2.dwg. Use STEP for placing the enclosure in a 3D layout and DWG for a 2D drawing. Keep the manufacturer model suffix when comparing it with another size in the same range.
+ZP 2.zip is the original Abtech archive. Open ZP 2 asm.STEP inside it to place the original solid geometry in your 3D assembly. zp\_2d.zip is the original Abtech archive. Open ZP2.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -71,7 +65,7 @@ The exact supplied files are ZP 2 asm.STEP, ZP2.dwg. Use STEP for placing the en
 
 ## Preview
 
-![Abtech Abtech ZP 2 enclosure CAD files: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/drawing-zp-2-asm-09deb718226e/reviewed-220116061d0767551151?asset=ccc498503ab5833b05f3833e094ad9bf10375eb6b01ca985d2d6cf5cc9f7e9a5-02c46be1c28980d3&view=thumb&v=b5be8ed178218d8e)
+![Abtech Abtech ZP 2 enclosure CAD files: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ad/adc7b1b2745adfaa0da60d0330db9fd001e092783120b5efa63d23bb8ae65cf9.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/drawing-zp-2-asm-09deb718226e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,31 +79,13 @@ The exact supplied files are ZP 2 asm.STEP, ZP2.dwg. Use STEP for placing the en
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### ZP 2 asm.STEP
-
-- Format: STEP
-- Original bytes: 2555654
-- Original SHA-256: 618ab625b4ade86cc7660365895d04d1261cc2efaf389eaed28988d670794308
-- Containing archive SHA-256: ccc498503ab5833b05f3833e094ad9bf10375eb6b01ca985d2d6cf5cc9f7e9a5
-- [Original publisher source](https://www.abtech-inc.com/downloads/447/ZP%202.zip)
-
-### ZP2.dwg
-
-- Format: DWG
-- Original bytes: 43792
-- Original SHA-256: 6f9b716d0285703304e99a7a22f6acb05b5dca9ea4c1ba0641cfb8da3661a98a
-- Containing archive SHA-256: a370a89a2f4cbec84763c6c1ce74da54c105033038eedd3021468b000191f782
-- [Original publisher source](https://www.abtech-inc.com/downloads/130/zp_2d.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-zp-2-asm-09deb718226e)
 
 - ZP 2.zip: public (public\_original); delivered format ZIP, contained formats STEP.
 - zp\_2d.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named Spring terminal, Feed through, orange, 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPE0010538\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Spring terminal, Feed through, orange, 2pts, 4mm²: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-spring-terminal-feed-through-orange-2pts-4mm-0488b31ec4/se-25d3b73c573b5cbdc622?asset=e1238eca2b5f3e32344588b360d0c77ce5c6e45f2bd9bcf0cc787233b19b0293&view=thumb&v=a27ccdad21f0cc6d)
+![Schneider Electric Spring terminal, Feed through, orange, 2pts, 4mm²: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e5/e57deacf85b0151fe53ac4fb857f218e3fc819cb91d7ece6aca528b7c7408f6e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-spring-terminal-feed-through-orange-2pts-4mm-0488b31ec4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0010538\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0010538\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

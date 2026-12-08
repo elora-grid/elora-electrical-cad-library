@@ -27,7 +27,7 @@ HD Hyundai Electric HGN air circuit breaker withdrawable: use the manufacturer f
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-16
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -37,32 +37,25 @@ HD Hyundai Electric HGN air circuit breaker withdrawable: use the manufacturer f
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-For HD Hyundai Electric HGN air circuit breaker withdrawable, use this source to check the selected switching device against the panel mounting arrangement. Choose the exact model before transferring dimensions into the project layout.
-
-HD Hyundai Electric HGN air circuit breaker withdrawable: check fixed or withdrawable mounting; terminal orientation and pole configuration; handle, cradle and accessory envelopes. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
+Manufacturer lists 2D CAD and 3D STP drawing sets dated 2026-09-08.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Identify the exact HD Hyundai Electric family, model and revision.
-- Check fixed or withdrawable mounting against the selected original.
-- Check terminal orientation and pole configuration against the selected original.
-- Check handle, cradle and accessory envelopes against the selected original.
-- Confirm dimensional units, regional version and manufacturer installation requirements.
+- Match HD Hyundai Electric HD Hyundai Electric HGN air circuit breaker withdrawable and the exact source filename shown above.
+- The source was checked on 2026-11-16. Use Documentation & sources to check for a newer issue.
 
-### What is verified on this page?
+### Which original files are supplied for HD Hyundai Electric HGN air circuit breaker withdrawable?
 
-HD Hyundai Electric is the recorded source. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
+0 inspected originals for HD Hyundai Electric HD Hyundai Electric HGN air circuit breaker withdrawable: .
 
-### Does this cover every manufacturer model?
+### Where did these HD Hyundai Electric files come from?
 
-No. This entry identifies a specific source collection, family or project route. It does not establish full SKU, configuration or regional coverage.
+HD Hyundai Electric supplied the original files through https://www.hd-hyundaielectric.com/elect/m/en/customer/download.jsp. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [HD Hyundai Electric official source](https://www.hd-hyundaielectric.com/elect/m/en/customer/download.jsp)
 
 ## Choosing a file
-
-HD Hyundai Electric HGN air circuit breaker withdrawable: check fixed or withdrawable mounting; terminal orientation and pole configuration; handle, cradle and accessory envelopes. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
 
 ## Equipment references and drawing guides
 
@@ -76,7 +69,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/market-hd-hyundai-electric-hgn-air-circuit-breaker-withdrawable)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

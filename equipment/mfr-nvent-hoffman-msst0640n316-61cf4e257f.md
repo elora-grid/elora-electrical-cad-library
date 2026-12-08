@@ -31,7 +31,7 @@ Use the manufacturer configuration named MSST0640N316.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Use nVent-HOFFMAN-MSST0640N316-2D-CAD-Block.dxf to insert the supplied editable 
 
 ## Preview
 
-![nVent HOFFMAN MSST0640N316: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-hoffman-msst0640n316-61cf4e257f/nhp-204862?asset=cfbf6f69ecaf0e68118bb106370b8664c7d8c994d11ad91a985333d9bfeee004&view=thumb&v=a2904f96b5103330)
+![nVent HOFFMAN MSST0640N316: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fa/fa14732e3a5074f024aebb1a123c1bb1cf2df85633199db93b2ec3c41a37b624.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-msst0640n316-61cf4e257f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 
 - nVent-HOFFMAN-MSST0640N316-2D-CAD-Block.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - nVent-HOFFMAN-MSST0640N316-3D-CAD-Block.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

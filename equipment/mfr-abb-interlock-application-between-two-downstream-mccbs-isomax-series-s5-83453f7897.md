@@ -29,7 +29,7 @@ Use the manufacturer configuration named Interlock application between two downs
 - Available previews: 1 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use ITSCE-601812661.dxf (revision E) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB Interlock application between two downstream MCCBs Isomax series S5: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-interlock-application-between-two-downstream-mccbs-isomax-series-s5-83453f7897/abb-243f8c45d20c40a2a464?asset=2cec3e29cabc572350a5b8b36731a6147600826302f3e1285ec168180d4c277e)
+![ABB Interlock application between two downstream MCCBs Isomax series S5: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/42/42cb4964ca1719e3b7b81600ac5d65bb857285e22d585ec03c2880b9d427f31b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-interlock-application-between-two-downstream-mccbs-isomax-series-s5-83453f7897). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-interlock-application-between-two-downstream-mccbs-isomax-series-s5-83453f7897)
 
 - ITSCE-601812661.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

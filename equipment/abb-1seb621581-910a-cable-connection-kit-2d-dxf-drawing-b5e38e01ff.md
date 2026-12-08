@@ -30,40 +30,44 @@ Manufacturer reference 9AKK107991A0754 identifies this connection-hardware refer
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK107991A0754 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A0754&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A0754&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the 1SEB621581\_910A Cable connection kit 2D DXF drawing reference
+## What the equipment does
 
-ABB 1SEB621581\_910A Cable connection kit 2D DXF drawing: connection-hardware reference for terminal and conductor routing. Manufacturer reference 9AKK107991A0754.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-Use 1seb621581\_dxf.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1seb621581\_dxf.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-Use 1seb621581\_dxf.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1seb621581\_dxf.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 1SEB621581\_910A Cable connection kit 2D DXF drawing reference for?
+- Match ABB 1SEB621581\_910A Cable connection kit 2D DXF drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1seb621581\_dxf.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this connection-hardware reference for terminal and conductor routing. Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+### Which original files are supplied for 1SEB621581\_910A Cable connection kit 2D DXF drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 1SEB621581\_910A Cable connection kit 2D DXF drawing: 1seb621581\_dxf.dxf (DXF).
 
-ABB reference 9AKK107991A0754. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A0754&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A0754&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A0754&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1seb621581\_dxf.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1seb621581\_dxf.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 1SEB621581\_910A Cable connection kit 2D DXF drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-1seb621581-910a-cable-connection-kit-2d-dxf-drawing-b5e38e01ff/3ce401a23677e9e4b71b?asset=3ce401a23677e9e4b71b1b5c197ccd4534eafeb62aa4c88b866d11b66aa13b5d)
+![ABB 1SEB621581\_910A Cable connection kit 2D DXF drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c7/c71509d742975c55487884c5ac51c247855a63ec9b47e8bdda21289f8a387562.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-1seb621581-910a-cable-connection-kit-2d-dxf-drawing-b5e38e01ff). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-1seb621581-910a-cable-connection-kit-2d-dxf-drawing-b5e38e01ff)
 
 - 1seb621581\_dxf.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

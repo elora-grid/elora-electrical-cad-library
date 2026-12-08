@@ -34,7 +34,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 2 drawing previews; 2 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -50,23 +50,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 An inverter-charger can turn battery electricity into AC power for loads and use an AC supply to recharge the battery.
 
-In a microgrid, it can supply AC loads from stored energy, then recharge the battery when the generator is running.
+Use MultiPlus-II 24/5000/120-50 230 V enclosure, SN HQ2446 onward to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use MultiPlus-II 24/5000/120-50 230 V enclosure, SN HQ2446 onward to place the original solid geometry in your 3D assembly. Use MultiPlus-II 24 V 5 kVA 230 V enclosure, original version to place the original solid geometry in your 3D assembly. Use MultiPlus-II 24/5000/120-50 230 V dimension drawing, Rev01, SN HQ2446 onward to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1. Use MultiPlus-II 24 V 5 kVA 230 V dimension drawing, Rev00 to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Victron Energy PMP242505010 and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for PMP242505010 — MultiPlus-II 24/5000/120-50 230V?
+
+4 inspected originals for Victron Energy PMP242505010 — MultiPlus-II 24/5000/120-50 230V: MultiPlus-II 24/5000/120-50 230 V enclosure, SN HQ2446 onward (STEP); MultiPlus-II 24 V 5 kVA 230 V enclosure, original version (STEP); MultiPlus-II 24/5000/120-50 230 V dimension drawing, Rev01, SN HQ2446 onward (PDF); MultiPlus-II 24 V 5 kVA 230 V dimension drawing, Rev00 (PDF).
+
+### Where did these Victron Energy files come from?
+
+Victron Energy supplied the original files through https://www.victronenergy.com/inverters-chargers/multiplus-ii. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Victron Energy official source](https://www.victronenergy.com/inverters-chargers/multiplus-ii)
 
 ## Choosing a file
 
-Start with PMP242505010. The files above belong to Victron Energy's PMP242505010 — MultiPlus-II 24/5000/120-50 230V resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, PDF. The individual filenames above distinguish the supplied variants.
+Use MultiPlus-II 24/5000/120-50 230 V enclosure, SN HQ2446 onward to place the original solid geometry in your 3D assembly. Use MultiPlus-II 24 V 5 kVA 230 V enclosure, original version to place the original solid geometry in your 3D assembly. Use MultiPlus-II 24/5000/120-50 230 V dimension drawing, Rev01, SN HQ2446 onward to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1. Use MultiPlus-II 24 V 5 kVA 230 V dimension drawing, Rev00 to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![Victron Energy PMP242505010 — MultiPlus-II 24/5000/120-50 230V: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/victron-energy-article-pmp242505010/native-832b8fdceadb9aad843128cd-step?asset=832b8fdceadb9aad843128cd4ebd9ae0ad52123d9df2da053c3c986291253c7a&view=thumb&v=4ba5d32bf3299664)
+![Victron Energy PMP242505010 — MultiPlus-II 24/5000/120-50 230V: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6a/6add0d996daa976ac8371c2ca83f4e100dbb42757d194b64d2262ea50936c832.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/victron-energy-article-pmp242505010). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 - MultiPlus-II 24 V 5 kVA 230 V enclosure, original version: public (public\_original); delivered format STEP, contained formats STEP.
 - MultiPlus-II 24/5000/120-50 230 V dimension drawing, Rev01, SN HQ2446 onward: public (public\_original); delivered format PDF, contained formats PDF.
 - MultiPlus-II 24 V 5 kVA 230 V dimension drawing, Rev00: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

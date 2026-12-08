@@ -33,7 +33,7 @@ The supplied configuration is “35LYE5479\_16.38”. Keep those frame, mounting
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: E
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,37 +48,37 @@ The supplied configuration is “35LYE5479\_16.38”. Keep those frame, mounting
 - Manufacturer reference: 35LYE5479\_16.38; 35LYE5479 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5479_16.38&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5479_16.38&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=E))
 
-## Using the 35LYE5479\_16.38 reference
+## What the equipment does
 
-ABB 35LYE5479\_16.38: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 35LYE5479\_16.38; 35LYE5479.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 35LYE5479\_16.38.dwg revision E for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 35LYE5479\_16.38.dwg (revision E) to insert the supplied editable drawing into your layout.
 
-Use 35LYE5479\_16.38.dwg revision E for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 35LYE5479.pdf revision E to read the original manufacturer sheet and its annotations. Use 35LYE5479\_16.38.step revision E for the supplied solid assembly in your 3D layout. 35LYE5479\_16.38.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 35LYE5479\_16.38.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 35LYE5479\_16.38.dwg (revision E) to insert the supplied editable drawing into your layout. Use 35LYE5479\_16.38.dxf (revision E) to insert the supplied editable drawing into your layout. Use 35LYE5479.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions. Use 35LYE5479\_16.38.step (revision E) to place the original solid geometry in your 3D assembly. Use 35LYE5479\_16.38.igs (revision E) to place the original solid geometry in your 3D assembly. Use 35LYE5479\_16.38.sldprt (revision E) to open the manufacturer package and select its exact named drawing. Use 35LYE5479\_16.38.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “35LYE5479\_16.38”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: HOR D90S-L TEFC B ODE MOUNT DRV INT SH GND ECS.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “35LYE5479: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 4 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 35LYE5479\_16.38 reference for?
+- Match ABB 35LYE5479\_16.38 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 35LYE5479\_16.38.dwg — E; 35LYE5479\_16.38.dxf — E; 35LYE5479.pdf — E; 35LYE5479\_16.38.step — E; 35LYE5479\_16.38.igs — E; 35LYE5479\_16.38.sldprt — E; 35LYE5479\_16.38.dxf — E. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “35LYE5479\_16.38”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 35LYE5479\_16.38?
 
-### Which manufacturer reference identifies this drawing?
+7 inspected originals for ABB 35LYE5479\_16.38: 35LYE5479\_16.38.dwg (DWG); 35LYE5479\_16.38.dxf (DXF); 35LYE5479.pdf (PDF); 35LYE5479\_16.38.step (STEP); 35LYE5479\_16.38.igs (IGS); 35LYE5479\_16.38.sldprt (SLDPRT); 35LYE5479\_16.38.dxf (DXF).
 
-ABB reference 35LYE5479\_16.38; 35LYE5479. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5479_16.38&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=35LYE5479\_16.38&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5479_16.38&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use 35LYE5479\_16.38.dwg revision E for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 35LYE5479.pdf revision E to read the original manufacturer sheet and its annotations. Use 35LYE5479\_16.38.step revision E for the supplied solid assembly in your 3D layout. 35LYE5479\_16.38.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 35LYE5479\_16.38.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 35LYE5479\_16.38.dwg (revision E) to insert the supplied editable drawing into your layout. Use 35LYE5479\_16.38.dxf (revision E) to insert the supplied editable drawing into your layout. Use 35LYE5479.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions. Use 35LYE5479\_16.38.step (revision E) to place the original solid geometry in your 3D assembly. Use 35LYE5479\_16.38.igs (revision E) to place the original solid geometry in your 3D assembly. Use 35LYE5479\_16.38.sldprt (revision E) to open the manufacturer package and select its exact named drawing. Use 35LYE5479\_16.38.dxf (revision E) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 35LYE5479\_16.38: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-35lye5479-16-38-dwg-2d-autocad-dwg-2000-3764b0bb60/a24021abf288f5cb1e37?asset=a24021abf288f5cb1e37a9ce5699d8f0740594ab3e47b70c433c5acd161409bb&view=thumb&v=f543d3fb1c001579)
+![ABB 35LYE5479\_16.38: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/86/86dc2c9889b4fd4545a9404da36fa008de5b9d39709a75aeb3ef148ab2ad6025.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-35lye5479-16-38-dwg-2d-autocad-dwg-2000-3764b0bb60). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -101,7 +101,7 @@ Related GA references provide equipment context; a related category does not est
 - 35LYE5479\_16.38.igs: public (public\_original); delivered format IGS, contained formats IGES.
 - 35LYE5479\_16.38.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 35LYE5479\_16.38.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

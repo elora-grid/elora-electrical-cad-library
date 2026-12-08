@@ -29,7 +29,7 @@ Use the manufacturer configuration named WIRING , FVNR, AF, With CPT (55-218411)
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,17 +42,17 @@ A motor turns electrical energy into movement, usually rotation of a shaft.
 
 Use 1SQC912589D0201.dwg (revision A) to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 1SQC912589D0201.dwg.
 
-Use 1SQC912589D0201.dwg (revision A) to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 1SQC912589D0201.dwg.
+Use 1SQC912589D0201.dwg (revision A) to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 1SQC912589D0201.dwg. Use 1SQC912589D0201.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
 - Match ABB WIRING , FVNR, AF, With CPT (55-218411) and the exact source filename shown above.
-- The source was checked on 2026-11-11; recorded file revisions: 1SQC912589D0201.dwg — A. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 1SQC912589D0201.dwg — A; 1SQC912589D0201.dxf — A. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for WIRING , FVNR, AF, With CPT (55-218411)?
 
-1 inspected original for ABB WIRING , FVNR, AF, With CPT (55-218411): 1SQC912589D0201.dwg (DWG).
+2 inspected originals for ABB WIRING , FVNR, AF, With CPT (55-218411): 1SQC912589D0201.dwg (DWG); 1SQC912589D0201.dxf (DXF).
 
 ### Where did these ABB files come from?
 
@@ -62,11 +62,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 1SQC912589D0201.dwg (revision A) to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 1SQC912589D0201.dwg.
+Use 1SQC912589D0201.dwg (revision A) to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 1SQC912589D0201.dwg. Use 1SQC912589D0201.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB WIRING , FVNR, AF, With CPT (55-218411): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-wiring-fvnr-af-with-cpt-55-218411-936d0e48b9/abb-a4d10b401152ca4ac92a?asset=4edac839e0bdf918e0dbb003a80256df96f5a70191b558ad8ada8a0df312ff0c)
+![ABB WIRING , FVNR, AF, With CPT (55-218411): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/76/76dea7048b757d651b35fbd018f25e33c3662e21c610b76414fec3d71d86f48d.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-wiring-fvnr-af-with-cpt-55-218411-936d0e48b9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SQC912589D0201.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1SQC912589D0201.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

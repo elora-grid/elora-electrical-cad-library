@@ -30,7 +30,7 @@ Original STEP 3D geometry for XT7-XT7M 4p Fixed ES bottom; ABB document 1SDH0020
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for XT7-XT7M 4p Fixed ES bottom; ABB document 1SDH0020
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-When coordinating XT7-XT7M 4p Fixed ES bottom in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 480.0 × 56.5 × 230.0 mm along its own X, Y and Z axes.
+Use 1SDH002065A1398\_XT7\_XT7M\_4p\_Fixed\_ES\_bottom.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH002065A1398\_XT7\_XT7M\_4p\_Fixed\_ES\_bottom.stp for XT7-XT7M 4p Fixed ES bottom. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH002065A1398 revision A when checking a replacement.
+Use 1SDH002065A1398\_XT7\_XT7M\_4p\_Fixed\_ES\_bottom.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1398\_XT7\_XT7M\_4p\_Fixed\_ES\_bottom.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “XT7-XT7M 4p Fixed ES bottom”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH002065A1398, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 480.0 × 56.5 × 230.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB XT7-XT7M 4p Fixed ES bottom and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH002065A1398\_XT7\_XT7M\_4p\_Fixed\_ES\_bottom.stp — A; 1SDH002065A1398\_XT7\_XT7M\_4p\_Fixed\_ES\_bottom.dxf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies XT7-XT7M 4p Fixed ES bottom?
+### Which original files are supplied for XT7-XT7M 4p Fixed ES bottom?
 
-The acquired file is 1SDH002065A1398\_XT7\_XT7M\_4p\_Fixed\_ES\_bottom.stp, document 1SDH002065A1398, revision A. The manufacturer source and pinned original link appear below.
+2 inspected originals for ABB XT7-XT7M 4p Fixed ES bottom: 1SDH002065A1398\_XT7\_XT7M\_4p\_Fixed\_ES\_bottom.stp (STEP); 1SDH002065A1398\_XT7\_XT7M\_4p\_Fixed\_ES\_bottom.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 480.0 × 56.5 × 230.0 mm along its own X, Y and Z axes. Use the installation requirements for XT7-XT7M 4p Fixed ES bottom and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1398&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1398&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH002065A1398\_XT7\_XT7M\_4p\_Fixed\_ES\_bottom.stp for XT7-XT7M 4p Fixed ES bottom. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH002065A1398 revision A when checking a replacement.
+Use 1SDH002065A1398\_XT7\_XT7M\_4p\_Fixed\_ES\_bottom.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1398\_XT7\_XT7M\_4p\_Fixed\_ES\_bottom.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT7-XT7M 4p Fixed ES bottom: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt7-xt7m-4p-fixed-es-bottom-920aa83d/original?asset=e27b2a7ae9e44a6251d2f15d8adf48d5c06ae2e9cfb1662756d93e7c6c02973c&view=thumb&v=c3ec86b46958c8c4)
+![ABB XT7-XT7M 4p Fixed ES bottom: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cc/ccfdf4d7d701d0606d9802c8bc6dd0228104f4cd0b81bc6c908f0fb89ac94898.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt7-xt7m-4p-fixed-es-bottom-920aa83d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH002065A1398\_XT7\_XT7M\_4p\_Fixed\_ES\_bottom.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH002065A1398\_XT7\_XT7M\_4p\_Fixed\_ES\_bottom.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

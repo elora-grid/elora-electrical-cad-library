@@ -32,7 +32,7 @@ Use the manufacturer configuration named Compact NSX DC / DC PV - 1 4P SHORT TER
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use MCADPD0004758\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Compact NSX DC / DC PV - 1 4P SHORT TERMINAL SHIELD: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-compact-nsx-dc-dc-pv-1-4p-short-terminal-shield-1b42efdc93/se-57f92e8f45b8baa1b621?asset=7790cd9f959e1c4b950ef0ac723fcae9ca907ae41e90875234ee779b83348aed&view=thumb&v=3308848ce6da8dee)
+![Schneider Electric Compact NSX DC / DC PV - 1 4P SHORT TERMINAL SHIELD: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/41/418e2b6b3a906bd00040761deb04e1e96fb3edf02828cc935ee6f65fefa6e188.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-compact-nsx-dc-dc-pv-1-4p-short-terminal-shield-1b42efdc93). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0004758\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0004758\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use eaton-molded-case-switches-mcad-3d-models-nzm3-4p-xsve.stp to place the orig
 
 ## Preview
 
-![Eaton NZMC3-4-A400/250-SVE — Circuit-breaker, 4p, 400A, 250A in 4th pole, plug-in module: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-168467/native-8e2a16383fdb16dd34b2a46c-dwg?asset=8e2a16383fdb16dd34b2a46cb87b6383a6f91385a3e68c08b0eb97db51f834a0)
+![Eaton NZMC3-4-A400/250-SVE — Circuit-breaker, 4p, 400A, 250A in 4th pole, plug-in module: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/50/502aa3eba7ab2a582e3d406f3f16da7ecf1e4d8a2a152c69a40c25b065fe4a92.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-168467). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-molded-case-switches-mcad-3d-models-nzm3-4p-xsve.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-molded-case-switches-mcad-drawings-nzm3-4p-xsve.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

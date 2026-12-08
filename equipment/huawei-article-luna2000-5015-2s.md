@@ -37,7 +37,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -56,19 +56,25 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A grid-forming inverter establishes an AC voltage and frequency reference for the connected system within its designed operating limits.
 
-In a microgrid, a suitable battery inverter can provide the voltage and frequency reference when the microgrid operates without the utility connection.
-
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Huawei Smart String Grid Forming ESS LUNA2000-5015-2S. Smart String Grid Forming ESS. Manufacturer datasheet and equipment manual for containerized battery energy storage system selection and layout, identified by part number LUNA2000-5015-2S.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
+- Match Huawei LUNA2000-5015-2S and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for Smart String Grid Forming ESS LUNA2000-5015-2S?
+
+0 inspected originals for Huawei Smart String Grid Forming ESS LUNA2000-5015-2S: .
+
+### Where did these Huawei files come from?
+
+Huawei supplied the original files through https://solar.huawei.com/en/products/utility/. The source reference, revision, original bytes and checksum are retained with each download.
+
 - [Huawei official source](https://solar.huawei.com/en/products/utility/)
 
 ## Choosing a file
-
-Start with LUNA2000-5015-2S. The files above belong to Huawei's Smart String Grid Forming ESS LUNA2000-5015-2S resource; match any model or option suffix in the filename to your selected unit.
-No individual CAD file is currently listed. Use the source or request drawings for your catalogue number.
 
 ## Equipment references and drawing guides
 
@@ -83,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/huawei-article-luna2000-5015-2s)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

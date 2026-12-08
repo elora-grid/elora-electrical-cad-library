@@ -33,7 +33,7 @@ MOTORIZED SWITCH, OTM630E3M230C, 1SCA115354R1001, OTM800E3M230C, 1SCA115355R1001
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use OTM630-800E3M.STP.stp (revision A) to place the original solid geometry in y
 
 ## Preview
 
-![ABB OTM630-800E3M: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-otm630-800e3m-8a5fbf7310/abb-455c54a78da45cfd0b3d?asset=cbf9da78e53b6750ace58501f706c07f6cf83fe480e4a536d7ec8be05781ed36&view=thumb&v=4a16f168da88f60f)
+![ABB OTM630-800E3M: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/91/91f48817bfd1767a9b572993ede40eb7373db36c7412e897ce7d2bdd6ea11c41.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otm630-800e3m-8a5fbf7310). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-otm630-800e3m-8a5fbf7310)
 
 - OTM630-800E3M.STP.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

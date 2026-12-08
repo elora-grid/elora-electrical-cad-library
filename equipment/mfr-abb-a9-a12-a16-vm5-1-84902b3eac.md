@@ -31,7 +31,7 @@ Dimensions - Drilling plan
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -70,7 +70,7 @@ Use FPTE307662.DXF.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB A9, A12, A16 + VM5-1: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-a9-a12-a16-vm5-1-84902b3eac/abb-c0ee212584951c07d45c?asset=49f19f2f4c8fc4be4af4bf230e40081bb7edf229e9ea45e6286d9401d3e4b04d)
+![ABB A9, A12, A16 + VM5-1: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d1/d19eead7a141eb8e872b10de6db34d5520d8dffb045e04ac560ca916b755bf48.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-a9-a12-a16-vm5-1-84902b3eac). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 
 - FPTE307662.DXF.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - FPTE307662.PDF.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

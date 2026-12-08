@@ -31,7 +31,7 @@ Confirm the exact regional configuration against the selected manufacturer drawi
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,30 +39,33 @@ Confirm the exact regional configuration against the selected manufacturer drawi
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC915041D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=B))
 - Drawing views (1SQC915041D0201.pdf, page 1): front view, isometric view, side view, top view ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC915041D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=B))
 
-## Using the OUTLINE PSTX470 TYPE 12-3R-4 XD FD 600V (55-540158S1) reference
+## What the equipment does
 
-ABB OUTLINE PSTX470 TYPE 12-3R-4 XD FD 600V (55-540158S1): motor-control reference for control-panel wiring and component arrangement. Manufacturer reference 1SQC915041D0201.
+An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-Use 1SQC915041D0201.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 1SQC915041D0201.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SQC915041D0201.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 1SQC915041D0201.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- 1SQC915041D0201.pdf, page 1, includes front view, isometric view, side view, top view. Select the view matching your GA orientation.
-- Keep the named starter size and control configuration with this reference. A connection diagram identifies circuit connections; it does not supply a panel cutout or a physical mounting footprint.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OUTLINE PSTX470 TYPE 12-3R-4 XD FD 600V (55-540158S1) reference for?
+- Match ABB OUTLINE PSTX470 TYPE 12-3R-4 XD FD 600V (55-540158S1) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SQC915041D0201.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this motor-control reference for control-panel wiring and component arrangement. 1SQC915041D0201.pdf, page 1, includes front view, isometric view, side view, top view. Select the view matching your GA orientation.
+### Which original files are supplied for OUTLINE PSTX470 TYPE 12-3R-4 XD FD 600V (55-540158S1)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OUTLINE PSTX470 TYPE 12-3R-4 XD FD 600V (55-540158S1): 1SQC915041D0201.pdf (PDF).
 
-ABB reference 1SQC915041D0201. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC915041D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SQC915041D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC915041D0201&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 1SQC915041D0201.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 1SQC915041D0201.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -77,7 +80,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-outline-pstx470-type-12-3r-4-xd-fd-600v-55-540158s1-pdf-a8cca9a529)
 
 - 1SQC915041D0201.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

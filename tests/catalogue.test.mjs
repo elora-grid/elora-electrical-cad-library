@@ -1,12 +1,29 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {validateCatalogue,csv,entryMarkdown,BASE} from '../scripts/catalogue.mjs';
+import {validateCatalogue,csv,entryMarkdown,BASE,previewUrl} from '../scripts/catalogue.mjs';
 const source=JSON.parse(await readFile(new URL('./fixtures/catalogue.json',import.meta.url),'utf8'));
 const copy=()=>structuredClone(source);
 test('public full snapshot validates with distinct counts',()=>{
   validateCatalogue(copy());assert.equal(new Set(source.equipment.map(r=>r.id)).size,source.total);
   assert.ok(source.equipment.some(r=>r.files.some(f=>f.downloadUrl&&f.redistribution==='unknown')));
+});
+test('current bulk metadata may omit the descriptive scope field',()=>{
+  const s=copy();delete s.scope;validateCatalogue(s);
+});
+test('public GCS preview images validate and render without a second origin',()=>{
+  const s=copy(),r=s.equipment[0];
+  r.previewImage='https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ab/'+'ab'.repeat(32)+'.webp';
+  validateCatalogue(s);
+  assert.equal(previewUrl(r.previewImage),r.previewImage);
+  assert.ok(entryMarkdown(r).includes(']('+r.previewImage+')'));
+  assert.ok(!entryMarkdown(r).includes('eloragrid.aihttps:'));
+});
+test('private, signed, foreign and model preview URLs remain rejected',()=>{
+  const base='https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ab/'+'ab'.repeat(32);
+  for(const url of [base+'.glb',base+'.webp?X-Goog-Signature=secret',base.replace('/ab/','/cd/')+'.png',base.replace('public-previews','originals')+'.png',base.replace('storage.googleapis.com','evil.example')+'.svg']){
+    const s=copy();s.equipment[0].previewImage=url;assert.throws(()=>validateCatalogue(s));
+  }
 });
 test('private paths and unexpected contact fields stop export',()=>{
   for(const [key,value] of [['localPath','/Users/engineer/project/file.step'],['requestContact',{email:'private@example.com'}],['storage_path','private-bucket/original.step']]){

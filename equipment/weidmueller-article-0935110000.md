@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+0935110000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0935110000\_back.DXF, 0935110000\_bottom.DXF, 0935110000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SP M6 10 S2 — Spacer (Housing) / Spacer (Housing), Klippon TB (Terminal Box) before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+0935110000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0935110000\_back.DXF, 0935110000\_bottom.DXF, 0935110000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SP M6 10 S2 — Spacer (Housing) / Spacer (Housing), Klippon TB (Terminal Box) before placing it. Use 0935110000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 0935110000.stp. 0935110000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0935110000\_back.DWG, 0935110000\_bottom.DWG, 0935110000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SP M6 10 S2 — Spacer (Housing) / Spacer (Housing), Klippon TB (Terminal Box) before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 0935110000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SP M6 10 S2 — Spacer (Housing) / Spacer (Housing), Klippon TB (Terminal Box)?
+
+3 inspected originals for Weidmüller SP M6 10 S2 — Spacer (Housing) / Spacer (Housing), Klippon TB (Terminal Box): 0935110000\_DXF.zip (ZIP); 0935110000.stp (STEP); 0935110000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/sp-m6-10-s2/p/0935110000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/sp-m6-10-s2/p/0935110000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 0935110000. The files above belong to Weidmüller's SP M6 10 S2 — Spacer (Housing) / Spacer (Housing), Klippon TB (Terminal Box) resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+0935110000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0935110000\_back.DXF, 0935110000\_bottom.DXF, 0935110000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SP M6 10 S2 — Spacer (Housing) / Spacer (Housing), Klippon TB (Terminal Box) before placing it. Use 0935110000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 0935110000.stp. 0935110000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0935110000\_back.DWG, 0935110000\_bottom.DWG, 0935110000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SP M6 10 S2 — Spacer (Housing) / Spacer (Housing), Klippon TB (Terminal Box) before placing it.
 
 ## Preview
 
-![Weidmüller SP M6 10 S2 — Spacer (Housing) / Spacer (Housing), Klippon TB (Terminal Box): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-0935110000/native-d9bf5b15233ec15f5dc03e93-zip?asset=502423546a7fc02d8b7c96c0e67ce048423f07f88758779a98f4d56cf8d4e0ae)
+![Weidmüller SP M6 10 S2 — Spacer (Housing) / Spacer (Housing), Klippon TB (Terminal Box): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/37/37b289de27ceb92284a2051dfac1de7e6692100d66c86f2015fd8ec8fcb13f49.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0935110000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 0935110000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 0935110000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 0935110000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

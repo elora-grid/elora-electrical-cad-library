@@ -31,7 +31,7 @@ Use the manufacturer configuration named 1762 IO 8.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Allen-Bradley-1762-IO-8-STEP-3D-CAD-Block.zip is the original NHP Electrical Eng
 
 ## Preview
 
-![Allen-Bradley 1762 IO 8: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-1762-io-8-0e5a5a7c3c/nhp-205245?asset=74f6c908f0a41b4120d22ade83b923922f38cf7d9a86b849d2d96aaf573c8dfb&view=thumb&v=a956d8f0a54991cb)
+![Allen-Bradley 1762 IO 8: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/96/967d00f64e599a6bbf6dde3d0e9d134cb551cbea56575b629a813dceb62cd803.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1762-io-8-0e5a5a7c3c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-1762-io-8-0e5a5a7c3c)
 
 - Allen-Bradley-1762-IO-8-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

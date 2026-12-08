@@ -30,7 +30,7 @@ Use the manufacturer configuration named Enclosed Rotary Disconnect Switch , Met
 - Available previews: 2 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -70,7 +70,7 @@ Use 1SQC920106D0201.dxf (revision C) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB Enclosed Rotary Disconnect Switch , Metal, N3R/4X, 20A/30A/40A Non Fused 3P: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-enclosed-rotary-disconnect-switch-metal-n3r-4x-20a-30a-40a-non-fused-3p-6a1762f122/abb-7d32506a9fafbf353845?asset=486ccfbb196a405617383d5d2188c5250432e9d7d8cf83cccc4bd1afa25db1b8)
+![ABB Enclosed Rotary Disconnect Switch , Metal, N3R/4X, 20A/30A/40A Non Fused 3P: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/12/12f4afa998938e9cca397b67d84d14e3dbb089ce4867c7a3b6d60a0d4f3b0360.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-enclosed-rotary-disconnect-switch-metal-n3r-4x-20a-30a-40a-non-fused-3p-6a1762f122). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SQC920106D0201.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1SQC920106D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

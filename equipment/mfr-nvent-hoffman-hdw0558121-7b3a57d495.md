@@ -29,7 +29,7 @@ Use the manufacturer configuration named HDW0558121.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Use NVENT-HDW0558121-2D-CAD-Block.dxf to insert the supplied editable drawing in
 
 ## Preview
 
-![nVent HOFFMAN HDW0558121: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-hoffman-hdw0558121-7b3a57d495/nhp-178901?asset=3db6b77cc96b603bbb96e59e03f3bc7f407a9f6ec70ebaf228ac1d18e1788407&view=thumb&v=3c25520bf175e23c)
+![nVent HOFFMAN HDW0558121: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/45/4563e9e1018cc71bbbf9940d82be526d6e9325718adf8d909821dcd5d9dc81a6.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-hdw0558121-7b3a57d495). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nvent-hoffman-hdw0558121-7b3a57d495)
 
 - NVENT-HDW0558121-2D-CAD-Block.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

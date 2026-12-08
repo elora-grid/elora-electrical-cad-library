@@ -30,36 +30,40 @@ Manufacturer reference 3GZF500031-3494 identifies this connection-hardware refer
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 3GZF500031-3494 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500031-3494&LanguageCode=en&DocumentPartId=2D%20M3GP&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500031-3494&LanguageCode=en&DocumentPartId=2D%20M3GP&Action=Launch&DocumentRevisionId=B))
 
-## Using the M3BP/GP 315 LK\_2 B3, (VC021), STD, TERMINAL BOX 370 LHS reference
+## What the equipment does
 
-ABB M3BP/GP 315 LK\_2 B3, (VC021), STD, TERMINAL BOX 370 LHS: connection-hardware reference for terminal and conductor routing. Manufacturer reference 3GZF500031-3494.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-3GZF500031-3494.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+3GZF500031-3494.zip (revision B) is the original ABB archive. Open 3GZF500031-3494.dxf inside it to insert the supplied editable drawing into your layout.
 
-3GZF500031-3494.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+3GZF500031-3494.zip (revision B) is the original ABB archive. Open 3GZF500031-3494.dxf inside it to insert the supplied editable drawing into your layout.
 
-- Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the M3BP/GP 315 LK\_2 B3, (VC021), STD, TERMINAL BOX 370 LHS reference for?
+- Match ABB M3BP/GP 315 LK\_2 B3, (VC021), STD, TERMINAL BOX 370 LHS and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 3GZF500031-3494.zip — B. Use Documentation & sources to check for a newer issue.
 
-Use this connection-hardware reference for terminal and conductor routing. Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+### Which original files are supplied for M3BP/GP 315 LK\_2 B3, (VC021), STD, TERMINAL BOX 370 LHS?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB M3BP/GP 315 LK\_2 B3, (VC021), STD, TERMINAL BOX 370 LHS: 3GZF500031-3494.zip (ZIP).
 
-ABB reference 3GZF500031-3494. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500031-3494&LanguageCode=en&DocumentPartId=2D%20M3GP&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=3GZF500031-3494&LanguageCode=en&DocumentPartId=2D%20M3GP&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500031-3494&LanguageCode=en&DocumentPartId=2D%20M3GP&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-3GZF500031-3494.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+3GZF500031-3494.zip (revision B) is the original ABB archive. Open 3GZF500031-3494.dxf inside it to insert the supplied editable drawing into your layout.
 
 ## Equipment references and drawing guides
 
@@ -74,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-m3bp-gp-315-lk-2-b3-vc021-std-terminal-box-370-lhs-50000ce221)
 
 - 3GZF500031-3494.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

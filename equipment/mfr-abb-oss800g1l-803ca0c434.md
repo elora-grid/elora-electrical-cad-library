@@ -32,7 +32,7 @@ igs-file, OSS800G1L, OSS800G1L/3, OSS800G1L/4, 1SCA022776R7200, 1SCA022776R7380,
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use OSS800G1L.IGS.igs (revision A) to place the original solid geometry in your 
 
 ## Preview
 
-![ABB OSS800G1L: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-oss800g1l-803ca0c434/abb-5d1964954f3924d5a091?asset=35af59ef065c33b5671b0434e77c1c87fd7a846bcef3244a97b603d7a8b54754&view=thumb&v=b68fc66fae7f9c7c)
+![ABB OSS800G1L: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4e/4e90e6ed7c9dede0bf6175a236f51946bf795dbf24d32066ec25288111a49f2e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-oss800g1l-803ca0c434). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-oss800g1l-803ca0c434)
 
 - OSS800G1L.IGS.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

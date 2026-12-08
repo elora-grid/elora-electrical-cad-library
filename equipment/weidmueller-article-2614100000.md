@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+2614100000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2614100000\_back.DWG, 2614100000\_bottom.DWG, 2614100000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to AAP11 1.5 LI GN/OR — Feed-through terminal block / Feed-through terminal block, 1.5 mm², 500 V, 17.5 A before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2614100000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2614100000\_back.DWG, 2614100000\_bottom.DWG, 2614100000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to AAP11 1.5 LI GN/OR — Feed-through terminal block / Feed-through terminal block, 1.5 mm², 500 V, 17.5 A before placing it. Use 2614100000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2614100000.stp. 2614100000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2614100000\_back.DXF, 2614100000\_bottom.DXF, 2614100000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to AAP11 1.5 LI GN/OR — Feed-through terminal block / Feed-through terminal block, 1.5 mm², 500 V, 17.5 A before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2614100000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for AAP11 1.5 LI GN/OR — Feed-through terminal block / Feed-through terminal block, 1.5 mm², 500 V, 17.5 A?
+
+3 inspected originals for Weidmüller AAP11 1.5 LI GN/OR — Feed-through terminal block / Feed-through terminal block, 1.5 mm², 500 V, 17.5 A: 2614100000\_DWG.zip (ZIP); 2614100000.stp (STEP); 2614100000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/aap11-1-5-li-gnor/p/2614100000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/aap11-1-5-li-gnor/p/2614100000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2614100000. The files above belong to Weidmüller's AAP11 1.5 LI GN/OR — Feed-through terminal block / Feed-through terminal block, 1.5 mm², 500 V, 17.5 A resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2614100000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2614100000\_back.DWG, 2614100000\_bottom.DWG, 2614100000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to AAP11 1.5 LI GN/OR — Feed-through terminal block / Feed-through terminal block, 1.5 mm², 500 V, 17.5 A before placing it. Use 2614100000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2614100000.stp. 2614100000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2614100000\_back.DXF, 2614100000\_bottom.DXF, 2614100000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to AAP11 1.5 LI GN/OR — Feed-through terminal block / Feed-through terminal block, 1.5 mm², 500 V, 17.5 A before placing it.
 
 ## Preview
 
-![Weidmüller AAP11 1.5 LI GN/OR — Feed-through terminal block / Feed-through terminal block, 1.5 mm², 500 V, 17.5 A: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2614100000/native-6d045481dbdfe097d1468686-zip?asset=52f78ef6097b5c61b22a4b65589bbc9874158ead365e8b409626822172a47e26)
+![Weidmüller AAP11 1.5 LI GN/OR — Feed-through terminal block / Feed-through terminal block, 1.5 mm², 500 V, 17.5 A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/49/494270bc6e62d1dfe8adbd5254c412c499b6ea73bd92d9f9ce14eea47ffc43a1.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2614100000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2614100000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2614100000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2614100000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

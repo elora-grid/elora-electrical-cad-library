@@ -30,42 +30,44 @@ This reference covers the connection or accessory named in “E1.2 withdrawable 
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH000999R0303 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000999R0303&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000999R0303&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the E1.2 withdrawable terminals F UL reference
+## What the equipment does
 
-ABB E1.2 withdrawable terminals F UL: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH000999R0303.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH000999R0303.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 1SDH000999R0303.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SDH000999R0303.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 1SDH000999R0303.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- This reference covers the connection or accessory named in “E1.2 withdrawable terminals F UL”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E1.2 withdrawable terminals F UL”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E1.2 withdrawable terminals F UL reference for?
+- Match ABB E1.2 withdrawable terminals F UL and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SDH000999R0303.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “E1.2 withdrawable terminals F UL”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for E1.2 withdrawable terminals F UL?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB E1.2 withdrawable terminals F UL: 1SDH000999R0303.pdf (PDF).
 
-ABB reference 1SDH000999R0303. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000999R0303&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH000999R0303&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000999R0303&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 1SDH000999R0303.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 1SDH000999R0303.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB E1.2 withdrawable terminals F UL: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-e1-2-withdrawable-terminals-f-ul-6456f9ebf5/ee6448d48e5d30e9df1f?asset=08061b95f60caf8bc34b016f526b6d4b88b833f6a28e8b77948d9b1c5695b866)
+![ABB E1.2 withdrawable terminals F UL: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3f/3f0c529c97d0752b725813360d6c1733f9884ffa49e070c439e67e90378e3e4a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e1-2-withdrawable-terminals-f-ul-6456f9ebf5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-e1-2-withdrawable-terminals-f-ul-6456f9ebf5)
 
 - 1SDH000999R0303.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

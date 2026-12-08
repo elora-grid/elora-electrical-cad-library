@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A selector lets a person choose an operating mode or control position. Its contact arrangement determines which circuits are connected in each position.
 
-In a switchroom ventilation panel, a selector can offer manual, off and automatic modes.
+Use wahltaste\_knebel\_4\_fach.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified wahltaste\_knebel\_4\_fach.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use wahltaste\_knebel\_4\_fach.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified wahltaste\_knebel\_4\_fach.stp. Use wahltaste\_knebel\_4\_fach.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified wahltaste\_knebel\_4\_fach.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 279431 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for M22-WRK4 — Selector switch, RMQ-Titan, With thumb-grip, maintained, 4 positions, Bezel: titanium?
+
+2 inspected originals for Eaton M22-WRK4 — Selector switch, RMQ-Titan, With thumb-grip, maintained, 4 positions, Bezel: titanium: wahltaste\_knebel\_4\_fach.stp (STEP); wahltaste\_knebel\_4\_fach.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/a741c305-3b68-484e-87b3-cdd9c23ff6ce/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/a741c305-3b68-484e-87b3-cdd9c23ff6ce/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 279431. The files above belong to Eaton's M22-WRK4 — Selector switch, RMQ-Titan, With thumb-grip, maintained, 4 positions, Bezel: titanium resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use wahltaste\_knebel\_4\_fach.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified wahltaste\_knebel\_4\_fach.stp. Use wahltaste\_knebel\_4\_fach.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified wahltaste\_knebel\_4\_fach.dwg.
 
 ## Preview
 
-![Eaton M22-WRK4 — Selector switch, RMQ-Titan, With thumb-grip, maintained, 4 positions, Bezel: titanium: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-279431/native-db941723534ebeadc43f194e-dwg?asset=db941723534ebeadc43f194e54624fe7b81ea7031e1f1d9503733fcb42c7e95c)
+![Eaton M22-WRK4 — Selector switch, RMQ-Titan, With thumb-grip, maintained, 4 positions, Bezel: titanium: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c6/c68a23e41cd0ee0f49ef85dd686867c9a9eaf4dc492a66e9acfb55d9824e7b6f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-279431). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - wahltaste\_knebel\_4\_fach.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - wahltaste\_knebel\_4\_fach.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

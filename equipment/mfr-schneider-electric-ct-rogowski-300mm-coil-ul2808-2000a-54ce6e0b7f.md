@@ -31,7 +31,7 @@ Use the manufacturer configuration named CT Rogowski 300mm coil UL2808 2000A.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use METSECTR30500U\_2D-front.dxf (revision 1.0) to insert the supplied editable 
 
 ## Preview
 
-![Schneider Electric CT Rogowski 300mm coil UL2808 2000A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-ct-rogowski-300mm-coil-ul2808-2000a-54ce6e0b7f/se-fd20532a36aa489e16b4?asset=222f433608bcdf2b3b73390d8ecf741737cfbc571c3dd47db437ce0b99f77768&view=thumb&v=750afa05c067bf66)
+![Schneider Electric CT Rogowski 300mm coil UL2808 2000A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/15/15b9e3f36f18d4de51b4fde52eed70fa12099fc035704371cba9e16acaa22eb2.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-ct-rogowski-300mm-coil-ul2808-2000a-54ce6e0b7f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - METSECTR30500U\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - METSECTR30500U\_3D-simplified.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

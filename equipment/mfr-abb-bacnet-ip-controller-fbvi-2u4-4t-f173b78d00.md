@@ -29,7 +29,7 @@ Use the manufacturer configuration named BACnet IP Controller FBVi-2U4-4T.
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,17 +42,17 @@ An enclosure houses equipment and its connections. Its construction provides the
 
 Use 9AKK108471A3766.dwg (revision A) to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 9AKK108471A3766.dwg.
 
-Use 9AKK108471A3766.dwg (revision A) to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 9AKK108471A3766.dwg.
+Use 9AKK108471A3766.dwg (revision A) to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 9AKK108471A3766.dwg. Use 9AKK108471A3766.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
 - Match ABB BACnet IP Controller FBVi-2U4-4T and the exact source filename shown above.
-- The source was checked on 2026-11-11; recorded file revisions: 9AKK108471A3766.dwg — A. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 9AKK108471A3766.dwg — A; 9AKK108471A3766.dxf — A. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for BACnet IP Controller FBVi-2U4-4T?
 
-1 inspected original for ABB BACnet IP Controller FBVi-2U4-4T: 9AKK108471A3766.dwg (DWG).
+2 inspected originals for ABB BACnet IP Controller FBVi-2U4-4T: 9AKK108471A3766.dwg (DWG); 9AKK108471A3766.dxf (DXF).
 
 ### Where did these ABB files come from?
 
@@ -62,11 +62,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 9AKK108471A3766.dwg (revision A) to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 9AKK108471A3766.dwg.
+Use 9AKK108471A3766.dwg (revision A) to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 9AKK108471A3766.dwg. Use 9AKK108471A3766.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB BACnet IP Controller FBVi-2U4-4T: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-bacnet-ip-controller-fbvi-2u4-4t-f173b78d00/abb-3c106af4e67ffdcdd156?asset=3d53d63f5b10640f74d963bcf3bf0684cbc399a33bf7e300705d8ab5a726d3df)
+![ABB BACnet IP Controller FBVi-2U4-4T: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1a/1aa8d7527751e349e4feab8b9b0bcd31e22222fc42145e51f14ddf3cf5b9afb9.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-bacnet-ip-controller-fbvi-2u4-4t-f173b78d00). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 9AKK108471A3766.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 9AKK108471A3766.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

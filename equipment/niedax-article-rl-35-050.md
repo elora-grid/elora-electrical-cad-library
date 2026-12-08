@@ -34,7 +34,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -50,23 +50,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A cable support carries and organises cables along a route. Trays, ladders, baskets and wiring ducts suit different cable sizes and locations.
 
-In a switchroom, a cable ladder can carry power cables above the switchgear while smaller wiring ducts organise wires inside the panels.
+Use Niedax MOHW-KR-0011 to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use Niedax MOHW-KR-0011 to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Niedax RL 35.050 and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for RL 35.050 KABELGOOT +KOPP. L=3?
+
+1 inspected original for Niedax RL 35.050 KABELGOOT +KOPP. L=3: Niedax MOHW-KR-0011 (PDF).
+
+### Where did these Niedax files come from?
+
+Niedax supplied the original files through https://www.niedax.nl/product/160101/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Niedax official source](https://www.niedax.nl/product/160101/)
 
 ## Choosing a file
 
-Start with RL 35.050. The files above belong to Niedax's RL 35.050 KABELGOOT +KOPP. L=3 resource; match any model or option suffix in the filename to your selected unit.
-Available here: PDF. The original filename is Niedax MOHW-KR-0011.
+Use Niedax MOHW-KR-0011 to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![Niedax RL 35.050 KABELGOOT +KOPP. L=3: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/niedax-article-rl-35-050/native-5ddd47d4506b66645715d02d-pdf?asset=5ddd47d4506b66645715d02d64ed46b922b397d9bc83e18215cae99e3c66434f-0eb236e50de35c59)
+![Niedax RL 35.050 KABELGOOT +KOPP. L=3: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/64/64ed072b5c7d78a1196096063e902dcf4ff8a6a2a97906446e3b19cbc8ee0876.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/niedax-article-rl-35-050). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/niedax-article-rl-35-050)
 
 - Niedax MOHW-KR-0011: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Manufacturer reference 9AKK107992A7046 identifies this busbar-system reference.
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,34 +39,37 @@ Manufacturer reference 9AKK107992A7046 identifies this busbar-system reference.
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7046&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 9AKK107992A7046.stp: 23.8 × 24 × 85.2 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7046&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the BSK CB reference
+## What the equipment does
 
-ABB BSK CB: busbar-system reference for distribution-bar arrangement and support interfaces. Manufacturer reference 9AKK107992A7046.
+A busbar is a common electrical connection that distributes power to several circuits. Its supports and enclosure keep the conductors in their intended positions.
 
-Use 9AKK107992A7046.stp revision A for the supplied solid assembly in your 3D layout. Match the 3D\_file BSK CB configuration named by ABB.
+Use 9AKK107992A7046.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 9AKK107992A7046.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK107992A7046.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- Match the bar system and named support or connector. Its shape alone does not establish current capacity, temperature rise or short-circuit withstand of the assembled system.
-- 9AKK107992A7046.stp has approximate model bounds of 23.8 × 24 × 85.2 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the BSK CB reference for?
+- Match ABB BSK CB and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK107992A7046.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this busbar-system reference for distribution-bar arrangement and support interfaces. Match the bar system and named support or connector. Its shape alone does not establish current capacity, temperature rise or short-circuit withstand of the assembled system.
+### Which original files are supplied for BSK CB?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB BSK CB: 9AKK107992A7046.stp (STEP).
 
-ABB reference 9AKK107992A7046. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7046&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7046&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7046&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK107992A7046.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK107992A7046.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB BSK CB: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-3d-file-bsk-cb-0d067191e1/dd6d991d2242baf1499e?asset=dd6d991d2242baf1499e60ed74e6b8dfa6833cf9a408b34653381655a711856e&view=thumb&v=849f735e9c523762)
+![ABB BSK CB: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f7/f7eb5b009bc38a53bb41dfaff610bc9bce1bb8be5f03974bc88ba37280471b19.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-3d-file-bsk-cb-0d067191e1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-3d-file-bsk-cb-0d067191e1)
 
 - 9AKK107992A7046.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use HMI\_15\_XGA\_DC\_2D-front.dxf to insert the supplied editable drawing into 
 
 ## Preview
 
-![Schneider Electric HMI\_15\_XGA\_DC: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-hmi-15-xga-dc-c9649f4b34/native-f87276e36472b378b111d92a-dxf?asset=f87276e36472b378b111d92a08202b3931924e2e997915368498985915662f98)
+![Schneider Electric HMI\_15\_XGA\_DC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bb/bb02e59f4bc239f0624079bb7e8ff9bdc8213fe9b6a2e09a1888cd7f21c8866e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-hmi-15-xga-dc-c9649f4b34). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - HMI\_15\_XGA\_DC\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - HMI\_15\_XGA\_DC\_3D\_simpl.STEP: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

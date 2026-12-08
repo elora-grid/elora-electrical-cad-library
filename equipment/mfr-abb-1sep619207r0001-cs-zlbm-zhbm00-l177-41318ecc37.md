@@ -30,7 +30,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use 9AKK108471A7457.dxf (revision A) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB 1SEP619207R0001 CS-ZLBM/ZHBM00-L177: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-1sep619207r0001-cs-zlbm-zhbm00-l177-41318ecc37/abb-02e4aa2c899de62d3a99?asset=7a6c92d32bef9a76c6084c0d7df08e08b65b6fc3500b3c310dcaff358b118bf9)
+![ABB 1SEP619207R0001 CS-ZLBM/ZHBM00-L177: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ab/ab93a54fe102ab4674015a49ee49223beb913895156848876a8abd401521a525.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-1sep619207r0001-cs-zlbm-zhbm00-l177-41318ecc37). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-1sep619207r0001-cs-zlbm-zhbm00-l177-41318ecc37)
 
 - 9AKK108471A7457.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

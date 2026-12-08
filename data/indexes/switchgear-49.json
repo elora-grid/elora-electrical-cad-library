@@ -4,6 +4,1527 @@
   "page": 49,
   "entries": [
     {
+      "id": "eaton-article-c3b2f84460f1ade2b758164e",
+      "name": "170M6812D — Fuse-link, high speed, 800 A, AC 690 V, DIN 3, aR, DIN, IEC, dual indicator, live gripping lugs",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-c3b2f84460f1ade2b758164e",
+      "recordPath": "equipment/eaton-article-c3b2f84460f1ade2b758164e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-c3b2f84460f1ade2b758164e.json"
+    },
+    {
+      "id": "mfr-abb-oss800g1l-oss800t1l-d02161de30",
+      "name": "OSS800G1L, OSS800T1L",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-oss800g1l-oss800t1l-d02161de30",
+      "recordPath": "equipment/mfr-abb-oss800g1l-oss800t1l-d02161de30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-oss800g1l-oss800t1l-d02161de30.json"
+    },
+    {
+      "id": "eaton-article-251fd334e7c02263af6c945e",
+      "name": "170M6809D — Fuse-link, high speed, 550 A, AC 690 V, DIN 3, aR, DIN, IEC, dual indicator, live gripping lugs",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-251fd334e7c02263af6c945e",
+      "recordPath": "equipment/eaton-article-251fd334e7c02263af6c945e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-251fd334e7c02263af6c945e.json"
+    },
+    {
+      "id": "mfr-abb-ot1000-1250e03c-22c9fa7e06",
+      "name": "OT1000 1250E03C",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot1000-1250e03c-22c9fa7e06",
+      "recordPath": "equipment/mfr-abb-ot1000-1250e03c-22c9fa7e06.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-ot1000-1250e03c-22c9fa7e06.json"
+    },
+    {
+      "id": "eaton-article-2b40bbc0888f7e90d6be2155",
+      "name": "170M6908 — n/a",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-2b40bbc0888f7e90d6be2155",
+      "recordPath": "equipment/eaton-article-2b40bbc0888f7e90d6be2155.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-2b40bbc0888f7e90d6be2155.json"
+    },
+    {
+      "id": "mfr-abb-ot1000-1250e12c-c1c1dc9f0d",
+      "name": "OT1000 1250E12C",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot1000-1250e12c-c1c1dc9f0d",
+      "recordPath": "equipment/mfr-abb-ot1000-1250e12c-c1c1dc9f0d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-ot1000-1250e12c-c1c1dc9f0d.json"
+    },
+    {
+      "id": "eaton-article-9b3db06a44b071dd73de729f",
+      "name": "170M6808D — Fuse-link, high speed, 500 A, AC 690 V, DIN 3, aR, DIN, IEC, dual indicator, live gripping lugs",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-9b3db06a44b071dd73de729f",
+      "recordPath": "equipment/eaton-article-9b3db06a44b071dd73de729f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-9b3db06a44b071dd73de729f.json"
+    },
+    {
+      "id": "mfr-abb-ot1000b-ed94efbae4",
+      "name": "OT1000B",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot1000b-ed94efbae4",
+      "recordPath": "equipment/mfr-abb-ot1000b-ed94efbae4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-ot1000b-ed94efbae4.json"
+    },
+    {
+      "id": "eaton-article-073002af6cc236b03f2b8ec3",
+      "name": "170M6883 — Fuse-link, high speed, 1600 A, AC 660 V, 2 x size 3, 74 x 167 x 52 mm, aR, IEC, single indicator",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-073002af6cc236b03f2b8ec3",
+      "recordPath": "equipment/eaton-article-073002af6cc236b03f2b8ec3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-073002af6cc236b03f2b8ec3.json"
+    },
+    {
+      "id": "mfr-abb-ot160-250e04wc-c986e75e3d",
+      "name": "OT160 250E04WC",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot160-250e04wc-c986e75e3d",
+      "recordPath": "equipment/mfr-abb-ot160-250e04wc-c986e75e3d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-ot160-250e04wc-c986e75e3d.json"
+    },
+    {
+      "id": "eaton-article-b65d1c2727ced254721c6c47",
+      "name": "170M6813D — Fuse-link, high speed, 900 A, AC 690 V, DIN 3, aR, DIN, IEC, dual indicator, live gripping lugs",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-b65d1c2727ced254721c6c47",
+      "recordPath": "equipment/eaton-article-b65d1c2727ced254721c6c47.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-b65d1c2727ced254721c6c47.json"
+    },
+    {
+      "id": "mfr-abb-ot160-250e03wy-9492a48043",
+      "name": "OT160-250E03WY",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot160-250e03wy-9492a48043",
+      "recordPath": "equipment/mfr-abb-ot160-250e03wy-9492a48043.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-ot160-250e03wy-9492a48043.json"
+    },
+    {
+      "id": "eaton-article-c487af376064e0968ab33de1",
+      "name": "170M6892D — Fuse-link, high speed, 1100 A, AC 690 V, DIN 3, aR, DIN, IEC, dual indicator, live gripping lugs",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-c487af376064e0968ab33de1",
+      "recordPath": "equipment/eaton-article-c487af376064e0968ab33de1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-c487af376064e0968ab33de1.json"
+    },
+    {
+      "id": "mfr-abb-ot160-250e04wy-379ac5fde0",
+      "name": "OT160-250E04WY",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot160-250e04wy-379ac5fde0",
+      "recordPath": "equipment/mfr-abb-ot160-250e04wy-379ac5fde0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-ot160-250e04wy-379ac5fde0.json"
+    },
+    {
+      "id": "eaton-article-7e8037572f150e8ab6521316",
+      "name": "170M6810D — Fuse-link, high speed, 630 A, AC 690 V, DIN 3, aR, DIN, IEC, dual indicator, live gripping lugs",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-7e8037572f150e8ab6521316",
+      "recordPath": "equipment/eaton-article-7e8037572f150e8ab6521316.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-7e8037572f150e8ab6521316.json"
+    },
+    {
+      "id": "mfr-abb-ot160-250e12wy-2d79c48ace",
+      "name": "OT160-250E12WY",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot160-250e12wy-2d79c48ace",
+      "recordPath": "equipment/mfr-abb-ot160-250e12wy-2d79c48ace.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-ot160-250e12wy-2d79c48ace.json"
+    },
+    {
+      "id": "eaton-article-61292f4d74f6bf420e6f5f40",
+      "name": "170M6790 — Fuse-link, high speed, 1250 A, AC 1250 V, 2 x size 3, 74 x 52 x 167 mm, aR, IEC, single indicator",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-61292f4d74f6bf420e6f5f40",
+      "recordPath": "equipment/eaton-article-61292f4d74f6bf420e6f5f40.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-61292f4d74f6bf420e6f5f40.json"
+    },
+    {
+      "id": "mfr-abb-ot1600-2000u12c-a7fe883a1b",
+      "name": "OT1600-2000U12C",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot1600-2000u12c-a7fe883a1b",
+      "recordPath": "equipment/mfr-abb-ot1600-2000u12c-a7fe883a1b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-ot1600-2000u12c-a7fe883a1b.json"
+    },
+    {
+      "id": "eaton-article-7d2f6f36f8161db838f18f72",
+      "name": "170M6789 — Fuse-link, high speed, 1100 A, AC 1250 V, 2 x size 3, 74 x 52 x 167 mm, aR, IEC, single indicator",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-7d2f6f36f8161db838f18f72",
+      "recordPath": "equipment/eaton-article-7d2f6f36f8161db838f18f72.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-7d2f6f36f8161db838f18f72.json"
+    },
+    {
+      "id": "mfr-abb-ot1600e03c-3794a68488",
+      "name": "OT1600E03C",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot1600e03c-3794a68488",
+      "recordPath": "equipment/mfr-abb-ot1600e03c-3794a68488.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-ot1600e03c-3794a68488.json"
+    },
+    {
+      "id": "eaton-article-9dcc8557d4a8e3404b752448",
+      "name": "170M6898 — n/a",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-9dcc8557d4a8e3404b752448",
+      "recordPath": "equipment/eaton-article-9dcc8557d4a8e3404b752448.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-9dcc8557d4a8e3404b752448.json"
+    },
+    {
+      "id": "mfr-abb-ot1600e04c-0273496cde",
+      "name": "OT1600E04C",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot1600e04c-0273496cde",
+      "recordPath": "equipment/mfr-abb-ot1600e04c-0273496cde.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-ot1600e04c-0273496cde.json"
+    },
+    {
+      "id": "eaton-article-c147d7aa11e6f9fd608ae59c",
+      "name": "170M6904 — n/a",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-c147d7aa11e6f9fd608ae59c",
+      "recordPath": "equipment/eaton-article-c147d7aa11e6f9fd608ae59c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-c147d7aa11e6f9fd608ae59c.json"
+    },
+    {
+      "id": "mfr-abb-ot1600e12c-ebd8d1e415",
+      "name": "OT1600E12C",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot1600e12c-ebd8d1e415",
+      "recordPath": "equipment/mfr-abb-ot1600e12c-ebd8d1e415.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-ot1600e12c-ebd8d1e415.json"
+    },
+    {
+      "id": "eaton-article-8c163aaf88e8b79f623e283a",
+      "name": "170M6899 — n/a",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-8c163aaf88e8b79f623e283a",
+      "recordPath": "equipment/eaton-article-8c163aaf88e8b79f623e283a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-8c163aaf88e8b79f623e283a.json"
+    },
+    {
+      "id": "mfr-abb-ot1600u03c-71ca981f41",
+      "name": "OT1600U03C",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot1600u03c-71ca981f41",
+      "recordPath": "equipment/mfr-abb-ot1600u03c-71ca981f41.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-ot1600u03c-71ca981f41.json"
+    },
+    {
+      "id": "eaton-article-cedee0b8513e5b857c97d853",
+      "name": "170M6903 — n/a",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-cedee0b8513e5b857c97d853",
+      "recordPath": "equipment/eaton-article-cedee0b8513e5b857c97d853.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-cedee0b8513e5b857c97d853.json"
+    },
+    {
+      "id": "mfr-abb-ot1600u04c-d4e0b4e60c",
+      "name": "OT1600U04C",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot1600u04c-d4e0b4e60c",
+      "recordPath": "equipment/mfr-abb-ot1600u04c-d4e0b4e60c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-ot1600u04c-d4e0b4e60c.json"
+    },
+    {
+      "id": "eaton-article-861f33a63a4530919c2d02f3",
+      "name": "170M6900 — n/a",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-861f33a63a4530919c2d02f3",
+      "recordPath": "equipment/eaton-article-861f33a63a4530919c2d02f3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-861f33a63a4530919c2d02f3.json"
+    },
+    {
+      "id": "mfr-abb-ot400d-3-4-b822bf22fe",
+      "name": "OT400D 3 4",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot400d-3-4-b822bf22fe",
+      "recordPath": "equipment/mfr-abb-ot400d-3-4-b822bf22fe.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-ot400d-3-4-b822bf22fe.json"
+    },
+    {
+      "id": "eaton-article-9a11233c6045e04d4dba5c02",
+      "name": "170M6901 — n/a",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-9a11233c6045e04d4dba5c02",
+      "recordPath": "equipment/eaton-article-9a11233c6045e04d4dba5c02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-9a11233c6045e04d4dba5c02.json"
+    },
+    {
+      "id": "mfr-abb-ot800-1200u03c-ed7a75bb07",
+      "name": "OT800 1200U03C",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot800-1200u03c-ed7a75bb07",
+      "recordPath": "equipment/mfr-abb-ot800-1200u03c-ed7a75bb07.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-ot800-1200u03c-ed7a75bb07.json"
+    },
+    {
+      "id": "eaton-article-a8b05bc4ae4d1f91df2841c8",
+      "name": "170M6902 — n/a",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a8b05bc4ae4d1f91df2841c8",
+      "recordPath": "equipment/eaton-article-a8b05bc4ae4d1f91df2841c8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a8b05bc4ae4d1f91df2841c8.json"
+    },
+    {
+      "id": "mfr-abb-ot800-1200u04c-f7c5a6adca",
+      "name": "OT800 1200U04C",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot800-1200u04c-f7c5a6adca",
+      "recordPath": "equipment/mfr-abb-ot800-1200u04c-f7c5a6adca.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-ot800-1200u04c-f7c5a6adca.json"
+    },
+    {
+      "id": "eaton-article-b5de1b04d89bd65812aa697f",
+      "name": "170M6905 — n/a",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-b5de1b04d89bd65812aa697f",
+      "recordPath": "equipment/eaton-article-b5de1b04d89bd65812aa697f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-b5de1b04d89bd65812aa697f.json"
+    },
+    {
+      "id": "mfr-abb-ot800-1200u12c-4c7f24a8a3",
+      "name": "OT800 1200U12C",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot800-1200u12c-4c7f24a8a3",
+      "recordPath": "equipment/mfr-abb-ot800-1200u12c-4c7f24a8a3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-ot800-1200u12c-4c7f24a8a3.json"
+    },
+    {
+      "id": "eaton-article-b07a9f4f7d1e27101318880c",
+      "name": "170M6794 — Fuse-link, high speed, 2000 A, AC 1250 V, 2 x size 3, 74 x 52 x 167 mm, aR, IEC, single indicator",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-b07a9f4f7d1e27101318880c",
+      "recordPath": "equipment/eaton-article-b07a9f4f7d1e27101318880c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-b07a9f4f7d1e27101318880c.json"
+    },
+    {
+      "id": "mfr-abb-otm125f2c21d230c-f6138bc416",
+      "name": "OTM125F2C21D230C",
+      "manufacturer": "ABB",
+      "formats": [
+        "DWG",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otm125f2c21d230c-f6138bc416",
+      "recordPath": "equipment/mfr-abb-otm125f2c21d230c-f6138bc416.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-otm125f2c21d230c-f6138bc416.json"
+    },
+    {
+      "id": "eaton-article-c699a1f28e3318922592f0c2",
+      "name": "170M6791 — Fuse-link, high speed, 1400 A, AC 1250 V, 2 x size 3, 74 x 52 x 167 mm, aR, IEC, single indicator",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-c699a1f28e3318922592f0c2",
+      "recordPath": "equipment/eaton-article-c699a1f28e3318922592f0c2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-c699a1f28e3318922592f0c2.json"
+    },
+    {
+      "id": "mfr-abb-otm160-250e3c8d-bc23632073",
+      "name": "OTM160-250E3C8D",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otm160-250e3c8d-bc23632073",
+      "recordPath": "equipment/mfr-abb-otm160-250e3c8d-bc23632073.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-otm160-250e3c8d-bc23632073.json"
+    },
+    {
+      "id": "eaton-article-ee2dcdef41778cd24b92b1f1",
+      "name": "170M6787 — Fuse-link, high speed, 800 A, AC 1250 V, 2 x size 3, 74 x 52 x 167 mm, aR, IEC, single indicator",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-ee2dcdef41778cd24b92b1f1",
+      "recordPath": "equipment/eaton-article-ee2dcdef41778cd24b92b1f1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-ee2dcdef41778cd24b92b1f1.json"
+    },
+    {
+      "id": "mfr-abb-otm160-250e3wc8d-f0eaa23ee5",
+      "name": "OTM160-250E3WC8D",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otm160-250e3wc8d-f0eaa23ee5",
+      "recordPath": "equipment/mfr-abb-otm160-250e3wc8d-f0eaa23ee5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-otm160-250e3wc8d-f0eaa23ee5.json"
+    },
+    {
+      "id": "eaton-article-a94ff8752b51efea5804c834",
+      "name": "170M6792 — Fuse-link, high speed, 1600 A, AC 1250 V, 2 x size 3, 74 x 52 x 167 mm, aR, IEC, single indicator",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a94ff8752b51efea5804c834",
+      "recordPath": "equipment/eaton-article-a94ff8752b51efea5804c834.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a94ff8752b51efea5804c834.json"
+    },
+    {
+      "id": "mfr-abb-otm160-250e4c2d-3409f572a7",
+      "name": "OTM160-250E4C2D",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otm160-250e4c2d-3409f572a7",
+      "recordPath": "equipment/mfr-abb-otm160-250e4c2d-3409f572a7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-otm160-250e4c2d-3409f572a7.json"
+    },
+    {
+      "id": "eaton-article-f3c6a5a1fc11fd0198c2f3f2",
+      "name": "170M6884 — 0",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-f3c6a5a1fc11fd0198c2f3f2",
+      "recordPath": "equipment/eaton-article-f3c6a5a1fc11fd0198c2f3f2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-f3c6a5a1fc11fd0198c2f3f2.json"
+    },
+    {
+      "id": "mfr-abb-otm160-250e4c8d-ff162a154a",
+      "name": "OTM160-250E4C8D",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otm160-250e4c8d-ff162a154a",
+      "recordPath": "equipment/mfr-abb-otm160-250e4c8d-ff162a154a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-otm160-250e4c8d-ff162a154a.json"
+    },
+    {
+      "id": "eaton-article-85cf22263e2f2446ae6167b8",
+      "name": "170M6880 — Fuse-link, high speed, 1250 A, AC 660 V, 2 x size 3, 74 x 167 x 52 mm, aR, IEC, single indicator",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-85cf22263e2f2446ae6167b8",
+      "recordPath": "equipment/eaton-article-85cf22263e2f2446ae6167b8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-85cf22263e2f2446ae6167b8.json"
+    },
+    {
+      "id": "mfr-abb-otm160-250e4w-ddfcec6cd9",
+      "name": "OTM160-250E4W",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otm160-250e4w-ddfcec6cd9",
+      "recordPath": "equipment/mfr-abb-otm160-250e4w-ddfcec6cd9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-otm160-250e4w-ddfcec6cd9.json"
+    },
+    {
+      "id": "eaton-article-bad8f5f496446c8fef8a3034",
+      "name": "170M6887 — n/a",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-bad8f5f496446c8fef8a3034",
+      "recordPath": "equipment/eaton-article-bad8f5f496446c8fef8a3034.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-bad8f5f496446c8fef8a3034.json"
+    },
+    {
+      "id": "mfr-abb-otm160-250e4wc2d-a29de3c3a5",
+      "name": "OTM160-250E4WC2D",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otm160-250e4wc2d-a29de3c3a5",
+      "recordPath": "equipment/mfr-abb-otm160-250e4wc2d-a29de3c3a5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-otm160-250e4wc2d-a29de3c3a5.json"
+    },
+    {
+      "id": "eaton-article-0a1b1149fd5e6bad12647e4b",
+      "name": "170M6829 — Fuse-link, high speed, 2800 A, AC 1100 V, 2 x size 3, 74 x 52 x 167 mm, aR, IEC, single indicator",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-0a1b1149fd5e6bad12647e4b",
+      "recordPath": "equipment/eaton-article-0a1b1149fd5e6bad12647e4b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-0a1b1149fd5e6bad12647e4b.json"
+    },
+    {
+      "id": "mfr-abb-otm160-250e4wc8d-475c4f291a",
+      "name": "OTM160-250E4WC8D",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otm160-250e4wc8d-475c4f291a",
+      "recordPath": "equipment/mfr-abb-otm160-250e4wc8d-475c4f291a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-otm160-250e4wc8d-475c4f291a.json"
+    },
+    {
+      "id": "eaton-article-a07ded234614dac153366fb3",
+      "name": "170M6827 — Fuse-link, high speed, 2200 A, AC 1250 V, 2 x size 3, 74 x 52 x 167 mm, aR, IEC, single indicator",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a07ded234614dac153366fb3",
+      "recordPath": "equipment/eaton-article-a07ded234614dac153366fb3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a07ded234614dac153366fb3.json"
+    },
+    {
+      "id": "mfr-abb-otm2000-2500e2-1scc308343f0201-70b74b4551",
+      "name": "OTM2000...2500e2 1SCC308343F0201",
+      "manufacturer": "ABB",
+      "formats": [
+        "DWG",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otm2000-2500e2-1scc308343f0201-70b74b4551",
+      "recordPath": "equipment/mfr-abb-otm2000-2500e2-1scc308343f0201-70b74b4551.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-otm2000-2500e2-1scc308343f0201-70b74b4551.json"
+    },
+    {
+      "id": "eaton-article-ea7bfca10854a2ad1f3f7e82",
+      "name": "170M6828 — Fuse-link, high speed, 2500 A, AC 1100 V, 2 x size 3, 74 x 52 x 167 mm, aR, IEC, single indicator",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-ea7bfca10854a2ad1f3f7e82",
+      "recordPath": "equipment/eaton-article-ea7bfca10854a2ad1f3f7e82.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-ea7bfca10854a2ad1f3f7e82.json"
+    },
+    {
+      "id": "mfr-abb-otm315-400e3c8d-7e2f9c1aa7",
+      "name": "OTM315-400E3C8D",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otm315-400e3c8d-7e2f9c1aa7",
+      "recordPath": "equipment/mfr-abb-otm315-400e3c8d-7e2f9c1aa7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-otm315-400e3c8d-7e2f9c1aa7.json"
+    },
+    {
+      "id": "eaton-article-987f6210963e921677e5b6df",
+      "name": "170M6881 — High speed square body fuse, 1400 A, AC 660 V, 2 x size 3, 74 x 167 x 52 mm, aR, IEC, single indicator",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-987f6210963e921677e5b6df",
+      "recordPath": "equipment/eaton-article-987f6210963e921677e5b6df.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-987f6210963e921677e5b6df.json"
+    },
+    {
+      "id": "mfr-abb-otm315-400e4c2d-8077024c37",
+      "name": "OTM315-400E4C2D",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otm315-400e4c2d-8077024c37",
+      "recordPath": "equipment/mfr-abb-otm315-400e4c2d-8077024c37.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-otm315-400e4c2d-8077024c37.json"
+    },
+    {
+      "id": "eaton-article-c6eeac1b62ef132a20c7c03f",
+      "name": "170M6788 — n/a",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-c6eeac1b62ef132a20c7c03f",
+      "recordPath": "equipment/eaton-article-c6eeac1b62ef132a20c7c03f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-c6eeac1b62ef132a20c7c03f.json"
+    },
+    {
+      "id": "mfr-abb-otm315-400e4c8d-90ab6aba12",
+      "name": "OTM315-400E4C8D",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otm315-400e4c8d-90ab6aba12",
+      "recordPath": "equipment/mfr-abb-otm315-400e4c8d-90ab6aba12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-otm315-400e4c8d-90ab6aba12.json"
+    },
+    {
+      "id": "eaton-article-5f3979d1c8d8fb5ca1b60be3",
+      "name": "170M6886 — Fuse-link, high speed, 2200 A, AC 660 V, 2 x size 3, 74 x 167 x 52 mm, aR, IEC, type K indicator",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-5f3979d1c8d8fb5ca1b60be3",
+      "recordPath": "equipment/eaton-article-5f3979d1c8d8fb5ca1b60be3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-5f3979d1c8d8fb5ca1b60be3.json"
+    },
+    {
+      "id": "mfr-abb-otm630-800e3c8d-27138b23f0",
+      "name": "OTM630-800E3C8D",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otm630-800e3c8d-27138b23f0",
+      "recordPath": "equipment/mfr-abb-otm630-800e3c8d-27138b23f0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-otm630-800e3c8d-27138b23f0.json"
+    },
+    {
+      "id": "eaton-article-55dd3bcd2df7bed7231c8561",
+      "name": "170M6882 — Fuse-link, high speed, 1500 A, AC 660 V, 2 x size 3, 74 x 167 x 52 mm, aR, IEC, single indicator",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-55dd3bcd2df7bed7231c8561",
+      "recordPath": "equipment/eaton-article-55dd3bcd2df7bed7231c8561.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-55dd3bcd2df7bed7231c8561.json"
+    },
+    {
+      "id": "mfr-abb-otm630-800e4c2d-6322f4c7c1",
+      "name": "OTM630-800E4C2D",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otm630-800e4c2d-6322f4c7c1",
+      "recordPath": "equipment/mfr-abb-otm630-800e4c2d-6322f4c7c1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-otm630-800e4c2d-6322f4c7c1.json"
+    },
+    {
+      "id": "eaton-article-4cd4c6ad5d504bf6586eca3c",
+      "name": "170M6785 — High speed square body fuse, 630 A, AC 1250 V, 2 x size 3, 74 x 52 x 167 mm, aR, IEC, type K indicator",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-4cd4c6ad5d504bf6586eca3c",
+      "recordPath": "equipment/eaton-article-4cd4c6ad5d504bf6586eca3c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-4cd4c6ad5d504bf6586eca3c.json"
+    },
+    {
+      "id": "mfr-abb-otm630-800e4c8d-5ecc41ed88",
+      "name": "OTM630-800E4C8D",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otm630-800e4c8d-5ecc41ed88",
+      "recordPath": "equipment/mfr-abb-otm630-800e4c8d-5ecc41ed88.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-otm630-800e4c8d-5ecc41ed88.json"
+    },
+    {
+      "id": "eaton-article-f0ab99cb3d06f0fc7f9d3ac8",
+      "name": "170M6783 — n/a",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-f0ab99cb3d06f0fc7f9d3ac8",
+      "recordPath": "equipment/eaton-article-f0ab99cb3d06f0fc7f9d3ac8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-f0ab99cb3d06f0fc7f9d3ac8.json"
+    },
+    {
+      "id": "mfr-abb-otp16-h-3-16795a207d",
+      "name": "OTP16 H 3",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otp16-h-3-16795a207d",
+      "recordPath": "equipment/mfr-abb-otp16-h-3-16795a207d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-otp16-h-3-16795a207d.json"
+    },
+    {
+      "id": "eaton-article-271f149c4dda59aa7f9050a4",
+      "name": "CYLINDRICAL FUSE 22 x 58 8A GG 690V AC — Fuse-link, LV, 8 A, AC 690 V, 22 x 58 mm, gL/gG, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-271f149c4dda59aa7f9050a4",
+      "recordPath": "equipment/eaton-article-271f149c4dda59aa7f9050a4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-271f149c4dda59aa7f9050a4.json"
+    },
+    {
+      "id": "mfr-abb-otp16-32-3-4-84912225c3",
+      "name": "OTP16...32 3 4",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otp16-32-3-4-84912225c3",
+      "recordPath": "equipment/mfr-abb-otp16-32-3-4-84912225c3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-otp16-32-3-4-84912225c3.json"
+    },
+    {
+      "id": "eaton-article-e4fea75208358c32c502682d",
+      "name": "CYLINDRICAL FUSE 14 x 51 1A AM 690V AC — Fuse-link, LV, 1 A, AC 690 V, 14 x 51 mm, aM, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e4fea75208358c32c502682d",
+      "recordPath": "equipment/eaton-article-e4fea75208358c32c502682d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-e4fea75208358c32c502682d.json"
+    },
+    {
+      "id": "mfr-abb-otp16-32-3-4-6-b2fc7d76bf",
+      "name": "OTP16...32 3 4 6",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otp16-32-3-4-6-b2fc7d76bf",
+      "recordPath": "equipment/mfr-abb-otp16-32-3-4-6-b2fc7d76bf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-otp16-32-3-4-6-b2fc7d76bf.json"
+    },
+    {
+      "id": "eaton-article-fe19f7474ed69b4fccafa4a9",
+      "name": "CYLINDRICAL FUSE 22 x 58 32A AM 690V AC — Fuse-link, LV, 32 A, AC 690 V, 22 x 58 mm, aM, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-fe19f7474ed69b4fccafa4a9",
+      "recordPath": "equipment/eaton-article-fe19f7474ed69b4fccafa4a9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-fe19f7474ed69b4fccafa4a9.json"
+    },
+    {
+      "id": "mfr-abb-otp16k-3-4713a74e36",
+      "name": "OTP16K 3",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otp16k-3-4713a74e36",
+      "recordPath": "equipment/mfr-abb-otp16k-3-4713a74e36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-otp16k-3-4713a74e36.json"
+    },
+    {
+      "id": "eaton-article-fea82fc174849da0a1d6f775",
+      "name": "CYLINDRICAL FUSE 14 x 51 25A AM 690V AC — Fuse-link, LV, 25 A, AC 690 V, 14 x 51 mm, aM, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-fea82fc174849da0a1d6f775",
+      "recordPath": "equipment/eaton-article-fea82fc174849da0a1d6f775.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-fea82fc174849da0a1d6f775.json"
+    },
+    {
+      "id": "mfr-abb-otp25-63-3-4-bb3e9bef02",
+      "name": "OTP25...63 3 4",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otp25-63-3-4-bb3e9bef02",
+      "recordPath": "equipment/mfr-abb-otp25-63-3-4-bb3e9bef02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-otp25-63-3-4-bb3e9bef02.json"
+    },
+    {
+      "id": "eaton-article-1d369438c0b9896870194f4c",
+      "name": "CYLINDRICAL FUSE 22 x 58 50A AM 690V AC — Fuse-link, LV, 50 A, AC 690 V, 22 x 58 mm, aM, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-1d369438c0b9896870194f4c",
+      "recordPath": "equipment/eaton-article-1d369438c0b9896870194f4c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-1d369438c0b9896870194f4c.json"
+    },
+    {
+      "id": "mfr-abb-otp75-125-3-4-fcb821a971",
+      "name": "OTP75...125 3 4",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otp75-125-3-4-fcb821a971",
+      "recordPath": "equipment/mfr-abb-otp75-125-3-4-fcb821a971.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-otp75-125-3-4-fcb821a971.json"
+    },
+    {
+      "id": "eaton-article-e0e769e011be95967fa7899d",
+      "name": "CYL FUSE >STR >22 x 58 100A AM 500V AC — Fuse-link, LV, 100 A, AC 500 V, 22 x 58 mm, aM, IEC, with striker",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e0e769e011be95967fa7899d",
+      "recordPath": "equipment/eaton-article-e0e769e011be95967fa7899d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-e0e769e011be95967fa7899d.json"
+    },
+    {
+      "id": "mfr-abb-oxn1250s-13ff749887",
+      "name": "OXN1250S",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-oxn1250s-13ff749887",
+      "recordPath": "equipment/mfr-abb-oxn1250s-13ff749887.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-oxn1250s-13ff749887.json"
+    },
+    {
+      "id": "eaton-article-42d6174f898abc5dd77f6036",
+      "name": "CYL FUSE >STR >22 x 58 80A GG 500V AC — Fuse-link, LV, 80 A, AC 500 V, 22 x 58 mm, gL/gG, IEC, with striker",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-42d6174f898abc5dd77f6036",
+      "recordPath": "equipment/eaton-article-42d6174f898abc5dd77f6036.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-42d6174f898abc5dd77f6036.json"
+    },
+    {
+      "id": "mfr-abb-oxp6x-pistol-shaft-3137bdc6f3",
+      "name": "OXP6X Pistol Shaft",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-oxp6x-pistol-shaft-3137bdc6f3",
+      "recordPath": "equipment/mfr-abb-oxp6x-pistol-shaft-3137bdc6f3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-oxp6x-pistol-shaft-3137bdc6f3.json"
+    },
+    {
+      "id": "eaton-article-25660c9a9ba68cca1d15e38f",
+      "name": "CYLINDRICAL FUSE 22 x 58 50A GG 690V AC — Fuse-link, LV, 50 A, AC 690 V, 22 x 58 mm, gL/gG, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-25660c9a9ba68cca1d15e38f",
+      "recordPath": "equipment/eaton-article-25660c9a9ba68cca1d15e38f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-25660c9a9ba68cca1d15e38f.json"
+    },
+    {
+      "id": "eaton-article-d20183a1eeebd1ffca799e5b",
+      "name": "CYLINDRICAL FUSE 22 x 58 32A GG 690V AC — Fuse-link, LV, 32 A, AC 690 V, 22 x 58 mm, gL/gG, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d20183a1eeebd1ffca799e5b",
+      "recordPath": "equipment/eaton-article-d20183a1eeebd1ffca799e5b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-d20183a1eeebd1ffca799e5b.json"
+    },
+    {
+      "id": "eaton-article-40f7b8df7e14bd1c0e8e0617",
+      "name": "CYL FUSE >STR >22 x 58 63A GG 690V AC — Fuse-link, LV, 63 A, AC 690 V, 22 x 58 mm, gL/gG, IEC, with striker",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-40f7b8df7e14bd1c0e8e0617",
+      "recordPath": "equipment/eaton-article-40f7b8df7e14bd1c0e8e0617.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-40f7b8df7e14bd1c0e8e0617.json"
+    },
+    {
+      "id": "eaton-article-d81f1a697c96a4b5e1b10eae",
+      "name": "CYLINDRICAL FUSE 22 x 58 2A GG 690V AC — Fuse-link, LV, 2 A, AC 690 V, 22 x 58 mm, gL/gG, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d81f1a697c96a4b5e1b10eae",
+      "recordPath": "equipment/eaton-article-d81f1a697c96a4b5e1b10eae.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-d81f1a697c96a4b5e1b10eae.json"
+    },
+    {
+      "id": "eaton-article-00c45d30170582c0b3a44e78",
+      "name": "CYL FUSE >STR >22 x 58 63A AM 690V AC — Fuse-link, LV, 63 A, AC 690 V, 22 x 58 mm, aM, IEC, with striker",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-00c45d30170582c0b3a44e78",
+      "recordPath": "equipment/eaton-article-00c45d30170582c0b3a44e78.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-00c45d30170582c0b3a44e78.json"
+    },
+    {
+      "id": "eaton-article-197b86f0f3572727506d55c5",
+      "name": "CYLINDRICAL FUSE 22 x 58 80A AM 500V AC — Fuse-link, LV, 80 A, AC 500 V, 22 x 58 mm, aM, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197b86f0f3572727506d55c5",
+      "recordPath": "equipment/eaton-article-197b86f0f3572727506d55c5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-197b86f0f3572727506d55c5.json"
+    },
+    {
+      "id": "eaton-article-83ffc9b526dc9356d322bff6",
+      "name": "CYL FUSE >STR >14 x 51 40A aM 500V AC — Fuse-link, LV, 40 A, AC 500 V, 14 x 51 mm, aM, IEC, with striker",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-83ffc9b526dc9356d322bff6",
+      "recordPath": "equipment/eaton-article-83ffc9b526dc9356d322bff6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-83ffc9b526dc9356d322bff6.json"
+    },
+    {
+      "id": "eaton-article-37218203d43f9cd42c7893b7",
+      "name": "CYLINDRICAL FUSE 14 x 51 32A AM 500V AC — Fuse-link, LV, 32 A, AC 500 V, 14 x 51 mm, aM, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-37218203d43f9cd42c7893b7",
+      "recordPath": "equipment/eaton-article-37218203d43f9cd42c7893b7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-37218203d43f9cd42c7893b7.json"
+    },
+    {
+      "id": "eaton-article-e2bac1d2eb5a94ba981286ff",
+      "name": "25A 500V AC 14x51mm LV Fuse Links — Fuse-link, LV, 25 A, AC 500 V, 14 x 51 mm, aM, IEC, with striker",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e2bac1d2eb5a94ba981286ff",
+      "recordPath": "equipment/eaton-article-e2bac1d2eb5a94ba981286ff.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-e2bac1d2eb5a94ba981286ff.json"
+    },
+    {
+      "id": "mfr-abb-reliagear-merchandised-sb-switchboard-rsbm42010c3rbd1-2000a-1-sided-n3r-fdfd7026c5",
+      "name": "ReliaGear Merchandised SB Switchboard - RSBM42010C3RBD1 2000A 1 sided N3R",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm42010c3rbd1-2000a-1-sided-n3r-fdfd7026c5",
+      "recordPath": "equipment/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm42010c3rbd1-2000a-1-sided-n3r-fdfd7026c5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm42010c3rbd1-2000a-1-sided-n3r-fdfd7026c5.json"
+    },
+    {
+      "id": "eaton-article-db05b85a3643a0dfa2e1211c",
+      "name": "CYL FUSE >STR >22 x 58 125A AM 400V AC — Fuse-link, LV, 125 A, AC 400 V, 22 x 58 mm, aM, IEC, with striker",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-db05b85a3643a0dfa2e1211c",
+      "recordPath": "equipment/eaton-article-db05b85a3643a0dfa2e1211c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-db05b85a3643a0dfa2e1211c.json"
+    },
+    {
+      "id": "mfr-abb-reliagear-merchandised-sb-switchboard-rsbm42010c3rbd2-2000a-2-sided-n3r-acdc04f1de",
+      "name": "ReliaGear Merchandised SB Switchboard - RSBM42010C3RBD2 2000A 2 sided N3R",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm42010c3rbd2-2000a-2-sided-n3r-acdc04f1de",
+      "recordPath": "equipment/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm42010c3rbd2-2000a-2-sided-n3r-acdc04f1de.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm42010c3rbd2-2000a-2-sided-n3r-acdc04f1de.json"
+    },
+    {
+      "id": "eaton-article-47cccd7e31bf5402eea83950",
+      "name": "CYLINDRICAL FUSE 22 x 58 12A GG 690V AC — Fuse-link, LV, 12 A, AC 690 V, 22 x 58 mm, gL/gG, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-47cccd7e31bf5402eea83950",
+      "recordPath": "equipment/eaton-article-47cccd7e31bf5402eea83950.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-47cccd7e31bf5402eea83950.json"
+    },
+    {
+      "id": "mfr-abb-reliagear-merchandised-sb-switchboard-rsbm42010cn1bd1-2000a-1-sided-n1-dc10014998",
+      "name": "ReliaGear Merchandised SB Switchboard - RSBM42010CN1BD1 2000A 1 sided N1",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm42010cn1bd1-2000a-1-sided-n1-dc10014998",
+      "recordPath": "equipment/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm42010cn1bd1-2000a-1-sided-n1-dc10014998.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm42010cn1bd1-2000a-1-sided-n1-dc10014998.json"
+    },
+    {
+      "id": "eaton-article-1df2d88ed91c582308b47a93",
+      "name": "CYLINDRICAL FUSE 22 x 58 63A AM 690V AC — Fuse-link, LV, 63 A, AC 690 V, 22 x 58 mm, aM, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-1df2d88ed91c582308b47a93",
+      "recordPath": "equipment/eaton-article-1df2d88ed91c582308b47a93.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-1df2d88ed91c582308b47a93.json"
+    },
+    {
+      "id": "mfr-abb-reliagear-merchandised-sb-switchboard-rsbm42010cn1bd2-2000a-2-sided-n1-5facda23a3",
+      "name": "ReliaGear Merchandised SB Switchboard - RSBM42010CN1BD2 2000A 2 sided N1",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm42010cn1bd2-2000a-2-sided-n1-5facda23a3",
+      "recordPath": "equipment/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm42010cn1bd2-2000a-2-sided-n1-5facda23a3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm42010cn1bd2-2000a-2-sided-n1-5facda23a3.json"
+    },
+    {
+      "id": "eaton-article-73b4159d472fe9c4103f8716",
+      "name": "CYLINDRICAL FUSE 14 x 51 2A AM 690V AC — Fuse-link, LV, 2 A, AC 690 V, 14 x 51 mm, aM, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-73b4159d472fe9c4103f8716",
+      "recordPath": "equipment/eaton-article-73b4159d472fe9c4103f8716.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-73b4159d472fe9c4103f8716.json"
+    },
+    {
+      "id": "mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010c3rbd1-4000a-1-sided-n3r-12ce15de3b",
+      "name": "ReliaGear Merchandised SB Switchboard - RSBM44010C3RBD1 4000A 1 sided N3R",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010c3rbd1-4000a-1-sided-n3r-12ce15de3b",
+      "recordPath": "equipment/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010c3rbd1-4000a-1-sided-n3r-12ce15de3b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010c3rbd1-4000a-1-sided-n3r-12ce15de3b.json"
+    },
+    {
+      "id": "eaton-article-1c4d086fdd9066c658d80506",
+      "name": "CYLINDRICAL FUSE 14 x 51 50A AM 400V AC — Fuse-link, LV, 50 A, AC 400 V, 14 x 51 mm, aM, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-1c4d086fdd9066c658d80506",
+      "recordPath": "equipment/eaton-article-1c4d086fdd9066c658d80506.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-1c4d086fdd9066c658d80506.json"
+    },
+    {
+      "id": "mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010c3rbd2-4000a-2-sided-n3r-8f08b0ce99",
+      "name": "ReliaGear Merchandised SB Switchboard - RSBM44010C3RBD2 4000A 2 sided N3R",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010c3rbd2-4000a-2-sided-n3r-8f08b0ce99",
+      "recordPath": "equipment/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010c3rbd2-4000a-2-sided-n3r-8f08b0ce99.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010c3rbd2-4000a-2-sided-n3r-8f08b0ce99.json"
+    },
+    {
+      "id": "eaton-article-357e3fcafb350a6959742ab2",
+      "name": "CYLINDRICAL FUSE 22 x 58 40A GG 690V AC — Fuse-link, LV, 40 A, AC 690 V, 22 x 58 mm, gL/gG, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-357e3fcafb350a6959742ab2",
+      "recordPath": "equipment/eaton-article-357e3fcafb350a6959742ab2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-357e3fcafb350a6959742ab2.json"
+    },
+    {
+      "id": "eaton-article-c5794aae80702f11679e39ce",
+      "name": "CYLINDRICAL FUSE 14 x 51 4A AM 690V AC — Fuse-link, LV, 4 A, AC 690 V, 14 x 51 mm, aM, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-c5794aae80702f11679e39ce",
+      "recordPath": "equipment/eaton-article-c5794aae80702f11679e39ce.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-c5794aae80702f11679e39ce.json"
+    },
+    {
+      "id": "mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010cn1bd1-4000a-1-sided-n1-2061b4ad4b",
+      "name": "ReliaGear Merchandised SB Switchboard - RSBM44010CN1BD1 4000A 1 sided N1",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010cn1bd1-4000a-1-sided-n1-2061b4ad4b",
+      "recordPath": "equipment/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010cn1bd1-4000a-1-sided-n1-2061b4ad4b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010cn1bd1-4000a-1-sided-n1-2061b4ad4b.json"
+    },
+    {
+      "id": "eaton-article-881ed3415889a1ecd840164d",
+      "name": "CYLINDRICAL FUSE 22 x 58 80A GG 500V AC — Fuse-link, LV, 80 A, AC 500 V, 22 x 58 mm, gL/gG, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-881ed3415889a1ecd840164d",
+      "recordPath": "equipment/eaton-article-881ed3415889a1ecd840164d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-881ed3415889a1ecd840164d.json"
+    },
+    {
+      "id": "mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010cn1bd2-4000a-2-sided-n1-de7896904e",
+      "name": "ReliaGear Merchandised SB Switchboard - RSBM44010CN1BD2 4000A 2 sided N1",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010cn1bd2-4000a-2-sided-n1-de7896904e",
+      "recordPath": "equipment/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010cn1bd2-4000a-2-sided-n1-de7896904e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm44010cn1bd2-4000a-2-sided-n1-de7896904e.json"
+    },
+    {
+      "id": "eaton-article-ae866c682fb8da9494ff2cd5",
+      "name": "CYLINDRICAL FUSE 22 x 58 6A GG 690V AC — Fuse-link, LV, 6 A, AC 690 V, 22 x 58 mm, gL/gG, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-ae866c682fb8da9494ff2cd5",
+      "recordPath": "equipment/eaton-article-ae866c682fb8da9494ff2cd5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-ae866c682fb8da9494ff2cd5.json"
+    },
+    {
+      "id": "mfr-abb-reliagear-merchandised-sb-switchboard-rsbm4xxxxx3rxxp-blank-pull-n3r-e16452a0ad",
+      "name": "ReliaGear Merchandised SB Switchboard - RSBM4XXXXX3RXXP Blank pull N3R",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm4xxxxx3rxxp-blank-pull-n3r-e16452a0ad",
+      "recordPath": "equipment/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm4xxxxx3rxxp-blank-pull-n3r-e16452a0ad.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm4xxxxx3rxxp-blank-pull-n3r-e16452a0ad.json"
+    },
+    {
+      "id": "eaton-article-b502793bed540fbe98d4a98b",
+      "name": "CYL FUSE >STR >22 x 58 80A AM 500V AC — Fuse-link, LV, 80 A, AC 500 V, 22 x 58 mm, aM, IEC, with striker",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-b502793bed540fbe98d4a98b",
+      "recordPath": "equipment/eaton-article-b502793bed540fbe98d4a98b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-b502793bed540fbe98d4a98b.json"
+    },
+    {
+      "id": "mfr-abb-reliagear-merchandised-sb-switchboard-rsbm4xxxxxn1xxp-blank-pull-n1-f2e5b4decf",
+      "name": "ReliaGear Merchandised SB Switchboard - RSBM4XXXXXN1XXP Blank pull N1",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm4xxxxxn1xxp-blank-pull-n1-f2e5b4decf",
+      "recordPath": "equipment/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm4xxxxxn1xxp-blank-pull-n1-f2e5b4decf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm4xxxxxn1xxp-blank-pull-n1-f2e5b4decf.json"
+    },
+    {
+      "id": "eaton-article-428a41f53bbc45f9080e5b4b",
+      "name": "CYLINDRICAL FUSE 14 x 51 40A AM 500V AC — Fuse-link, LV, 40 A, AC 500 V, 14 x 51 mm, aM, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-428a41f53bbc45f9080e5b4b",
+      "recordPath": "equipment/eaton-article-428a41f53bbc45f9080e5b4b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-428a41f53bbc45f9080e5b4b.json"
+    },
+    {
+      "id": "eaton-article-4bace5a9655fd70fb2f15c42",
+      "name": "40A 690V gL/gG LV Fuse Link with Striker — Fuse-link, LV, 40 A, AC 690 V, 22 x 58 mm, gL/gG, IEC, with striker",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-4bace5a9655fd70fb2f15c42",
+      "recordPath": "equipment/eaton-article-4bace5a9655fd70fb2f15c42.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-4bace5a9655fd70fb2f15c42.json"
+    },
+    {
+      "id": "eaton-article-49fdef17550511d513f6a821",
+      "name": "CYL FUSE >STR >22 x 58 50A GG 690V AC — Fuse-link, LV, 50 A, AC 690 V, 22 x 58 mm, gL/gG, IEC, with striker",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-49fdef17550511d513f6a821",
+      "recordPath": "equipment/eaton-article-49fdef17550511d513f6a821.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-49fdef17550511d513f6a821.json"
+    },
+    {
+      "id": "eaton-article-d463252dba9098072a227944",
+      "name": "CYL FUSE >STR >22 x 58 10A GG 690V AC — Fuse-link, LV, 10 A, AC 690 V, 22 x 58 mm, gL/gG, IEC, with striker",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d463252dba9098072a227944",
+      "recordPath": "equipment/eaton-article-d463252dba9098072a227944.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-d463252dba9098072a227944.json"
+    },
+    {
+      "id": "eaton-article-f24ea5b19df0a96106e08873",
+      "name": "16A 690V gL/gG LV Fuse Link with Striker — Fuse-link, LV, 16 A, AC 690 V, 22 x 58 mm, gL/gG, IEC, with striker",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-f24ea5b19df0a96106e08873",
+      "recordPath": "equipment/eaton-article-f24ea5b19df0a96106e08873.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-f24ea5b19df0a96106e08873.json"
+    },
+    {
+      "id": "eaton-article-6f50513ac22aba44b9c2a416",
+      "name": "CYLINDRICAL FUSE 22 x 58 2A AM 690V AC — Fuse-link, LV, 2 A, AC 690 V, 22 x 58 mm, aM, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6f50513ac22aba44b9c2a416",
+      "recordPath": "equipment/eaton-article-6f50513ac22aba44b9c2a416.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-6f50513ac22aba44b9c2a416.json"
+    },
+    {
+      "id": "eaton-article-f42ade4e3a7cdeabac7b4015",
+      "name": "CYLINDRICAL FUSE 22 x 58 125A AM 400V AC — Fuse-link, LV, 125 A, AC 400 V, 22 x 58 mm, aM, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-f42ade4e3a7cdeabac7b4015",
+      "recordPath": "equipment/eaton-article-f42ade4e3a7cdeabac7b4015.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-f42ade4e3a7cdeabac7b4015.json"
+    },
+    {
+      "id": "eaton-article-455db79a1d11775a37cfd1b5",
+      "name": "CYLINDRICAL FUSE 22 x 58 100A AM 500V AC — Fuse-link, LV, 100 A, AC 500 V, 22 x 58 mm, aM, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-455db79a1d11775a37cfd1b5",
+      "recordPath": "equipment/eaton-article-455db79a1d11775a37cfd1b5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-455db79a1d11775a37cfd1b5.json"
+    },
+    {
+      "id": "eaton-article-d66778c39124f74be7f33be0",
+      "name": "CYL FUSE >STR >14 x 51 6A aM 500V AC — Fuse-link, LV, 6 A, AC 500 V, 14 x 51 mm, aM, IEC, with striker",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d66778c39124f74be7f33be0",
+      "recordPath": "equipment/eaton-article-d66778c39124f74be7f33be0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-d66778c39124f74be7f33be0.json"
+    },
+    {
+      "id": "eaton-article-a9ef878c0340ee955fe8bb60",
+      "name": "CYLINDRICAL FUSE 22 x 58 20A AM 690V AC — Fuse-link, LV, 20 A, AC 690 V, 22 x 58 mm, aM, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a9ef878c0340ee955fe8bb60",
+      "recordPath": "equipment/eaton-article-a9ef878c0340ee955fe8bb60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a9ef878c0340ee955fe8bb60.json"
+    },
+    {
+      "id": "eaton-article-5db2d1a23aaf57d5b579c24b",
+      "name": "CYLINDRICAL FUSE 22 x 58 40A AM 690V AC — Fuse-link, LV, 40 A, AC 690 V, 22 x 58 mm, aM, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-5db2d1a23aaf57d5b579c24b",
+      "recordPath": "equipment/eaton-article-5db2d1a23aaf57d5b579c24b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-5db2d1a23aaf57d5b579c24b.json"
+    },
+    {
+      "id": "eaton-article-419b70854665cf8ffebaba5b",
+      "name": "2A 500V AC 14x51mm LV Fuse Link — Fuse-link, LV, 2 A, AC 500 V, 14 x 51 mm, aM, IEC, with striker",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-419b70854665cf8ffebaba5b",
+      "recordPath": "equipment/eaton-article-419b70854665cf8ffebaba5b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-419b70854665cf8ffebaba5b.json"
+    },
+    {
+      "id": "eaton-article-8909efd16eaf6bf1e9b27f8c",
+      "name": "50A 400V aM LV Fuse Link with Striker — Fuse-link, LV, 50 A, AC 400 V, 14 x 51 mm, aM, IEC, with striker",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-8909efd16eaf6bf1e9b27f8c",
+      "recordPath": "equipment/eaton-article-8909efd16eaf6bf1e9b27f8c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-8909efd16eaf6bf1e9b27f8c.json"
+    },
+    {
+      "id": "eaton-article-5b8ce1f99d62c776e15d013e",
+      "name": "CYLINDRICAL FUSE 22 x 58 4A AM 690V AC — Fuse-link, LV, 4 A, AC 690 V, 22 x 58 mm, aM, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-5b8ce1f99d62c776e15d013e",
+      "recordPath": "equipment/eaton-article-5b8ce1f99d62c776e15d013e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-5b8ce1f99d62c776e15d013e.json"
+    },
+    {
+      "id": "eaton-article-43517275d8a422ac073b5be5",
+      "name": "CYL FUSE >STR >22 x 58 20A GG 690V AC — Fuse-link, LV, 20 A, AC 690 V, 22 x 58 mm, aM, IEC, with striker",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-43517275d8a422ac073b5be5",
+      "recordPath": "equipment/eaton-article-43517275d8a422ac073b5be5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-43517275d8a422ac073b5be5.json"
+    },
+    {
+      "id": "eaton-article-8480a4cfe952921170e6be8a",
+      "name": "CYLINDRICAL FUSE 22 x 58 4A GG 690V AC — Fuse-link, LV, 4 A, AC 690 V, 22 x 58 mm, gL/gG, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-8480a4cfe952921170e6be8a",
+      "recordPath": "equipment/eaton-article-8480a4cfe952921170e6be8a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-8480a4cfe952921170e6be8a.json"
+    },
+    {
+      "id": "eaton-article-06a3dccf04bd706750fe9f09",
+      "name": "CYLINDRICAL FUSE 22 x 58 10A GG 690V AC — Fuse-link, LV, 10 A, AC 690 V, 22 x 58 mm, gL/gG, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-06a3dccf04bd706750fe9f09",
+      "recordPath": "equipment/eaton-article-06a3dccf04bd706750fe9f09.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-06a3dccf04bd706750fe9f09.json"
+    },
+    {
+      "id": "eaton-article-e755234e81d7a313bd6b88be",
+      "name": "CYL FUSE >STR >22 x 58 4A GG 690V AC — Fuse-link, LV, 4 A, AC 690 V, 22 x 58 mm, gL/gG, IEC, with striker",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e755234e81d7a313bd6b88be",
+      "recordPath": "equipment/eaton-article-e755234e81d7a313bd6b88be.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-e755234e81d7a313bd6b88be.json"
+    },
+    {
+      "id": "eaton-article-7a795af891560b6b68e5c16f",
+      "name": "CYLINDRICAL FUSE 22 x 58 12A AM 690V AC — Fuse-link, LV, 12 A, AC 690 V, 22 x 58 mm, aM, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-7a795af891560b6b68e5c16f",
+      "recordPath": "equipment/eaton-article-7a795af891560b6b68e5c16f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-7a795af891560b6b68e5c16f.json"
+    },
+    {
+      "id": "eaton-article-5ea73ff621949bfea53326eb",
+      "name": "CYLINDRICAL FUSE 22 x 58 100A GG 500V AC — Fuse-link, LV, 100 A, AC 500 V, 22 x 58 mm, gL/gG, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-5ea73ff621949bfea53326eb",
+      "recordPath": "equipment/eaton-article-5ea73ff621949bfea53326eb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-5ea73ff621949bfea53326eb.json"
+    },
+    {
+      "id": "eaton-article-e5ed821aa8646c1e9ff42fec",
+      "name": "CYLINDRICAL FUSE 22 x 58 63A GG 690V AC — Fuse-link, LV, 63 A, AC 690 V, 22 x 58 mm, gL/gG, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e5ed821aa8646c1e9ff42fec",
+      "recordPath": "equipment/eaton-article-e5ed821aa8646c1e9ff42fec.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-e5ed821aa8646c1e9ff42fec.json"
+    },
+    {
+      "id": "eaton-article-53416523356ae35cc900bbd1",
+      "name": "CYLINDRICAL FUSE 22 x 58 25A GG 690V AC — Fuse-link, LV, 25 A, AC 690 V, 22 x 58 mm, gL/gG, IEC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-53416523356ae35cc900bbd1",
+      "recordPath": "equipment/eaton-article-53416523356ae35cc900bbd1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-53416523356ae35cc900bbd1.json"
+    },
+    {
       "id": "eaton-article-9afdd8c3af619b6d9a73131e",
       "name": "CYLINDRICAL FUSE 22 x 58 10A AM 690V AC — Fuse-link, LV, 10 A, AC 690 V, 22 x 58 mm, aM, IEC",
       "manufacturer": "Eaton",
@@ -473,6 +1994,17 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-ef051e820ae22ea6051faff7",
       "recordPath": "equipment/eaton-article-ef051e820ae22ea6051faff7.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-ef051e820ae22ea6051faff7.json"
+    },
+    {
+      "id": "mfr-abb-s1-s2-rotary-handle-for-csr-mns-switchboard-14ef4189b7",
+      "name": "S1 S2 Rotary Handle for CSR-MNS switchboard",
+      "manufacturer": "ABB",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-s1-s2-rotary-handle-for-csr-mns-switchboard-14ef4189b7",
+      "recordPath": "equipment/mfr-abb-s1-s2-rotary-handle-for-csr-mns-switchboard-14ef4189b7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-s1-s2-rotary-handle-for-csr-mns-switchboard-14ef4189b7.json"
     },
     {
       "id": "eaton-article-38ab0f5a172ac10fed0a0543",
@@ -1309,1481 +2841,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-2418844d5fcef7483bde9e91",
       "recordPath": "equipment/eaton-article-2418844d5fcef7483bde9e91.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-2418844d5fcef7483bde9e91.json"
-    },
-    {
-      "id": "eaton-article-cf7e88079b120898ab91942c",
-      "name": "FUSE 450A 1250V 2KN/110 AR CU — Fuse-link, high speed, 450 A, AC 1250 V, size 2, 61 x 77 x 138 mm, aR, DIN, IEC, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-cf7e88079b120898ab91942c",
-      "recordPath": "equipment/eaton-article-cf7e88079b120898ab91942c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-cf7e88079b120898ab91942c.json"
-    },
-    {
-      "id": "eaton-article-aad19cfbfd814717730397a6",
-      "name": "FUSE 1000A 690V 2/110 AR UC — High speed square body fuse, 690 V (IEC), 700 V (UL), 1000 A, Fuse size: 2, Top fuse status indicator, DIN 43653, /110 Visual indicator, Bolted tag",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-aad19cfbfd814717730397a6",
-      "recordPath": "equipment/eaton-article-aad19cfbfd814717730397a6.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-aad19cfbfd814717730397a6.json"
-    },
-    {
-      "id": "eaton-article-1661c96be0a9795a0487bb5b",
-      "name": "FUSE 400A 690V 2KN/80 AR UC — Fuse-link, high speed, 400 A, AC 690 V, DIN 2, 61 x 77 x 108 mm, aR, DIN, IEC, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-1661c96be0a9795a0487bb5b",
-      "recordPath": "equipment/eaton-article-1661c96be0a9795a0487bb5b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-1661c96be0a9795a0487bb5b.json"
-    },
-    {
-      "id": "eaton-article-e980e62272c1c485ef3ad5a5",
-      "name": "FUSE 550A 690V 2/80 AR UC — Fuse-link, high speed, 550 A, AC 690 V, DIN 2, 61 x 61 x 108 mm, aR, DIN, IEC, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e980e62272c1c485ef3ad5a5",
-      "recordPath": "equipment/eaton-article-e980e62272c1c485ef3ad5a5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-e980e62272c1c485ef3ad5a5.json"
-    },
-    {
-      "id": "eaton-article-e90c5438c4a563f806cd5913",
-      "name": "FUSE 250A 1250V 2/110 AR CU — Fuse-link, high speed, 250 A, AC 1250 V, size 2, 61 x 75 x 138 mm, aR, DIN, IEC, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e90c5438c4a563f806cd5913",
-      "recordPath": "equipment/eaton-article-e90c5438c4a563f806cd5913.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-e90c5438c4a563f806cd5913.json"
-    },
-    {
-      "id": "eaton-article-10ca80a47521b163ac93f505",
-      "name": "FUSE 450A 690V 2TN/110 AR UC — Fuse-link, high speed, 450 A, AC 690 V, DIN 2, 61 x 75 x 138 mm, aR, DIN, IEC, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-10ca80a47521b163ac93f505",
-      "recordPath": "equipment/eaton-article-10ca80a47521b163ac93f505.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-10ca80a47521b163ac93f505.json"
-    },
-    {
-      "id": "eaton-article-3d99e4e5813e0feefa4e23bb",
-      "name": "170M5191 — Fuse-link, high speed, 350 A, AC 1250 V, size 2, 61 x 75 x 138 mm, aR, DIN, IEC, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3d99e4e5813e0feefa4e23bb",
-      "recordPath": "equipment/eaton-article-3d99e4e5813e0feefa4e23bb.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-3d99e4e5813e0feefa4e23bb.json"
-    },
-    {
-      "id": "eaton-article-134ec0f926cafb2ebc4c3a87",
-      "name": "FUSE 630A 1000V 1TN/110 AR — Fuse-link, high speed, 630 A, AC 1000 V, DIN 1, 51 x 69 x 138 mm, aR, DIN, IEC, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-134ec0f926cafb2ebc4c3a87",
-      "recordPath": "equipment/eaton-article-134ec0f926cafb2ebc4c3a87.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-134ec0f926cafb2ebc4c3a87.json"
-    },
-    {
-      "id": "eaton-article-d4c82749afb54bcbb6b98763",
-      "name": "FUSE 800A 690V 2KN/80 AR UC — Fuse-link, high speed, 800 A, AC 690 V, DIN 2, 61 x 77 x 108 mm, aR, DIN, IEC, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d4c82749afb54bcbb6b98763",
-      "recordPath": "equipment/eaton-article-d4c82749afb54bcbb6b98763.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-d4c82749afb54bcbb6b98763.json"
-    },
-    {
-      "id": "eaton-article-4a3b7d7ea2667e0035ab1589",
-      "name": "FUSE 900A 1100V 2/110 AR — Fuse-link, high speed, 900 A, AC 1100 V, size 2, 61 x 75 x 138 mm, aR, DIN, IEC, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-4a3b7d7ea2667e0035ab1589",
-      "recordPath": "equipment/eaton-article-4a3b7d7ea2667e0035ab1589.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-4a3b7d7ea2667e0035ab1589.json"
-    },
-    {
-      "id": "eaton-article-2f4a8a5210856a09ade93056",
-      "name": "FUSE 400A 690V 2TN/110 AR UC — Fuse-link, high speed, 400 A, AC 690 V, DIN 2, 61 x 75 x 138 mm, aR, DIN, IEC, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-2f4a8a5210856a09ade93056",
-      "recordPath": "equipment/eaton-article-2f4a8a5210856a09ade93056.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-2f4a8a5210856a09ade93056.json"
-    },
-    {
-      "id": "eaton-article-d7df62470c5359f97e729694",
-      "name": "FUSE 1000A 1100V 2KN/110 AR — Fuse-link, high speed, 1000 A, AC 1100 V, size 2, 61 x 77 x 138 mm, aR, DIN, IEC, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d7df62470c5359f97e729694",
-      "recordPath": "equipment/eaton-article-d7df62470c5359f97e729694.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-d7df62470c5359f97e729694.json"
-    },
-    {
-      "id": "eaton-article-b1e54431737ced1a7f13d826",
-      "name": "FUSE 550A 1000V 1TN/110 AR — Fuse-link, high speed, 550 A, AC 1000 V, DIN 1, 51 x 69 x 138 mm, aR, DIN, IEC, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-b1e54431737ced1a7f13d826",
-      "recordPath": "equipment/eaton-article-b1e54431737ced1a7f13d826.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-b1e54431737ced1a7f13d826.json"
-    },
-    {
-      "id": "eaton-article-68e398e70306211bf2e00c5d",
-      "name": "FUSE 350A 1000V 1TN/110 AR — Fuse-link, high speed, 350 A, AC 1000 V, DIN 1, 51 x 69 x 138 mm, aR, DIN, IEC, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-68e398e70306211bf2e00c5d",
-      "recordPath": "equipment/eaton-article-68e398e70306211bf2e00c5d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-68e398e70306211bf2e00c5d.json"
-    },
-    {
-      "id": "eaton-article-629893d53153013cb4fe52b3",
-      "name": "170M5200 — High speed square body fuse, 1000 A, AC 1100 V, size 2, 61 x 75 x 138 mm, aR, DIN, IEC, type T indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-629893d53153013cb4fe52b3",
-      "recordPath": "equipment/eaton-article-629893d53153013cb4fe52b3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-629893d53153013cb4fe52b3.json"
-    },
-    {
-      "id": "eaton-article-884e2e18d04f4be6908769bd",
-      "name": "170M6563 — Fuse-link, high speed, 900 A, AC 690 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-884e2e18d04f4be6908769bd",
-      "recordPath": "equipment/eaton-article-884e2e18d04f4be6908769bd.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-884e2e18d04f4be6908769bd.json"
-    },
-    {
-      "id": "eaton-article-1c99c509ae9f350e419ddf0f",
-      "name": "FUSE 500A 690V 3BN/50 AR UC — Fuse-link, high speed, 500 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-1c99c509ae9f350e419ddf0f",
-      "recordPath": "equipment/eaton-article-1c99c509ae9f350e419ddf0f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-1c99c509ae9f350e419ddf0f.json"
-    },
-    {
-      "id": "eaton-article-2e4c79b4a8e3b0e0492aba5b",
-      "name": "170M6363 — Fuse-link, high speed, 900 A, AC 690 V, size 3, 76 x 92 x 126 mm, aR, IEC, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-2e4c79b4a8e3b0e0492aba5b",
-      "recordPath": "equipment/eaton-article-2e4c79b4a8e3b0e0492aba5b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-2e4c79b4a8e3b0e0492aba5b.json"
-    },
-    {
-      "id": "eaton-article-e24409355c1460b28b2a1022",
-      "name": "170M6420 — Fuse-link, high speed, 1800 A, AC 600 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e24409355c1460b28b2a1022",
-      "recordPath": "equipment/eaton-article-e24409355c1460b28b2a1022.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-e24409355c1460b28b2a1022.json"
-    },
-    {
-      "id": "eaton-article-97c3acc0ba7eb332b8801e45",
-      "name": "170M6348 — Fuse-link, high speed, 1000 A, AC 1000 V, size 3, 76 x 92 x 76 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-97c3acc0ba7eb332b8801e45",
-      "recordPath": "equipment/eaton-article-97c3acc0ba7eb332b8801e45.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-97c3acc0ba7eb332b8801e45.json"
-    },
-    {
-      "id": "eaton-article-e72a76a53b8122199c61e368",
-      "name": "170M6512 — Fuse-link, high speed, 800 A, AC 690 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e72a76a53b8122199c61e368",
-      "recordPath": "equipment/eaton-article-e72a76a53b8122199c61e368.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-e72a76a53b8122199c61e368.json"
-    },
-    {
-      "id": "eaton-article-b45df248e96cf252ccd7dd3a",
-      "name": "170M6411 — Fuse-link, high speed, 700 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-b45df248e96cf252ccd7dd3a",
-      "recordPath": "equipment/eaton-article-b45df248e96cf252ccd7dd3a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-b45df248e96cf252ccd7dd3a.json"
-    },
-    {
-      "id": "eaton-article-06c88ed1e652c6023c02aac8",
-      "name": "170M6412 — Fuse-link, high speed, 800 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-06c88ed1e652c6023c02aac8",
-      "recordPath": "equipment/eaton-article-06c88ed1e652c6023c02aac8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-06c88ed1e652c6023c02aac8.json"
-    },
-    {
-      "id": "eaton-article-37d6ac1acfacbbfc5628b73b",
-      "name": "FUSE 1500A 690V 3BKN/50 AR UC — Fuse-link, high speed, 1500 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-37d6ac1acfacbbfc5628b73b",
-      "recordPath": "equipment/eaton-article-37d6ac1acfacbbfc5628b73b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-37d6ac1acfacbbfc5628b73b.json"
-    },
-    {
-      "id": "eaton-article-c7f340f87f8facd75f9c78ec",
-      "name": "FUSE 1000A 690V 3GKN/50 AR UC — Fuse-link, high speed, 1000 A, AC 690 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-c7f340f87f8facd75f9c78ec",
-      "recordPath": "equipment/eaton-article-c7f340f87f8facd75f9c78ec.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-c7f340f87f8facd75f9c78ec.json"
-    },
-    {
-      "id": "eaton-article-d06b85d6cf478615f276f365",
-      "name": "170M6542 — Fuse-link, high speed, 500 A, AC 1250 V, size 3, 76 x 92 x 83 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d06b85d6cf478615f276f365",
-      "recordPath": "equipment/eaton-article-d06b85d6cf478615f276f365.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-d06b85d6cf478615f276f365.json"
-    },
-    {
-      "id": "eaton-article-e5ace321a644f687eed307cf",
-      "name": "170M6544 — Fuse-link, high speed, 630 A, AC 1250 V, size 3, 76 x 92 x 83 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e5ace321a644f687eed307cf",
-      "recordPath": "equipment/eaton-article-e5ace321a644f687eed307cf.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-e5ace321a644f687eed307cf.json"
-    },
-    {
-      "id": "eaton-article-72d4f04b65eeb9a8452f8c53",
-      "name": "170M6460 — Fuse-link, high speed, 630 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-72d4f04b65eeb9a8452f8c53",
-      "recordPath": "equipment/eaton-article-72d4f04b65eeb9a8452f8c53.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-72d4f04b65eeb9a8452f8c53.json"
-    },
-    {
-      "id": "eaton-article-9186f04bda8964896ab33fcd",
-      "name": "170M6498 — Fuse-link, high speed, 1000 A, AC 1250 V, size 3, 76 x 92 x 91 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-9186f04bda8964896ab33fcd",
-      "recordPath": "equipment/eaton-article-9186f04bda8964896ab33fcd.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-9186f04bda8964896ab33fcd.json"
-    },
-    {
-      "id": "eaton-article-71c3b122739d4e695984197f",
-      "name": "170M6364 — Fuse-link, high speed, 1000 A, AC 690 V, size 3, 76 x 92 x 126 mm, aR, IEC, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-71c3b122739d4e695984197f",
-      "recordPath": "equipment/eaton-article-71c3b122739d4e695984197f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-71c3b122739d4e695984197f.json"
-    },
-    {
-      "id": "eaton-article-375cabd48355c76e3a3524eb",
-      "name": "170M6469 — Fuse-link, high speed, 1600 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-375cabd48355c76e3a3524eb",
-      "recordPath": "equipment/eaton-article-375cabd48355c76e3a3524eb.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-375cabd48355c76e3a3524eb.json"
-    },
-    {
-      "id": "eaton-article-96a1c6acf90ccf9bb1100530",
-      "name": "FUSE 800A 1250V 3BKN/80 AR CU — Fuse-link, high speed, 800 A, AC 1250 V, size 3, 76 x 92 x 83 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-96a1c6acf90ccf9bb1100530",
-      "recordPath": "equipment/eaton-article-96a1c6acf90ccf9bb1100530.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-96a1c6acf90ccf9bb1100530.json"
-    },
-    {
-      "id": "eaton-article-7f04e373ca29707970624db7",
-      "name": "FUSE 800A 1100V 3BKN/75 AR — Fuse-link, high speed, 800 A, AC 1100 V, size 3, 76 x 92 x 76 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-7f04e373ca29707970624db7",
-      "recordPath": "equipment/eaton-article-7f04e373ca29707970624db7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-7f04e373ca29707970624db7.json"
-    },
-    {
-      "id": "eaton-article-d3e9e7808941e09206592730",
-      "name": "170M6516 — Fuse-link, high speed, 1250 A, AC 690 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d3e9e7808941e09206592730",
-      "recordPath": "equipment/eaton-article-d3e9e7808941e09206592730.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-d3e9e7808941e09206592730.json"
-    },
-    {
-      "id": "eaton-article-f3854e0287b039e3c9e8fc5e",
-      "name": "170M6500 — Fuse-link, high speed, 1250 A, AC 1100 V, size 3, 76 x 92 x 83 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-f3854e0287b039e3c9e8fc5e",
-      "recordPath": "equipment/eaton-article-f3854e0287b039e3c9e8fc5e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-f3854e0287b039e3c9e8fc5e.json"
-    },
-    {
-      "id": "eaton-article-4bdfd58b7325351480fa089c",
-      "name": "170M6594 — Fuse-link, high speed, 630 A, AC 1250 V, size 3, 76 x 92 x 76 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-4bdfd58b7325351480fa089c",
-      "recordPath": "equipment/eaton-article-4bdfd58b7325351480fa089c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-4bdfd58b7325351480fa089c.json"
-    },
-    {
-      "id": "eaton-article-ff4308df7173a374efa4465a",
-      "name": "FUSE 1250A 690V 3BKN/50 AR UC — Fuse-link, high speed, 1250 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-ff4308df7173a374efa4465a",
-      "recordPath": "equipment/eaton-article-ff4308df7173a374efa4465a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-ff4308df7173a374efa4465a.json"
-    },
-    {
-      "id": "eaton-article-5fbb1b4fab7b76a76eccdb95",
-      "name": "170M6540 — Fuse-link, high speed, 400 A, AC 1250 V, size 3, 76 x 92 x 83 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-5fbb1b4fab7b76a76eccdb95",
-      "recordPath": "equipment/eaton-article-5fbb1b4fab7b76a76eccdb95.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-5fbb1b4fab7b76a76eccdb95.json"
-    },
-    {
-      "id": "eaton-article-36c68b8f24fc865eb75532ff",
-      "name": "FUSE 500A 690V 3BKN/50 AR UC — Fuse-link, high speed, 500 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-36c68b8f24fc865eb75532ff",
-      "recordPath": "equipment/eaton-article-36c68b8f24fc865eb75532ff.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-36c68b8f24fc865eb75532ff.json"
-    },
-    {
-      "id": "eaton-article-a5b55f7018fc98904fd48814",
-      "name": "170M6519 — Fuse-link, high speed, 1600 A, AC 690 V, size 3, 76 x 92 x 65 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a5b55f7018fc98904fd48814",
-      "recordPath": "equipment/eaton-article-a5b55f7018fc98904fd48814.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a5b55f7018fc98904fd48814.json"
-    },
-    {
-      "id": "eaton-article-0332363b25b213112ad6eae6",
-      "name": "170M6567 — Fuse-link, high speed, 1400 A, AC 690 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-0332363b25b213112ad6eae6",
-      "recordPath": "equipment/eaton-article-0332363b25b213112ad6eae6.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-0332363b25b213112ad6eae6.json"
-    },
-    {
-      "id": "eaton-article-c64f6136978812b6c724b5ce",
-      "name": "170M6541 — Fuse-link, high speed, 450 A, AC 1250 V, size 3, 76 x 92 x 83 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-c64f6136978812b6c724b5ce",
-      "recordPath": "equipment/eaton-article-c64f6136978812b6c724b5ce.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-c64f6136978812b6c724b5ce.json"
-    },
-    {
-      "id": "eaton-article-9c7a0b772869f01d06d222cf",
-      "name": "170M6559 — n/a",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-9c7a0b772869f01d06d222cf",
-      "recordPath": "equipment/eaton-article-9c7a0b772869f01d06d222cf.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-9c7a0b772869f01d06d222cf.json"
-    },
-    {
-      "id": "eaton-article-242c82f34c13d769f28b5a0a",
-      "name": "FUSE 1600A 690V 3BN/65 AR UC — Fuse-link, high speed, 1600 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-242c82f34c13d769f28b5a0a",
-      "recordPath": "equipment/eaton-article-242c82f34c13d769f28b5a0a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-242c82f34c13d769f28b5a0a.json"
-    },
-    {
-      "id": "eaton-article-0faabbd6d16cf7a5310a5407",
-      "name": "170M6461 — Fuse-link, high speed, 700 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-0faabbd6d16cf7a5310a5407",
-      "recordPath": "equipment/eaton-article-0faabbd6d16cf7a5310a5407.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-0faabbd6d16cf7a5310a5407.json"
-    },
-    {
-      "id": "eaton-article-ac00b580c746b4c91a77c214",
-      "name": "170M6565 — Fuse-link, high speed, 1100 A, AC 690 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-ac00b580c746b4c91a77c214",
-      "recordPath": "equipment/eaton-article-ac00b580c746b4c91a77c214.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-ac00b580c746b4c91a77c214.json"
-    },
-    {
-      "id": "eaton-article-68063f5895c267b415ee394c",
-      "name": "170M6511 — Fuse-link, high speed, 700 A, AC 690 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-68063f5895c267b415ee394c",
-      "recordPath": "equipment/eaton-article-68063f5895c267b415ee394c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-68063f5895c267b415ee394c.json"
-    },
-    {
-      "id": "eaton-article-07d8b340c5642434d94020b9",
-      "name": "170M6421 — Fuse-link, high speed, 2000 A, AC 550 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-07d8b340c5642434d94020b9",
-      "recordPath": "equipment/eaton-article-07d8b340c5642434d94020b9.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-07d8b340c5642434d94020b9.json"
-    },
-    {
-      "id": "eaton-article-321448669cfa9d68c329fb32",
-      "name": "170M6560 — Fuse-link, high speed, 630 A, AC 690 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-321448669cfa9d68c329fb32",
-      "recordPath": "equipment/eaton-article-321448669cfa9d68c329fb32.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-321448669cfa9d68c329fb32.json"
-    },
-    {
-      "id": "eaton-article-98d30c3669d947eda193064e",
-      "name": "170M6347 — Fuse-link, high speed, 900 A, AC 1000 V, size 3, 76 x 92 x 76 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-98d30c3669d947eda193064e",
-      "recordPath": "equipment/eaton-article-98d30c3669d947eda193064e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-98d30c3669d947eda193064e.json"
-    },
-    {
-      "id": "eaton-article-c1e9a508a6302327211c2637",
-      "name": "170M6418 — Fuse-link, high speed, 1500 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-c1e9a508a6302327211c2637",
-      "recordPath": "equipment/eaton-article-c1e9a508a6302327211c2637.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-c1e9a508a6302327211c2637.json"
-    },
-    {
-      "id": "eaton-article-a53f5c94bd30422352de9f75",
-      "name": "170M6496 — Fuse-link, high speed, 800 A, AC 1250 V, size 3, 76 x 92 x 91 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a53f5c94bd30422352de9f75",
-      "recordPath": "equipment/eaton-article-a53f5c94bd30422352de9f75.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a53f5c94bd30422352de9f75.json"
-    },
-    {
-      "id": "eaton-article-d8a3e4c149e861c12b87e147",
-      "name": "FUSE 900A 1250V 3BKN/90 AR — Fuse-link, high speed, 900 A, AC 1250 V, size 3, 76 x 92 x 91 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d8a3e4c149e861c12b87e147",
-      "recordPath": "equipment/eaton-article-d8a3e4c149e861c12b87e147.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-d8a3e4c149e861c12b87e147.json"
-    },
-    {
-      "id": "eaton-article-f4e1763ec6e264a0532f36d1",
-      "name": "FUSE 700A 1250V 3BKN/75 AR CU — Fuse-link, high speed, 700 A, AC 1250 V, size 3, 76 x 92 x 76 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-f4e1763ec6e264a0532f36d1",
-      "recordPath": "equipment/eaton-article-f4e1763ec6e264a0532f36d1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-f4e1763ec6e264a0532f36d1.json"
-    },
-    {
-      "id": "eaton-article-acf5e933ab8d8ee5d58df95e",
-      "name": "170M6349 — Fuse-link, high speed, 1100 A, AC 1000 V, size 3, 76 x 92 x 76 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-acf5e933ab8d8ee5d58df95e",
-      "recordPath": "equipment/eaton-article-acf5e933ab8d8ee5d58df95e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-acf5e933ab8d8ee5d58df95e.json"
-    },
-    {
-      "id": "eaton-article-b5aa2edde4db94e664542816",
-      "name": "170M6566 — Fuse-link, high speed, 1250 A, AC 690 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-b5aa2edde4db94e664542816",
-      "recordPath": "equipment/eaton-article-b5aa2edde4db94e664542816.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-b5aa2edde4db94e664542816.json"
-    },
-    {
-      "id": "eaton-article-e0381f96d059a61519b36edc",
-      "name": "FUSE 1100A 690V 3GN/50 AR UC — Fuse-link, high speed, 1100 A, AC 690 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e0381f96d059a61519b36edc",
-      "recordPath": "equipment/eaton-article-e0381f96d059a61519b36edc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-e0381f96d059a61519b36edc.json"
-    },
-    {
-      "id": "eaton-article-7bc1822cfbb5a8432ccecb1a",
-      "name": "170M6545 — Fuse-link, high speed, 700 A, AC 1250 V, size 3, 76 x 92 x 83 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-7bc1822cfbb5a8432ccecb1a",
-      "recordPath": "equipment/eaton-article-7bc1822cfbb5a8432ccecb1a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-7bc1822cfbb5a8432ccecb1a.json"
-    },
-    {
-      "id": "eaton-article-f171b57de4d133bfdd943ece",
-      "name": "170M6414 — Fuse-link, high speed, 1000 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-f171b57de4d133bfdd943ece",
-      "recordPath": "equipment/eaton-article-f171b57de4d133bfdd943ece.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-f171b57de4d133bfdd943ece.json"
-    },
-    {
-      "id": "eaton-article-ed78e7ddabf6190432a19a2b",
-      "name": "FUSE 700A 1250V 3GKN/75 AR CU — Fuse-link, high speed, 700 A, AC 1250 V, size 3, 76 x 92 x 76 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-ed78e7ddabf6190432a19a2b",
-      "recordPath": "equipment/eaton-article-ed78e7ddabf6190432a19a2b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-ed78e7ddabf6190432a19a2b.json"
-    },
-    {
-      "id": "eaton-article-1f76bf2cd65b9b5f016e01f2",
-      "name": "170M6538 — Fuse-link, high speed, 315 A, AC 1250 V, size 3, 76 x 92 x 83 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-1f76bf2cd65b9b5f016e01f2",
-      "recordPath": "equipment/eaton-article-1f76bf2cd65b9b5f016e01f2.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-1f76bf2cd65b9b5f016e01f2.json"
-    },
-    {
-      "id": "eaton-article-eab8ab33ac51a22ef6df6fe1",
-      "name": "170M6593 — n/a",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-eab8ab33ac51a22ef6df6fe1",
-      "recordPath": "equipment/eaton-article-eab8ab33ac51a22ef6df6fe1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-eab8ab33ac51a22ef6df6fe1.json"
-    },
-    {
-      "id": "eaton-article-a4b3317d68d5350994d4cde3",
-      "name": "170M6508 — Fuse-link, high speed, 500 A, AC 690 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a4b3317d68d5350994d4cde3",
-      "recordPath": "equipment/eaton-article-a4b3317d68d5350994d4cde3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a4b3317d68d5350994d4cde3.json"
-    },
-    {
-      "id": "eaton-article-39e00bfe691bf49b35386ce7",
-      "name": "170M6571 — Fuse-link, high speed, 2000 A, AC 550 V, size 3, 76 x 92 x 65 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-39e00bfe691bf49b35386ce7",
-      "recordPath": "equipment/eaton-article-39e00bfe691bf49b35386ce7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-39e00bfe691bf49b35386ce7.json"
-    },
-    {
-      "id": "eaton-article-b8de089a517f38210f30ab12",
-      "name": "170M6494 — n/a",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-b8de089a517f38210f30ab12",
-      "recordPath": "equipment/eaton-article-b8de089a517f38210f30ab12.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-b8de089a517f38210f30ab12.json"
-    },
-    {
-      "id": "eaton-article-5a123372c124c2f04ddd918f",
-      "name": "170M6517 — Fuse-link, high speed, 1400 A, AC 690 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-5a123372c124c2f04ddd918f",
-      "recordPath": "equipment/eaton-article-5a123372c124c2f04ddd918f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-5a123372c124c2f04ddd918f.json"
-    },
-    {
-      "id": "eaton-article-11ecb34ea84cc755a2e0a72e",
-      "name": "170M6358 — Fuse-link, high speed, 500 A, AC 690 V, size 3, 76 x 92 x 126 mm, aR, IEC, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-11ecb34ea84cc755a2e0a72e",
-      "recordPath": "equipment/eaton-article-11ecb34ea84cc755a2e0a72e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-11ecb34ea84cc755a2e0a72e.json"
-    },
-    {
-      "id": "eaton-article-6cc987cb51517f5c412d1158",
-      "name": "170M6518 — n/a",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6cc987cb51517f5c412d1158",
-      "recordPath": "equipment/eaton-article-6cc987cb51517f5c412d1158.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-6cc987cb51517f5c412d1158.json"
-    },
-    {
-      "id": "eaton-article-28228e7e0fab9c7268c468cb",
-      "name": "FUSE 700A 690V 3GKN/50 AR UC — Fuse-link, high speed, 700 A, AC 690 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-28228e7e0fab9c7268c468cb",
-      "recordPath": "equipment/eaton-article-28228e7e0fab9c7268c468cb.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-28228e7e0fab9c7268c468cb.json"
-    },
-    {
-      "id": "eaton-article-857f20fddb05cc9a9c6e0992",
-      "name": "170M6495 — n/a",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-857f20fddb05cc9a9c6e0992",
-      "recordPath": "equipment/eaton-article-857f20fddb05cc9a9c6e0992.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-857f20fddb05cc9a9c6e0992.json"
-    },
-    {
-      "id": "eaton-article-495777de627e7f3acb2f3876",
-      "name": "170M6509 — n/a",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-495777de627e7f3acb2f3876",
-      "recordPath": "equipment/eaton-article-495777de627e7f3acb2f3876.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-495777de627e7f3acb2f3876.json"
-    },
-    {
-      "id": "eaton-article-15d7369b6900264ec641e87c",
-      "name": "170M6462 — Fuse-link, high speed, 800 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-15d7369b6900264ec641e87c",
-      "recordPath": "equipment/eaton-article-15d7369b6900264ec641e87c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-15d7369b6900264ec641e87c.json"
-    },
-    {
-      "id": "eaton-article-23d981bd8057317aa2821a1d",
-      "name": "170M6570 — Fuse-link, high speed, 1800 A, AC 600 V, size 3, 76 x 92 x 65 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-23d981bd8057317aa2821a1d",
-      "recordPath": "equipment/eaton-article-23d981bd8057317aa2821a1d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-23d981bd8057317aa2821a1d.json"
-    },
-    {
-      "id": "eaton-article-21903c78b1c0b9c7fbfb2457",
-      "name": "170M6568 — Fuse-link, high speed, 1500 A, AC 690 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-21903c78b1c0b9c7fbfb2457",
-      "recordPath": "equipment/eaton-article-21903c78b1c0b9c7fbfb2457.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-21903c78b1c0b9c7fbfb2457.json"
-    },
-    {
-      "id": "eaton-article-60fcf0a9b1a0640d548db047",
-      "name": "FUSE 1800A 600V 3GN/65 AR UR — n/a",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-60fcf0a9b1a0640d548db047",
-      "recordPath": "equipment/eaton-article-60fcf0a9b1a0640d548db047.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-60fcf0a9b1a0640d548db047.json"
-    },
-    {
-      "id": "eaton-article-e7d7b9a2107f7b2bce7870bd",
-      "name": "170M6416 — Fuse-link, high speed, 1250 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e7d7b9a2107f7b2bce7870bd",
-      "recordPath": "equipment/eaton-article-e7d7b9a2107f7b2bce7870bd.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-e7d7b9a2107f7b2bce7870bd.json"
-    },
-    {
-      "id": "eaton-article-f066af850e1510d402a2fb82",
-      "name": "170M6361 — Fuse-link, high speed, 700 A, AC 690 V, size 3, 76 x 92 x 126 mm, aR, IEC, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-f066af850e1510d402a2fb82",
-      "recordPath": "equipment/eaton-article-f066af850e1510d402a2fb82.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-f066af850e1510d402a2fb82.json"
-    },
-    {
-      "id": "eaton-article-38dc47ca6a4be8d014a427c0",
-      "name": "170M6514 — Fuse-link, high speed, 1000 A, AC 690 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-38dc47ca6a4be8d014a427c0",
-      "recordPath": "equipment/eaton-article-38dc47ca6a4be8d014a427c0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-38dc47ca6a4be8d014a427c0.json"
-    },
-    {
-      "id": "eaton-article-6842f5398e4b920429305e4b",
-      "name": "FUSE 1100A 690V 3BKN/50 AR UC — Fuse-link, high speed, 1100 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6842f5398e4b920429305e4b",
-      "recordPath": "equipment/eaton-article-6842f5398e4b920429305e4b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-6842f5398e4b920429305e4b.json"
-    },
-    {
-      "id": "eaton-article-03808d907620d76b53f0dcaa",
-      "name": "170M6360 — Fuse-link, high speed, 630 A, AC 690 V, size 3, 76 x 92 x 126 mm, aR, IEC, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-03808d907620d76b53f0dcaa",
-      "recordPath": "equipment/eaton-article-03808d907620d76b53f0dcaa.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-03808d907620d76b53f0dcaa.json"
-    },
-    {
-      "id": "eaton-article-c7f1ffffcfb44cd8c455cd61",
-      "name": "170M6548 — Fuse-link, high speed, 1000 A, AC 1100 V, size 3, 76 x 92 x 83 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-c7f1ffffcfb44cd8c455cd61",
-      "recordPath": "equipment/eaton-article-c7f1ffffcfb44cd8c455cd61.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-c7f1ffffcfb44cd8c455cd61.json"
-    },
-    {
-      "id": "eaton-article-0affec1965bb58c0c1349013",
-      "name": "170M6562 — Fuse-link, high speed, 800 A, AC 690 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-0affec1965bb58c0c1349013",
-      "recordPath": "equipment/eaton-article-0affec1965bb58c0c1349013.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-0affec1965bb58c0c1349013.json"
-    },
-    {
-      "id": "eaton-article-ceecc3246746a98ad3a4ed66",
-      "name": "170M6464 — Fuse-link, high speed, 1000 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-ceecc3246746a98ad3a4ed66",
-      "recordPath": "equipment/eaton-article-ceecc3246746a98ad3a4ed66.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-ceecc3246746a98ad3a4ed66.json"
-    },
-    {
-      "id": "eaton-article-4349925626f790b0fccdbdb7",
-      "name": "FUSE 550A 690V 3BKN/50 AR UC — Fuse-link, high speed, 550 A, AC 690 V, size 3, aR, IEC, UL, single (top) indicator system",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-4349925626f790b0fccdbdb7",
-      "recordPath": "equipment/eaton-article-4349925626f790b0fccdbdb7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-4349925626f790b0fccdbdb7.json"
-    },
-    {
-      "id": "eaton-article-8544088d5353f4a15f1a7708",
-      "name": "FUSE 550A 690V 3BN/50 AR UC — Fuse-link, high speed, 550 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-8544088d5353f4a15f1a7708",
-      "recordPath": "equipment/eaton-article-8544088d5353f4a15f1a7708.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-8544088d5353f4a15f1a7708.json"
-    },
-    {
-      "id": "eaton-article-88fd5a3ddb92f0c6759ec8a5",
-      "name": "170M6413 — Fuse-link, high speed, 900 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-88fd5a3ddb92f0c6759ec8a5",
-      "recordPath": "equipment/eaton-article-88fd5a3ddb92f0c6759ec8a5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-88fd5a3ddb92f0c6759ec8a5.json"
-    },
-    {
-      "id": "eaton-article-e2eb81518542ec84c8ce13f2",
-      "name": "FUSE 2000A 550V 3BKN/65 AR UR — Fuse-link, high speed, 2000 A, AC 550 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e2eb81518542ec84c8ce13f2",
-      "recordPath": "equipment/eaton-article-e2eb81518542ec84c8ce13f2.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-e2eb81518542ec84c8ce13f2.json"
-    },
-    {
-      "id": "eaton-article-3dd75f46a421f45953afabec",
-      "name": "FUSE 1400A 690V 3BKN/50 AR UC — Fuse-link, high speed, 1400 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3dd75f46a421f45953afabec",
-      "recordPath": "equipment/eaton-article-3dd75f46a421f45953afabec.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-3dd75f46a421f45953afabec.json"
-    },
-    {
-      "id": "eaton-article-d3ebed53f1ae2e73051e666c",
-      "name": "170M6501 — Fuse-link, high speed, 1400 A, AC 1100 V, size 3, 76 x 92 x 83 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d3ebed53f1ae2e73051e666c",
-      "recordPath": "equipment/eaton-article-d3ebed53f1ae2e73051e666c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-d3ebed53f1ae2e73051e666c.json"
-    },
-    {
-      "id": "eaton-article-f99ae29300bceb5f855510b4",
-      "name": "170M6499 — Fuse-link, high speed, 1100 A, AC 1250 V, size 3, 76 x 92 x 91 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-f99ae29300bceb5f855510b4",
-      "recordPath": "equipment/eaton-article-f99ae29300bceb5f855510b4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-f99ae29300bceb5f855510b4.json"
-    },
-    {
-      "id": "eaton-article-991e3e4ee774791f4369d970",
-      "name": "170M6415 — Fuse-link, high speed, 1100 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-991e3e4ee774791f4369d970",
-      "recordPath": "equipment/eaton-article-991e3e4ee774791f4369d970.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-991e3e4ee774791f4369d970.json"
-    },
-    {
-      "id": "eaton-article-216c8c238d1073e9e5ece662",
-      "name": "FUSE 900A 690V 3GN/50 AR UC — Fuse-link, high speed, 900 A, AC 690 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216c8c238d1073e9e5ece662",
-      "recordPath": "equipment/eaton-article-216c8c238d1073e9e5ece662.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-216c8c238d1073e9e5ece662.json"
-    },
-    {
-      "id": "eaton-article-5fc0bacb874d1834d943325b",
-      "name": "170M6367 — n/a",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-5fc0bacb874d1834d943325b",
-      "recordPath": "equipment/eaton-article-5fc0bacb874d1834d943325b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-5fc0bacb874d1834d943325b.json"
-    },
-    {
-      "id": "eaton-article-3a1cf0c126354cc3485e8ff5",
-      "name": "170M6410 — Fuse-link, high speed, 630 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3a1cf0c126354cc3485e8ff5",
-      "recordPath": "equipment/eaton-article-3a1cf0c126354cc3485e8ff5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-3a1cf0c126354cc3485e8ff5.json"
-    },
-    {
-      "id": "eaton-article-a273ba4ff38e12197acb2931",
-      "name": "FUSE 1800A 600V 3BKN/65 AR UR — Fuse-link, high speed, 1800 A, AC 600 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a273ba4ff38e12197acb2931",
-      "recordPath": "equipment/eaton-article-a273ba4ff38e12197acb2931.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a273ba4ff38e12197acb2931.json"
-    },
-    {
-      "id": "eaton-article-d4ea0ef39629a5455382a31f",
-      "name": "170M6543 — Fuse-link, high speed, 550 A, AC 1250 V, size 3, 76 x 92 x 83 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d4ea0ef39629a5455382a31f",
-      "recordPath": "equipment/eaton-article-d4ea0ef39629a5455382a31f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-d4ea0ef39629a5455382a31f.json"
-    },
-    {
-      "id": "eaton-article-7f4c67234aee318e2ce7ae0b",
-      "name": "170M6510 — Fuse-link, high speed, 630 A, AC 690 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-7f4c67234aee318e2ce7ae0b",
-      "recordPath": "equipment/eaton-article-7f4c67234aee318e2ce7ae0b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-7f4c67234aee318e2ce7ae0b.json"
-    },
-    {
-      "id": "eaton-article-1144e01e2c0ecc14e1ee036c",
-      "name": "170M6569 — Fuse-link, high speed, 1600 A, AC 690 V, size 3, 76 x 92 x 65 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-1144e01e2c0ecc14e1ee036c",
-      "recordPath": "equipment/eaton-article-1144e01e2c0ecc14e1ee036c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-1144e01e2c0ecc14e1ee036c.json"
-    },
-    {
-      "id": "eaton-article-84e1b4232377423464596ead",
-      "name": "170M6359 — Fuse-link, high speed, 550 A, AC 690 V, size 3, 76 x 92 x 126 mm, aR, IEC, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-84e1b4232377423464596ead",
-      "recordPath": "equipment/eaton-article-84e1b4232377423464596ead.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-84e1b4232377423464596ead.json"
-    },
-    {
-      "id": "eaton-article-a96f306f6530307738252e66",
-      "name": "170M6417 — Fuse-link, high speed, 1400 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a96f306f6530307738252e66",
-      "recordPath": "equipment/eaton-article-a96f306f6530307738252e66.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a96f306f6530307738252e66.json"
-    },
-    {
-      "id": "eaton-article-7b3e3ecf86dd979bb202a4e8",
-      "name": "170M6463 — Fuse-link, high speed, 900 A, AC 690 V, size 3, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-7b3e3ecf86dd979bb202a4e8",
-      "recordPath": "equipment/eaton-article-7b3e3ecf86dd979bb202a4e8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-7b3e3ecf86dd979bb202a4e8.json"
-    },
-    {
-      "id": "eaton-article-4597e53f67465d92007168b6",
-      "name": "170M6365 — Fuse-link, high speed, 1100 A, AC 690 V, size 3, 76 x 92 x 126 mm, aR, IEC, type K indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-4597e53f67465d92007168b6",
-      "recordPath": "equipment/eaton-article-4597e53f67465d92007168b6.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-4597e53f67465d92007168b6.json"
-    },
-    {
-      "id": "eaton-article-daea0fccc5ad16eac94b855c",
-      "name": "170M6366 — Fuse-link, high speed, 1250 A, AC 690 V, size 3, 76 x 92 x 126 mm, aR, IEC, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-daea0fccc5ad16eac94b855c",
-      "recordPath": "equipment/eaton-article-daea0fccc5ad16eac94b855c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-daea0fccc5ad16eac94b855c.json"
-    },
-    {
-      "id": "eaton-article-1b50433fe2c8c9699c0fd3b5",
-      "name": "170M6362 — Fuse-link, high speed, 800 A, AC 690 V, size 3, 76 x 92 x 126 mm, aR, IEC, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-1b50433fe2c8c9699c0fd3b5",
-      "recordPath": "equipment/eaton-article-1b50433fe2c8c9699c0fd3b5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-1b50433fe2c8c9699c0fd3b5.json"
-    },
-    {
-      "id": "eaton-article-6a6c9a8783289c1f2c63f4eb",
-      "name": "170M6592 — Fuse-link, high speed, 500 A, AC 1250 V, size 3, 76 x 92 x 76 mm, aR, IEC, UL, type K indicator, flush end, 13 UNC",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6a6c9a8783289c1f2c63f4eb",
-      "recordPath": "equipment/eaton-article-6a6c9a8783289c1f2c63f4eb.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-6a6c9a8783289c1f2c63f4eb.json"
-    },
-    {
-      "id": "eaton-article-d95d3edd9b1006513108daa8",
-      "name": "170M6558 — High speed square body fuse, 500 A, AC 690 V, size 3, 76 x 92 x 53 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d95d3edd9b1006513108daa8",
-      "recordPath": "equipment/eaton-article-d95d3edd9b1006513108daa8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-d95d3edd9b1006513108daa8.json"
-    },
-    {
-      "id": "eaton-article-40a67f1d392ff595d16aa5bb",
-      "name": "170M6590 — High speed square body fuse, 400 A, AC 1250 V, size 3, 76 x 92 x 76 mm, aR, IEC, UL, type K indicator, flush end, 13 UNC",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-40a67f1d392ff595d16aa5bb",
-      "recordPath": "equipment/eaton-article-40a67f1d392ff595d16aa5bb.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-40a67f1d392ff595d16aa5bb.json"
-    },
-    {
-      "id": "eaton-article-37c8c82f907e36b4def77546",
-      "name": "170M6368 — High speed square body fuse, 1500 A, AC 690 V, size 3, 76 x 92 x 126 mm, aR, IEC, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-37c8c82f907e36b4def77546",
-      "recordPath": "equipment/eaton-article-37c8c82f907e36b4def77546.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-37c8c82f907e36b4def77546.json"
-    },
-    {
-      "id": "eaton-article-49ef537361c2f13390f28d8b",
-      "name": "170M6764 — Fuse-link, high speed, 1000 A, AC 690 V, size 3, 76 x 92 x 139 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-49ef537361c2f13390f28d8b",
-      "recordPath": "equipment/eaton-article-49ef537361c2f13390f28d8b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-49ef537361c2f13390f28d8b.json"
-    },
-    {
-      "id": "eaton-article-f310aff6cb733e9b3f5ed09a",
-      "name": "170M6598 — Fuse-link, high speed, 1000 A, AC 1000 V, size 3, 76 x 92 x 76 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-f310aff6cb733e9b3f5ed09a",
-      "recordPath": "equipment/eaton-article-f310aff6cb733e9b3f5ed09a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-f310aff6cb733e9b3f5ed09a.json"
-    },
-    {
-      "id": "eaton-article-cd60604940b0293e839e3532",
-      "name": "170M6612 — Fuse-link, high speed, 800 A, AC 690 V, size 3, 76 x 92 x 135 mm, aR, IEC, UL",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-cd60604940b0293e839e3532",
-      "recordPath": "equipment/eaton-article-cd60604940b0293e839e3532.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-cd60604940b0293e839e3532.json"
-    },
-    {
-      "id": "eaton-article-aab743167d667bebb26417b8",
-      "name": "170M6644 — n/a",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-aab743167d667bebb26417b8",
-      "recordPath": "equipment/eaton-article-aab743167d667bebb26417b8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-aab743167d667bebb26417b8.json"
-    },
-    {
-      "id": "eaton-article-20494a9bbe714eee98666b07",
-      "name": "170M6662 — Fuse-link, high speed, 800 A, AC 690 V, size 3, 76 x 92 x 135 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-20494a9bbe714eee98666b07",
-      "recordPath": "equipment/eaton-article-20494a9bbe714eee98666b07.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-20494a9bbe714eee98666b07.json"
-    },
-    {
-      "id": "eaton-article-a224721ff53e5140d2a60561",
-      "name": "170M6665 — Fuse-link, high speed, 1100 A, AC 690 V, size 3, 76 x 92 x 135 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a224721ff53e5140d2a60561",
-      "recordPath": "equipment/eaton-article-a224721ff53e5140d2a60561.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a224721ff53e5140d2a60561.json"
-    },
-    {
-      "id": "eaton-article-1c0ad54481a58efcb025e54a",
-      "name": "170M6619 — Fuse-link, high speed, 1600 A, AC 690 V, size 3, 76 x 92 x 135 mm, aR, IEC, UL",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-1c0ad54481a58efcb025e54a",
-      "recordPath": "equipment/eaton-article-1c0ad54481a58efcb025e54a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-1c0ad54481a58efcb025e54a.json"
-    },
-    {
-      "id": "eaton-article-f729e663b68ba4a27894f8b9",
-      "name": "170M6719 — n/a",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-f729e663b68ba4a27894f8b9",
-      "recordPath": "equipment/eaton-article-f729e663b68ba4a27894f8b9.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-f729e663b68ba4a27894f8b9.json"
-    },
-    {
-      "id": "eaton-article-d5d14bfbab524fe85775409f",
-      "name": "170M6651 — n/a",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d5d14bfbab524fe85775409f",
-      "recordPath": "equipment/eaton-article-d5d14bfbab524fe85775409f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-d5d14bfbab524fe85775409f.json"
-    },
-    {
-      "id": "eaton-article-d2cdd0e915c91e1e59f236d4",
-      "name": "170M6649 — Fuse-link, high speed, 1100 A, AC 1250 V, size 3, 76 x 92 x 91 mm, aR, IEC, UL, single indicator, US thread",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d2cdd0e915c91e1e59f236d4",
-      "recordPath": "equipment/eaton-article-d2cdd0e915c91e1e59f236d4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-d2cdd0e915c91e1e59f236d4.json"
-    },
-    {
-      "id": "eaton-article-5e036cf9f4a7fa2e316b68ef",
-      "name": "170M6709 — Fuse-link, high speed, 550 A, AC 690 V, size 3, 67 x 92 x 155 mm, aR, IEC, UL",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-5e036cf9f4a7fa2e316b68ef",
-      "recordPath": "equipment/eaton-article-5e036cf9f4a7fa2e316b68ef.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-5e036cf9f4a7fa2e316b68ef.json"
-    },
-    {
-      "id": "eaton-article-2199ce6bf99e331520f77166",
-      "name": "170M6743 — n/a",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-2199ce6bf99e331520f77166",
-      "recordPath": "equipment/eaton-article-2199ce6bf99e331520f77166.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-2199ce6bf99e331520f77166.json"
-    },
-    {
-      "id": "eaton-article-f4e641fea3e20426a213973b",
-      "name": "170M6717 — Fuse-link, high speed, 1400 A, AC 690 V, size 3, 67 x 92 x 155 mm, aR, IEC, UL",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-f4e641fea3e20426a213973b",
-      "recordPath": "equipment/eaton-article-f4e641fea3e20426a213973b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-f4e641fea3e20426a213973b.json"
-    },
-    {
-      "id": "eaton-article-db163f62860194aac1196086",
-      "name": "170M6691 — n/a",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-db163f62860194aac1196086",
-      "recordPath": "equipment/eaton-article-db163f62860194aac1196086.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-db163f62860194aac1196086.json"
-    },
-    {
-      "id": "eaton-article-339bee85ed12b90aec85e8a1",
-      "name": "FUSE 1250A 690V 3FKE/115 AR UC — Fuse-link, high speed, 1250 A, AC 690 V, size 3, 76 x 92 x 139 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-339bee85ed12b90aec85e8a1",
-      "recordPath": "equipment/eaton-article-339bee85ed12b90aec85e8a1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-339bee85ed12b90aec85e8a1.json"
-    },
-    {
-      "id": "eaton-article-6ba71880c6c0b18e5ab963d9",
-      "name": "170M6666 — Fuse-link, high speed, 1250 A, AC 690 V, size 3, 76 x 92 x 135 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6ba71880c6c0b18e5ab963d9",
-      "recordPath": "equipment/eaton-article-6ba71880c6c0b18e5ab963d9.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-6ba71880c6c0b18e5ab963d9.json"
-    },
-    {
-      "id": "eaton-article-a2f529a0ef9d443df412c2fa",
-      "name": "170M6621 — Fuse-link, high speed, 2000 A, AC 550 V, size 3, 76 x 92 x 135 mm, aR, IEC, UL",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a2f529a0ef9d443df412c2fa",
-      "recordPath": "equipment/eaton-article-a2f529a0ef9d443df412c2fa.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a2f529a0ef9d443df412c2fa.json"
-    },
-    {
-      "id": "eaton-article-c36c1be4bd5a6a04294652a0",
-      "name": "170M6608 — Fuse-link, high speed, 500 A, AC 690 V, size 3, 76 x 92 x 135 mm, aR, IEC, UL",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-c36c1be4bd5a6a04294652a0",
-      "recordPath": "equipment/eaton-article-c36c1be4bd5a6a04294652a0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-c36c1be4bd5a6a04294652a0.json"
-    },
-    {
-      "id": "eaton-article-577aae1a6a420f768ca4aeaa",
-      "name": "170M6615 — Fuse-link, high speed, 1100 A, AC 690 V, size 3, 76 x 92 x 135 mm, aR, IEC, UL",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-577aae1a6a420f768ca4aeaa",
-      "recordPath": "equipment/eaton-article-577aae1a6a420f768ca4aeaa.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-577aae1a6a420f768ca4aeaa.json"
-    },
-    {
-      "id": "eaton-article-810c45198b17f338c25e7f84",
-      "name": "170M6698 — Fuse-link, high speed, 1000 A, AC 1100 V, size 3, 76 x 92 x 159 mm, aR, IEC, UL",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-810c45198b17f338c25e7f84",
-      "recordPath": "equipment/eaton-article-810c45198b17f338c25e7f84.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-810c45198b17f338c25e7f84.json"
-    },
-    {
-      "id": "eaton-article-05d76ab941e239fa3e45c809",
-      "name": "170M6610 — Fuse-link, high speed, 630 A, AC 690 V, size 3, 76 x 92 x 135 mm, aR, IEC, UL",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-05d76ab941e239fa3e45c809",
-      "recordPath": "equipment/eaton-article-05d76ab941e239fa3e45c809.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-05d76ab941e239fa3e45c809.json"
-    },
-    {
-      "id": "eaton-article-e829924c16a74f62a8d349b1",
-      "name": "170M6762 — Fuse-link, high speed, 800 A, AC 690 V, size 3, 76 x 92 x 139 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e829924c16a74f62a8d349b1",
-      "recordPath": "equipment/eaton-article-e829924c16a74f62a8d349b1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-e829924c16a74f62a8d349b1.json"
-    },
-    {
-      "id": "eaton-article-60e22bc91a105e70b659d14b",
-      "name": "170M6714 — Fuse-link, high speed, 1000 A, AC 690 V, size 3, 67 x 92 x 155 mm, aR, IEC, UL",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-60e22bc91a105e70b659d14b",
-      "recordPath": "equipment/eaton-article-60e22bc91a105e70b659d14b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-60e22bc91a105e70b659d14b.json"
-    },
-    {
-      "id": "eaton-article-fc4313b2abf0083af445600a",
-      "name": "170M6721 — Fuse-link, high speed, 2000 A, AC 550 V, size 3, 67 x 92 x 155 mm, aR, IEC, UL",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-fc4313b2abf0083af445600a",
-      "recordPath": "equipment/eaton-article-fc4313b2abf0083af445600a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-fc4313b2abf0083af445600a.json"
-    },
-    {
-      "id": "eaton-article-a7ea1c3486d54769f140a306",
-      "name": "170M6741 — Fuse-link, high speed, 450 A, AC 1250 V, size 3, 76 x 92 x 159 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a7ea1c3486d54769f140a306",
-      "recordPath": "equipment/eaton-article-a7ea1c3486d54769f140a306.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a7ea1c3486d54769f140a306.json"
-    },
-    {
-      "id": "eaton-article-980db4fdbef4786b597844a1",
-      "name": "170M6770 — Fuse-link, high speed, 1800 A, AC 600 V, size 3, 76 x 92 x 139 mm, aR, IEC, UL, single indicator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-980db4fdbef4786b597844a1",
-      "recordPath": "equipment/eaton-article-980db4fdbef4786b597844a1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-980db4fdbef4786b597844a1.json"
     }
   ]
 }

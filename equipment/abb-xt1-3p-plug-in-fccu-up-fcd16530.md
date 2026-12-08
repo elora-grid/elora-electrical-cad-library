@@ -30,7 +30,7 @@ Original STEP 3D geometry for XT1 3p PLUG-IN FCCu UP; ABB document 1SDH001295R00
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for XT1 3p PLUG-IN FCCu UP; ABB document 1SDH001295R00
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-When coordinating XT1 3p PLUG-IN FCCu UP in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 66.0 × 34.5 × 11.7 mm along its own X, Y and Z axes.
+Use 1SDH001295R0048\_1PA\_001\_00\_XT1\_3P\_PLUG\_IN\_FCCu\_SUP.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001295R0048\_1PA\_001\_00\_XT1\_3P\_PLUG\_IN\_FCCu\_SUP.stp for XT1 3p PLUG-IN FCCu UP. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001295R0048 revision A when checking a replacement.
+Use 1SDH001295R0048\_1PA\_001\_00\_XT1\_3P\_PLUG\_IN\_FCCu\_SUP.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0048\_1PA\_001\_00\_XT1\_3P\_PLUG\_IN\_FCCu\_SUP.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “XT1 3p PLUG-IN FCCu UP”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH001295R0048, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 66.0 × 34.5 × 11.7 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB XT1 3p PLUG-IN FCCu UP and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001295R0048\_1PA\_001\_00\_XT1\_3P\_PLUG\_IN\_FCCu\_SUP.stp — A; 1SDH001295R0048\_1PA\_001\_00\_XT1\_3P\_PLUG\_IN\_FCCu\_SUP.dxf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies XT1 3p PLUG-IN FCCu UP?
+### Which original files are supplied for XT1 3p PLUG-IN FCCu UP?
 
-The acquired file is 1SDH001295R0048\_1PA\_001\_00\_XT1\_3P\_PLUG\_IN\_FCCu\_SUP.stp, document 1SDH001295R0048, revision A. The manufacturer source and pinned original link appear below.
+2 inspected originals for ABB XT1 3p PLUG-IN FCCu UP: 1SDH001295R0048\_1PA\_001\_00\_XT1\_3P\_PLUG\_IN\_FCCu\_SUP.stp (STEP); 1SDH001295R0048\_1PA\_001\_00\_XT1\_3P\_PLUG\_IN\_FCCu\_SUP.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 66.0 × 34.5 × 11.7 mm along its own X, Y and Z axes. Use the installation requirements for XT1 3p PLUG-IN FCCu UP and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0048&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0048&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001295R0048\_1PA\_001\_00\_XT1\_3P\_PLUG\_IN\_FCCu\_SUP.stp for XT1 3p PLUG-IN FCCu UP. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001295R0048 revision A when checking a replacement.
+Use 1SDH001295R0048\_1PA\_001\_00\_XT1\_3P\_PLUG\_IN\_FCCu\_SUP.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0048\_1PA\_001\_00\_XT1\_3P\_PLUG\_IN\_FCCu\_SUP.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT1 3p PLUG-IN FCCu UP: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt1-3p-plug-in-fccu-up-fcd16530/original?asset=42bef7fdd09ba8d51d2803c4d28b82a17ec0f5261f63b80e1dd766a50fa53400&view=thumb&v=8f0ea59fd29733b3)
+![ABB XT1 3p PLUG-IN FCCu UP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/86/8629b22b31507681c6191ba3e783aad3d602ed35500e3c4750edf34f8bc1d139.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt1-3p-plug-in-fccu-up-fcd16530). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001295R0048\_1PA\_001\_00\_XT1\_3P\_PLUG\_IN\_FCCu\_SUP.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001295R0048\_1PA\_001\_00\_XT1\_3P\_PLUG\_IN\_FCCu\_SUP.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

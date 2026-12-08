@@ -29,7 +29,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,23 +40,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-In a substation, the feeder breaker opens when the protection system detects a fault on the outgoing circuit.
+Use eaton-non-selective-universal-mcb-mcad-3d-models-az-plht-3p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-non-selective-universal-mcb-mcad-3d-models-az-plht-3p.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-non-selective-universal-mcb-mcad-3d-models-az-plht-3p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-non-selective-universal-mcb-mcad-3d-models-az-plht-3p.stp. Use eaton-non-selective-universal-mcb-mcad-drawings-az-plht-3p.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-non-selective-universal-mcb-mcad-drawings-az-plht-3p.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton EMCS3125 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for EMCS3125 — Miniature circuit breaker (MCB)?
+
+2 inspected originals for Eaton EMCS3125 — Miniature circuit breaker (MCB): eaton-non-selective-universal-mcb-mcad-3d-models-az-plht-3p.stp (STEP); eaton-non-selective-universal-mcb-mcad-drawings-az-plht-3p.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/7bcaf52b-41b8-4ac6-96d4-d11e84cd536a/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/7bcaf52b-41b8-4ac6-96d4-d11e84cd536a/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with EMCS3125. The files above belong to Eaton's EMCS3125 — Miniature circuit breaker (MCB) resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-non-selective-universal-mcb-mcad-3d-models-az-plht-3p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-non-selective-universal-mcb-mcad-3d-models-az-plht-3p.stp. Use eaton-non-selective-universal-mcb-mcad-drawings-az-plht-3p.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-non-selective-universal-mcb-mcad-drawings-az-plht-3p.dwg.
 
 ## Preview
 
-![Eaton EMCS3125 — Miniature circuit breaker (MCB): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-60f5e54d8f99cd653e2b6996/native-2f08e6db3362785bb60b77d1-dwg?asset=2f08e6db3362785bb60b77d1aeee0743619494779d20a24ff048796d47c92c76)
+![Eaton EMCS3125 — Miniature circuit breaker (MCB): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/49/4930f602b11f129d14c86ae733d85487e68077dd6b4deed7581eba2981ebffae.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-60f5e54d8f99cd653e2b6996). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -74,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-non-selective-universal-mcb-mcad-3d-models-az-plht-3p.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-non-selective-universal-mcb-mcad-drawings-az-plht-3p.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

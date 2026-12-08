@@ -31,7 +31,7 @@ Use the manufacturer configuration named PanelSeT SFN Glazed door 2200x600.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: V0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYSFND226T\_2D-front.dxf (revision V0) to insert the supplied editable draw
 
 ## Preview
 
-![Schneider Electric PanelSeT SFN Glazed door 2200x600: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-sfn-glazed-door-2200x600-7682f2eb57/se-682ec645beab7ff4f7eb?asset=9d7b8374610dc41b1c60e728693d66d3c448cc1a14adfd43523d73c622010e9e&view=thumb&v=d8f8c3b89df64759)
+![Schneider Electric PanelSeT SFN Glazed door 2200x600: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/23/2304f8d8b13c47014cc9a68e2e1192e6aa72e29df103a0052b4c0622134ed191.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-sfn-glazed-door-2200x600-7682f2eb57). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYSFND226T\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYSFND226T\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "category": "breakers",
+  "page": 74,
+  "entries": [
+    {
+      "id": "schneider-electric-article-gvau115",
+      "name": "GVAU115 — Undervoltage release (MN), TeSys Deca, 110-115V AC 50Hz",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvau115",
+      "recordPath": "equipment/schneider-electric-article-gvau115.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvau115.json"
+    },
+    {
+      "id": "abb-article-1sam340000r1007",
+      "name": "1SAM340000R1007 — MS132-2.5T",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam340000r1007",
+      "recordPath": "equipment/abb-article-1sam340000r1007.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam340000r1007.json"
+    },
+    {
+      "id": "abb-article-1sam340000r1014",
+      "name": "1SAM340000R1014 — MS132-25T",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam340000r1014",
+      "recordPath": "equipment/abb-article-1sam340000r1014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam340000r1014.json"
+    },
+    {
+      "id": "abb-article-1sam350005r1004",
+      "name": "1SAM350005R1004 — MS132-0.63-HKF1-11",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam350005r1004",
+      "recordPath": "equipment/abb-article-1sam350005r1004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam350005r1004.json"
+    },
+    {
+      "id": "abb-article-1sam350005r1001",
+      "name": "1SAM350005R1001 — MS132-0.16-HKF1-11",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam350005r1001",
+      "recordPath": "equipment/abb-article-1sam350005r1001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam350005r1001.json"
+    },
+    {
+      "id": "abb-article-1sam350005r1002",
+      "name": "1SAM350005R1002 — MS132-0.25-HKF1-11",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam350005r1002",
+      "recordPath": "equipment/abb-article-1sam350005r1002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam350005r1002.json"
+    },
+    {
+      "id": "abb-article-1sam350005r1003",
+      "name": "1SAM350005R1003 — MS132-0.4-HKF1-11",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam350005r1003",
+      "recordPath": "equipment/abb-article-1sam350005r1003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam350005r1003.json"
+    },
+    {
+      "id": "abb-article-1sam350005r1008",
+      "name": "1SAM350005R1008 — MS132-4.0-HKF1-11",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam350005r1008",
+      "recordPath": "equipment/abb-article-1sam350005r1008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam350005r1008.json"
+    },
+    {
+      "id": "abb-article-1sam350005r1010",
+      "name": "1SAM350005R1010 — MS132-10-HKF1-11",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam350005r1010",
+      "recordPath": "equipment/abb-article-1sam350005r1010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam350005r1010.json"
+    },
+    {
+      "id": "abb-article-1sam350005r1011",
+      "name": "1SAM350005R1011 — MS132-16-HKF1-11",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam350005r1011",
+      "recordPath": "equipment/abb-article-1sam350005r1011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam350005r1011.json"
+    },
+    {
+      "id": "abb-article-1sam350005r1013",
+      "name": "1SAM350005R1013 — MS132-20-HKF1-11",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam350005r1013",
+      "recordPath": "equipment/abb-article-1sam350005r1013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam350005r1013.json"
+    },
+    {
+      "id": "abb-article-1sam350005r1009",
+      "name": "1SAM350005R1009 — MS132-6.3-HKF1-11",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam350005r1009",
+      "recordPath": "equipment/abb-article-1sam350005r1009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam350005r1009.json"
+    },
+    {
+      "id": "abb-article-1sam350005r1014",
+      "name": "1SAM350005R1014 — MS132-25-HKF1-11",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam350005r1014",
+      "recordPath": "equipment/abb-article-1sam350005r1014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam350005r1014.json"
+    },
+    {
+      "id": "abb-article-1sam350005r1015",
+      "name": "1SAM350005R1015 — MS132-32-HKF1-11",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam350005r1015",
+      "recordPath": "equipment/abb-article-1sam350005r1015.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam350005r1015.json"
+    },
+    {
+      "id": "abb-article-1sam350005r1012",
+      "name": "1SAM350005R1012 — MS132-12-HKF1-11",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam350005r1012",
+      "recordPath": "equipment/abb-article-1sam350005r1012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam350005r1012.json"
+    },
+    {
+      "id": "abb-article-1sam451000r1012",
+      "name": "1SAM451000R1012 — MS165-20",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam451000r1012",
+      "recordPath": "equipment/abb-article-1sam451000r1012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam451000r1012.json"
+    },
+    {
+      "id": "abb-article-1sam451000r1011",
+      "name": "1SAM451000R1011 — MS165-16",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam451000r1011",
+      "recordPath": "equipment/abb-article-1sam451000r1011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam451000r1011.json"
+    },
+    {
+      "id": "abb-article-1sam451000r1015",
+      "name": "1SAM451000R1015 — MS165-42",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam451000r1015",
+      "recordPath": "equipment/abb-article-1sam451000r1015.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam451000r1015.json"
+    },
+    {
+      "id": "abb-article-1sam451000r1014",
+      "name": "1SAM451000R1014 — MS165-32",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam451000r1014",
+      "recordPath": "equipment/abb-article-1sam451000r1014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam451000r1014.json"
+    },
+    {
+      "id": "abb-article-1sam451000r1013",
+      "name": "1SAM451000R1013 — MS165-25",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam451000r1013",
+      "recordPath": "equipment/abb-article-1sam451000r1013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam451000r1013.json"
+    },
+    {
+      "id": "abb-article-1sam451000r1017",
+      "name": "1SAM451000R1017 — MS165-65",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam451000r1017",
+      "recordPath": "equipment/abb-article-1sam451000r1017.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam451000r1017.json"
+    },
+    {
+      "id": "abb-article-1sam451000r1016",
+      "name": "1SAM451000R1016 — MS165-54",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam451000r1016",
+      "recordPath": "equipment/abb-article-1sam451000r1016.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam451000r1016.json"
+    },
+    {
+      "id": "abb-article-1sam451000r1018",
+      "name": "1SAM451000R1018 — MS165-73",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam451000r1018",
+      "recordPath": "equipment/abb-article-1sam451000r1018.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam451000r1018.json"
+    },
+    {
+      "id": "abb-article-1sam451000r1019",
+      "name": "1SAM451000R1019 — MS165-80",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam451000r1019",
+      "recordPath": "equipment/abb-article-1sam451000r1019.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam451000r1019.json"
+    },
+    {
+      "id": "schneider-electric-article-c40w32m320",
+      "name": "C40W32M320 — ComPacT NSX400HB2 circuit breaker",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c40w32m320",
+      "recordPath": "equipment/schneider-electric-article-c40w32m320.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c40w32m320.json"
+    },
+    {
+      "id": "legrand-article-420082",
+      "name": "420082 — Disjoncteur magnétothermique DPX³160",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420082",
+      "recordPath": "equipment/legrand-article-420082.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420082.json"
+    },
+    {
+      "id": "legrand-article-4-225-35",
+      "name": "4 225 35 — Disjoncteur électronique S1 DPX³630",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-225-35",
+      "recordPath": "equipment/legrand-article-4-225-35.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-225-35.json"
+    }
+  ]
+}

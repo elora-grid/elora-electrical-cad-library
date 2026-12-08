@@ -27,7 +27,7 @@ test('representative generated equipment pages carry exact discovery links and s
   for(const r of current.values()){
     const text=await readFile(new URL(`../equipment/${r.id}.md`,import.meta.url),'utf8');
     for(const expected of [r.canonicalUrl,r.sourceUrl,`${BASE}/entries/${r.id}.md`,`${BASE}/entries/${r.id}.json`,md(r.plainEnglish.example),...r.equipmentFacts.map(f=>md(f.value)),...(r.relatedReferences||[]).map(ref=>ref.url)])assert.ok(text.includes(expected),`${r.id}: ${expected}`);
-    if(r.previewImage)assert.ok(text.includes(`https://eloragrid.ai${r.previewImage}`));
+    if(r.previewImage)assert.ok(text.includes(new URL(r.previewImage,'https://eloragrid.ai').href));
     for(const f of r.files)if(f.archiveMember)assert.ok(text.includes(`- Archive member: ${md(f.archiveMember)}`));
   }
 });

@@ -32,7 +32,7 @@ Use the manufacturer configuration named Circuit breaker C60H-DC 6A to 63A 1P ra
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use MCADFD0002556\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Circuit breaker C60H-DC 6A to 63A 1P railways: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-circuit-breaker-c60h-dc-6a-to-63a-1p-railways-6240d7e86c/se-fa82469d9ea75d785695?asset=3100f8b712dda3743895a658b920a79b548c2402a9f51b97ebb8036205d8732e&view=thumb&v=375e279b0b469a8d)
+![Schneider Electric Circuit breaker C60H-DC 6A to 63A 1P railways: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/14/148ddf0ae5c1e0208f47781fc75dd1f6c5502b3d79f3b55fce22ecb5a21edaa0.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-circuit-breaker-c60h-dc-6a-to-63a-1p-railways-6240d7e86c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADFD0002556\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADFD0002556\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

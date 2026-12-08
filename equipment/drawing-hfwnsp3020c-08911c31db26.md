@@ -26,42 +26,35 @@ The acquired source archive contains HFWNSP3020C.dwg, a 536,741-byte DWG native 
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 Mounting hardware holds equipment in its intended position. Rails, plates, adapters and supports each provide a particular attachment or support arrangement.
 
-When placing HFWNSP3020C in a mounting panel inside an electrical enclosure, import the original file into the project model and establish the installation orientation before positioning adjacent equipment. Check the usable fixing area and all mounting offsets before arranging rails, terminals or power equipment. Compare the selected item with its complete manufacturer assembly before issuing a fabrication layout.
+encsubpanels.zip is the original AutomationDirect archive. Open HFWNSP3020C.dwg inside it to insert the supplied editable drawing into your layout.
 
-The acquired source archive contains HFWNSP3020C.dwg, a 536,741-byte DWG native file. Its file signature and SHA-256 were checked against the held original. Native non-text geometry was also compared to identify repeated mechanical outlines. A mounting panel model does not establish the completed enclosure rating or the permitted equipment loading. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+encsubpanels.zip is the original AutomationDirect archive. Open HFWNSP3020C.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that HFWNSP3020C is the intended drawing identity for the selected swing-out mounting panel.
-- Check native drawing units and import scale before taking any dimensions.
-- Check the usable fixing area and all mounting offsets before arranging rails, terminals or power equipment.
-- Check the complete assembly and its current installation instructions, including any omitted hardware.
-- Retain the manufacturer drawing revision and the source archive identity with the project record.
+- Match AutomationDirect HFWNSP3020C swing-out mounting panel drawing and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the HFWNSP3020C file identify?
+### Which original files are supplied for HFWNSP3020C swing-out mounting panel drawing?
 
-It identifies the named swing-out mounting panel drawing in the official Enclosure Subpanels archive. Its native member path and checksum are recorded below; this is stronger evidence than a search result or an inferred catalogue number.
+1 inspected original for AutomationDirect HFWNSP3020C swing-out mounting panel drawing: encsubpanels.zip (ZIP).
 
-### Does this drawing include the complete installation?
+### Where did these AutomationDirect files come from?
 
-A mounting panel model does not establish the completed enclosure rating or the permitted equipment loading. Coordinate adjacent components, wiring and required working space separately.
-
-### Which file should I use?
-
-Download the official original archive and select the recorded native member. Follow publisher access terms; this page does not replace the current manufacturer drawing or grant redistribution rights.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The acquired source archive contains HFWNSP3020C.dwg, a 536,741-byte DWG native file. Its file signature and SHA-256 were checked against the held original. Native non-text geometry was also compared to identify repeated mechanical outlines. A mounting panel model does not establish the completed enclosure rating or the permitted equipment loading. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+encsubpanels.zip is the original AutomationDirect archive. Open HFWNSP3020C.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -78,22 +71,12 @@ The acquired source archive contains HFWNSP3020C.dwg, a 536,741-byte DWG native 
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### HFWNSP3020C.dwg
-
-- Format: DWG
-- Original bytes: 536741
-- Original SHA-256: e08cf14f4e9f81a7a8eb385de11b031b683f5d2a98f73b682a2920c71ee81dcb
-- Containing archive SHA-256: a23944ca845e5c9c8277597634b4a0b7b6fbd17ba47866fb296385820901de5e
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/encsubpanels.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-hfwnsp3020c-08911c31db26)
 
 - encsubpanels.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

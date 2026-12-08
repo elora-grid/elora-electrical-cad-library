@@ -30,7 +30,7 @@ Original STEP 3D geometry for Terminal Shroud, OX\_30...250; ABB document OXES25
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for Terminal Shroud, OX\_30...250; ABB document OXES25
 
 A terminal cover or shroud fits around the specified connection area. Its model helps coordinate the cover’s footprint and access around the terminals.
 
-When coordinating Terminal Shroud, OX\_30...250 in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 44.5 × 164.4 × 71.0 mm along its own X, Y and Z axes.
+Use OXES250G1S.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OXES250G1S.stp for Terminal Shroud, OX\_30...250. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document OXES250G1S/3 revision A when checking a replacement.
+Use OXES250G1S.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “Terminal Shroud, OX\_30...250”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document OXES250G1S/3, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 44.5 × 164.4 × 71.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB Terminal Shroud, OX\_30...250 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: OXES250G1S.stp — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies Terminal Shroud, OX\_30...250?
+### Which original files are supplied for Terminal Shroud, OX\_30...250?
 
-The acquired file is OXES250G1S.stp, document OXES250G1S/3, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB Terminal Shroud, OX\_30...250: OXES250G1S.stp (STEP).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 44.5 × 164.4 × 71.0 mm along its own X, Y and Z axes. Use the installation requirements for Terminal Shroud, OX\_30...250 and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OXES250G1S%2F3&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OXES250G1S%2F3&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OXES250G1S.stp for Terminal Shroud, OX\_30...250. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document OXES250G1S/3 revision A when checking a replacement.
+Use OXES250G1S.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB Terminal Shroud, OX\_30...250: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-terminal-shroud-ox-30-250-7cd11364/original?asset=f472a4357c8ca17d8b8e2c982d194d7d2b44934782dc4ad786f3353ff04b1ad0&view=thumb&v=e37ed6bdc216f44e)
+![ABB Terminal Shroud, OX\_30...250: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/77/777fceb6cbf8934571b0282600af880071487df31946d59be35ae89387ec6aa5.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-terminal-shroud-ox-30-250-7cd11364). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-terminal-shroud-ox-30-250-7cd11364)
 
 - OXES250G1S.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

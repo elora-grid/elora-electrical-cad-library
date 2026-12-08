@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A cable gland or entry system secures and seals the place where cables enter an enclosure, according to the selected product's design.
 
-In a substation marshalling cabinet, it provides an organised cable entry through the enclosure wall or gland plate.
+0294760000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0294760000\_back.DXF, 0294760000\_bottom.DXF, 0294760000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VP 9-K54 — Closure element cable gland / Sealing plugs (plastic) PG 9, 5 mm before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+0294760000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0294760000\_back.DXF, 0294760000\_bottom.DXF, 0294760000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VP 9-K54 — Closure element cable gland / Sealing plugs (plastic) PG 9, 5 mm before placing it. 0294760000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0294760000\_back.DWG, 0294760000\_bottom.DWG, 0294760000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VP 9-K54 — Closure element cable gland / Sealing plugs (plastic) PG 9, 5 mm before placing it. Use 0294760000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 0294760000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 0294760000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for VP 9-K54 — Closure element cable gland / Sealing plugs (plastic) PG 9, 5 mm?
+
+3 inspected originals for Weidmüller VP 9-K54 — Closure element cable gland / Sealing plugs (plastic) PG 9, 5 mm: 0294760000\_DXF.zip (ZIP); 0294760000\_DWG.zip (ZIP); 0294760000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/vp-9-k54/p/0294760000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/vp-9-k54/p/0294760000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 0294760000. The files above belong to Weidmüller's VP 9-K54 — Closure element cable gland / Sealing plugs (plastic) PG 9, 5 mm resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+0294760000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0294760000\_back.DXF, 0294760000\_bottom.DXF, 0294760000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VP 9-K54 — Closure element cable gland / Sealing plugs (plastic) PG 9, 5 mm before placing it. 0294760000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0294760000\_back.DWG, 0294760000\_bottom.DWG, 0294760000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VP 9-K54 — Closure element cable gland / Sealing plugs (plastic) PG 9, 5 mm before placing it. Use 0294760000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 0294760000.stp.
 
 ## Preview
 
-![Weidmüller VP 9-K54 — Closure element cable gland / Sealing plugs (plastic) PG 9, 5 mm: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-0294760000/native-1323177e0a8e4886a87f36df-zip?asset=51a523c4deb2ab148d49b1a80782bd1d34af7c4dca0fdbd90e5d1611f079a164)
+![Weidmüller VP 9-K54 — Closure element cable gland / Sealing plugs (plastic) PG 9, 5 mm: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2e/2ed4c979319a2be52632d5fbcd38d38de0e3049bf9606a3b20c4b35a2a24eb47.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0294760000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 0294760000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 0294760000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 0294760000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

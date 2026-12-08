@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use TR65X.dwg to insert the supplied editable drawing into your layout. The ZIP 
 
 ## Preview
 
-![Fuji Electric SC40XA, SC50XA, SC65XA: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/oem-native-1defcfcfebec66348563e725/native-c051d836382a87657efe43a8-dwg?asset=c051d836382a87657efe43a8d2d276492883fcef0d303a539dff9ad9b74f80ce)
+![Fuji Electric SC40XA, SC50XA, SC65XA: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/79/790a42968c7d25cf983dcc65215a6ea7de77ed2dd8a57a70f51ef5a9227e6da6.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/oem-native-1defcfcfebec66348563e725). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 
 - TR65X.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - SC40\_65XA.step\_.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named PanelSeT TBS - GRP mounting plate 241x1
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYAMPA2419TB\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric PanelSeT TBS - GRP mounting plate 241x192: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-tbs-grp-mounting-plate-241x192-800f62667c/se-6e8ec4584b6d67ff0707?asset=de83f855523dd401fb1385f704f4b2d23f734a551386331b06d7c75f220cf9e8&view=thumb&v=4a713bb276f6992a)
+![Schneider Electric PanelSeT TBS - GRP mounting plate 241x192: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3c/3c3e233ffdd96120e923aed85c5fa0147673fb021aae338bcaabce54a14ee5a5.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-tbs-grp-mounting-plate-241x192-800f62667c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYAMPA2419TB\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYAMPA2419TB\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

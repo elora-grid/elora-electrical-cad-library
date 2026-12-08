@@ -30,7 +30,7 @@ Use the manufacturer configuration named TBPRO XS3200 3P.
 - Available previews: 4 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Terasaki-TBPRO-XS3200-3P-2D-CAD-Block.zip is the original NHP Electrical Enginee
 
 ## Preview
 
-![Terasaki TBPRO XS3200 3P: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-terasaki-tbpro-xs3200-3p-13c9f22462/nhp-154478?asset=7a543f71acb5071b86aaa915b0a732837044e3e74f817a6845975f2945684625)
+![Terasaki TBPRO XS3200 3P: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6f/6f8c964a7aae44aaa8b83df29c790af76b24dd63045e43a0ff14745c8f25a8dc.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-terasaki-tbpro-xs3200-3p-13c9f22462). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-terasaki-tbpro-xs3200-3p-13c9f22462)
 
 - Terasaki-TBPRO-XS3200-3P-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

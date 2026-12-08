@@ -31,7 +31,7 @@ Use the manufacturer configuration named EasyPact TVS contactors - EasyPact TVS 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0004384\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric EasyPact TVS contactors - EasyPact TVS 4 Aux. Contacts: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-easypact-tvs-contactors-easypact-tvs-4-aux-contacts-7c04ef6701/se-2f7f43100534e949e09f?asset=4bf7145542e2a3626570851466a1e67a08e80fa9ff972d0d321c533d139d1a04&view=thumb&v=3cfce2913e9a9e00)
+![Schneider Electric EasyPact TVS contactors - EasyPact TVS 4 Aux. Contacts: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/68/6800f07102b60d9699e1a32a78bc13dd6f8091b921d5226efcd8911d75f5cc30.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-easypact-tvs-contactors-easypact-tvs-4-aux-contacts-7c04ef6701). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0004384\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0004384\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

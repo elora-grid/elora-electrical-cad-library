@@ -32,7 +32,7 @@ Use the manufacturer configuration named D7PSMM22/D7MSM22 Knob Selector Switch.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,7 +46,7 @@ A selector lets a person choose an operating mode or control position. Its conta
 
 Use Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-STP-3D-CAD-Block.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-STP-3D-CAD-Block.stp.
+Use Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-STP-3D-CAD-Block.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-STP-3D-CAD-Block.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -58,7 +58,7 @@ Use Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-DWG-2D-CAD-Block.dwg to
 
 ### Which original files are supplied for D7PSMM22/D7MSM22 Knob Selector Switch?
 
-2 inspected originals for Sprecher + Schuh D7PSMM22/D7MSM22 Knob Selector Switch: Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-DWG-2D-CAD-Block.dwg (DWG); Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-STP-3D-CAD-Block.stp (STEP).
+3 inspected originals for Sprecher + Schuh D7PSMM22/D7MSM22 Knob Selector Switch: Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-DWG-2D-CAD-Block.dwg (DWG); Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-DWG-2D-CAD-Block.dxf (DXF); Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-STP-3D-CAD-Block.stp (STEP).
 
 ### Where did these Sprecher + Schuh files come from?
 
@@ -68,11 +68,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-STP-3D-CAD-Block.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-STP-3D-CAD-Block.stp.
+Use Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-STP-3D-CAD-Block.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-STP-3D-CAD-Block.stp.
 
 ## Preview
 
-![Sprecher + Schuh D7PSMM22/D7MSM22 Knob Selector Switch: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-sprecher-schuh-d7psmm22-d7msm22-knob-selector-switch-4c43f7f47b/nhp-192472?asset=705b46d81686dc6e13b294a5f08219a3caedbb2c17c68235f311963e768cdb38&view=thumb&v=c7d700c4a41b76a8)
+![Sprecher + Schuh D7PSMM22/D7MSM22 Knob Selector Switch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ea/ea57e9eb44c99301e621ea1ea43f727601baa500aa8fac7ad87ffbe8ce4a2410.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-sprecher-schuh-d7psmm22-d7msm22-knob-selector-switch-4c43f7f47b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 - Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-DWG-2D-CAD-Block.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - Sprecher-Schuh-D7PSMM22-D7MSM22-Knob-Selector-Switch-STP-3D-CAD-Block.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,41 +30,44 @@ The supplied configuration is “Dimensional Motor M2VAB 71M B34T FC-95”. Keep
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK108472A4873 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A4873&LanguageCode=pt&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A4873&LanguageCode=pt&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the Dimensional Motor M2VAB 71M B34T FC-95 reference
+## What the equipment does
 
-ABB Dimensional Motor M2VAB 71M B34T FC-95: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 9AKK108472A4873.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 9AKK108472A4873.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 9AKK108472A4873.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 9AKK108472A4873.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 9AKK108472A4873.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “Dimensional Motor M2VAB 71M B34T FC-95”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Dimensional Motor M2VAB 71M B34T FC-95 reference for?
+- Match ABB Dimensional Motor M2VAB 71M B34T FC-95 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK108472A4873.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “Dimensional Motor M2VAB 71M B34T FC-95”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Dimensional Motor M2VAB 71M B34T FC-95?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Dimensional Motor M2VAB 71M B34T FC-95: 9AKK108472A4873.pdf (PDF).
 
-ABB reference 9AKK108472A4873. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A4873&LanguageCode=pt&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A4873&LanguageCode=pt&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A4873&LanguageCode=pt&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 9AKK108472A4873.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 9AKK108472A4873.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Dimensional Motor M2VAB 71M B34T FC-95: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-dimensional-motor-m2vab-71m-b34t-fc-95-55fe320456/b222fbbf3f79fb1d0a0f?asset=b086f6b81888f41aa645b370b368f2ba8b531c4fbcef07dd530c95048cf25ba9)
+![ABB Dimensional Motor M2VAB 71M B34T FC-95: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cd/cd7efbccad7733b845f81075fdfc5feb9f7622ae4d7d0a985c44d21f950e57e3.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-71m-b34t-fc-95-55fe320456). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-dimensional-motor-m2vab-71m-b34t-fc-95-55fe320456)
 
 - 9AKK108472A4873.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

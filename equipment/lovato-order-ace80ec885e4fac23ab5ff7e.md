@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2d\_GLX62B.dwg to insert the supplied editable drawing into your layout. The
 
 ## Preview
 
-![LOVATO Electric GLX62B — Door coupling handle for GL0320...GL0630. Screw fixing. 175mm lever length pistol handle - defeatable (req. UL508A). Black. 10mm. IP66, IP69K and NEMA 4x: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-ace80ec885e4fac23ab5ff7e/native-1ff6e946939351c487979ecc-dxf?asset=1ff6e946939351c487979ecc3c93098f661291123d4ea6994fc84bed0ae21efc)
+![LOVATO Electric GLX62B — Door coupling handle for GL0320...GL0630. Screw fixing. 175mm lever length pistol handle - defeatable (req. UL508A). Black. 10mm. IP66, IP69K and NEMA 4x: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/dd/dde595b1c3df1ca1f9c792924d188301d469d59b128a86213fad67a4730ca631.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-ace80ec885e4fac23ab5ff7e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 - 2d\_GLX62B.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 3d\_GLX62.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2D\_ROZI\_045.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

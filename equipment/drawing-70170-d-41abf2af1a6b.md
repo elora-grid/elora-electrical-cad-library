@@ -26,43 +26,35 @@ The verified native member is Relays and Timers/Timers and Sockets/70170-D.DWG. 
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-For example, in a control panel where a plug-in device can be replaced without disturbing field wiring, use the 70170-D reference to coordinate socket terminals, retaining parts and plug-in removal route. Show the neighbouring equipment and the connection route so the installer can understand the intended arrangement.
+timers.zip is the original AutomationDirect archive. Open Relays and Timers/Timers and Sockets/70170-D.DWG inside it to insert the supplied editable drawing into your layout.
 
-The verified native member is Relays and Timers/Timers and Sockets/70170-D.DWG. Its signature, byte count and SHA-256 identify the original drawing inspected. The socket drawing is not a timer or relay function and does not establish mating-device compatibility or pin assignments. Confirm units and revision in the original before measuring or transferring geometry.
+timers.zip is the original AutomationDirect archive. Open Relays and Timers/Timers and Sockets/70170-D.DWG inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that 70170-D is the intended relay socket.
-- Check the original file units and revision before importing it into the project.
-- Show the separately selected mating device with the socket and reserve wiring, insertion and release space around the complete assembly.
-- Include separately selected adjoining equipment and required installation hardware in the coordination review.
-- The socket drawing is not a timer or relay function and does not establish mating-device compatibility or pin assignments.
+- Match AutomationDirect 70170-D control-device socket or base and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the 70170-D reference verify?
+### Which original files are supplied for 70170-D control-device socket or base?
 
-It verifies the named native relay socket drawing in its official source archive. It does not replace the current manufacturer installation instructions.
+1 inspected original for AutomationDirect 70170-D control-device socket or base: timers.zip (ZIP).
 
-### Does this outline describe the complete installation?
+### Where did these AutomationDirect files come from?
 
-The socket drawing is not a timer or relay function and does not establish mating-device compatibility or pin assignments. Show the separately selected mating device with the socket and reserve wiring, insertion and release space around the complete assembly.
-
-### Which original should I use?
-
-Download the official source archive, locate Relays and Timers/Timers and Sockets/70170-D.DWG, and check its units and revision before project use. Publisher access and reproduction terms remain applicable.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
-- [Manufacturer relay socket evidence](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The verified native member is Relays and Timers/Timers and Sockets/70170-D.DWG. Its signature, byte count and SHA-256 identify the original drawing inspected. The socket drawing is not a timer or relay function and does not establish mating-device compatibility or pin assignments. Confirm units and revision in the original before measuring or transferring geometry.
+timers.zip is the original AutomationDirect archive. Open Relays and Timers/Timers and Sockets/70170-D.DWG inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -79,22 +71,12 @@ The verified native member is Relays and Timers/Timers and Sockets/70170-D.DWG. 
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Relays and Timers/Timers and Sockets/70170-D.DWG
-
-- Format: DWG
-- Original bytes: 5581358
-- Original SHA-256: 48ed2daab8f47624f66c753074d912170bac28002b9f1291c527a46c5f3b18f6
-- Containing archive SHA-256: 8e44c52bd533016492fcd2190bce85f6e8a26cb7c416add96f8c9b84927966df
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/timers.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-70170-d-41abf2af1a6b)
 
 - timers.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

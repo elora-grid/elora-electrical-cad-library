@@ -29,7 +29,7 @@ Use the manufacturer configuration named IRT510 Covered DBL IRB-EP IRB INT-EXT C
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB IRT510 Covered DBL IRB-EP IRB INT-EXT Chain 18m REV01 J: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-irt510-covered-dbl-irb-ep-irb-int-ext-chain-18m-rev01-j-0a6ca132c2/abb-b0d6d7ef682dd5af838f?asset=78d2f68b1793a126007689a4953a2824686321c3490f59e0317e9f1c603bcef4)
+![ABB IRT510 Covered DBL IRB-EP IRB INT-EXT Chain 18m REV01 J: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/90/9085b5c9f1a607e7f4f6090580635f1e0df262cf45c64c4b140524c7e479713b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-irt510-covered-dbl-irb-ep-irb-int-ext-chain-18m-rev01-j-0a6ca132c2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-irt510-covered-dbl-irb-ep-irb-int-ext-chain-18m-rev01-j-0a6ca132c2)
 
 - 9AKK108469A4992.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

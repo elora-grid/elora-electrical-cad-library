@@ -34,7 +34,7 @@ The supplied configuration is “06LYF550\_17.21”. Keep those frame, mounting 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: D
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,39 +48,37 @@ The supplied configuration is “06LYF550\_17.21”. Keep those frame, mounting 
 - Manufacturer reference: 06LYF550 ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF550&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF550&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 
-## Using the 06LYF550\_17.21 reference
+## What the equipment does
 
-ABB 06LYF550\_17.21: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 06LYF550\_17.21; 06LYF550.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 06LYF550\_17.21.dwg revision D for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 06LYF550\_17.21.dwg (revision D) to insert the supplied editable drawing into your layout.
 
-Use 06LYF550\_17.21.dwg revision D for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 06LYF550.pdf revision D to read the original manufacturer sheet and its annotations. Use 06lyf550\_17.21.step revision D for the supplied solid assembly in your 3D layout.
+Use 06LYF550\_17.21.dwg (revision D) to insert the supplied editable drawing into your layout. Use 06LYF550\_17.21.dxf (revision D) to insert the supplied editable drawing into your layout. Use 06LYF550.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions. Use 06lyf550\_17.21.step (revision D) to place the original solid geometry in your 3D assembly. Use 06LYF550\_17.21.dxf (revision D) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “06LYF550\_17.21”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: STD HORZ 182-4TC TENV VECTOR (THRU-SHAFT ENCODER).
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- 06lyf550\_17.21.step has approximate model bounds of 437.3 × 286.3 × 298.5 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “06lyf550\_17.21”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The supplied configuration is “06LYF550: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 3 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 06LYF550\_17.21 reference for?
+- Match ABB 06LYF550\_17.21 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 06LYF550\_17.21.dwg — D; 06LYF550\_17.21.dxf — D; 06LYF550.pdf — D; 06lyf550\_17.21.step — D; 06LYF550\_17.21.dxf — D. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “06LYF550\_17.21”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 06LYF550\_17.21?
 
-### Which manufacturer reference identifies this drawing?
+5 inspected originals for ABB 06LYF550\_17.21: 06LYF550\_17.21.dwg (DWG); 06LYF550\_17.21.dxf (DXF); 06LYF550.pdf (PDF); 06lyf550\_17.21.step (STEP); 06LYF550\_17.21.dxf (DXF).
 
-ABB reference 06LYF550\_17.21; 06LYF550. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF550_17.21&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=06LYF550\_17.21&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=06LYF550_17.21&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
 
 ## Choosing a file
 
-Use 06LYF550\_17.21.dwg revision D for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 06LYF550.pdf revision D to read the original manufacturer sheet and its annotations. Use 06lyf550\_17.21.step revision D for the supplied solid assembly in your 3D layout.
+Use 06LYF550\_17.21.dwg (revision D) to insert the supplied editable drawing into your layout. Use 06LYF550\_17.21.dxf (revision D) to insert the supplied editable drawing into your layout. Use 06LYF550.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions. Use 06lyf550\_17.21.step (revision D) to place the original solid geometry in your 3D assembly. Use 06LYF550\_17.21.dxf (revision D) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 06LYF550\_17.21: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-06lyf550-17-21-dwg-2d-autocad-dwg-5529bdbe96/92420557d70c02116f76?asset=92420557d70c02116f76a82a8e702ea375605153c7946fb3b3cabb8efbff8e66&view=thumb&v=2bc961e84d156656)
+![ABB 06LYF550\_17.21: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/df/dfc8b99f1facbbbf51191e8c51fd477747e053a3136a9d75e93685237b7828be.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-06lyf550-17-21-dwg-2d-autocad-dwg-5529bdbe96). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -101,7 +99,7 @@ Related GA references provide equipment context; a related category does not est
 - 06LYF550.pdf: public (public\_original); delivered format PDF, contained formats PDF.
 - 06lyf550\_17.21.step: public (public\_original); delivered format STEP, contained formats STEP.
 - 06LYF550\_17.21.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

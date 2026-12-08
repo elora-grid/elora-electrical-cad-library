@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+Use 1081550000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1081550000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 1081550000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1081550000.stp. 1081550000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1081550000\_back.DXF, 1081550000\_bottom.DXF, 1081550000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to HDC IP65 06B FRAME M4 — Shell for rectangular connectors / Housing (industry plug-in connectors) Clamping yoke connection, Size: 3, IP65 (in plugged condition) before placing it. 1081550000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1081550000\_back.DWG, 1081550000\_bottom.DWG, 1081550000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to HDC IP65 06B FRAME M4 — Shell for rectangular connectors / Housing (industry plug-in connectors) Clamping yoke connection, Size: 3, IP65 (in plugged condition) before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1081550000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for HDC IP65 06B FRAME M4 — Shell for rectangular connectors / Housing (industry plug-in connectors) Clamping yoke connection, Size: 3, IP65 (in plugged condition)?
+
+3 inspected originals for Weidmüller HDC IP65 06B FRAME M4 — Shell for rectangular connectors / Housing (industry plug-in connectors) Clamping yoke connection, Size: 3, IP65 (in plugged condition): 1081550000.stp (STEP); 1081550000\_DXF.zip (ZIP); 1081550000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/hdc-ip65-06b-frame-m4/p/1081550000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/hdc-ip65-06b-frame-m4/p/1081550000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1081550000. The files above belong to Weidmüller's HDC IP65 06B FRAME M4 — Shell for rectangular connectors / Housing (industry plug-in connectors) Clamping yoke connection, Size: 3, IP65 (in plugged condition) resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 1081550000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1081550000.stp. 1081550000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1081550000\_back.DXF, 1081550000\_bottom.DXF, 1081550000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to HDC IP65 06B FRAME M4 — Shell for rectangular connectors / Housing (industry plug-in connectors) Clamping yoke connection, Size: 3, IP65 (in plugged condition) before placing it. 1081550000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1081550000\_back.DWG, 1081550000\_bottom.DWG, 1081550000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to HDC IP65 06B FRAME M4 — Shell for rectangular connectors / Housing (industry plug-in connectors) Clamping yoke connection, Size: 3, IP65 (in plugged condition) before placing it.
 
 ## Preview
 
-![Weidmüller HDC IP65 06B FRAME M4 — Shell for rectangular connectors / Housing (industry plug-in connectors) Clamping yoke connection, Size: 3, IP65 (in plugged condition): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1081550000/native-1688a70ab97a6dd3d1cf8ac8-zip?asset=07a1b5651cdc164bda1a7167938f9282a8b36ba35821e768d9c6594c24b5302d)
+![Weidmüller HDC IP65 06B FRAME M4 — Shell for rectangular connectors / Housing (industry plug-in connectors) Clamping yoke connection, Size: 3, IP65 (in plugged condition): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b7/b796078bd39088f9322c87110f20ac80f7eedda8e0f4a201033113f2221551c6.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1081550000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -78,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 - 1081550000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1081550000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1081550000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

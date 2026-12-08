@@ -30,36 +30,40 @@ Manufacturer reference TERMINALDIAGRAM identifies this connection-hardware refer
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: TERMINALDIAGRAM ([source](https://search.abb.com/library/Download.aspx?DocumentID=TERMINALDIAGRAM&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=TERMINALDIAGRAM&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Terminal diagrams for DMI motors (dwg, dxf, pdf) reference
+## What the equipment does
 
-ABB Terminal diagrams for DMI motors (dwg, dxf, pdf): connection-hardware reference for terminal and conductor routing. Manufacturer reference TERMINALDIAGRAM.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-TERMINALDIAGRAM.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+TERMINALDIAGRAM.zip (revision A) is the original ABB archive. Its 6 indexed drawing/model members include terminal\_diagram\_comp.pdf, terminal\_diagram\_uncomp.pdf, terminal\_diagram\_comp.dxf. Open the unmodified archive for its complete contents. Match the member to Terminal diagrams for DMI motors (dwg, dxf, pdf) before placing it.
 
-TERMINALDIAGRAM.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+TERMINALDIAGRAM.zip (revision A) is the original ABB archive. Its 6 indexed drawing/model members include terminal\_diagram\_comp.pdf, terminal\_diagram\_uncomp.pdf, terminal\_diagram\_comp.dxf. Open the unmodified archive for its complete contents. Match the member to Terminal diagrams for DMI motors (dwg, dxf, pdf) before placing it.
 
-- Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Terminal diagrams for DMI motors (dwg, dxf, pdf) reference for?
+- Match ABB Terminal diagrams for DMI motors (dwg, dxf, pdf) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: TERMINALDIAGRAM.zip — A. Use Documentation & sources to check for a newer issue.
 
-Use this connection-hardware reference for terminal and conductor routing. Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+### Which original files are supplied for Terminal diagrams for DMI motors (dwg, dxf, pdf)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Terminal diagrams for DMI motors (dwg, dxf, pdf): TERMINALDIAGRAM.zip (ZIP).
 
-ABB reference TERMINALDIAGRAM. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=TERMINALDIAGRAM&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=TERMINALDIAGRAM&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=TERMINALDIAGRAM&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-TERMINALDIAGRAM.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+TERMINALDIAGRAM.zip (revision A) is the original ABB archive. Its 6 indexed drawing/model members include terminal\_diagram\_comp.pdf, terminal\_diagram\_uncomp.pdf, terminal\_diagram\_comp.dxf. Open the unmodified archive for its complete contents. Match the member to Terminal diagrams for DMI motors (dwg, dxf, pdf) before placing it.
 
 ## Equipment references and drawing guides
 
@@ -74,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-terminal-diagrams-for-dmi-motors-dwg-dxf-pdf-ee1ece6902)
 
 - TERMINALDIAGRAM.zip: public (official\_source); delivered format ZIP, contained formats DWG, DXF, PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

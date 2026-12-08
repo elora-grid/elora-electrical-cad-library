@@ -30,41 +30,44 @@ The supplied configuration is “system adapter 60 mm for Plug in T5 3p”. Keep
 - Available previews: 1 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH000437R0196 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000437R0196&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000437R0196&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 
-## Using the system adapter 60 mm for Plug in T5 3p reference
+## What the equipment does
 
-ABB system adapter 60 mm for Plug in T5 3p: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH000437R0196.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH000437R0196.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH000437R0196.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-Use 1SDH000437R0196.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH000437R0196.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “system adapter 60 mm for Plug in T5 3p”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the system adapter 60 mm for Plug in T5 3p reference for?
+- Match ABB system adapter 60 mm for Plug in T5 3p and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SDH000437R0196.dxf — E. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “system adapter 60 mm for Plug in T5 3p”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for system adapter 60 mm for Plug in T5 3p?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB system adapter 60 mm for Plug in T5 3p: 1SDH000437R0196.dxf (DXF).
 
-ABB reference 1SDH000437R0196. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000437R0196&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH000437R0196&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000437R0196&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use 1SDH000437R0196.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH000437R0196.dxf (revision E) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB system adapter 60 mm for Plug in T5 3p: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-system-adapter-60-mm-for-plug-in-t5-3p-160889370b/89656942d4c3b818cbce?asset=89656942d4c3b818cbceecbc2ea389b00066c4c9165eada63a8086ab281afc49)
+![ABB system adapter 60 mm for Plug in T5 3p: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bb/bbaabbf1636796dbb7e33ed6cbfe7be079d8f0996c68a9349c8a3dfdcebfc1fe.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-system-adapter-60-mm-for-plug-in-t5-3p-160889370b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-system-adapter-60-mm-for-plug-in-t5-3p-160889370b)
 
 - 1SDH000437R0196.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

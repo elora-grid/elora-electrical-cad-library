@@ -31,7 +31,7 @@ Use the manufacturer configuration named TeSys Integral 18, 32, 63 - LX1-LC coil
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0005169\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys Integral 18, 32, 63 - LX1-LC coil for integral 32 contactor breaker: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-integral-18-32-63-lx1-lc-coil-for-integral-32-contactor-breaker-164b02c0de/se-f4bbb4b5e115bf032002?asset=c03c468e34b02bdfdd1a0bc6ceefd9c7ef37cf511f106a3808d66f4a1a99f141&view=thumb&v=c80a888e514c0aee)
+![Schneider Electric TeSys Integral 18, 32, 63 - LX1-LC coil for integral 32 contactor breaker: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/60/600093c5adb37352979b8a9c2953bff5e5b2a7dbdd11c2f624d7fba4652aeea1.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-integral-18-32-63-lx1-lc-coil-for-integral-32-contactor-breaker-164b02c0de). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0005169\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0005169\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

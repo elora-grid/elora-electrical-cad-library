@@ -30,7 +30,7 @@ Original STEP 3D geometry for OXEA1; ABB document OXEA1.STP
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,35 +40,33 @@ Original STEP 3D geometry for OXEA1; ABB document OXEA1.STP
 
 Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-When coordinating OXEA1 in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 127.8 × 48.9 × 22.0 mm along its own X, Y and Z axes.
+Use OXEA1.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use oxea1.dxf (DXF) to read the supplied 2D drawing, and OXEA1.stp (STEP) for the 3D layout. Both manufacturer source titles identify OXEA1. Match the document and revision shown on each file before coordinating the selected equipment.
+Use OXEA1.stp (revision A) to place the original solid geometry in your 3D assembly. Use oxea1.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “OXEA1”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document OXEA1.STP, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 127.8 × 48.9 × 22.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
-- The 2D source is ABB document OXEA1.DXF, revision A. Check its fixing and connection details against the STEP geometry.
+- Match ABB OXEA1 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: OXEA1.stp — A; oxea1.dxf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies OXEA1?
+### Which original files are supplied for OXEA1?
 
-The acquired file is OXEA1.stp, document OXEA1.STP, revision A. The manufacturer source and pinned original link appear below.
+2 inspected originals for ABB OXEA1: OXEA1.stp (STEP); oxea1.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 127.8 × 48.9 × 22.0 mm along its own X, Y and Z axes. Use the installation requirements for OXEA1 and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OXEA1.STP&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OXEA1.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use oxea1.dxf (DXF) to read the supplied 2D drawing, and OXEA1.stp (STEP) for the 3D layout. Both manufacturer source titles identify OXEA1. Match the document and revision shown on each file before coordinating the selected equipment.
+Use OXEA1.stp (revision A) to place the original solid geometry in your 3D assembly. Use oxea1.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB OXEA1: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-oxea1-0cf6da51/original?asset=7a0474bcd0294360e819cc73323fd3e513d8243ec73df2b8b329af83ddf6ef1b&view=thumb&v=4bd12c0f22f2ee26)
+![ABB OXEA1: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/45/45e2bbaca2af08eac90a27873b41988a2dc926bf26908c2bac2c735fb15f0bea.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-oxea1-0cf6da51). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - OXEA1.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - oxea1.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

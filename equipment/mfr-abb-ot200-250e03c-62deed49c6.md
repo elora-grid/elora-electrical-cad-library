@@ -33,7 +33,7 @@ CHANGE-OVER SWITCH, OT200...250E03C, stp-file, OT200...250E03C.stp
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use OT200...250E03C.STP.stp (revision A) to place the original solid geometry in
 
 ## Preview
 
-![ABB OT200...250E03C: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-ot200-250e03c-62deed49c6/abb-182e7b0a295ffe497916?asset=d5e8562144d4629837fa72eb8b52fc00912426847b4fa24c8cdd6d927ae36b77&view=thumb&v=35bdb97d93293e61)
+![ABB OT200...250E03C: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/46/463c75c3143cc9532aa40a9e0b4c0527876aeac65837261a0336c0db8b65b0c3.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot200-250e03c-62deed49c6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-ot200-250e03c-62deed49c6)
 
 - OT200...250E03C.STP.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

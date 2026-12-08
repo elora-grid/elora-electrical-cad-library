@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use MCADFD0002521\_2D-front.dxf to insert the supplied editable drawing into you
 
 ## Preview
 
-![Schneider Electric M9V11363 - Multi 9 - Vigi C60 - 3P - 63A - class AC - 230/400 V - 30mA- 3D-Simplified: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-m9v11363-multi-9-vigi-c60-3p-63a-class-ac-230-400-v-30ma-3d-simplified-3de137bc0a/native-619367bf4fff385d0d3fd97a-dxf?asset=619367bf4fff385d0d3fd97af0ea84af037bb78cf0241d837d10af64e2f91d30)
+![Schneider Electric M9V11363 - Multi 9 - Vigi C60 - 3P - 63A - class AC - 230/400 V - 30mA- 3D-Simplified: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/35/3526ffe7604ffbf68be15c96973f6ba9e2b0b4f78e7a6c3736e32bbe9d57061c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-m9v11363-multi-9-vigi-c60-3p-63a-class-ac-230-400-v-30ma-3d-simplified-3de137bc0a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADFD0002521\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - MCADFD0002521\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

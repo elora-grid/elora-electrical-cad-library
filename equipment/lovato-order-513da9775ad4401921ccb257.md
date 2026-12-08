@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2d\_HR5XS21S.dwg to insert the supplied editable drawing into your layout. T
 
 ## Preview
 
-![LOVATO Electric HR5XS21S — Socket for relay for fitting on din rail or screws, spring terminals: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-513da9775ad4401921ccb257/native-d4f8371ca1ea5d2783301f31-dxf?asset=d4f8371ca1ea5d2783301f316efe4c5d890205a8efccb44c0a8029ff69c08899)
+![LOVATO Electric HR5XS21S — Socket for relay for fitting on din rail or screws, spring terminals: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/70/70d380ea423e08d1905625b6778c530bc195e9352db3a6836942851a5593a6f0.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-513da9775ad4401921ccb257). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 - 2d\_HR5XS21S.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 3d\_HR5XS21S.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2D\_PPRZ\_009.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

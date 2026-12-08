@@ -26,32 +26,31 @@ Choose the exact luminaire code, optic and mounting arrangement on the official 
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-27
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What this resource helps you do
 
 This manufacturer resource helps you find drawings or select versions of lighting, luminaires, projectors. Use it to locate the matching equipment outline or model for your design.
 
-A designer can place a fitting in a ceiling model and use a separate matching photometric file for a lighting calculation.
-
-Choose the exact luminaire code, optic and mounting arrangement on the official product route. Obtain the available BIM model, dimensional document and photometric file for that selection. Keep these deliverables distinct: a 3D fitting model does not establish the room’s calculated lighting performance.
+A luminaire is a complete light fitting. Its BIM/Revit model supports building coordination, while IES or LDT photometric data describes how the selected lighting configuration distributes light.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Provide complete luminaire and optic/configuration codes.
-- Specify the intended mounting and model format.
-- Request matching photometric data and installation documents.
+- Match Signify Signify luminaire Revit and photometric-file guide and the exact source filename shown above.
+- The source was checked on 2026-10-27. Use Documentation & sources to check for a newer issue.
 
-### Can an IES or LDT file replace a Revit model?
+### Which original files are supplied for Signify luminaire Revit and photometric-file guide?
 
-They serve different purposes. IES/LDT data supports lighting-distribution calculations; a Revit resource supports building-model coordination. Obtain both where the project needs both.
+0 inspected originals for Signify Signify luminaire Revit and photometric-file guide: .
+
+### Where did these Signify files come from?
+
+Signify supplied the original files through https://www.signify.com/global/prof/indoor-luminaires/projectors/SMC\_CIPROJ\_CA/category. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Signify official source](https://www.signify.com/en-sg/prof/indoor-luminaires/surface-mounted/SMC_LESURF_CA/category)
 
 ## Choosing a file
-
-Choose the exact luminaire code, optic and mounting arrangement on the official product route. Obtain the available BIM model, dimensional document and photometric file for that selection. Keep these deliverables distinct: a 3D fitting model does not establish the room’s calculated lighting performance.
 
 ## Equipment references and drawing guides
 
@@ -65,7 +64,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/signify-lighting-bim-data)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

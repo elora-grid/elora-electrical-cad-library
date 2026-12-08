@@ -31,7 +31,7 @@ Use the manufacturer configuration named Fan unit.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use mcadid0005699\_3d-simplified\_2D-front.dxf (revision 1.0) to insert the supp
 
 ## Preview
 
-![Schneider Electric Fan unit: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-fan-unit-b28a285eee/se-08f6abd8ae5e867af1eb?asset=990a5da47fcdc6ddce92fe66e1e514ecbc74023e9d55cac0550aead95d30b5ff&view=thumb&v=a2b6306300c04651)
+![Schneider Electric Fan unit: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5c/5c41eeb74e14986de21ff9c24bd5ed1f9ac40876278de6715cb8ae18c1c7772a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-fan-unit-b28a285eee). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - mcadid0005699\_3d-simplified\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0005699\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

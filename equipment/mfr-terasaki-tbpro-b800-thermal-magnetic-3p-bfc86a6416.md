@@ -30,7 +30,7 @@ Use the manufacturer configuration named TBPRO B800 Thermal Magnetic 3P.
 - Available previews: 4 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Terasaki-TBPRO-B800-Thermal-Magnetic-3P-2D-CAD-Block.zip is the original NHP Ele
 
 ## Preview
 
-![Terasaki TBPRO B800 Thermal Magnetic 3P: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-terasaki-tbpro-b800-thermal-magnetic-3p-bfc86a6416/nhp-155800?asset=8bda595e93c93587e6c21a308a5e5a17dc36e3d06a0872c4d9fd0a3638a9da67)
+![Terasaki TBPRO B800 Thermal Magnetic 3P: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ba/ba0b80a3c46193805342e7a8dd8de43e8f9f8b2bf48bbdab419e860ca85c1b35.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-terasaki-tbpro-b800-thermal-magnetic-3p-bfc86a6416). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-terasaki-tbpro-b800-thermal-magnetic-3p-bfc86a6416)
 
 - Terasaki-TBPRO-B800-Thermal-Magnetic-3P-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

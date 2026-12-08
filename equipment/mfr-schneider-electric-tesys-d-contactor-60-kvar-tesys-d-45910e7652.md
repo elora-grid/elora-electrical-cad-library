@@ -32,7 +32,7 @@ Use the manufacturer configuration named TeSys D - Contactor 60 kVAR; TeSys D.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use MCADPD0004488\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys D - Contactor 60 kVAR; TeSys D: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-d-contactor-60-kvar-tesys-d-45910e7652/se-890b73d2375b51a0d1c6?asset=124d9a76459ffdd53a2030ee50d208799b751039261da62e4853c68b3d9f75ba&view=thumb&v=4a24f1f41c514bbf)
+![Schneider Electric TeSys D - Contactor 60 kVAR; TeSys D: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9d/9dc09b64967a8216540c8b24bce0e301df806687e93e0beaa2173e01ed48b402.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-d-contactor-60-kvar-tesys-d-45910e7652). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0004488\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - MCADPD0004488\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

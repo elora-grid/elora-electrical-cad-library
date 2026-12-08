@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An actuator turns a control input into physical movement, such as moving a valve or operating a mechanism.
 
-In a microgrid generator system, an electrically operated valve can control an auxiliary fluid path when the controller requests it.
+Use ramo5\_v13.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified ramo5\_v13.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use ramo5\_v13.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified ramo5\_v13.stp. Use eaton-motor-starter-mcad-drawings-ramo5-v13.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-motor-starter-mcad-drawings-ramo5-v13.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 199130 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for RAMO5-D421PNT-412RS1 — DOL starter, 6.6 A, Sensor input 4, Actuator output 2, 180/207 V DC, PROFINET, HAN Q4/2, with manual override switch?
+
+2 inspected originals for Eaton RAMO5-D421PNT-412RS1 — DOL starter, 6.6 A, Sensor input 4, Actuator output 2, 180/207 V DC, PROFINET, HAN Q4/2, with manual override switch: ramo5\_v13.stp (STEP); eaton-motor-starter-mcad-drawings-ramo5-v13.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/8bc4a502-51da-4a9e-95ae-f9896cb8714f/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/8bc4a502-51da-4a9e-95ae-f9896cb8714f/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 199130. The files above belong to Eaton's RAMO5-D421PNT-412RS1 — DOL starter, 6.6 A, Sensor input 4, Actuator output 2, 180/207 V DC, PROFINET, HAN Q4/2, with manual override switch resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use ramo5\_v13.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified ramo5\_v13.stp. Use eaton-motor-starter-mcad-drawings-ramo5-v13.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-motor-starter-mcad-drawings-ramo5-v13.dwg.
 
 ## Preview
 
-![Eaton RAMO5-D421PNT-412RS1 — DOL starter, 6.6 A, Sensor input 4, Actuator output 2, 180/207 V DC, PROFINET, HAN Q4/2, with manual override switch: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-199130/native-03f6a067a8e0b20e08f6dfe1-dwg?asset=03f6a067a8e0b20e08f6dfe16ea896774510a282ec6235a4b20edb7e85054c73)
+![Eaton RAMO5-D421PNT-412RS1 — DOL starter, 6.6 A, Sensor input 4, Actuator output 2, 180/207 V DC, PROFINET, HAN Q4/2, with manual override switch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e4/e42206485d6ba267fa9bbd28ba3628ccce9888778d5d694da3356e105d06083a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199130). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - ramo5\_v13.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-motor-starter-mcad-drawings-ramo5-v13.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

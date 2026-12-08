@@ -32,7 +32,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-25
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,23 +46,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A busbar is a common electrical connection that distributes power to several circuits. Its supports and enclosure keep the conductors in their intended positions.
 
-Inside a switchgear lineup, the incoming breaker can feed busbars that supply the outgoing feeder breakers.
+KNB160ZF1 3D CAD archive is the original Schneider Electric archive. Its 15 indexed drawing/model members include MCADPP0003556\_2D-back.dwg, MCADPP0003556\_2D-back.dxf, MCADPP0003556\_2D-bottom.dwg. Open the unmodified archive for its complete contents. Match the member to KNB160ZF1 — Fixing brackets, Canalis KN, 40A to 160A, suspended on M8 rod, maximum load 80kg before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+KNB160ZF1 3D CAD archive is the original Schneider Electric archive. Its 15 indexed drawing/model members include MCADPP0003556\_2D-back.dwg, MCADPP0003556\_2D-back.dxf, MCADPP0003556\_2D-bottom.dwg. Open the unmodified archive for its complete contents. Match the member to KNB160ZF1 — Fixing brackets, Canalis KN, 40A to 160A, suspended on M8 rod, maximum load 80kg before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Schneider Electric KNB160ZF1 and the exact source filename shown above.
+- The source was checked on 2026-11-25. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for KNB160ZF1 — Fixing brackets, Canalis KN, 40A to 160A, suspended on M8 rod, maximum load 80kg?
+
+1 inspected original for Schneider Electric KNB160ZF1 — Fixing brackets, Canalis KN, 40A to 160A, suspended on M8 rod, maximum load 80kg: KNB160ZF1 3D CAD archive (ZIP).
+
+### Where did these Schneider Electric files come from?
+
+Schneider Electric supplied the original files through https://www.se.com/in/en/product/KNB160ZF1/fixing-brackets-canalis-kn-40a-to-160a-suspended-on-m8-rod-maximum-load-80kg/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Schneider Electric official source](https://www.se.com/in/en/product/KNB160ZF1/fixing-brackets-canalis-kn-40a-to-160a-suspended-on-m8-rod-maximum-load-80kg/)
 
 ## Choosing a file
 
-Start with KNB160ZF1. The files above belong to Schneider Electric's KNB160ZF1 — Fixing brackets, Canalis KN, 40A to 160A, suspended on M8 rod, maximum load 80kg resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP. The original filename is KNB160ZF1 3D CAD archive.
+KNB160ZF1 3D CAD archive is the original Schneider Electric archive. Its 15 indexed drawing/model members include MCADPP0003556\_2D-back.dwg, MCADPP0003556\_2D-back.dxf, MCADPP0003556\_2D-bottom.dwg. Open the unmodified archive for its complete contents. Match the member to KNB160ZF1 — Fixing brackets, Canalis KN, 40A to 160A, suspended on M8 rod, maximum load 80kg before placing it.
 
 ## Preview
 
-![Schneider Electric KNB160ZF1 — Fixing brackets, Canalis KN, 40A to 160A, suspended on M8 rod, maximum load 80kg: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/schneider-electric-article-knb160zf1/native-3802555b3aecd1c907f9b2e6-zip?asset=be81707ed1db2f752db779c6fc5eda279a305f145dacfea7ef2c2b08763e038d&view=thumb&v=b5f13577a75ec7a4)
+![Schneider Electric KNB160ZF1 — Fixing brackets, Canalis KN, 40A to 160A, suspended on M8 rod, maximum load 80kg: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/28/283bdb64c9c3bf6ffea5d35e990c30fe971ff48f95380aef674c478adf3ebccd.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-knb160zf1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/schneider-electric-article-knb160zf1)
 
 - KNB160ZF1 3D CAD archive: public (public\_original); delivered format ZIP, contained formats DWG, DXF, STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

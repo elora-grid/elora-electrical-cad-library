@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use 651.stp to place the original solid geometry in your 3D assembly. The ZIP co
 
 ## Preview
 
-![Eaton N-P1E — Neutral conductor, 4th pole, N for P1E: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-000651/native-3af1873d365472b2a0747491-dwg?asset=3af1873d365472b2a07474913fe5404d96af96263cbf6f5bebab3d456efc9530)
+![Eaton N-P1E — Neutral conductor, 4th pole, N for P1E: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/50/50202d22c0ec17158cc08f2c1e4c19e2a2d11fe4f9109685fd71b09ce4bee67b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-000651). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 651.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-accessories-mcad-drawings-115-115-01-01.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

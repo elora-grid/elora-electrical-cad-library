@@ -31,7 +31,7 @@ Use the manufacturer configuration named ONE BOX OF 5 PAIRS OF DIFFUSERS.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use XVBZ18\_3DCAD.stp (revision 1.0) to place the original solid geometry in you
 
 ## Preview
 
-![Schneider Electric ONE BOX OF 5 PAIRS OF DIFFUSERS: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-one-box-of-5-pairs-of-diffusers-ca2940eb44/se-3a361d65a624308aef17?asset=ace056c5fd706346066f724e9bbe6b8cf135220361235ada344158a294b8607e&view=thumb&v=71c71d541daab3cb)
+![Schneider Electric ONE BOX OF 5 PAIRS OF DIFFUSERS: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/05/053e76166a117665b889caa5c10329a8106e3f2d0dd93bba9e83da47b84767c1.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-one-box-of-5-pairs-of-diffusers-ca2940eb44). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-one-box-of-5-pairs-of-diffusers-ca2940eb44)
 
 - XVBZ18\_3DCAD.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

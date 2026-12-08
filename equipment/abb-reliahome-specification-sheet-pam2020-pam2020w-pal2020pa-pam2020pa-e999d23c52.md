@@ -30,40 +30,44 @@ Manufacturer reference 1TQC163300E0009 identifies this switchboard or switchgear
 - Available previews: 1 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1TQC163300E0009 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0009&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0009&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 
-## Using the ReliaHome Specification Sheet - PAM2020, PAM2020W, PAL2020PA, PAM2020PA reference
+## What the equipment does
 
-ABB ReliaHome Specification Sheet - PAM2020, PAM2020W, PAL2020PA, PAM2020PA: switchboard or switchgear reference for panel arrangement and interfaces to adjacent equipment. Manufacturer reference 1TQC163300E0009.
+Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-Use 1TQC163300E0009.pdf revision E to read the original manufacturer sheet and its annotations.
+Use 1TQC163300E0009.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1TQC163300E0009.pdf revision E to read the original manufacturer sheet and its annotations.
+Use 1TQC163300E0009.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check enclosure arrangement, incoming connection position and the view used for the adjoining section. A single module drawing does not establish the dimensions or fault rating of an assembled board.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the ReliaHome Specification Sheet - PAM2020, PAM2020W, PAL2020PA, PAM2020PA reference for?
+- Match ABB ReliaHome Specification Sheet - PAM2020, PAM2020W, PAL2020PA, PAM2020PA and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1TQC163300E0009.pdf — E. Use Documentation & sources to check for a newer issue.
 
-Use this switchboard or switchgear reference for panel arrangement and interfaces to adjacent equipment. Check enclosure arrangement, incoming connection position and the view used for the adjoining section. A single module drawing does not establish the dimensions or fault rating of an assembled board.
+### Which original files are supplied for ReliaHome Specification Sheet - PAM2020, PAM2020W, PAL2020PA, PAM2020PA?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB ReliaHome Specification Sheet - PAM2020, PAM2020W, PAL2020PA, PAM2020PA: 1TQC163300E0009.pdf (PDF).
 
-ABB reference 1TQC163300E0009. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0009&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0009&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0009&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use 1TQC163300E0009.pdf revision E to read the original manufacturer sheet and its annotations.
+Use 1TQC163300E0009.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB ReliaHome Specification Sheet - PAM2020, PAM2020W, PAL2020PA, PAM2020PA: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-reliahome-specification-sheet-pam2020-pam2020w-pal2020pa-pam2020pa-e999d23c52/2e2eb0b5a4fdc763980b?asset=eb219927479d9b1d7c408ae1fa6a83bcf64ffa9770a7727ad10fe4e5146261f7)
+![ABB ReliaHome Specification Sheet - PAM2020, PAM2020W, PAL2020PA, PAM2020PA: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/da/da1aebbecde2ee48e8f0e79bbe6f377f6bd368405a630685b701bf7120e0c421.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-reliahome-specification-sheet-pam2020-pam2020w-pal2020pa-pam2020pa-e999d23c52). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-reliahome-specification-sheet-pam2020-pam2020w-pal2020pa-pam2020pa-e999d23c52)
 
 - 1TQC163300E0009.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

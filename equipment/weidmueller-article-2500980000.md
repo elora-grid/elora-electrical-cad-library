@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An interlock prevents a specified action unless the required conditions are satisfied. Its mechanical or electrical arrangement determines what it supervises.
 
-In switchgear, an interlock can prevent a particular switching operation while the associated equipment is in an incompatible position.
+2500980000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2500980000\_back.DXF, 2500980000\_bottom.DXF, 2500980000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SCS 24VDC P1SIL3DS I — Device for monitoring of safety-related circuits / Safety relay, Max. switching current, internal fuse \[safety circuit\]: 5 A, SIL 3, EN 61508:2010 before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2500980000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2500980000\_back.DXF, 2500980000\_bottom.DXF, 2500980000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SCS 24VDC P1SIL3DS I — Device for monitoring of safety-related circuits / Safety relay, Max. switching current, internal fuse \[safety circuit\]: 5 A, SIL 3, EN 61508:2010 before placing it. Use 2500980000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2500980000.stp. 2500980000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2500980000\_back.DWG, 2500980000\_bottom.DWG, 2500980000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SCS 24VDC P1SIL3DS I — Device for monitoring of safety-related circuits / Safety relay, Max. switching current, internal fuse \[safety circuit\]: 5 A, SIL 3, EN 61508:2010 before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2500980000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SCS 24VDC P1SIL3DS I — Device for monitoring of safety-related circuits / Safety relay, Max. switching current, internal fuse \[safety circuit\]: 5 A, SIL 3, EN 61508:2010?
+
+3 inspected originals for Weidmüller SCS 24VDC P1SIL3DS I — Device for monitoring of safety-related circuits / Safety relay, Max. switching current, internal fuse \[safety circuit\]: 5 A, SIL 3, EN 61508:2010: 2500980000\_DXF.zip (ZIP); 2500980000.stp (STEP); 2500980000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/scs-24vdc-p1sil3ds-i/p/2500980000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/scs-24vdc-p1sil3ds-i/p/2500980000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2500980000. The files above belong to Weidmüller's SCS 24VDC P1SIL3DS I — Device for monitoring of safety-related circuits / Safety relay, Max. switching current, internal fuse \[safety circuit\]: 5 A, SIL 3, EN 61508:2010 resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2500980000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2500980000\_back.DXF, 2500980000\_bottom.DXF, 2500980000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SCS 24VDC P1SIL3DS I — Device for monitoring of safety-related circuits / Safety relay, Max. switching current, internal fuse \[safety circuit\]: 5 A, SIL 3, EN 61508:2010 before placing it. Use 2500980000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2500980000.stp. 2500980000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2500980000\_back.DWG, 2500980000\_bottom.DWG, 2500980000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SCS 24VDC P1SIL3DS I — Device for monitoring of safety-related circuits / Safety relay, Max. switching current, internal fuse \[safety circuit\]: 5 A, SIL 3, EN 61508:2010 before placing it.
 
 ## Preview
 
-![Weidmüller SCS 24VDC P1SIL3DS I — Device for monitoring of safety-related circuits / Safety relay, Max. switching current, internal fuse \[safety circuit\]: 5 A, SIL 3, EN 61508:2010: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2500980000/native-572706e37b58671293ab95a2-zip?asset=c1598d5b27b5eaad223f57bdd6992c800201388c2bc62d8e1c2bd47aa2f5d46a)
+![Weidmüller SCS 24VDC P1SIL3DS I — Device for monitoring of safety-related circuits / Safety relay, Max. switching current, internal fuse \[safety circuit\]: 5 A, SIL 3, EN 61508:2010: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/dd/ddc6e81d45280b6d18d059047cc5228e249084ca983526a784d02044ad5d8755.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2500980000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2500980000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2500980000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2500980000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

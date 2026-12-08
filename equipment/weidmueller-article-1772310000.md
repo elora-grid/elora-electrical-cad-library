@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A cable gland or entry system secures and seals the place where cables enter an enclosure, according to the selected product's design.
 
-In a substation marshalling cabinet, it provides an organised cable entry through the enclosure wall or gland plate.
+1772310000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1772310000\_back.DWG, 1772310000\_bottom.DWG, 1772310000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VG M25 - K 68 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, M 25, 10 mm, OD min. 13 - OD max. 18 mm, IP54, IP66, IP67, IP68 - 5 bar (30 min.) Polyamide 6 before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1772310000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1772310000\_back.DWG, 1772310000\_bottom.DWG, 1772310000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VG M25 - K 68 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, M 25, 10 mm, OD min. 13 - OD max. 18 mm, IP54, IP66, IP67, IP68 - 5 bar (30 min.) Polyamide 6 before placing it. 1772310000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1772310000\_back.DXF, 1772310000\_bottom.DXF, 1772310000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VG M25 - K 68 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, M 25, 10 mm, OD min. 13 - OD max. 18 mm, IP54, IP66, IP67, IP68 - 5 bar (30 min.) Polyamide 6 before placing it. Use 1772310000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1772310000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1772310000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for VG M25 - K 68 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, M 25, 10 mm, OD min. 13 - OD max. 18 mm, IP54, IP66, IP67, IP68 - 5 bar (30 min.) Polyamide 6?
+
+3 inspected originals for Weidmüller VG M25 - K 68 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, M 25, 10 mm, OD min. 13 - OD max. 18 mm, IP54, IP66, IP67, IP68 - 5 bar (30 min.) Polyamide 6: 1772310000\_DWG.zip (ZIP); 1772310000\_DXF.zip (ZIP); 1772310000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/vg-m25-k-68/p/1772310000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/vg-m25-k-68/p/1772310000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1772310000. The files above belong to Weidmüller's VG M25 - K 68 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, M 25, 10 mm, OD min. 13 - OD max. 18 mm, IP54, IP66, IP67, IP68 - 5 bar (30 min.) Polyamide 6 resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1772310000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1772310000\_back.DWG, 1772310000\_bottom.DWG, 1772310000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VG M25 - K 68 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, M 25, 10 mm, OD min. 13 - OD max. 18 mm, IP54, IP66, IP67, IP68 - 5 bar (30 min.) Polyamide 6 before placing it. 1772310000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1772310000\_back.DXF, 1772310000\_bottom.DXF, 1772310000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VG M25 - K 68 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, M 25, 10 mm, OD min. 13 - OD max. 18 mm, IP54, IP66, IP67, IP68 - 5 bar (30 min.) Polyamide 6 before placing it. Use 1772310000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1772310000.stp.
 
 ## Preview
 
-![Weidmüller VG M25 - K 68 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, M 25, 10 mm, OD min. 13 - OD max. 18 mm, IP54, IP66, IP67, IP68 - 5 bar (30 min.) Polyamide 6: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1772310000/native-6bb7133e8c88603a0d238d4e-zip?asset=d87cc498831677c26ccbd2d867b7c8efca2167f8abcdc5a6d4319266d3e24b5b)
+![Weidmüller VG M25 - K 68 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, M 25, 10 mm, OD min. 13 - OD max. 18 mm, IP54, IP66, IP67, IP68 - 5 bar (30 min.) Polyamide 6: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d5/d524bc7cd991624d3d2b7f49b72a8fbc6acb49caf6a22ae8b14558c9386b851e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1772310000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1772310000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1772310000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1772310000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

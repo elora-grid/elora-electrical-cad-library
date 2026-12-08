@@ -29,40 +29,39 @@ Original DXF drawing for CAD-Drawing (.DXF) SV/S30.640.5; ABB document 9AKK2017-
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A power supply turns incoming electrical power into the voltage and form needed by connected equipment.
 
-When coordinating CAD-Drawing (.DXF) SV/S30.640.5 in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use SVS\_306405\_CAD\_XX\_V07\_03.dxf (revision -) to insert the supplied editable drawing into your layout.
 
-Use SVS\_306405\_CAD\_XX\_V07\_03.dxf for CAD-Drawing (.DXF) SV/S30.640.5. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 9AKK2017-108641 revision - when checking a replacement.
+Use SVS\_306405\_CAD\_XX\_V07\_03.dxf (revision -) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “CAD-Drawing (.DXF) SV/S30.640.5”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 9AKK2017-108641, revision -, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in SVS\_306405\_CAD\_XX\_V07\_03.dxf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB CAD-Drawing (.DXF) SV/S30.640.5 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: SVS\_306405\_CAD\_XX\_V07\_03.dxf — -. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies CAD-Drawing (.DXF) SV/S30.640.5?
+### Which original files are supplied for CAD-Drawing (.DXF) SV/S30.640.5?
 
-The acquired file is SVS\_306405\_CAD\_XX\_V07\_03.dxf, document 9AKK2017-108641, revision -. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB CAD-Drawing (.DXF) SV/S30.640.5: SVS\_306405\_CAD\_XX\_V07\_03.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for CAD-Drawing (.DXF) SV/S30.640.5 and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK2017-108641&LanguageCode=da&LanguageCode=de&LanguageCode=en&LanguageCode=es&LanguageCode=fi&LanguageCode=fr&LanguageCode=it&LanguageCode=nl&LanguageCode=no&LanguageCode=pl&LanguageCode=pt&LanguageCode=ru&LanguageCode=sv&LanguageCode=zh&DocumentPartId=1&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK2017-108641&LanguageCode=da&LanguageCode=de&LanguageCode=en&LanguageCode=es&LanguageCode=fi&LanguageCode=fr&LanguageCode=it&LanguageCode=nl&LanguageCode=no&LanguageCode=pl&LanguageCode=pt&LanguageCode=ru&LanguageCode=sv&LanguageCode=zh&DocumentPartId=1&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use SVS\_306405\_CAD\_XX\_V07\_03.dxf for CAD-Drawing (.DXF) SV/S30.640.5. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 9AKK2017-108641 revision - when checking a replacement.
+Use SVS\_306405\_CAD\_XX\_V07\_03.dxf (revision -) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB CAD-Drawing (.DXF) SV/S30.640.5: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-cad-drawing-dxf-sv-s30-640-5-063fff5a/original?asset=496098c1b8956be8310727d7a9a56596fe54536d18979064b00a849b3c22f241)
+![ABB CAD-Drawing (.DXF) SV/S30.640.5: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7b/7bbc014825b8e9313308d62807229295c894f51fa638a96fde761f09dee75f1b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-cad-drawing-dxf-sv-s30-640-5-063fff5a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-cad-drawing-dxf-sv-s30-640-5-063fff5a)
 
 - SVS\_306405\_CAD\_XX\_V07\_03.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

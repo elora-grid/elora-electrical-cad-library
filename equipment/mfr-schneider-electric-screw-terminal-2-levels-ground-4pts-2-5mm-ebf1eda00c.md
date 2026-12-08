@@ -31,7 +31,7 @@ Use the manufacturer configuration named Screw terminal, 2 Levels, ground, 4pts,
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPE0010579\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Screw terminal, 2 Levels, ground, 4pts, 2,5mm²: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-screw-terminal-2-levels-ground-4pts-2-5mm-ebf1eda00c/se-dcd519ed9a065688b379?asset=11a6c8d2c00f1aa7f55baf00117350825082320ea6406ca91d7859c22be529b6&view=thumb&v=839511be8cf11b5b)
+![Schneider Electric Screw terminal, 2 Levels, ground, 4pts, 2,5mm²: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/79/79b92d7c00aaa95e167e34a489b609d9f330ba8549e89948d307b4061f440317.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-screw-terminal-2-levels-ground-4pts-2-5mm-ebf1eda00c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0010579\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0010579\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

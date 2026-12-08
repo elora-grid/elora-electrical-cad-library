@@ -30,41 +30,44 @@ The supplied configuration is “OTDC600UFS11, OTDC600UFSV11”. Keep those fram
 - Available previews: 1 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: OTDC600UFSV11\_IGS; OTDC600UFSV11\_STP ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTDC600UFSV11_IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTDC600UFSV11_IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the OTDC600UFS11, OTDC600UFSV11 reference
+## What the equipment does
 
-ABB OTDC600UFS11, OTDC600UFSV11: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OTDC600UFSV11\_IGS; OTDC600UFSV11\_STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-otdc600ufsv11.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use otdc600ufsv11.igs (revision B) to place the original solid geometry in your 3D assembly.
 
-otdc600ufsv11.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. Use otdc600ufsv11.stp revision B for the supplied solid assembly in your 3D layout.
+Use otdc600ufsv11.igs (revision B) to place the original solid geometry in your 3D assembly. Use otdc600ufsv11.stp (revision B) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OTDC600UFS11, OTDC600UFSV11”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OTDC600UFS11, OTDC600UFSV11 reference for?
+- Match ABB OTDC600UFS11, OTDC600UFSV11 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: otdc600ufsv11.igs — B; otdc600ufsv11.stp — B. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OTDC600UFS11, OTDC600UFSV11”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OTDC600UFS11, OTDC600UFSV11?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB OTDC600UFS11, OTDC600UFSV11: otdc600ufsv11.igs (IGS); otdc600ufsv11.stp (STEP).
 
-ABB reference OTDC600UFSV11\_IGS; OTDC600UFSV11\_STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OTDC600UFSV11_IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OTDC600UFSV11\_IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OTDC600UFSV11_IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-otdc600ufsv11.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. Use otdc600ufsv11.stp revision B for the supplied solid assembly in your 3D layout.
+Use otdc600ufsv11.igs (revision B) to place the original solid geometry in your 3D assembly. Use otdc600ufsv11.stp (revision B) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OTDC600UFS11, OTDC600UFSV11: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-otdc600ufs11-otdc600ufsv11-igs-file-13783c5e18/d3a08bbca22f01988d30?asset=d3a08bbca22f01988d30433cdd4ec27492333e47ae880e6f7f6953a0d038fd52&view=thumb&v=9cfe39e69b8095df)
+![ABB OTDC600UFS11, OTDC600UFSV11: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d6/d6da180652d3914d53757d2b6f763dc1556204b84625a0f7a34020790af3215e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-otdc600ufs11-otdc600ufsv11-igs-file-13783c5e18). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - otdc600ufsv11.igs: public (public\_original); delivered format IGS, contained formats IGES.
 - otdc600ufsv11.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

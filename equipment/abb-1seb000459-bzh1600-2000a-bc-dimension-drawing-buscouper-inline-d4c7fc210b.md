@@ -30,40 +30,44 @@ Manufacturer reference 9AKK106930A2172; 9AKK106930A2173 identifies this busbar-s
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK106930A2172; 9AKK106930A2173 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A2172&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A2172&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the 1SEB000459\_BZH1600/2000A-BC dimension drawing, BusCouper, Inline reference
+## What the equipment does
 
-ABB 1SEB000459\_BZH1600/2000A-BC dimension drawing, BusCouper, Inline: busbar-system reference for distribution-bar arrangement and support interfaces. Manufacturer reference 9AKK106930A2172; 9AKK106930A2173.
+A busbar is a common electrical connection that distributes power to several circuits. Its supports and enclosure keep the conductors in their intended positions.
 
-Use 1SEB000459\_A.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SEB000459\_A.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-Use 1SEB000459\_A.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 9AKK106930A2173.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SEB000459\_A.dxf (revision A) to insert the supplied editable drawing into your layout. Use 9AKK106930A2173.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Match the bar system and named support or connector. Its shape alone does not establish current capacity, temperature rise or short-circuit withstand of the assembled system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 1SEB000459\_BZH1600/2000A-BC dimension drawing, BusCouper, Inline reference for?
+- Match ABB 1SEB000459\_BZH1600/2000A-BC dimension drawing, BusCouper, Inline and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SEB000459\_A.dxf — A; 9AKK106930A2173.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this busbar-system reference for distribution-bar arrangement and support interfaces. Match the bar system and named support or connector. Its shape alone does not establish current capacity, temperature rise or short-circuit withstand of the assembled system.
+### Which original files are supplied for 1SEB000459\_BZH1600/2000A-BC dimension drawing, BusCouper, Inline?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB 1SEB000459\_BZH1600/2000A-BC dimension drawing, BusCouper, Inline: 1SEB000459\_A.dxf (DXF); 9AKK106930A2173.pdf (PDF).
 
-ABB reference 9AKK106930A2172; 9AKK106930A2173. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A2172&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A2172&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A2172&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SEB000459\_A.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 9AKK106930A2173.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SEB000459\_A.dxf (revision A) to insert the supplied editable drawing into your layout. Use 9AKK106930A2173.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 1SEB000459\_BZH1600/2000A-BC dimension drawing, BusCouper, Inline: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-1seb000459-bzh1600-2000a-bc-dimension-drawing-buscouper-inline-d4c7fc210b/065241b562f2fa0be94a?asset=0fc2a1875ffd152ea637431cdac8fefa37839dd47ac3fcc4cf0cb457efd66008)
+![ABB 1SEB000459\_BZH1600/2000A-BC dimension drawing, BusCouper, Inline: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3f/3f1cc495d51c211d00d7c34545aa26453a36867f7c053d484929e939d10bb524.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-1seb000459-bzh1600-2000a-bc-dimension-drawing-buscouper-inline-d4c7fc210b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SEB000459\_A.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - 9AKK106930A2173.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

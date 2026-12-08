@@ -32,7 +32,7 @@ Use the manufacturer configuration named Sim D1 EF terminal 3P UP.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use 2TFH001247A1001.stp (revision A) to place the original solid geometry in you
 
 ## Preview
 
-![ABB Sim D1 EF terminal 3P UP: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-sim-d1-ef-terminal-3p-up-ba9c768e8b/abb-db63bb675634edabac14?asset=ef92e82624cf25dcd6dba16ff13ca35604db51dc8e7125cf8ad8dc23edacb9cd&view=thumb&v=d8396de26b6f4630)
+![ABB Sim D1 EF terminal 3P UP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/72/729c65fc2a12a24dcfeb56bd7bf26d9ff0fca36dbd166c04a8f6e82c3d91b8a3.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-sim-d1-ef-terminal-3p-up-ba9c768e8b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-sim-d1-ef-terminal-3p-up-ba9c768e8b)
 
 - 2TFH001247A1001.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

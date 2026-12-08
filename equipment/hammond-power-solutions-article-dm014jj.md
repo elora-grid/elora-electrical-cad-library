@@ -36,7 +36,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -54,23 +54,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A transformer transfers electrical energy between coils of wire, commonly to change an AC supply from one voltage to another.
 
-In a microgrid substation, a transformer can connect a lower-voltage generator or inverter system to a higher-voltage distribution network.
+Use DM014JJ 3D model to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use DM014JJ 3D model to place the original solid geometry in your 3D assembly. DM014JJ 2D Drawing archive is the original Hammond Power Solutions archive. Its 2 indexed drawing/model members include DM014JJ.DWG, DM014JJ.pdf. Open the unmodified archive for its complete contents. Match the member to DM014JJ — Standard Drive Isolation Transformer before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Hammond Power Solutions DM014JJ and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for DM014JJ — Standard Drive Isolation Transformer?
+
+2 inspected originals for Hammond Power Solutions DM014JJ — Standard Drive Isolation Transformer: DM014JJ 3D model (STEP); DM014JJ 2D Drawing archive (ZIP).
+
+### Where did these Hammond Power Solutions files come from?
+
+Hammond Power Solutions supplied the original files through https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Hammond Power Solutions official source](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency)
 
 ## Choosing a file
 
-Start with DM014JJ. The files above belong to Hammond Power Solutions's DM014JJ — Standard Drive Isolation Transformer resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use DM014JJ 3D model to place the original solid geometry in your 3D assembly. DM014JJ 2D Drawing archive is the original Hammond Power Solutions archive. Its 2 indexed drawing/model members include DM014JJ.DWG, DM014JJ.pdf. Open the unmodified archive for its complete contents. Match the member to DM014JJ — Standard Drive Isolation Transformer before placing it.
 
 ## Preview
 
-![Hammond Power Solutions DM014JJ — Standard Drive Isolation Transformer: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/hammond-power-solutions-article-dm014jj/native-ce7f1843c8a992da98309dd3-step?asset=ce7f1843c8a992da98309dd36fc32cb2cbf496668248778de0fbc75c9cb97416&view=thumb&v=243b0e367b930d15)
+![Hammond Power Solutions DM014JJ — Standard Drive Isolation Transformer: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7c/7c8b755acaa488a6a0c976ce8d2d8ade705d6d2c8d07c1bdc6bb9aaf07361684.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm014jj). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +98,7 @@ Related GA references provide equipment context; a related category does not est
 
 - DM014JJ 3D model: public (public\_original); delivered format STEP, contained formats STEP.
 - DM014JJ 2D Drawing archive: public (public\_original); delivered format ZIP, contained formats DWG, PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,42 +30,44 @@ This reference covers the connection or accessory named in “E1 four poles fixe
 - Available previews: 1 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH001292R0064 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001292R0064&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001292R0064&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the E1 four poles fixed IEC UL horiz terminals reference
+## What the equipment does
 
-ABB E1 four poles fixed IEC UL horiz terminals: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001292R0064.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-1SDH001292R0064.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+1SDH001292R0064.zip (revision -) is the original ABB archive. Open E1 four poles fixed IEC UL horiz terminals.igs inside it to place the original solid geometry in your 3D assembly.
 
-1SDH001292R0064.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+1SDH001292R0064.zip (revision -) is the original ABB archive. Open E1 four poles fixed IEC UL horiz terminals.igs inside it to place the original solid geometry in your 3D assembly.
 
-- This reference covers the connection or accessory named in “E1 four poles fixed IEC UL horiz terminals”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E1 four poles fixed IEC UL horiz terminals”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E1 four poles fixed IEC UL horiz terminals reference for?
+- Match ABB E1 four poles fixed IEC UL horiz terminals and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SDH001292R0064.zip — -. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “E1 four poles fixed IEC UL horiz terminals”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for E1 four poles fixed IEC UL horiz terminals?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB E1 four poles fixed IEC UL horiz terminals: 1SDH001292R0064.zip (ZIP).
 
-ABB reference 1SDH001292R0064. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001292R0064&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001292R0064&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001292R0064&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-1SDH001292R0064.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+1SDH001292R0064.zip (revision -) is the original ABB archive. Open E1 four poles fixed IEC UL horiz terminals.igs inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB E1 four poles fixed IEC UL horiz terminals: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e1-four-poles-fixed-iec-ul-horiz-terminals-4cde6accde/4490430e86df45365adb?asset=a85b595f76f0345ca1df0dbf602df819c4c34b3ffdee16a2ca2d3fecfacb6a5a&view=thumb&v=8ba3a961ffe579fc)
+![ABB E1 four poles fixed IEC UL horiz terminals: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bd/bd1b3b48e91426b452fcaf8a2b25fa7004370b9309e6f5f36683a034933c8ffd.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e1-four-poles-fixed-iec-ul-horiz-terminals-4cde6accde). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-e1-four-poles-fixed-iec-ul-horiz-terminals-4cde6accde)
 
 - 1SDH001292R0064.zip: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

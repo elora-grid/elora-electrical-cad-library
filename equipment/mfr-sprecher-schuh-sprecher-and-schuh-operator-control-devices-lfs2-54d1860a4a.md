@@ -28,7 +28,7 @@ Use the manufacturer configuration named Sprecher and Schuh Operator Control Dev
 - Available previews: 16 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -64,7 +64,7 @@ Sprecher-and-Schuh-Operator-Control-Devices-LFS2-2D-CAD-Blocks-CAD-Block.zip is 
 
 ## Preview
 
-![Sprecher + Schuh Sprecher and Schuh Operator Control Devices LFS2: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-sprecher-schuh-sprecher-and-schuh-operator-control-devices-lfs2-54d1860a4a/nhp-46823?asset=6f3838ff38b3acc7fe96acb01f09b4f08c729767a3f32d91f588fcb8aee01d38)
+![Sprecher + Schuh Sprecher and Schuh Operator Control Devices LFS2: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a6/a6460cb341b06035b31ca1459a7268e9499896850ac912b087f21a7ede6ae320.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-sprecher-schuh-sprecher-and-schuh-operator-control-devices-lfs2-54d1860a4a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-sprecher-schuh-sprecher-and-schuh-operator-control-devices-lfs2-54d1860a4a)
 
 - Sprecher-and-Schuh-Operator-Control-Devices-LFS2-2D-CAD-Blocks-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

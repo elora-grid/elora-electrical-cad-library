@@ -32,7 +32,7 @@ Use the manufacturer configuration named OS100J30.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use OS100J30.IGS.igs (revision A) to place the original solid geometry in your 3
 
 ## Preview
 
-![ABB OS100J30: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os100j30-c42b5d67c6/abb-b166bcb4650a275e28c7?asset=1ac5b81ee6eba61ad7ca83cd4a034078133c63ca3092c7cb601f62d33afb2343&view=thumb&v=ea0949d8607187cf)
+![ABB OS100J30: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5b/5b9072635dc677f84d321ec69d1726f4abbb42bd76da3de9db56c449370df54b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os100j30-c42b5d67c6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-os100j30-c42b5d67c6)
 
 - OS100J30.IGS.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

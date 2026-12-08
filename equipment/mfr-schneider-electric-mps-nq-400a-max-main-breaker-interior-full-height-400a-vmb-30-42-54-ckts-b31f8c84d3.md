@@ -29,7 +29,7 @@ Use the manufacturer configuration named MPS NQ 400A MAX MAIN BREAKER INTERIOR (
 - Available previews: 1 drawing previews
 - Recorded revisions: 1.2
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use PBA581.dxf (revision 1.2) to insert the supplied editable drawing into your 
 
 ## Preview
 
-![Schneider Electric MPS NQ 400A MAX MAIN BREAKER INTERIOR (FULL HEIGHT) 400A VMB 30,42,54 CKTS: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-mps-nq-400a-max-main-breaker-interior-full-height-400a-vmb-30-42-54-ckts-b31f8c84d3/se-27a23f71baff42297e66?asset=6eadf065025c4cd1bb375228ac85833f714a3021a44aced32af675e23c89ecea)
+![Schneider Electric MPS NQ 400A MAX MAIN BREAKER INTERIOR (FULL HEIGHT) 400A VMB 30,42,54 CKTS: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ec/ec7eed56f90711da6d5776009d8e32d53d5b6102474bd2ea7c93f915c8dfac04.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-mps-nq-400a-max-main-breaker-interior-full-height-400a-vmb-30-42-54-ckts-b31f8c84d3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-mps-nq-400a-max-main-breaker-interior-full-height-400a-vmb-30-42-54-ckts-b31f8c84d3)
 
 - PBA581.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

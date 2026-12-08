@@ -29,7 +29,7 @@ Use the manufacturer configuration named 4-polig XT2 4pol Abdeckung Nacharbeit.
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 9AKK108469A9998.pdf (revision B) to read the original sheet, including its a
 
 ## Preview
 
-![ABB 4-polig XT2 4pol Abdeckung Nacharbeit: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-4-polig-xt2-4pol-abdeckung-nacharbeit-557b6d8f9a/abb-93c3ef8a98c6952bb3e6?asset=8cfac96f836f3e733b1778073b609a3a61957b945a892a6cc825cac64141ed29)
+![ABB 4-polig XT2 4pol Abdeckung Nacharbeit: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/db/db82987fcb1aa377bba5ff6986662c14c7d8bdc7b706fae43970363326ec0e73.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-4-polig-xt2-4pol-abdeckung-nacharbeit-557b6d8f9a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-4-polig-xt2-4pol-abdeckung-nacharbeit-557b6d8f9a)
 
 - 9AKK108469A9998.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

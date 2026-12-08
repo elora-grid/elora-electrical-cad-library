@@ -32,7 +32,7 @@ The supplied configuration is “E6.2/E9 IV Full size F”. Keep those frame, mo
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,35 +40,37 @@ The supplied configuration is “E6.2/E9 IV Full size F”. Keep those frame, mo
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0307&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001336R0307\_E6\_2\_E9\_F\_FS\_PROTECTIONS\_AND\_PHASE\_BARRIERS.stp: 1070 × 409 × 398.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0307&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the E6.2/E9 IV Full size F reference
+## What the equipment does
 
-ABB E6.2/E9 IV Full size F: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001336R0307.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001336R0307\_E6\_2\_E9\_F\_FS\_PROTECTIONS\_AND\_PHASE\_BARRIERS.stp revision A for the supplied solid assembly in your 3D layout. Match the E6.2/E9 IV Full size F configuration named by ABB.
+Use 1SDH001336R0307\_E6\_2\_E9\_F\_FS\_PROTECTIONS\_AND\_PHASE\_BARRIERS.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001336R0307\_E6\_2\_E9\_F\_FS\_PROTECTIONS\_AND\_PHASE\_BARRIERS.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH001336R0307\_E6\_2\_E9\_F\_FS\_PROTECTIONS\_AND\_PHASE\_BARRIERS.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001336R0307\_E6\_2\_E9\_F\_FS\_PROTECTIONS\_AND\_PHASE\_BARRIERS.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “E6.2/E9 IV Full size F”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001336R0307\_E6\_2\_E9\_F\_FS\_PROTECTIONS\_AND\_PHASE\_BARRIERS.stp has approximate model bounds of 1070 × 409 × 398.5 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E6.2/E9 IV Full size F reference for?
+- Match ABB E6.2/E9 IV Full size F and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001336R0307\_E6\_2\_E9\_F\_FS\_PROTECTIONS\_AND\_PHASE\_BARRIERS.stp — A; 1SDH001336R0307\_E6\_2\_E9\_F\_FS\_PROTECTIONS\_AND\_PHASE\_BARRIERS.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “E6.2/E9 IV Full size F”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for E6.2/E9 IV Full size F?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB E6.2/E9 IV Full size F: 1SDH001336R0307\_E6\_2\_E9\_F\_FS\_PROTECTIONS\_AND\_PHASE\_BARRIERS.stp (STEP); 1SDH001336R0307\_E6\_2\_E9\_F\_FS\_PROTECTIONS\_AND\_PHASE\_BARRIERS.dxf (DXF).
 
-ABB reference 1SDH001336R0307. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0307&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0307&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0307&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001336R0307\_E6\_2\_E9\_F\_FS\_PROTECTIONS\_AND\_PHASE\_BARRIERS.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH001336R0307\_E6\_2\_E9\_F\_FS\_PROTECTIONS\_AND\_PHASE\_BARRIERS.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001336R0307\_E6\_2\_E9\_F\_FS\_PROTECTIONS\_AND\_PHASE\_BARRIERS.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E6.2/E9 IV Full size F: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e6-2-e9-iv-full-size-f-c6c8211e13/7a9ab5e70427133cc2e5?asset=7a9ab5e70427133cc2e578e6813991a314cc053540f6fa5a2b3c9e6da097864b&view=thumb&v=df77cac1f73f6141)
+![ABB E6.2/E9 IV Full size F: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/70/70ff8b99c9e74e79f7438ad4f9612ac0c3dce46e24d8be860e3d548bc77d775e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e6-2-e9-iv-full-size-f-c6c8211e13). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001336R0307\_E6\_2\_E9\_F\_FS\_PROTECTIONS\_AND\_PHASE\_BARRIERS.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001336R0307\_E6\_2\_E9\_F\_FS\_PROTECTIONS\_AND\_PHASE\_BARRIERS.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

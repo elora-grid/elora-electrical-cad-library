@@ -29,7 +29,7 @@ Use the manufacturer configuration named Diris B 30.
 - Available previews: 7 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Socomec-Diris-B-30-2D-CAD-Block.zip is the original NHP Electrical Engineering P
 
 ## Preview
 
-![Socomec Diris B 30: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-socomec-diris-b-30-5f3233f34b/nhp-173049?asset=378e501700aefb1f7959c3e45a0fdf91f9a67b8bd382abef90bd7a2e19c43b31)
+![Socomec Diris B 30: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/72/72ca33b80c6ace6384fb6433b776a68cf9f6fb127e4f5d14b7969db1b3e1a89d.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-socomec-diris-b-30-5f3233f34b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Socomec-Diris-B-30-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - Socomec-Diris-B-30-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

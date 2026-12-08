@@ -38,7 +38,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -58,23 +58,34 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A busbar is a common electrical connection that distributes power to several circuits. Its supports and enclosure keep the conductors in their intended positions.
 
-Inside a switchgear lineup, the incoming breaker can feed busbars that supply the outgoing feeder breakers.
+Use MR dimensions and mounting technical page to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use MR dimensions and mounting technical page to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Legrand ZU50410256 and the exact source filename shown above.
+- Poles: 3
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for ZU50410256 — Elément droit canalisation électrique préfabriquée MR 800A 5 fenêtres?
+
+1 inspected original for Legrand ZU50410256 — Elément droit canalisation électrique préfabriquée MR 800A 5 fenêtres: MR dimensions and mounting technical page (PDF).
+
+### Where did these Legrand files come from?
+
+Legrand supplied the original files through https://www.legrand.fr/pro/catalogue/element-droit-canalisation-electrique-prefabriquee-mr-800a-5-fenetres. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Legrand official source](https://www.legrand.fr/pro/catalogue/element-droit-canalisation-electrique-prefabriquee-mr-800a-5-fenetres)
 
 ## Choosing a file
 
-Start with ZU50410256. The files above belong to Legrand's ZU50410256 — Elément droit canalisation électrique préfabriquée MR 800A 5 fenêtres resource; match any model or option suffix in the filename to your selected unit.
-Available here: PDF. The original filename is MR dimensions and mounting technical page.
+Use MR dimensions and mounting technical page to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![Legrand ZU50410256 — Elément droit canalisation électrique préfabriquée MR 800A 5 fenêtres: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/legrand-article-zu50410256/native-d74334d9497744d97824421e-pdf?asset=d74334d9497744d97824421e750c80b227f39668a3978dc3887acb129c4d6b1d-0eb236e50de35c59)
+![Legrand ZU50410256 — Elément droit canalisation électrique préfabriquée MR 800A 5 fenêtres: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f9/f9d20fd96452ba9cfb7e23b272c6fe0776f3c09d33c689ac3539100e119df61c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/legrand-article-zu50410256). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +102,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/legrand-article-zu50410256)
 
 - MR dimensions and mounting technical page: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

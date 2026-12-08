@@ -31,7 +31,7 @@ Use the manufacturer configuration named Explosive atmosphere - pushbutton with 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0002121\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Explosive atmosphere - pushbutton with boot and legend insertion: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-explosive-atmosphere-pushbutton-with-boot-and-legend-insertion-d4dca953df/se-bb7821150ee8f37fbabd?asset=e98bb80873ba8d7f63ca33222a685d7cf71e9c66d5e0c1778bfeb0503e175d52&view=thumb&v=6c42c4ac12d175d3)
+![Schneider Electric Explosive atmosphere - pushbutton with boot and legend insertion: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/73/73a28cf44985929e162da8026ef6251227ae70e6a21dbf978da202814dd43f77.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-explosive-atmosphere-pushbutton-with-boot-and-legend-insertion-d4dca953df). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002121\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0002121\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

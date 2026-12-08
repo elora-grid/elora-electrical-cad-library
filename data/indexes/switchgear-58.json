@@ -1,0 +1,622 @@
+{
+  "schemaVersion": 1,
+  "category": "switchgear",
+  "page": 58,
+  "entries": [
+    {
+      "id": "schneider-electric-article-lc1d09jd",
+      "name": "LC1D09JD — TeSys D contactor - 3P(3 NO) - AC-3 - <= 440 V 9 A - 12 V DC coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d09jd",
+      "recordPath": "equipment/schneider-electric-article-lc1d09jd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d09jd.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d09fd",
+      "name": "LC1D09FD — TeSys D contactor - 3P(3 NO) - AC-3 - <= 440 V 9 A - 110 V DC coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d09fd",
+      "recordPath": "equipment/schneider-electric-article-lc1d09fd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d09fd.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d09md",
+      "name": "LC1D09MD — TeSys D contactor - 3P(3 NO) - AC-3 - <= 440 V 9 A - 220 V DC coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d09md",
+      "recordPath": "equipment/schneider-electric-article-lc1d09md.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d09md.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d09v7",
+      "name": "LC1D09V7 — Contactor, TeSys Deca, 3P(3NO), AC-3/3e, <=440V, 9A, 400V AC 50/60Hz coil, screw clamp terminals",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d09v7",
+      "recordPath": "equipment/schneider-electric-article-lc1d09v7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d09v7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d12f7",
+      "name": "LC1D12F7 — IEC contactor, TeSys Deca, nonreversing, 12A, 7.5HP at 480VAC, up to 100kA SCCR, 3 phase, 3 NO, 110VAC 50/60Hz coil, open",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d12f7",
+      "recordPath": "equipment/schneider-electric-article-lc1d12f7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d12f7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d12d7",
+      "name": "LC1D12D7 — IEC contactor, TeSys Deca, nonreversing, 12A, 7.5HP at 480VAC, up to 100kA SCCR, 3 phase, 3 NO, 42VAC 50/60Hz coil, open",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d12d7",
+      "recordPath": "equipment/schneider-electric-article-lc1d12d7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d12d7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d40abne",
+      "name": "LC1D40ABNE — TeSys D contactor",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d40abne",
+      "recordPath": "equipment/schneider-electric-article-lc1d40abne.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d40abne.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d40aed",
+      "name": "LC1D40AED — TeSys D contactor",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d40aed",
+      "recordPath": "equipment/schneider-electric-article-lc1d40aed.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d40aed.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d65ap7",
+      "name": "LC1D65AP7 — TeSys D contactor - 3P(3 NO) - AC-3 - <= 440 V 65 A - 230 V AC 50/60 Hz coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d65ap7",
+      "recordPath": "equipment/schneider-electric-article-lc1d65ap7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d65ap7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d40ap7",
+      "name": "LC1D40AP7 — TeSys D contactor",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d40ap7",
+      "recordPath": "equipment/schneider-electric-article-lc1d40ap7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d40ap7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d65au7",
+      "name": "LC1D65AU7 — Contactor, TeSys D, TeSys Deca, 3P(3 NO), AC-3/AC-3e, 0 to 440V, 65A, 240VAC 50/60Hz coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d65au7",
+      "recordPath": "equipment/schneider-electric-article-lc1d65au7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d65au7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d50ap7",
+      "name": "LC1D50AP7 — TeSys D contactor - 3P(3 NO) - AC-3 - <= 440 V 50 A - 230 V AC 50/60 Hz coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d50ap7",
+      "recordPath": "equipment/schneider-electric-article-lc1d50ap7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d50ap7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d123b7",
+      "name": "LC1D123B7 — TeSys D contactor",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d123b7",
+      "recordPath": "equipment/schneider-electric-article-lc1d123b7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d123b7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d806m7",
+      "name": "TeSys Deca contactor LC1D806M7",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d806m7",
+      "recordPath": "equipment/schneider-electric-article-lc1d806m7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d806m7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d096b7",
+      "name": "LC1D096B7 — TeSys Deca IEC contactor",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d096b7",
+      "recordPath": "equipment/schneider-electric-article-lc1d096b7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d096b7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d12m7",
+      "name": "LC1D12M7 — TeSys D contactor",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d12m7",
+      "recordPath": "equipment/schneider-electric-article-lc1d12m7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d12m7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d12e7",
+      "name": "LC1D12E7 — TeSys Deca nonreversing IEC contactor",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d12e7",
+      "recordPath": "equipment/schneider-electric-article-lc1d12e7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d12e7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d09m7",
+      "name": "LC1D09M7 — Contactor, TeSys Deca, 3P(3NO), AC-3/3e, <=440V, 9A, 220V AC 50/60Hz coil, screw clamp terminals",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d09m7",
+      "recordPath": "equipment/schneider-electric-article-lc1d09m7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d09m7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d09p7",
+      "name": "LC1D09P7 — Contactor, TeSys Deca, 3P(3NO), AC-3/3e, <=440V, 9A, 230V AC 50/60Hz coil, screw clamp terminals",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d09p7",
+      "recordPath": "equipment/schneider-electric-article-lc1d09p7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d09p7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d09n7",
+      "name": "LC1D09N7 — Contactor, TeSys Deca, 3P(3NO), AC-3/3e, <=440V, 9A, 415V AC 50/60Hz coil, screw clamp terminals",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d09n7",
+      "recordPath": "equipment/schneider-electric-article-lc1d09n7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d09n7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d09q7",
+      "name": "LC1D09Q7 — Contactor, TeSys Deca, 3P(3NO), AC-3/3e, <=440V, 9A, 380V AC 50/60Hz coil, screw clamp terminals",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d09q7",
+      "recordPath": "equipment/schneider-electric-article-lc1d09q7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d09q7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d09r7",
+      "name": "LC1D09R7 — Contactor, TeSys Deca, 3P(3NO), AC-3/3e, <=440V, 9A, 440V AC 50/60Hz coil, screw clamp terminals",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d09r7",
+      "recordPath": "equipment/schneider-electric-article-lc1d09r7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d09r7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1dt32ed",
+      "name": "LC1DT32ED — Contactor, TeSys Deca, 4P(4 NO), AC-1, <=440V, 32A, 48VDC standard coil, screw clamp terminal",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1dt32ed",
+      "recordPath": "equipment/schneider-electric-article-lc1dt32ed.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1dt32ed.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1dt32b7",
+      "name": "LC1DT32B7 — TeSys D contactor",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1dt32b7",
+      "recordPath": "equipment/schneider-electric-article-lc1dt32b7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1dt32b7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1dt32bd",
+      "name": "LC1DT32BD — TeSys D contactor - 4P(4 NO) - AC-1 - <= 440 V 32 A - 24 V DC standard coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1dt32bd",
+      "recordPath": "equipment/schneider-electric-article-lc1dt32bd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1dt32bd.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1dt32u7",
+      "name": "LC1DT32U7 — Contactor, TeSys Deca, 4P(4 NO), AC-1, <=440V, 32A, 240V AC 50/60Hz coil, screw clamp terminal",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1dt32u7",
+      "recordPath": "equipment/schneider-electric-article-lc1dt32u7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1dt32u7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1dt32fd",
+      "name": "LC1DT32FD — Contactor, TeSys D, 4P(4NO),AC-1,<=440V 32A,110V DC standard coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1dt32fd",
+      "recordPath": "equipment/schneider-electric-article-lc1dt32fd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1dt32fd.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d09jl",
+      "name": "LC1D09JL — Schneider Electric contactor",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d09jl",
+      "recordPath": "equipment/schneider-electric-article-lc1d09jl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d09jl.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d40af7",
+      "name": "LC1D40AF7 — TeSys D contactor - 3P(3 NO) - AC-3 - <= 440 V 40 A - 110 V AC 50/60 Hz coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d40af7",
+      "recordPath": "equipment/schneider-electric-article-lc1d40af7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d40af7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d40ag7",
+      "name": "LC1D40AG7 — Contactor, TeSys Deca,3P(3NO),AC-3/AC-3e,<=440V 40A,120V AC 60Hz coil, screw clamp terminals",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d40ag7",
+      "recordPath": "equipment/schneider-electric-article-lc1d40ag7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d40ag7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d40am7",
+      "name": "LC1D40AM7 — Contactor, TeSys Deca, 3P(3 NO), AC-3/AC-3e, <=400V, 40A, 220V AC 50/60Hz coil, screw clamp terminals",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d40am7",
+      "recordPath": "equipment/schneider-electric-article-lc1d40am7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d40am7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d40au7",
+      "name": "LC1D40AU7 — TeSys D contactor - 3P(3 NO) - AC-3 - <= 440 V 40 A - 240 V AC 50/60 Hz coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d40au7",
+      "recordPath": "equipment/schneider-electric-article-lc1d40au7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d40au7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d40abbe",
+      "name": "LC1D40ABBE — Contactor, TeSys Deca, 3P(3NO), AC-3/AC-3e, <=440V, 40A, 24VDC coil, EverLink BTR screws",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d40abbe",
+      "recordPath": "equipment/schneider-electric-article-lc1d40abbe.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d40abbe.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d40aehe",
+      "name": "LC1D40AEHE — TeSys Deca Contactor, 3P(3 NO), AC-3/AC-3e, 0 to 440V, 40A, 48 to 130VAC/DC coil, EverLink",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d40aehe",
+      "recordPath": "equipment/schneider-electric-article-lc1d40aehe.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d40aehe.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d40akue",
+      "name": "LC1D40AKUE — TeSys D contactor - 3P - <= 440 V - 40 A AC-3 - 100...250 V AC/DC coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d40akue",
+      "recordPath": "equipment/schneider-electric-article-lc1d40akue.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d40akue.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d50aehe",
+      "name": "LC1D50AEHE — TeSys D contactor 3P 50A AC-3 up to 440V coil 48-130V AC/DC EverLink",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d50aehe",
+      "recordPath": "equipment/schneider-electric-article-lc1d50aehe.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d50aehe.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d50akue",
+      "name": "LC1D50AKUE — Contactor, TeSys D, TeSys Deca, 3P(3 NO), AC-3/AC-3e, 0 to 440V, 50A, 100 to 250VAC/DC coil, EverLink",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d50akue",
+      "recordPath": "equipment/schneider-electric-article-lc1d50akue.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d50akue.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d50ae7",
+      "name": "LC1D50AE7 — TeSys LC1D - contacteur - 3P - AC-3 440V - 50A - bobine 48Vca",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d50ae7",
+      "recordPath": "equipment/schneider-electric-article-lc1d50ae7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d50ae7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d50au7",
+      "name": "LC1D50AU7 — TeSys D contactor - 3P(3 NO) - AC-3 - <= 440 V 50 A - 240 V AC 50/60 Hz coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d50au7",
+      "recordPath": "equipment/schneider-electric-article-lc1d50au7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d50au7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d50ab7",
+      "name": "TeSys Deca LC1D50AB7",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d50ab7",
+      "recordPath": "equipment/schneider-electric-article-lc1d50ab7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d50ab7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d50ag7",
+      "name": "TeSys Deca LC1D50AG7",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d50ag7",
+      "recordPath": "equipment/schneider-electric-article-lc1d50ag7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d50ag7.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1d50a3p7",
+      "name": "TeSys Deca LC1D50A3P7",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d50a3p7",
+      "recordPath": "equipment/schneider-electric-article-lc1d50a3p7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d50a3p7.json"
+    },
+    {
+      "id": "schneider-electric-article-lp1k0610jd",
+      "name": "LP1K0610JD — Contactor, TeSys K, 3P, AC-3, lt or eq to 440V, 6A, 1 NO aux, 12VDC coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lp1k0610jd",
+      "recordPath": "equipment/schneider-electric-article-lp1k0610jd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lp1k0610jd.json"
+    },
+    {
+      "id": "schneider-electric-article-lp1k0901bd",
+      "name": "LP1K0901BD — Contactor, TeSys K, 3P, AC-3, lt or eq to 440V, 9A, 1 NC aux, 24VDC coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lp1k0901bd",
+      "recordPath": "equipment/schneider-electric-article-lp1k0901bd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lp1k0901bd.json"
+    },
+    {
+      "id": "schneider-electric-article-la1kn02",
+      "name": "LA1KN02 — Auxiliary Contact Block TeSys K, 2NC, front mounting, screw clamp terminals",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-la1kn02",
+      "recordPath": "equipment/schneider-electric-article-la1kn02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-la1kn02.json"
+    },
+    {
+      "id": "schneider-electric-article-la9d4002",
+      "name": "LA9D4002 — Mechanical and electrical interlock, TeSys Deca reversing & changeover, 2 contactors LC1D80-D95 AC coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-la9d4002",
+      "recordPath": "equipment/schneider-electric-article-la9d4002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-la9d4002.json"
+    },
+    {
+      "id": "schneider-electric-article-la9d50978",
+      "name": "LA9D50978 — Mechanical interlock, TeSys Deca contactors LC1D80-D95 AC coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-la9d50978",
+      "recordPath": "equipment/schneider-electric-article-la9d50978.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-la9d50978.json"
+    },
+    {
+      "id": "schneider-electric-article-la9d8002",
+      "name": "LA9D8002 — Mechanical and electrical interlock, TeSys Deca reversing & changeover, 2 contactors LC1 or LP1D80-D95 DC coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-la9d8002",
+      "recordPath": "equipment/schneider-electric-article-la9d8002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-la9d8002.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1g500ehea",
+      "name": "LC1G500EHEA — High Power Contactor, TeSys Giga, 3 Pole (NO), 400hp at 480V, 630A resistive, 48-130V AC/DC Coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1g500ehea",
+      "recordPath": "equipment/schneider-electric-article-lc1g500ehea.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1g500ehea.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1g500kuen",
+      "name": "LC1G500KUEN — Contactor, high power, TeSys Giga, standard version, 3 pole/NO, AC-3 <=440V 500A, 100-250VAC/DC coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1g500kuen",
+      "recordPath": "equipment/schneider-electric-article-lc1g500kuen.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1g500kuen.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1g500lsea",
+      "name": "LC1G500LSEA — High power contactor, TeSys Giga, 3 pole (3NO), AC-3 <=440V 500A, advanced version, 200…500V wide band AC/DC coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1g500lsea",
+      "recordPath": "equipment/schneider-electric-article-lc1g500lsea.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1g500lsea.json"
+    },
+    {
+      "id": "schneider-electric-article-lc1g500ehen",
+      "name": "LC1G500EHEN — Contactor, high power, TeSys Giga, standard version, 3 pole/NO, AC-3 <=440V 500A, 48-130VAC/DC coil",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1g500ehen",
+      "recordPath": "equipment/schneider-electric-article-lc1g500ehen.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1g500ehen.json"
+    }
+  ]
+}

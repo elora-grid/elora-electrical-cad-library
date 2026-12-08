@@ -32,7 +32,7 @@ CAD model
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB NEXT VERT XT7 (4) 500 mcmW FT Lugs - LGTX75: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-next-vert-xt7-4-500-mcmw-ft-lugs-lgtx75-e3a583a994/abb-9d41b3462cd9f269d567?asset=5418788e84ef462198d6563986a16d7bc2fdda5d9ed1b2862f23f0567c5d85a6&view=thumb&v=63d1062269dbb0a6)
+![ABB NEXT VERT XT7 (4) 500 mcmW FT Lugs - LGTX75: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ea/ea3103cf01d3d6cd629d79e287a9510db5103a5b6966682622ea2e69deb09c0d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-vert-xt7-4-500-mcmw-ft-lugs-lgtx75-e3a583a994). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-next-vert-xt7-4-500-mcmw-ft-lugs-lgtx75-e3a583a994)
 
 - 1SQC900555D0201.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

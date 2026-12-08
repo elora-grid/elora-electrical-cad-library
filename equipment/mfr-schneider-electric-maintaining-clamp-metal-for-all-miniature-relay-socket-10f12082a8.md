@@ -31,7 +31,7 @@ Use the manufacturer configuration named Maintaining clamp, metal, for all minia
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use rxz400-3d\_2D-front.DXF (revision 1.0) to insert the supplied editable drawi
 
 ## Preview
 
-![Schneider Electric Maintaining clamp, metal, for all miniature relay socket: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-maintaining-clamp-metal-for-all-miniature-relay-socket-10f12082a8/se-94c403758b2b893adcde?asset=297513d28c1e6b5af77dca4b166864558336b05f9297e15208008aede2eac38a&view=thumb&v=d3d18bd56212ef59)
+![Schneider Electric Maintaining clamp, metal, for all miniature relay socket: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f7/f70a68b68e691d487082132def32b4372adb8119c58c7c600d93a2ac33ddb7fe.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-maintaining-clamp-metal-for-all-miniature-relay-socket-10f12082a8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - rxz400-3d\_2D-front.DXF: public (public\_original); delivered format ZIP, contained formats DXF.
 - rxz400-3d.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

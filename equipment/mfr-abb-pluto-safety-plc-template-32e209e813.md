@@ -29,7 +29,7 @@ Use the manufacturer configuration named Pluto Safety-PLC template.
 - Available previews: 14 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB Pluto Safety-PLC template: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-pluto-safety-plc-template-32e209e813/abb-90c141935ae45415c8a2?asset=26cd710a7b75597d0b324b2abf3dddc14152517d5fcead3021b7cbf5f2880cf9)
+![ABB Pluto Safety-PLC template: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/01/01a34264e7c9fc2da2f079be0ef9cf54cdf989a7f9c252c5f7d703f1e20756a5.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-pluto-safety-plc-template-32e209e813). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-pluto-safety-plc-template-32e209e813)
 
 - 9AKK108469A1905.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

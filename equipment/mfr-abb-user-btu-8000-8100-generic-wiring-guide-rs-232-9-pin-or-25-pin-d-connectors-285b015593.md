@@ -29,7 +29,7 @@ Use the manufacturer configuration named User -Btu 8000/8100 Generic Wiring Guid
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use UD\_21002277.pdf (revision A) to read the original sheet, including its anno
 
 ## Preview
 
-![ABB User -Btu 8000/8100 Generic Wiring Guide RS-232 (9-Pin or 25-Pin "D" Connectors): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-user-btu-8000-8100-generic-wiring-guide-rs-232-9-pin-or-25-pin-d-connectors-285b015593/abb-eb7b62121764197438ae?asset=2ed0a04f0d87a8b885dc483e1854b153a4876bd1030f878cb2b54f72d5abc304)
+![ABB User -Btu 8000/8100 Generic Wiring Guide RS-232 (9-Pin or 25-Pin "D" Connectors): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/93/938cad4233710adb371301f9302702703d2ca0230e2245dd03ebb2efae77fb01.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-user-btu-8000-8100-generic-wiring-guide-rs-232-9-pin-or-25-pin-d-connectors-285b015593). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-user-btu-8000-8100-generic-wiring-guide-rs-232-9-pin-or-25-pin-d-connectors-285b015593)
 
 - UD\_21002277.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

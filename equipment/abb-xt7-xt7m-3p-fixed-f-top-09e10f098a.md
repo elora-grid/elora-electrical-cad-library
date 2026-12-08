@@ -31,7 +31,7 @@ The supplied configuration is “XT7-XT7M 3p Fixed F top”. Keep those frame, m
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “XT7-XT7M 3p Fixed F top”. Keep those frame, m
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1542&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH002065A1542\_XT7\_XT7M\_3p\_Fixed\_F\_top.stp: 198.5 × 57.8 × 45 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1542&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the XT7-XT7M 3p Fixed F top reference
+## What the equipment does
 
-ABB XT7-XT7M 3p Fixed F top: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH002065A1542.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH002065A1542\_XT7\_XT7M\_3p\_Fixed\_F\_top.stp revision A for the supplied solid assembly in your 3D layout. Match the XT7-XT7M 3p Fixed F top configuration named by ABB.
+Use 1SDH002065A1542\_XT7\_XT7M\_3p\_Fixed\_F\_top.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH002065A1542\_XT7\_XT7M\_3p\_Fixed\_F\_top.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A1542\_XT7\_XT7M\_3p\_Fixed\_F\_top.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1542\_XT7\_XT7M\_3p\_Fixed\_F\_top.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “XT7-XT7M 3p Fixed F top”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH002065A1542\_XT7\_XT7M\_3p\_Fixed\_F\_top.stp has approximate model bounds of 198.5 × 57.8 × 45 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT7-XT7M 3p Fixed F top reference for?
+- Match ABB XT7-XT7M 3p Fixed F top and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH002065A1542\_XT7\_XT7M\_3p\_Fixed\_F\_top.stp — A; 1SDH002065A1542\_XT7\_XT7M\_3p\_Fixed\_F\_top.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “XT7-XT7M 3p Fixed F top”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XT7-XT7M 3p Fixed F top?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB XT7-XT7M 3p Fixed F top: 1SDH002065A1542\_XT7\_XT7M\_3p\_Fixed\_F\_top.stp (STEP); 1SDH002065A1542\_XT7\_XT7M\_3p\_Fixed\_F\_top.dxf (DXF).
 
-ABB reference 1SDH002065A1542. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1542&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1542&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1542&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH002065A1542\_XT7\_XT7M\_3p\_Fixed\_F\_top.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A1542\_XT7\_XT7M\_3p\_Fixed\_F\_top.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1542\_XT7\_XT7M\_3p\_Fixed\_F\_top.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT7-XT7M 3p Fixed F top: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt7-xt7m-3p-fixed-f-top-09e10f098a/744b86c2eb8c6e852d84?asset=744b86c2eb8c6e852d840656fae1645385c888e36bbb27af7c9fd5b9fe20a568&view=thumb&v=95ce8b1216cb5190)
+![ABB XT7-XT7M 3p Fixed F top: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6a/6ac464b3722fa1277a5cecf5abc79c9f158130aa1f50349e6b4155f0c7ad0a25.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt7-xt7m-3p-fixed-f-top-09e10f098a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH002065A1542\_XT7\_XT7M\_3p\_Fixed\_F\_top.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH002065A1542\_XT7\_XT7M\_3p\_Fixed\_F\_top.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

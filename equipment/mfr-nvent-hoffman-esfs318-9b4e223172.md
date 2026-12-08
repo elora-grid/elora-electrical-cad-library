@@ -29,7 +29,7 @@ Use the manufacturer configuration named ESFS318.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Use NVENT-ESFS318-2D-CAD-Block.dxf to insert the supplied editable drawing into 
 
 ## Preview
 
-![nVent HOFFMAN ESFS318: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-hoffman-esfs318-9b4e223172/nhp-178894?asset=fb64df76ad7c6efcb6d637ee526afb5e1c6b7f71d697fcf0ec469ccd7383df3a&view=thumb&v=6f6601a54dd7b83a)
+![nVent HOFFMAN ESFS318: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5f/5fde1cd5016dc9b29edf7f07b928170a85c6f7765582a98bc27d892c6a9f38d8.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-esfs318-9b4e223172). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nvent-hoffman-esfs318-9b4e223172)
 
 - NVENT-ESFS318-2D-CAD-Block.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

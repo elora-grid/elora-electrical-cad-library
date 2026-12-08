@@ -31,7 +31,7 @@ Manufacturer reference 1STD001727 identifies this switchboard or switchgear refe
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,34 +39,37 @@ Manufacturer reference 1STD001727 identifies this switchboard or switchgear refe
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001727&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: stp\_pfvs2223\_asm.stp: 216 × 200 × 81.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001727&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the System pro E power STP - 1STQ009082A0000 reference
+## What the equipment does
 
-ABB System pro E power STP - 1STQ009082A0000: switchboard or switchgear reference for panel arrangement and interfaces to adjacent equipment. Manufacturer reference 1STD001727.
+Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-Use stp\_pfvs2223\_asm.stp revision A for the supplied solid assembly in your 3D layout. Match the System pro E power STP - 1STQ009082A0000 configuration named by ABB.
+Use stp\_pfvs2223\_asm.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use stp\_pfvs2223\_asm.stp revision A for the supplied solid assembly in your 3D layout.
+Use stp\_pfvs2223\_asm.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- Check enclosure arrangement, incoming connection position and the view used for the adjoining section. A single module drawing does not establish the dimensions or fault rating of an assembled board.
-- stp\_pfvs2223\_asm.stp has approximate model bounds of 216 × 200 × 81.5 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the System pro E power STP - 1STQ009082A0000 reference for?
+- Match ABB System pro E power STP - 1STQ009082A0000 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: stp\_pfvs2223\_asm.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switchboard or switchgear reference for panel arrangement and interfaces to adjacent equipment. Check enclosure arrangement, incoming connection position and the view used for the adjoining section. A single module drawing does not establish the dimensions or fault rating of an assembled board.
+### Which original files are supplied for System pro E power STP - 1STQ009082A0000?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB System pro E power STP - 1STQ009082A0000: stp\_pfvs2223\_asm.stp (STEP).
 
-ABB reference 1STD001727. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001727&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1STD001727&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1STD001727&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use stp\_pfvs2223\_asm.stp revision A for the supplied solid assembly in your 3D layout.
+Use stp\_pfvs2223\_asm.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB System pro E power STP - 1STQ009082A0000: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-system-pro-e-power-stp-1stq009082a0000-b1ec0706bf/8f85209f1b666f397649?asset=8f85209f1b666f3976497d498dcc208a07b7b370d67d431d4f3102d73d1b557c&view=thumb&v=554156da46ebfbc0)
+![ABB System pro E power STP - 1STQ009082A0000: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b7/b7878e5ab439663fa63dca87871a23c9c1e5b121eee65a2a809ea8e8295a220c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-system-pro-e-power-stp-1stq009082a0000-b1ec0706bf). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-system-pro-e-power-stp-1stq009082a0000-b1ec0706bf)
 
 - stp\_pfvs2223\_asm.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

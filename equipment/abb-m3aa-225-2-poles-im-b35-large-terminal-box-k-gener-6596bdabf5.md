@@ -30,42 +30,44 @@ Keep the terminal-box side, mounting code and accessories stated in “M3AA 225 
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: A1.5135 ([source](https://search.abb.com/library/Download.aspx?DocumentID=A1.5135&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=A1.5135&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the M3AA 225 2 poles IM B35, Large terminal box (K gener.) reference
+## What the equipment does
 
-ABB M3AA 225 2 poles IM B35, Large terminal box (K gener.): motor configuration or accessory outline for motor footprint and drive-end arrangement. Manufacturer reference A1.5135.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-Use A1.5135.pdf revision - to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use A1.5135.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-Use A1.5135.pdf revision - to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use A1.5135.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the terminal-box side, mounting code and accessories stated in “M3AA 225 2 poles IM B35, Large terminal box (K gener.)” with this outline. Another arrangement of the same motor frame may occupy different space.
-- The supplied configuration is “M3AA 225 2 poles IM B35, Large terminal box (K gener.)”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the M3AA 225 2 poles IM B35, Large terminal box (K gener.) reference for?
+- Match ABB M3AA 225 2 poles IM B35, Large terminal box (K gener.) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: A1.5135.pdf — -. Use Documentation & sources to check for a newer issue.
 
-Use this motor configuration or accessory outline for motor footprint and drive-end arrangement. Keep the terminal-box side, mounting code and accessories stated in “M3AA 225 2 poles IM B35, Large terminal box (K gener.)” with this outline. Another arrangement of the same motor frame may occupy different space.
+### Which original files are supplied for M3AA 225 2 poles IM B35, Large terminal box (K gener.)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB M3AA 225 2 poles IM B35, Large terminal box (K gener.): A1.5135.pdf (PDF).
 
-ABB reference A1.5135. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=A1.5135&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=A1.5135&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=A1.5135&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use A1.5135.pdf revision - to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use A1.5135.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB M3AA 225 2 poles IM B35, Large terminal box (K gener.): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-m3aa-225-2-poles-im-b35-large-terminal-box-k-gener-6596bdabf5/2fcacd95d0d116eddf90?asset=7652671b8656a386bc4144a57c1e65572cec436d67616ddc1b9018c1feba6893)
+![ABB M3AA 225 2 poles IM B35, Large terminal box (K gener.): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c4/c44bb30781203b1a806c6bedfd0aeebd6950464046a368e82a44d88e6c4d75a7.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-m3aa-225-2-poles-im-b35-large-terminal-box-k-gener-6596bdabf5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-m3aa-225-2-poles-im-b35-large-terminal-box-k-gener-6596bdabf5)
 
 - A1.5135.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

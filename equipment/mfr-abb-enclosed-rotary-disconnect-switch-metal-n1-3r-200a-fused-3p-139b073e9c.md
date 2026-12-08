@@ -30,7 +30,7 @@ Use the manufacturer configuration named Enclosed Rotary Disconnect Switch , Met
 - Available previews: 2 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -70,7 +70,7 @@ Use 1SQC920117D0201.dxf (revision B) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB Enclosed Rotary Disconnect Switch , Metal, N1/3R, 200A Fused 3P: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-enclosed-rotary-disconnect-switch-metal-n1-3r-200a-fused-3p-139b073e9c/abb-e0085cf8c3459afc563f?asset=d2d2e857a6aa14a9129405a4e3845ca37f496646be792ab8d65e84078ded35f3)
+![ABB Enclosed Rotary Disconnect Switch , Metal, N1/3R, 200A Fused 3P: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/11/11f95bbb16b4715a19456cda70eb2289719350a9ff22fb33ca8d7f2fbdf9f835.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-enclosed-rotary-disconnect-switch-metal-n1-3r-200a-fused-3p-139b073e9c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SQC920117D0201.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1SQC920117D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

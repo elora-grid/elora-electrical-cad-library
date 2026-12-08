@@ -30,36 +30,40 @@ Manufacturer reference 3GZF500018-1354 identifies this connection-hardware refer
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 3GZF500018-1354 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500018-1354&LanguageCode=en&DocumentPartId=M5GP%202D&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500018-1354&LanguageCode=en&DocumentPartId=M5GP%202D&Action=Launch&DocumentRevisionId=A))
 
-## Using the M5GP180 2-12 (P-gen) MLA 2,MLA 4,MLB 4,MLA 6;(T-gen) MLA 2,MLB 2,MLC 2,MLA 4,MLB 4,MLC 4,MLA 6;IMB35/IM2001;IMV35/IM2031;LEFT 63;021 Terminal box LHS reference
+## What the equipment does
 
-ABB M5GP180 2-12 (P-gen) MLA 2,MLA 4,MLB 4,MLA 6;(T-gen) MLA 2,MLB 2,MLC 2,MLA 4,MLB 4,MLC 4,MLA 6;IMB35/IM2001;IMV35/IM2031;LEFT 63;021 Terminal box LHS: connection-hardware reference for terminal and conductor routing. Manufacturer reference 3GZF500018-1354.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-3GZF500018-1354.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+3GZF500018-1354.zip (revision A) is the original ABB archive. Open 3GZF500018-1354\_DXF.dxf inside it to insert the supplied editable drawing into your layout.
 
-3GZF500018-1354.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+3GZF500018-1354.zip (revision A) is the original ABB archive. Open 3GZF500018-1354\_DXF.dxf inside it to insert the supplied editable drawing into your layout.
 
-- Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the M5GP180 2-12 (P-gen) MLA 2,MLA 4,MLB 4,MLA 6;(T-gen) MLA 2,MLB 2,MLC 2,MLA 4,MLB 4,MLC 4,MLA 6;IMB35/IM2001;IMV35/IM2031;LEFT 63;021 Terminal box LHS reference for?
+- Match ABB M5GP180 2-12 (P-gen) MLA 2,MLA 4,MLB 4,MLA 6;(T-gen) MLA 2,MLB 2,MLC 2,MLA 4,MLB 4,MLC 4,MLA 6;IMB35/IM2001;IMV35/IM2031;LEFT 63;021 Terminal box LHS and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 3GZF500018-1354.zip — A. Use Documentation & sources to check for a newer issue.
 
-Use this connection-hardware reference for terminal and conductor routing. Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+### Which original files are supplied for M5GP180 2-12 (P-gen) MLA 2,MLA 4,MLB 4,MLA 6;(T-gen) MLA 2,MLB 2,MLC 2,MLA 4,MLB 4,MLC 4,MLA 6;IMB35/IM2001;IMV35/IM2031;LEFT 63;021 Terminal box LHS?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB M5GP180 2-12 (P-gen) MLA 2,MLA 4,MLB 4,MLA 6;(T-gen) MLA 2,MLB 2,MLC 2,MLA 4,MLB 4,MLC 4,MLA 6;IMB35/IM2001;IMV35/IM2031;LEFT 63;021 Terminal box LHS: 3GZF500018-1354.zip (ZIP).
 
-ABB reference 3GZF500018-1354. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500018-1354&LanguageCode=en&DocumentPartId=M5GP%202D&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=3GZF500018-1354&LanguageCode=en&DocumentPartId=M5GP%202D&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500018-1354&LanguageCode=en&DocumentPartId=M5GP%202D&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-3GZF500018-1354.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+3GZF500018-1354.zip (revision A) is the original ABB archive. Open 3GZF500018-1354\_DXF.dxf inside it to insert the supplied editable drawing into your layout.
 
 ## Equipment references and drawing guides
 
@@ -74,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-m5gp180-2-12-p-gen-mla-2-mla-4-mlb-4-mla-6-t-gen-mla-2-mlb-2-mlc-2-mla-4-mlb-4-mlc-4-mla-6-a2ad10f065)
 
 - 3GZF500018-1354.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -34,7 +34,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -77,7 +77,7 @@ Use 1SCC318097F0001.dxf (revision A) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB OS200DS04K: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os200ds04k-ed401ecf8d/abb-58cf1ddd4c5c83494768?asset=edcd59b7328f96327d2ac62d54d6673f1401d0606497a19220e32b04c8e68387&view=thumb&v=8f50dab41fe0e4c7)
+![ABB OS200DS04K: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e0/e0b0cc33c36c11683a8c7d0dae42ddbdd20b0ba3c0c950759c803a9d7c718038.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os200ds04k-ed401ecf8d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -96,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SCC318097F0001.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - OS200DS04K.IGS.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

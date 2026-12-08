@@ -30,7 +30,7 @@ Use the manufacturer configuration named STB204012.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use NVENT-STB204012-2D-CAD-Block.dxf to insert the supplied editable drawing int
 
 ## Preview
 
-![nVent HOFFMAN STB204012: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-hoffman-stb204012-ba1baffe63/nhp-179186?asset=b72320a776f6eb258d56a8c11d5bd61db5e963c133a3fb3b0a2dd62e8485cc81&view=thumb&v=2e27b0b10a9d7a61)
+![nVent HOFFMAN STB204012: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3f/3feb08f4bad8b4526dd1265ba1ee77dcdb1b2b4fcbea093186c2031a34baa334.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-stb204012-ba1baffe63). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nvent-hoffman-stb204012-ba1baffe63)
 
 - NVENT-STB204012-2D-CAD-Block.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

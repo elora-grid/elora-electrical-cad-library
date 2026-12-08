@@ -30,7 +30,7 @@ Use the manufacturer configuration named SMC 3 FS 0.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -70,7 +70,7 @@ Allen-Bradley-SMC-3-FS-0-STEP-3D-CAD-Block.zip is the original NHP Electrical En
 
 ## Preview
 
-![Allen-Bradley SMC 3 FS 0: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-smc-3-fs-0-0ad6a6d5fe/nhp-205363?asset=1aac4fe4594a90b7c8912453dd8b9c01936a6796989b227dbefb4cddde5bb79d&view=thumb&v=2f1fbd8900141948)
+![Allen-Bradley SMC 3 FS 0: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/96/96db764264d65c4fdcf89eee4a66ed1a33112ab2e638462eabcb4ab38fd43c9b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-smc-3-fs-0-0ad6a6d5fe). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-smc-3-fs-0-0ad6a6d5fe)
 
 - Allen-Bradley-SMC-3-FS-0-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

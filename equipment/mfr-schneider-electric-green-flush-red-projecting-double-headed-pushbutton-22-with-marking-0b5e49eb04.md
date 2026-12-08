@@ -31,7 +31,7 @@ Use the manufacturer configuration named green flush/red projecting double-heade
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0002410\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric green flush/red projecting double-headed pushbutton Ø22 with marking: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-green-flush-red-projecting-double-headed-pushbutton-22-with-marking-0b5e49eb04/se-630179eccf2e23c6b5db?asset=042e295e378ba8cc0624357751db9bf8a7de6d18a28a1d6c4e7d2e1d5a0daa76&view=thumb&v=b5c59b1b055e8dd1)
+![Schneider Electric green flush/red projecting double-headed pushbutton Ø22 with marking: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/22/223841b172a5e62b4b04f5bb4cc7c0f3a539f58d26bc958a36598e061815ec01.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-green-flush-red-projecting-double-headed-pushbutton-22-with-marking-0b5e49eb04). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002410\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0002410\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_LKRZ\_003.dxf to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![LOVATO Electric GX4011U — Rotary cam switch, U version, front mounting, motor reversing switch, three poles, 40A AC1, 3 positions: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-7348a3f0048fba755ea94d0e/native-085bfdf5b08c599ec20c4d1d-dxf?asset=085bfdf5b08c599ec20c4d1d63c50b04057b221df060fc2b58e2a27e69549f10)
+![LOVATO Electric GX4011U — Rotary cam switch, U version, front mounting, motor reversing switch, three poles, 40A AC1, 3 positions: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ee/ee11e7c1be6377af2966b60f314665fa61a5e59ad105674fa8f316a3b6d8f76f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-7348a3f0048fba755ea94d0e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/lovato-order-7348a3f0048fba755ea94d0e)
 
 - 2D\_LKRZ\_003.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

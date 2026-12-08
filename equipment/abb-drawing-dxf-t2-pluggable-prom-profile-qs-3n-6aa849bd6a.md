@@ -30,41 +30,44 @@ The supplied configuration is “Drawing DXF T2 Pluggable ProM Profile QS 3N”.
 - Available previews: 2 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 2CTC800021F1301.DXF; 2CTC800021F1300.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F1301.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F1301.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Drawing DXF T2 Pluggable ProM Profile QS 3N reference
+## What the equipment does
 
-ABB Drawing DXF T2 Pluggable ProM Profile QS 3N: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 2CTC800021F1301.DXF; 2CTC800021F1300.PDF.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 2CTC800021F1301.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 2CTC800021F1301.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-Use 2CTC800021F1301.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 2CTC800021F1300.PDF.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 2CTC800021F1301.dxf (revision A) to insert the supplied editable drawing into your layout. Use 2CTC800021F1300.PDF (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “Drawing DXF T2 Pluggable ProM Profile QS 3N”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing DXF T2 Pluggable ProM Profile QS 3N reference for?
+- Match ABB Drawing DXF T2 Pluggable ProM Profile QS 3N and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 2CTC800021F1301.dxf — A; 2CTC800021F1300.PDF — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “Drawing DXF T2 Pluggable ProM Profile QS 3N”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Drawing DXF T2 Pluggable ProM Profile QS 3N?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB Drawing DXF T2 Pluggable ProM Profile QS 3N: 2CTC800021F1301.dxf (DXF); 2CTC800021F1300.PDF (PDF).
 
-ABB reference 2CTC800021F1301.DXF; 2CTC800021F1300.PDF. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F1301.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F1301.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800021F1301.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 2CTC800021F1301.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 2CTC800021F1300.PDF.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 2CTC800021F1301.dxf (revision A) to insert the supplied editable drawing into your layout. Use 2CTC800021F1300.PDF (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing DXF T2 Pluggable ProM Profile QS 3N: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-drawing-dxf-t2-pluggable-prom-profile-qs-3n-6aa849bd6a/56ac5639a411732ee3d7?asset=9d29903e8a343c562df37c7522e74227dfeeb023983491fea3aa114dad1826f4)
+![ABB Drawing DXF T2 Pluggable ProM Profile QS 3N: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/64/64bee53d6db723b275d321804cfbf78dc627d6d793fa6112c1b16b14884aeb51.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-dxf-t2-pluggable-prom-profile-qs-3n-6aa849bd6a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 2CTC800021F1301.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - 2CTC800021F1300.PDF: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

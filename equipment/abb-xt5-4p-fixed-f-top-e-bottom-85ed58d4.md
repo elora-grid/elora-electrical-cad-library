@@ -30,7 +30,7 @@ Original STEP 3D geometry for XT5 4p Fixed F top e bottom; ABB document 1SDH0020
 - Available previews: 1 interactive model variants
 - Recorded revisions: C
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for XT5 4p Fixed F top e bottom; ABB document 1SDH0020
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-When coordinating XT5 4p Fixed F top e bottom in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 204.8 × 38.2 × 175.0 mm along its own X, Y and Z axes.
+Use 1SDH002065A1156\_XT5\_4p\_Fixed\_F\_top\_e\_bottom\_Rev\_C.stp (revision C) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH002065A1156\_XT5\_4p\_Fixed\_F\_top\_e\_bottom\_Rev\_C.stp for XT5 4p Fixed F top e bottom. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH002065A1156 revision C when checking a replacement.
+Use 1SDH002065A1156\_XT5\_4p\_Fixed\_F\_top\_e\_bottom\_Rev\_C.stp (revision C) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1156\_XT5\_4p\_Fixed\_F\_top\_e\_bottom\_Rev\_C.dxf (revision C) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “XT5 4p Fixed F top e bottom”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH002065A1156, revision C, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 204.8 × 38.2 × 175.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB XT5 4p Fixed F top e bottom and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH002065A1156\_XT5\_4p\_Fixed\_F\_top\_e\_bottom\_Rev\_C.stp — C; 1SDH002065A1156\_XT5\_4p\_Fixed\_F\_top\_e\_bottom\_Rev\_C.dxf — C. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies XT5 4p Fixed F top e bottom?
+### Which original files are supplied for XT5 4p Fixed F top e bottom?
 
-The acquired file is 1SDH002065A1156\_XT5\_4p\_Fixed\_F\_top\_e\_bottom\_Rev\_C.stp, document 1SDH002065A1156, revision C. The manufacturer source and pinned original link appear below.
+2 inspected originals for ABB XT5 4p Fixed F top e bottom: 1SDH002065A1156\_XT5\_4p\_Fixed\_F\_top\_e\_bottom\_Rev\_C.stp (STEP); 1SDH002065A1156\_XT5\_4p\_Fixed\_F\_top\_e\_bottom\_Rev\_C.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 204.8 × 38.2 × 175.0 mm along its own X, Y and Z axes. Use the installation requirements for XT5 4p Fixed F top e bottom and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1156&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1156&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 1SDH002065A1156\_XT5\_4p\_Fixed\_F\_top\_e\_bottom\_Rev\_C.stp for XT5 4p Fixed F top e bottom. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH002065A1156 revision C when checking a replacement.
+Use 1SDH002065A1156\_XT5\_4p\_Fixed\_F\_top\_e\_bottom\_Rev\_C.stp (revision C) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1156\_XT5\_4p\_Fixed\_F\_top\_e\_bottom\_Rev\_C.dxf (revision C) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT5 4p Fixed F top e bottom: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt5-4p-fixed-f-top-e-bottom-85ed58d4/original?asset=076294050f5101b187dea84d4be78277a1ba721136ba04c5206b57f24d8c4e0d&view=thumb&v=38eba5db9da645d1)
+![ABB XT5 4p Fixed F top e bottom: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a4/a4b5554639faffe1505a7a57934742b2f6f81305db1e589107fd858a0ff4062b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt5-4p-fixed-f-top-e-bottom-85ed58d4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH002065A1156\_XT5\_4p\_Fixed\_F\_top\_e\_bottom\_Rev\_C.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH002065A1156\_XT5\_4p\_Fixed\_F\_top\_e\_bottom\_Rev\_C.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

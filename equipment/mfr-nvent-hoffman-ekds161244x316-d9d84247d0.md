@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use NVENT-EKDS161244X316-2D-CAD-Block.dxf to insert the supplied editable drawin
 
 ## Preview
 
-![nVent HOFFMAN EKDS161244X316: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-nvent-hoffman-ekds161244x316-d9d84247d0/native-6c082fbc0ac9cfc2e1ca2fdd-dxf?asset=6c082fbc0ac9cfc2e1ca2fdd557949bbb48608eddd5027cc9304469ad3e4b18c)
+![nVent HOFFMAN EKDS161244X316: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/79/795d7ecbcc55309566501d19ff34af6292b0c6112316f4e5a70d928c80d37d52.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-ekds161244x316-d9d84247d0). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NVENT-EKDS161244X316-2D-CAD-Block.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - nVent-HOFFMAN-EKDS161244X316-3D-CAD-Block.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

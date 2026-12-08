@@ -31,41 +31,44 @@ The supplied configuration is “E1.3 1600A 4p F IEC”. Keep those frame, mount
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH002443A1007 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002443A1007&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002443A1007&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the E1.3 1600A 4p F IEC reference
+## What the equipment does
 
-ABB E1.3 1600A 4p F IEC: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH002443A1007.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH002443A1007.stp revision A for the supplied solid assembly in your 3D layout. Match the E1.3 1600A 4p F IEC configuration named by ABB.
+Use 1SDH002443A1007.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH002443A1007.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH002443A1007.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002443A1007.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “E1.3 1600A 4p F IEC”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E1.3 1600A 4p F IEC reference for?
+- Match ABB E1.3 1600A 4p F IEC and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SDH002443A1007.stp — A; 1SDH002443A1007.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “E1.3 1600A 4p F IEC”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for E1.3 1600A 4p F IEC?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB E1.3 1600A 4p F IEC: 1SDH002443A1007.stp (STEP); 1SDH002443A1007.dxf (DXF).
 
-ABB reference 1SDH002443A1007. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002443A1007&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002443A1007&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002443A1007&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH002443A1007.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH002443A1007.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002443A1007.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E1.3 1600A 4p F IEC: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e1-3-1600a-4p-f-iec-8f1cce1bac/a02c4c9e1e1005117ce0?asset=a02c4c9e1e1005117ce0d4fca3dba39d5d6f0937514517114999ba4e5a02bb46&view=thumb&v=bc1d0a9ed6af97ff)
+![ABB E1.3 1600A 4p F IEC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/92/927514c443bfe832002c5bf42ab39fdcefbeb9e9b92b3835e7aef6b53d21a27d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e1-3-1600a-4p-f-iec-8f1cce1bac). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH002443A1007.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH002443A1007.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

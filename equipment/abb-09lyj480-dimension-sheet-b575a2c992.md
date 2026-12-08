@@ -31,7 +31,7 @@ The supplied configuration is “09LYJ480: Dimension Sheet”. Keep those frame,
 - Available previews: 1 drawing previews
 - Recorded revisions: H
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “09LYJ480: Dimension Sheet”. Keep those frame,
 - Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYJ480&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=H))
 - Motor drawing designation: HORZ XPFC 254-6T CL.I GP.C&D ONLY W/CP FEAT ([source](https://search.abb.com/library/Download.aspx?DocumentID=09LYJ480&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=H))
 
-## Using the 09LYJ480 motor dimension drawing reference
+## What the equipment does
 
-ABB 09LYJ480 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 09LYJ480.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 09LYJ480.pdf revision H to read the original manufacturer sheet and its annotations.
+Use 09LYJ480.pdf (revision H) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 09LYJ480.pdf revision H to read the original manufacturer sheet and its annotations.
+Use 09LYJ480.pdf (revision H) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “09LYJ480: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: HORZ XPFC 254-6T CL.I GP.C&D ONLY W/CP FEAT.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 09LYJ480 motor dimension drawing reference for?
+- Match ABB 09LYJ480 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 09LYJ480.pdf — H. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “09LYJ480: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 09LYJ480 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 09LYJ480 motor dimension drawing: 09LYJ480.pdf (PDF).
 
-ABB reference 09LYJ480. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=09LYJ480&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=H)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=09LYJ480&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=H. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=09LYJ480&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=H)
 
 ## Choosing a file
 
-Use 09LYJ480.pdf revision H to read the original manufacturer sheet and its annotations.
+Use 09LYJ480.pdf (revision H) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 09LYJ480 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-09lyj480-dimension-sheet-b575a2c992/ba6b0197bc8175ca1a90?asset=4bb10d5efe3a3580481de9659bdce7781dabba29bd31c06143ecf37316f94f30)
+![ABB 09LYJ480 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/58/580754b55a58d3024db8a0f43a5f8d315c4a884008d7fe810326c7edb45206f4.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-09lyj480-dimension-sheet-b575a2c992). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-09lyj480-dimension-sheet-b575a2c992)
 
 - 09LYJ480.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

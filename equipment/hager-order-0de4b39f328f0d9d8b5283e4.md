@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_HGR\_1007.dxf to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![Hager FB22SN — Obudowa stojaca ognioodporna EI90/F90/E90/I30 2068x668mm: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/hager-order-0de4b39f328f0d9d8b5283e4/native-0df23a652c39657af08469d0-dxf?asset=0df23a652c39657af08469d073670fce5da51ba8dfcf454056bf118985becc0b)
+![Hager FB22SN — Obudowa stojaca ognioodporna EI90/F90/E90/I30 2068x668mm: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0a/0adafee582e8fb6bbfae23184ea651f5fc31622524d5e9e83062de9648ff3851.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/hager-order-0de4b39f328f0d9d8b5283e4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/hager-order-0de4b39f328f0d9d8b5283e4)
 
 - 2D\_HGR\_1007.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

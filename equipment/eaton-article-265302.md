@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An LED produces light when operated with the appropriate electrical current. It is commonly used to indicate an electronic device's state.
 
-On a switchgear control module, an LED can show that an input is active or that the module has power.
+Use eaton-pushbuttons-complete-mcad-3d-models-z-sb-relay-2s.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-pushbuttons-complete-mcad-3d-models-z-sb-relay-2s.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-pushbuttons-complete-mcad-3d-models-z-sb-relay-2s.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-pushbuttons-complete-mcad-3d-models-z-sb-relay-2s.stp. Use eaton-pushbuttons-complete-mcad-drawings-z-sb-relay-2s.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-pushbuttons-complete-mcad-drawings-z-sb-relay-2s.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 265302 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for Z-SB24/SS — Impulse relay +LED, 24AC, 2S, 16A, 50Hz, 1SU?
+
+2 inspected originals for Eaton Z-SB24/SS — Impulse relay +LED, 24AC, 2S, 16A, 50Hz, 1SU: eaton-pushbuttons-complete-mcad-3d-models-z-sb-relay-2s.stp (STEP); eaton-pushbuttons-complete-mcad-drawings-z-sb-relay-2s.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/a7561f0d-1dfc-4047-83b9-91450ec05b01/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/a7561f0d-1dfc-4047-83b9-91450ec05b01/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 265302. The files above belong to Eaton's Z-SB24/SS — Impulse relay +LED, 24AC, 2S, 16A, 50Hz, 1SU resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-pushbuttons-complete-mcad-3d-models-z-sb-relay-2s.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-pushbuttons-complete-mcad-3d-models-z-sb-relay-2s.stp. Use eaton-pushbuttons-complete-mcad-drawings-z-sb-relay-2s.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-pushbuttons-complete-mcad-drawings-z-sb-relay-2s.dwg.
 
 ## Preview
 
-![Eaton Z-SB24/SS — Impulse relay +LED, 24AC, 2S, 16A, 50Hz, 1SU: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-265302/native-0fade491c308b0b38db9c10e-dwg?asset=0fade491c308b0b38db9c10e37903a18601d6ae9fde5c3341036e5ea125ec1ab)
+![Eaton Z-SB24/SS — Impulse relay +LED, 24AC, 2S, 16A, 50Hz, 1SU: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/08/088b663ebe8b95ba4e5c1117e760c57866eb7b27f3fa18d5d9f083e710ec751f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-265302). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-pushbuttons-complete-mcad-3d-models-z-sb-relay-2s.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-pushbuttons-complete-mcad-drawings-z-sb-relay-2s.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

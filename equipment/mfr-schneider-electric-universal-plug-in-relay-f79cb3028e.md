@@ -31,7 +31,7 @@ Use the manufacturer configuration named Universal plug-in relay.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use rumf33f7-3d\_2D-front.DXF (revision 1.0) to insert the supplied editable dra
 
 ## Preview
 
-![Schneider Electric Universal plug-in relay: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-universal-plug-in-relay-f79cb3028e/se-958c873a51f89895be3a?asset=da9c6db44580e73ec47ba7c4f0779d0f1531f598eab362a9449b3dca32133ee9&view=thumb&v=a705ea5f4589fde0)
+![Schneider Electric Universal plug-in relay: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8a/8a3b20f746a882309812026fa848c0a40826724ba003a633d39475813416d68b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-universal-plug-in-relay-f79cb3028e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - rumf33f7-3d\_2D-front.DXF: public (public\_original); delivered format DXF, contained formats DXF.
 - rumf33f7-3d.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

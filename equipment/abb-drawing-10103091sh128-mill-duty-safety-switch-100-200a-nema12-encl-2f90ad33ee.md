@@ -31,7 +31,7 @@ The supplied configuration is “Drawing 10103091SH128 - Mill Duty Safety Switch
 - Available previews: 1 drawing previews
 - Recorded revisions: G
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “Drawing 10103091SH128 - Mill Duty Safety Switch
 - Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920027D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G))
 - Drawing units (1SQC920027D0201.pdf, page 1): inches ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920027D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G))
 
-## Using the Drawing 10103091SH128 - Mill Duty Safety Switch-100&200A NEMA12 Encl reference
+## What the equipment does
 
-ABB Drawing 10103091SH128 - Mill Duty Safety Switch-100&200A NEMA12 Encl: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 1SQC920027D0201.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use 1SQC920027D0201.pdf revision G to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1SQC920027D0201.pdf (revision G) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SQC920027D0201.pdf revision G to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1SQC920027D0201.pdf (revision G) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “Drawing 10103091SH128 - Mill Duty Safety Switch-100&200A NEMA12 Encl”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The unit note on 1SQC920027D0201.pdf, page 1, states inches. Use that unit setting when inserting or scaling the source.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing 10103091SH128 - Mill Duty Safety Switch-100&200A NEMA12 Encl reference for?
+- Match ABB Drawing 10103091SH128 - Mill Duty Safety Switch-100&200A NEMA12 Encl and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SQC920027D0201.pdf — G. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “Drawing 10103091SH128 - Mill Duty Safety Switch-100&200A NEMA12 Encl”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Drawing 10103091SH128 - Mill Duty Safety Switch-100&200A NEMA12 Encl?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Drawing 10103091SH128 - Mill Duty Safety Switch-100&200A NEMA12 Encl: 1SQC920027D0201.pdf (PDF).
 
-ABB reference 1SQC920027D0201. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920027D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SQC920027D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC920027D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G)
 
 ## Choosing a file
 
-Use 1SQC920027D0201.pdf revision G to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1SQC920027D0201.pdf (revision G) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing 10103091SH128 - Mill Duty Safety Switch-100&200A NEMA12 Encl: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-drawing-10103091sh128-mill-duty-safety-switch-100-200a-nema12-encl-2f90ad33ee/3ad46c271ad0641814f8?asset=641c5ab066b4698280996ce08ea7a86f510a7e30827f0b07313c21956cfe3602)
+![ABB Drawing 10103091SH128 - Mill Duty Safety Switch-100&200A NEMA12 Encl: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1b/1b3a45eaf57c791591d68344e725e31f833c5d2d44c0123b3712dc9ee07d3318.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-10103091sh128-mill-duty-safety-switch-100-200a-nema12-encl-2f90ad33ee). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-drawing-10103091sh128-mill-duty-safety-switch-100-200a-nema12-encl-2f90ad33ee)
 
 - 1SQC920027D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

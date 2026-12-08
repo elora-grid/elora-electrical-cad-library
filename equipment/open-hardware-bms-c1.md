@@ -26,29 +26,39 @@ Native project CAD can depend on symbols and footprints in the official reposito
 - Available previews: 1 drawing previews
 - Recorded revisions: 0ca09706f499
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A battery management system monitors the cells in a battery and controls whether charging and discharging are allowed. It helps keep the cells within their operating limits.
 
-In a microgrid battery rack, the management system can request that charging stops if a cell becomes too hot.
+Use bms-c1.FCStd (revision 0ca09706f499) to open the manufacturer package and select its exact named drawing.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use bms-c1.FCStd (revision 0ca09706f499) to open the manufacturer package and select its exact named drawing. Use bms-c1.kicad\_pcb (revision 0ca09706f499) to open the manufacturer package and select its exact named drawing. Use bms-c1.kicad\_sch (revision 0ca09706f499) to open the manufacturer package and select its exact named drawing. Use bq76952.kicad\_sch (revision 0ca09706f499) to open the manufacturer package and select its exact named drawing. Use esp32-c3.kicad\_sch (revision 0ca09706f499) to open the manufacturer package and select its exact named drawing. Use power-part.kicad\_sch (revision 0ca09706f499) to open the manufacturer package and select its exact named drawing. Use power\_supply.kicad\_sch (revision 0ca09706f499) to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Libre Solar BMS C1 hardware and enclosure and the exact source filename shown above.
+- The source was checked on 2026-10-14; recorded file revisions: bms-c1.FCStd — 0ca09706f499; bms-c1.kicad\_pcb — 0ca09706f499; bms-c1.kicad\_sch — 0ca09706f499; bq76952.kicad\_sch — 0ca09706f499; esp32-c3.kicad\_sch — 0ca09706f499; power-part.kicad\_sch — 0ca09706f499; power\_supply.kicad\_sch — 0ca09706f499. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for BMS C1 hardware and enclosure?
+
+7 inspected originals for Libre Solar BMS C1 hardware and enclosure: bms-c1.FCStd (FCSTD); bms-c1.kicad\_pcb (KICAD\_PCB); bms-c1.kicad\_sch (KICAD\_SCH); bq76952.kicad\_sch (KICAD\_SCH); esp32-c3.kicad\_sch (KICAD\_SCH); power-part.kicad\_sch (KICAD\_SCH); power\_supply.kicad\_sch (KICAD\_SCH).
+
+### Where did these Libre Solar files come from?
+
+Libre Solar supplied the original files through https://github.com/LibreSolar/bms-c1. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Libre Solar official source](https://github.com/LibreSolar/bms-c1)
 
 ## Choosing a file
 
-This is Libre Solar's BMS C1 hardware and enclosure collection. Select the model or accessory named in each file, rather than choosing solely by format.
-Available here: FCSTD, KICAD\_PCB, KICAD\_SCH. The individual filenames above distinguish the supplied variants.
+Use bms-c1.FCStd (revision 0ca09706f499) to open the manufacturer package and select its exact named drawing. Use bms-c1.kicad\_pcb (revision 0ca09706f499) to open the manufacturer package and select its exact named drawing. Use bms-c1.kicad\_sch (revision 0ca09706f499) to open the manufacturer package and select its exact named drawing. Use bq76952.kicad\_sch (revision 0ca09706f499) to open the manufacturer package and select its exact named drawing. Use esp32-c3.kicad\_sch (revision 0ca09706f499) to open the manufacturer package and select its exact named drawing. Use power-part.kicad\_sch (revision 0ca09706f499) to open the manufacturer package and select its exact named drawing. Use power\_supply.kicad\_sch (revision 0ca09706f499) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![Libre Solar BMS C1 hardware and enclosure: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/open-hardware-bms-c1/open-hardware-bms-c1-f83e7873fa24?asset=e9da18c610ae379a185c97edc8ea0ab7d155d67807ca1d5dc02183acd1750aee)
+![Libre Solar BMS C1 hardware and enclosure: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0e/0e07a4838b59160d9011c12c59c3535a928ce4f22b5418f5265e2898cabe4c61.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/open-hardware-bms-c1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -73,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 - esp32-c3.kicad\_sch: public (public\_original); delivered format ZIP, contained formats KICAD\_SCH.
 - power-part.kicad\_sch: public (public\_original); delivered format ZIP, contained formats KICAD\_SCH.
 - power\_supply.kicad\_sch: public (public\_original); delivered format ZIP, contained formats KICAD\_SCH.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

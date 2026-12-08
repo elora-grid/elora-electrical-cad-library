@@ -27,32 +27,35 @@ Use the actual 31548revC.dwg member and the BPG8-F160 identification in its titl
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-A maintenance or panel-layout task can compare the box, lid, side and section views with the selected installation.
+BPGF\_DWG.zip is the original Abtech archive. Open 31548revC.dwg inside it to insert the supplied editable drawing into your layout.
 
-Use the actual 31548revC.dwg member and the BPG8-F160 identification in its title information. Keep the drawing’s historical labels separate from current certification or ordering confirmation. The manufacturer must confirm the required configured enclosure and any accessories.
+BPGF\_DWG.zip is the original Abtech archive. Open 31548revC.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match BPG8-F160 and revision C.
-- Check the depicted entries, lid and mounting arrangement.
-- Confirm current product and installation documentation with Abtech.
+- Match Abtech BPG8-F160 and the exact source filename shown above.
+- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
 
-### Can I substitute the BPG6-F120 drawing?
+### Which original files are supplied for Abtech BPG8-F160 enclosure: 31548 revision C DWG?
 
-No. These inspected drawings name different enclosure configurations. Use the exact drawing and compare all relevant physical interfaces.
+1 inspected original for Abtech Abtech BPG8-F160 enclosure: 31548 revision C DWG: BPGF\_DWG.zip (ZIP).
+
+### Where did these Abtech files come from?
+
+Abtech supplied the original files through https://www.abtech-inc.com/resources/cad-2d-3d. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Abtech official source](https://www.abtech-inc.com/resources/cad-2d-3d)
 
 ## Choosing a file
 
-Use the actual 31548revC.dwg member and the BPG8-F160 identification in its title information. Keep the drawing’s historical labels separate from current certification or ordering confirmation. The manufacturer must confirm the required configured enclosure and any accessories.
+BPGF\_DWG.zip is the original Abtech archive. Open 31548revC.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -62,7 +65,7 @@ Use the actual 31548revC.dwg member and the BPG8-F160 identification in its titl
 
 ## Preview
 
-![Abtech Abtech BPG8-F160 enclosure: 31548 revision C DWG: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/drawing-31548revc-634ce0ac5571/reviewed-fa089dec1df298c9657a?asset=8bee71632cb49f57eda9b08b53c3c2506cdab003ba4ac51eb3548c68421b076f)
+![Abtech Abtech BPG8-F160 enclosure: 31548 revision C DWG: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7a/7a1cbe104d6daad514e37e759179269cb4983e9bb4fb7d3dd2e23900855ce1f2.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/drawing-31548revc-634ce0ac5571). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-31548revc-634ce0ac5571)
 
 - BPGF\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

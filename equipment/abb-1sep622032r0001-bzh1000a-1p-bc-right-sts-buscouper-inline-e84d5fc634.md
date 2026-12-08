@@ -31,7 +31,7 @@ Manufacturer reference 9AKK106930A2162 identifies this busbar-system reference.
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,34 +39,37 @@ Manufacturer reference 9AKK106930A2162 identifies this busbar-system reference.
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A2162&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: BZH1000A\_BC.stp: 114.5 × 207.8 × 662 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A2162&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the 1SEP622032R0001\_BZH1000A-1P-BC-Right-STS, BusCouper, Inline reference
+## What the equipment does
 
-ABB 1SEP622032R0001\_BZH1000A-1P-BC-Right-STS, BusCouper, Inline: busbar-system reference for distribution-bar arrangement and support interfaces. Manufacturer reference 9AKK106930A2162.
+A busbar is a common electrical connection that distributes power to several circuits. Its supports and enclosure keep the conductors in their intended positions.
 
-Use BZH1000A\_BC.stp revision A for the supplied solid assembly in your 3D layout. Match the 1SEP622032R0001\_BZH1000A-1P-BC-Right-STS, BusCouper, Inline configuration named by ABB.
+Use BZH1000A\_BC.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use BZH1000A\_BC.stp revision A for the supplied solid assembly in your 3D layout.
+Use BZH1000A\_BC.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- Match the bar system and named support or connector. Its shape alone does not establish current capacity, temperature rise or short-circuit withstand of the assembled system.
-- BZH1000A\_BC.stp has approximate model bounds of 114.5 × 207.8 × 662 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 1SEP622032R0001\_BZH1000A-1P-BC-Right-STS, BusCouper, Inline reference for?
+- Match ABB 1SEP622032R0001\_BZH1000A-1P-BC-Right-STS, BusCouper, Inline and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: BZH1000A\_BC.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this busbar-system reference for distribution-bar arrangement and support interfaces. Match the bar system and named support or connector. Its shape alone does not establish current capacity, temperature rise or short-circuit withstand of the assembled system.
+### Which original files are supplied for 1SEP622032R0001\_BZH1000A-1P-BC-Right-STS, BusCouper, Inline?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 1SEP622032R0001\_BZH1000A-1P-BC-Right-STS, BusCouper, Inline: BZH1000A\_BC.stp (STEP).
 
-ABB reference 9AKK106930A2162. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A2162&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A2162&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A2162&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use BZH1000A\_BC.stp revision A for the supplied solid assembly in your 3D layout.
+Use BZH1000A\_BC.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB 1SEP622032R0001\_BZH1000A-1P-BC-Right-STS, BusCouper, Inline: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-1sep622032r0001-bzh1000a-1p-bc-right-sts-buscouper-inline-e84d5fc634/0176ad0fd85bef31b37f?asset=0176ad0fd85bef31b37fa8117911031e0b1a025a2408c3d6e722ac45cedb8cb0&view=thumb&v=009626b6230f56d1)
+![ABB 1SEP622032R0001\_BZH1000A-1P-BC-Right-STS, BusCouper, Inline: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/44/443016719962acb80f9552f102bf67899aedb8350b5508aa11001aa85af47b25.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-1sep622032r0001-bzh1000a-1p-bc-right-sts-buscouper-inline-e84d5fc634). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-1sep622032r0001-bzh1000a-1p-bc-right-sts-buscouper-inline-e84d5fc634)
 
 - BZH1000A\_BC.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

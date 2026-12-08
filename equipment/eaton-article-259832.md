@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,7 +44,7 @@ Switchgear groups the devices that connect, disconnect and protect power circuit
 
 Use nzm2\_xr.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified nzm2\_xr.stp.
 
-Use nzm2\_xr.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified nzm2\_xr.stp. Use nzm2\_xr.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified nzm2\_xr.dwg.
+Use nzm2\_xr.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified nzm2\_xr.stp. Use nzm2\_xr.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified nzm2\_xr.dwg. Use nzm2\_xr.3mf to open the manufacturer package and select its exact named drawing. Use nzm2\_xr.iges to place the original solid geometry in your 3D assembly. Use nzm2\_xr.stl to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -54,7 +54,7 @@ Use nzm2\_xr.stp to place the original solid geometry in your 3D assembly. The Z
 
 ### Which original files are supplied for NZM2-XR208-240AC — Remote operator, 208-240VAC, for size 2?
 
-2 inspected originals for Eaton NZM2-XR208-240AC — Remote operator, 208-240VAC, for size 2: nzm2\_xr.stp (STEP); nzm2\_xr.dwg (DWG).
+5 inspected originals for Eaton NZM2-XR208-240AC — Remote operator, 208-240VAC, for size 2: nzm2\_xr.stp (STEP); nzm2\_xr.dwg (DWG); nzm2\_xr.3mf (3MF); nzm2\_xr.iges (IGES); nzm2\_xr.stl (STL).
 
 ### Where did these Eaton files come from?
 
@@ -64,11 +64,11 @@ Eaton supplied the original files through https://ecat.eaton.com/downloads/66870
 
 ## Choosing a file
 
-Use nzm2\_xr.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified nzm2\_xr.stp. Use nzm2\_xr.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified nzm2\_xr.dwg.
+Use nzm2\_xr.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified nzm2\_xr.stp. Use nzm2\_xr.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified nzm2\_xr.dwg. Use nzm2\_xr.3mf to open the manufacturer package and select its exact named drawing. Use nzm2\_xr.iges to place the original solid geometry in your 3D assembly. Use nzm2\_xr.stl to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![Eaton NZM2-XR208-240AC — Remote operator, 208-240VAC, for size 2: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-259832/native-b77b39b468d07f0d924b3c5c-dwg?asset=b77b39b468d07f0d924b3c5c417e12e2f3257e6f1c9bc3de37e87ba21d48b454)
+![Eaton NZM2-XR208-240AC — Remote operator, 208-240VAC, for size 2: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9d/9dbc845f6f1a89111d32ec4c34e1dcfa2343d282f31dc9a8f9fd8e7912b32572.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-259832). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 - nzm2\_xr.3mf: cad_account (exclusive\_conversion); delivered format 3MF, contained formats 3MF.
 - nzm2\_xr.iges: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
 - nzm2\_xr.stl: cad_account (exclusive\_conversion); delivered format STL, contained formats STL.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

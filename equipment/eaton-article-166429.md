@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use eaton-molded-case-switches-mcad-3d-models-nzm2-4p-kco.stp to place the origi
 
 ## Preview
 
-![Eaton NZMC2-4-A160-KCO — Circuit Breaker, Frame 2, 4p, thermo magnetic, 160A, KCO: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-166429/native-9200b3bcdd4286856d745cfe-dwg?asset=9200b3bcdd4286856d745cfe11b7d087ba70996eda3d2b0c312580e8e8fa2bae)
+![Eaton NZMC2-4-A160-KCO — Circuit Breaker, Frame 2, 4p, thermo magnetic, 160A, KCO: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f1/f14876f6fe9b3fbf509ef9909b19377962ac4959db878f90a89ba323f6e05187.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-166429). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-molded-case-switches-mcad-3d-models-nzm2-4p-kco.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-molded-case-switches-mcad-drawings-nzm2-4p-kco.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

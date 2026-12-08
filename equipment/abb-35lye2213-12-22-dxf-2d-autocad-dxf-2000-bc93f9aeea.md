@@ -33,7 +33,7 @@ The supplied configuration is “35LYE2213\_12.22”. Keep those frame, mounting
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: D
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -50,37 +50,37 @@ The supplied configuration is “35LYE2213\_12.22”. Keep those frame, mounting
 - Manufacturer reference: 35LYE2213\_12.22; 35LYE2213 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2213_12.22&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2213_12.22&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=D))
 
-## Using the 35LYE2213\_12.22 reference
+## What the equipment does
 
-ABB 35LYE2213\_12.22: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 35LYE2213\_12.22; 35LYE2213.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 35LYE2213\_12.22.dxf revision D for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 35LYE2213\_12.22.dxf (revision D) to insert the supplied editable drawing into your layout.
 
-Use 35LYE2213\_12.22.dxf revision D for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 35LYE2213.pdf revision D to read the original manufacturer sheet and its annotations. Use 35LYE2213\_12.22.step revision D for the supplied solid assembly in your 3D layout. 35LYE2213\_12.22.sat is the manufacturer’s ACIS SAT solid file for “35LYE2213\_12.22”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 35LYE2213\_12.22.sldprt is the manufacturer’s SOLIDWORKS part file for “35LYE2213\_12.22”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 35LYE2213\_12.22.dxf (revision D) to insert the supplied editable drawing into your layout. Use 35LYE2213.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions. Use 35LYE2213\_12.22.step (revision D) to place the original solid geometry in your 3D assembly. Use 35LYE2213\_12.22.sat (revision D) to open the manufacturer package and select its exact named drawing. Use 35LYE2213\_12.22.sldprt (revision D) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “35LYE2213\_12.22”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- 35LYE2213\_12.22.step has approximate model bounds of 310.5 × 183.4 × 235.7 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “35LYE2213: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 5 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 35LYE2213\_12.22 reference for?
+- Match ABB 35LYE2213\_12.22 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 35LYE2213\_12.22.dxf — D; 35LYE2213.pdf — D; 35LYE2213\_12.22.step — D; 35LYE2213\_12.22.sat — D; 35LYE2213\_12.22.sldprt — D. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “35LYE2213\_12.22”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 35LYE2213\_12.22?
 
-### Which manufacturer reference identifies this drawing?
+5 inspected originals for ABB 35LYE2213\_12.22: 35LYE2213\_12.22.dxf (DXF); 35LYE2213.pdf (PDF); 35LYE2213\_12.22.step (STEP); 35LYE2213\_12.22.sat (SAT); 35LYE2213\_12.22.sldprt (SLDPRT).
 
-ABB reference 35LYE2213\_12.22; 35LYE2213. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2213_12.22&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=D)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=35LYE2213\_12.22&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=D. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE2213_12.22&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=D)
 
 ## Choosing a file
 
-Use 35LYE2213\_12.22.dxf revision D for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 35LYE2213.pdf revision D to read the original manufacturer sheet and its annotations. Use 35LYE2213\_12.22.step revision D for the supplied solid assembly in your 3D layout. 35LYE2213\_12.22.sat is the manufacturer’s ACIS SAT solid file for “35LYE2213\_12.22”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 35LYE2213\_12.22.sldprt is the manufacturer’s SOLIDWORKS part file for “35LYE2213\_12.22”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 35LYE2213\_12.22.dxf (revision D) to insert the supplied editable drawing into your layout. Use 35LYE2213.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions. Use 35LYE2213\_12.22.step (revision D) to place the original solid geometry in your 3D assembly. Use 35LYE2213\_12.22.sat (revision D) to open the manufacturer package and select its exact named drawing. Use 35LYE2213\_12.22.sldprt (revision D) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 35LYE2213\_12.22: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-35lye2213-12-22-dxf-2d-autocad-dxf-2000-bc93f9aeea/5005f9b5fccc954fb8f4?asset=5005f9b5fccc954fb8f455a9be5900876faf9a1bcb78cef11130a5c345db36f5&view=thumb&v=7e49b3b0d22fecda)
+![ABB 35LYE2213\_12.22: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/91/9125f4b5c2d74b7d6324e857ddb9a80ccb908f8106b633098482545456b705d3.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-35lye2213-12-22-dxf-2d-autocad-dxf-2000-bc93f9aeea). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -101,7 +101,7 @@ Related GA references provide equipment context; a related category does not est
 - 35LYE2213\_12.22.step: public (public\_original); delivered format STEP, contained formats STEP.
 - 35LYE2213\_12.22.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 35LYE2213\_12.22.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

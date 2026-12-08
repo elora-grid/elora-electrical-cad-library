@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An electrical isolator passes information or energy between circuits without a direct conducting connection across its isolation barrier.
 
-Inside a substation relay, an isolation interface can pass a measurement or command between separate electronic circuits.
+Use 1189260000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1189260000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 1189260000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1189260000.stp. 1189260000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1189260000\_back.DWG, 1189260000\_bottom.DWG, 1189260000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TOP 230VAC/48VDC 0.5A RC — Optocoupler (relay) / Solid-state relay, 230 V AC +10 %/ -15 %, RC element 5...48 V DC, 500 mA, PUSH IN before placing it. 1189260000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1189260000\_back.DXF, 1189260000\_bottom.DXF, 1189260000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TOP 230VAC/48VDC 0.5A RC — Optocoupler (relay) / Solid-state relay, 230 V AC +10 %/ -15 %, RC element 5...48 V DC, 500 mA, PUSH IN before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1189260000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for TOP 230VAC/48VDC 0.5A RC — Optocoupler (relay) / Solid-state relay, 230 V AC +10 %/ -15 %, RC element 5...48 V DC, 500 mA, PUSH IN?
+
+3 inspected originals for Weidmüller TOP 230VAC/48VDC 0.5A RC — Optocoupler (relay) / Solid-state relay, 230 V AC +10 %/ -15 %, RC element 5...48 V DC, 500 mA, PUSH IN: 1189260000.stp (STEP); 1189260000\_DWG.zip (ZIP); 1189260000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/top-230vac48vdc-0-5a-rc/p/1189260000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/top-230vac48vdc-0-5a-rc/p/1189260000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1189260000. The files above belong to Weidmüller's TOP 230VAC/48VDC 0.5A RC — Optocoupler (relay) / Solid-state relay, 230 V AC +10 %/ -15 %, RC element 5...48 V DC, 500 mA, PUSH IN resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 1189260000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1189260000.stp. 1189260000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1189260000\_back.DWG, 1189260000\_bottom.DWG, 1189260000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TOP 230VAC/48VDC 0.5A RC — Optocoupler (relay) / Solid-state relay, 230 V AC +10 %/ -15 %, RC element 5...48 V DC, 500 mA, PUSH IN before placing it. 1189260000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1189260000\_back.DXF, 1189260000\_bottom.DXF, 1189260000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TOP 230VAC/48VDC 0.5A RC — Optocoupler (relay) / Solid-state relay, 230 V AC +10 %/ -15 %, RC element 5...48 V DC, 500 mA, PUSH IN before placing it.
 
 ## Preview
 
-![Weidmüller TOP 230VAC/48VDC 0.5A RC — Optocoupler (relay) / Solid-state relay, 230 V AC +10 %/ -15 %, RC element 5...48 V DC, 500 mA, PUSH IN: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1189260000/native-ff23a31ce09f8676b1964834-zip?asset=781c76f1899327952d149f2d64c38042ede0a0a1c7a4100a36bf48a9a9df3316)
+![Weidmüller TOP 230VAC/48VDC 0.5A RC — Optocoupler (relay) / Solid-state relay, 230 V AC +10 %/ -15 %, RC element 5...48 V DC, 500 mA, PUSH IN: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/31/312c7da0037ecf94e5a67a75c68e34de2b6e4d3fc3b5c005cbf52a7fff130aac.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1189260000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1189260000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1189260000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1189260000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

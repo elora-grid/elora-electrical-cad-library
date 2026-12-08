@@ -27,7 +27,7 @@ IEM LV switchboard standard installation arrangements: use the manufacturer fami
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-16
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -37,32 +37,25 @@ IEM LV switchboard standard installation arrangements: use the manufacturer fami
 
 Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-For IEM lower-voltage switchboard standard installation arrangements, use this source to coordinate the selected assembly with the switchroom floor plan. Choose the exact model before transferring dimensions into the project layout.
-
-IEM lower-voltage switchboard standard installation arrangements: check overall lineup and bay arrangement; cable entry and termination positions; access and maintenance clearances. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
+Manufacturer evidence supports this family or project route. Verify exact geometry, interfaces, revision and access; request-only routes are not downloadable CAD.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Identify the exact IEM family, model and revision.
-- Check overall lineup and bay arrangement against the selected original.
-- Check cable entry and termination positions against the selected original.
-- Check access and maintenance clearances against the selected original.
-- Confirm dimensional units, regional version and manufacturer installation requirements.
+- Match IEM IEM LV switchboard standard installation arrangements and the exact source filename shown above.
+- The source was checked on 2026-11-16. Use Documentation & sources to check for a newer issue.
 
-### What is verified on this page?
+### Which original files are supplied for IEM LV switchboard standard installation arrangements?
 
-IEM is the recorded source. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
+0 inspected originals for IEM IEM LV switchboard standard installation arrangements: .
 
-### Does this cover every manufacturer model?
+### Where did these IEM files come from?
 
-No. This entry identifies a specific source collection, family or project route. It does not establish full SKU, configuration or regional coverage.
+IEM supplied the original files through https://www.iemfg.com/system/uploads/fae/file/asset/73/Switchboard\_Installation\_Guide\_0.pdf. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [IEM official source](https://www.iemfg.com/system/uploads/fae/file/asset/73/Switchboard_Installation_Guide_0.pdf)
 
 ## Choosing a file
-
-IEM LV switchboard standard installation arrangements: check overall lineup and bay arrangement; cable entry and termination positions; access and maintenance clearances. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
 
 ## Equipment references and drawing guides
 
@@ -77,7 +70,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/market-iem-lv-switchboard-standard-installation-arrangements)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

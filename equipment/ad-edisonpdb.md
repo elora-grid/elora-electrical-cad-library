@@ -26,25 +26,35 @@ Archive spans multiple parts; no assembly or product compatibility inferred.
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A busbar is a common electrical connection that distributes power to several circuits. Its supports and enclosure keep the conductors in their intended positions.
 
-Inside a switchgear lineup, the incoming breaker can feed busbars that supply the outgoing feeder breakers.
+edisonpdb.zip is the original AutomationDirect archive. Its 84 indexed drawing/model members include Power Products\\Edison Power Distribution Blocks\\EPDB101.dwg, Power Products\\Edison Power Distribution Blocks\\EPDB101.pdf, Power Products\\Edison Power Distribution Blocks\\EPDB104.dwg. Open the unmodified archive for its complete contents. Match the member to Edison Power Distribution Blocks CAD package before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+edisonpdb.zip is the original AutomationDirect archive. Its 84 indexed drawing/model members include Power Products\\Edison Power Distribution Blocks\\EPDB101.dwg, Power Products\\Edison Power Distribution Blocks\\EPDB101.pdf, Power Products\\Edison Power Distribution Blocks\\EPDB104.dwg. Open the unmodified archive for its complete contents. Match the member to Edison Power Distribution Blocks CAD package before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match AutomationDirect Edison Power Distribution Blocks CAD package and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for Edison Power Distribution Blocks CAD package?
+
+1 inspected original for AutomationDirect Edison Power Distribution Blocks CAD package: edisonpdb.zip (ZIP).
+
+### Where did these AutomationDirect files come from?
+
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-This is AutomationDirect's Edison Power Distribution Blocks CAD package collection. Select the model or accessory named in each file, rather than choosing solely by format.
-Available here: ZIP. The original filename is edisonpdb.zip.
+edisonpdb.zip is the original AutomationDirect archive. Its 84 indexed drawing/model members include Power Products\\Edison Power Distribution Blocks\\EPDB101.dwg, Power Products\\Edison Power Distribution Blocks\\EPDB101.pdf, Power Products\\Edison Power Distribution Blocks\\EPDB104.dwg. Open the unmodified archive for its complete contents. Match the member to Edison Power Distribution Blocks CAD package before placing it.
 
 ## Equipment references and drawing guides
 
@@ -60,7 +70,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/ad-edisonpdb)
 
 - edisonpdb.zip: public (official\_source); delivered format ZIP, contained formats DWG, PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

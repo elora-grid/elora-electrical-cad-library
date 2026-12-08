@@ -38,7 +38,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -58,23 +58,35 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+32 STEP CAD data is the original MENNEKES archive. Open 32.stp inside it to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+32 STEP CAD data is the original MENNEKES archive. Open 32.stp inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match MENNEKES 32 and the exact source filename shown above.
+- Poles: 5 p
+- Connection technology: Screwless - TwinCONTACT
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for Wall mounted receptacle with TwinCONTACT 32?
+
+1 inspected original for MENNEKES Wall mounted receptacle with TwinCONTACT 32: 32 STEP CAD data (ZIP).
+
+### Where did these MENNEKES files come from?
+
+MENNEKES supplied the original files through https://www.mennekes.org/industry/product-details/32/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [MENNEKES official source](https://www.mennekes.org/industry/product-details/32/)
 
 ## Choosing a file
 
-Start with 32. The files above belong to MENNEKES's Wall mounted receptacle with TwinCONTACT 32 resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP. The original filename is 32 STEP CAD data.
+32 STEP CAD data is the original MENNEKES archive. Open 32.stp inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![MENNEKES Wall mounted receptacle with TwinCONTACT 32: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mennekes-article-32/native-41d90ff95b602f7c3f64fb4c-zip?asset=a9f94102855d499e2d88c574608908b4ff2dc91cc503833ba4382669036c85c8&view=thumb&v=9881930a50f911c3)
+![MENNEKES Wall mounted receptacle with TwinCONTACT 32: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/15/153e07498ac1df611510591c075ab667273fa30adb455dc2de1d558aa0e7525d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/mennekes-article-32). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +103,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mennekes-article-32)
 
 - 32 STEP CAD data: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

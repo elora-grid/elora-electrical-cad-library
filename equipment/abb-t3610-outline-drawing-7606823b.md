@@ -29,40 +29,39 @@ Original PDF drawing for T3610 Outline Drawing; ABB document T3610
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating T3610 Outline Drawing in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use T3610.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use T3610.pdf for T3610 Outline Drawing. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document T3610 revision A when checking a replacement.
+Use T3610.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “T3610 Outline Drawing”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document T3610, revision A, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in T3610.pdf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB T3610 Outline Drawing and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: T3610.pdf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies T3610 Outline Drawing?
+### Which original files are supplied for T3610 Outline Drawing?
 
-The acquired file is T3610.pdf, document T3610, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB T3610 Outline Drawing: T3610.pdf (PDF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for T3610 Outline Drawing and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=T3610&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=T3610&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use T3610.pdf for T3610 Outline Drawing. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document T3610 revision A when checking a replacement.
+Use T3610.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB T3610 Outline Drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-t3610-outline-drawing-7606823b/original?asset=6d07011b81819b4d4716dd0df06b91eb41c9ff7880606dc09990b7f92cde818d)
+![ABB T3610 Outline Drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ed/edbf9d3233d597f9ae8a86ce1bb387239bdd0519b674c37125c09e2ce7193306.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-t3610-outline-drawing-7606823b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-t3610-outline-drawing-7606823b)
 
 - T3610.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

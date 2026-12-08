@@ -26,33 +26,35 @@ Use the matching STEP member, not the smaller 3NC0T0/3NC1Q0 group. Fuji lists th
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A contactor is an electrically operated switch. A small control signal operates its mechanism to switch a separate power circuit.
 
-A replacement project can compare the archived body with the installed contactor and separately assess the manufacturer’s current replacement arrangement.
+3NC2F0, 3NC2H0.zip is the original Fuji Electric Corp. of America archive. Open 3NC2F0, 3NC2H0.STEP inside it to place the original solid geometry in your 3D assembly.
 
-Use the matching STEP member, not the smaller 3NC0T0/3NC1Q0 group. Fuji lists these basic types in its Orange Line and smaller Odyssey discontinuation notice. Check the proposed replacement’s mounting and contact/accessory arrangement rather than treating the archived geometry as a current product guarantee.
+3NC2F0, 3NC2H0.zip is the original Fuji Electric Corp. of America archive. Open 3NC2F0, 3NC2H0.STEP inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Identify the installed complete contactor code.
-- Use the correct grouped geometry file.
-- Check the official discontinuation and replacement information.
+- Match Fuji Electric Fuji 3NC2F0 / 3NC2H0 contactor STEP model and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### Does a replacement type necessarily use the same mounting holes?
+### Which original files are supplied for Fuji 3NC2F0 / 3NC2H0 contactor STEP model?
 
-No. Fuji’s replacement notice specifically calls for attention to changed arrangements. Compare the selected replacement drawing and its associated equipment.
+1 inspected original for Fuji Electric Fuji 3NC2F0 / 3NC2H0 contactor STEP model: 3NC2F0, 3NC2H0.zip (ZIP).
+
+### Where did these Fuji Electric files come from?
+
+Fuji Electric Corp. of America supplied the original files through https://americas.fujielectric.com/products/power-distribution-control/distribution-control-support/cad-data/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Fuji Electric official source](https://americas.fujielectric.com/products/power-distribution-control/distribution-control-support/cad-data/)
-- [Fuji discontinuation and replacement notice](https://americas.fujielectric.com/wp-content/uploads/2025/09/Discontinuation-notice-for-Orange-Line-and-Odyssey-complete-1.pdf)
 
 ## Choosing a file
 
-Use the matching STEP member, not the smaller 3NC0T0/3NC1Q0 group. Fuji lists these basic types in its Orange Line and smaller Odyssey discontinuation notice. Check the proposed replacement’s mounting and contact/accessory arrangement rather than treating the archived geometry as a current product guarantee.
+3NC2F0, 3NC2H0.zip is the original Fuji Electric Corp. of America archive. Open 3NC2F0, 3NC2H0.STEP inside it to place the original solid geometry in your 3D assembly.
 
 ## Drawing family
 
@@ -75,7 +77,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-3nc2f0-3nc2h0-c94eedf41296)
 
 - 3NC2F0, 3NC2H0.zip: public (official\_source); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

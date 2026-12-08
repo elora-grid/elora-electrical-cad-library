@@ -32,7 +32,7 @@ CAD model
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB NEXT EIF FRAME 16 40 OFFSET - EIF1640F: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-next-eif-frame-16-40-offset-eif1640f-a8de6c2ef5/abb-56b6c1e984798f4a365b?asset=b1e6df4a246ca8282cd9d082b7f58f642b31720e635c9254491d2eb56b4250db&view=thumb&v=2b98852e2f9efcb1)
+![ABB NEXT EIF FRAME 16 40 OFFSET - EIF1640F: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ad/add52e4c745d2dad2d35b8b0d95a73860da25d28c45258e4bc3f00bc072ce17b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-eif-frame-16-40-offset-eif1640f-a8de6c2ef5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-next-eif-frame-16-40-offset-eif1640f-a8de6c2ef5)
 
 - 1SQC900950D0201.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

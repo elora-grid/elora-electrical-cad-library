@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use NSYCRN34200\_2D-front.dxf to insert the supplied editable drawing into your 
 
 ## Preview
 
-![Schneider Electric PanelSeT CRN - NSYCRN34200 - CRN 300x400x200 one plain door: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-panelset-crn-nsycrn34200-crn-300x400x200-one-plain-door-0fe385e5ce/native-87a6847e4c86a14d3c2b3fbe-dxf?asset=87a6847e4c86a14d3c2b3fbe1630a0bdbb090950414d988944a7f3ef2b6ca425)
+![Schneider Electric PanelSeT CRN - NSYCRN34200 - CRN 300x400x200 one plain door: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/38/385678590284f61ddcc6e07a469a49670526ea3227ebcfe8b2229ed9e542c4ec.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-crn-nsycrn34200-crn-300x400x200-one-plain-door-0fe385e5ce). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYCRN34200\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - NSYCRN34200\_3D-Simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

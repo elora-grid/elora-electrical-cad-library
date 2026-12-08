@@ -30,41 +30,44 @@ The supplied configuration is “34LY6484: Dimension Sheet”. Keep those frame,
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 34LY6484 ([source](https://search.abb.com/library/Download.aspx?DocumentID=34LY6484&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=34LY6484&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the 34LY6484 motor dimension drawing reference
+## What the equipment does
 
-ABB 34LY6484 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 34LY6484.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 34LY6484.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 34LY6484.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 34LY6484.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 34LY6484.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “34LY6484: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 34LY6484 motor dimension drawing reference for?
+- Match ABB 34LY6484 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 34LY6484.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “34LY6484: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 34LY6484 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 34LY6484 motor dimension drawing: 34LY6484.pdf (PDF).
 
-ABB reference 34LY6484. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=34LY6484&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=34LY6484&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=34LY6484&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 34LY6484.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 34LY6484.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 34LY6484 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-34ly6484-dimension-sheet-1c377a4f80/f6a1c7614f5da18bf9a6?asset=8bdb5a8645ec25844c7e19cab52f246c68c5cf96b08d249de0a83a0b9074e4de)
+![ABB 34LY6484 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/77/777c5d79004b0bbc2085957b00e02905e81e0b4f4eb60cbc77265e98a64c47cf.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-34ly6484-dimension-sheet-1c377a4f80). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-34ly6484-dimension-sheet-1c377a4f80)
 
 - 34LY6484.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

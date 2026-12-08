@@ -4,6 +4,1072 @@
   "page": 40,
   "entries": [
     {
+      "id": "eaton-article-109885",
+      "name": "DILMP80(240V50HZ) — Contactor, 4 pole, 80 A, 240 V 50 Hz, AC operation",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109885",
+      "recordPath": "equipment/eaton-article-109885.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-109885.json"
+    },
+    {
+      "id": "eaton-article-109854",
+      "name": "DILMP63(230V50/60HZ) — Contactor, 4 pole, 63 A, 230 V 50/60 Hz, AC operation",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109854",
+      "recordPath": "equipment/eaton-article-109854.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-109854.json"
+    },
+    {
+      "id": "eaton-article-109856",
+      "name": "DILMP63(240V50HZ) — Contactor, 4 pole, 63 A, 240 V 50 Hz, AC operation",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109856",
+      "recordPath": "equipment/eaton-article-109856.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-109856.json"
+    },
+    {
+      "id": "eaton-article-109886",
+      "name": "DILMP80(24V50/60HZ) — Contactor, 4 pole, 80 A, 24 V 50/60 Hz, AC operation",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109886",
+      "recordPath": "equipment/eaton-article-109886.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-109886.json"
+    },
+    {
+      "id": "eaton-article-109869",
+      "name": "DILMP63(RDC24) — Contactor, 4 pole, 63 A, RDC 24: 24 - 27 V DC, DC operation",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109869",
+      "recordPath": "equipment/eaton-article-109869.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-109869.json"
+    },
+    {
+      "id": "eaton-article-109787",
+      "name": "DILMP32-10(*V50HZ) — Contactor, 4 pole, 32 A, 1 N/O, *V 50 Hz, AC operation",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109787",
+      "recordPath": "equipment/eaton-article-109787.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-109787.json"
+    },
+    {
+      "id": "eaton-article-109920",
+      "name": "DILMP160(RDC24) — Contactor, 4 pole, 160 A, RDC 24: 24 - 27 V DC, DC operation",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109920",
+      "recordPath": "equipment/eaton-article-109920.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-109920.json"
+    },
+    {
+      "id": "eaton-article-109845",
+      "name": "DILMP63(*V50HZ) — Contactor, 4 pole, 63 A, *V 50 Hz, AC operation",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109845",
+      "recordPath": "equipment/eaton-article-109845.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-109845.json"
+    },
+    {
+      "id": "eaton-article-109913",
+      "name": "DILMP160(RAC120) — Contactor, 4 pole, 160 A, RAC 120: 100 - 120 V 50/60 Hz, AC operation",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-109913",
+      "recordPath": "equipment/eaton-article-109913.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-109913.json"
+    },
+    {
+      "id": "eaton-article-110933",
+      "name": "M22-D-S-K10-BVP — Pushbutton, RMQ-Titan, flush, momentary, black, Blister pack for hanging",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-110933",
+      "recordPath": "equipment/eaton-article-110933.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-110933.json"
+    },
+    {
+      "id": "eaton-article-110934",
+      "name": "M22-D-G-K10-BVP — Pushbutton, RMQ-Titan, flush, momentary, 1 NO, green, Blister pack for hanging",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-110934",
+      "recordPath": "equipment/eaton-article-110934.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-110934.json"
+    },
+    {
+      "id": "eaton-article-110936",
+      "name": "M22-D-R-X0-K01-BVP — Pushbutton, RMQ-Titan, flush, momentary, 1 NC, red, inscribed, Blister pack for hanging",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-110936",
+      "recordPath": "equipment/eaton-article-110936.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-110936.json"
+    },
+    {
+      "id": "eaton-article-110937",
+      "name": "M22-D-G-X1-K10-BVP — Pushbutton, RMQ-Titan, flush, momentary, 1 NO, green, inscribed, Blister pack for hanging",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-110937",
+      "recordPath": "equipment/eaton-article-110937.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-110937.json"
+    },
+    {
+      "id": "eaton-article-121462",
+      "name": "M22-PVT45P — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Palm-tree shape, 45 mm, Non-illuminated, Turn-to-release function, Red, yellow, RAL 3000",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121462",
+      "recordPath": "equipment/eaton-article-121462.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-121462.json"
+    },
+    {
+      "id": "eaton-article-121464",
+      "name": "M22-PVT60P — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Palm-tree shape, 60 mm, Non-illuminated, Turn-to-release function, Red, yellow, RAL 3000",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121464",
+      "recordPath": "equipment/eaton-article-121464.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-121464.json"
+    },
+    {
+      "id": "eaton-article-121460",
+      "name": "M22-PVLT45P — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Palm-tree shape, 45 mm, Illuminated with LED element, Turn-to-release function, Red, yellow, RAL 3000",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121460",
+      "recordPath": "equipment/eaton-article-121460.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-121460.json"
+    },
+    {
+      "id": "eaton-article-121463",
+      "name": "M22-PVT45P-MPI — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Palm-tree shape, 45 mm, Non-illuminated, Turn-to-release function, Red, yellow, RAL 3000, with mechanical switch position indication",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121463",
+      "recordPath": "equipment/eaton-article-121463.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-121463.json"
+    },
+    {
+      "id": "eaton-article-121465",
+      "name": "M22-PVT60P-MPI — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Palm-tree shape, 60 mm, Non-illuminated, Turn-to-release function, Red, yellow, RAL 3000, with mechanical switch position indication",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121465",
+      "recordPath": "equipment/eaton-article-121465.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-121465.json"
+    },
+    {
+      "id": "eaton-article-121461",
+      "name": "M22-PVLT60P — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Palm-tree shape, 60 mm, Illuminated with LED element, Turn-to-release function, Red, yellow, RAL 3000",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121461",
+      "recordPath": "equipment/eaton-article-121461.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-121461.json"
+    },
+    {
+      "id": "eaton-article-121492",
+      "name": "C22S-D-G-K10 — Pushbutton, flat, momentary, 1 N/O, green, Screw connection, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121492",
+      "recordPath": "equipment/eaton-article-121492.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-121492.json"
+    },
+    {
+      "id": "eaton-article-121523",
+      "name": "C22S-DH-S-K11 — Pushbutton, high, momentary, 1 N/O, 1 N/C, black, Screw connection, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121523",
+      "recordPath": "equipment/eaton-article-121523.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-121523.json"
+    },
+    {
+      "id": "eaton-article-118911",
+      "name": "DILMP32-01(230V50HZ,240V60HZ) — Contactor, 4 pole, 32 A, 1 NC, 230 V 50 Hz, 240 V 60 Hz, AC operation",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-118911",
+      "recordPath": "equipment/eaton-article-118911.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-118911.json"
+    },
+    {
+      "id": "eaton-article-118915",
+      "name": "DILMP45-01(110V50HZ,120V60HZ) — Contactor, 4 pole, 45 A, 1 NC, 110 V 50 Hz, 120 V 60 Hz, AC operation",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-118915",
+      "recordPath": "equipment/eaton-article-118915.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-118915.json"
+    },
+    {
+      "id": "eaton-article-118916",
+      "name": "DILMP45-01(RDC24) — Contactor, 4 pole, 45 A, 1 NC, 24 V DC, DC operation",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-118916",
+      "recordPath": "equipment/eaton-article-118916.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-118916.json"
+    },
+    {
+      "id": "eaton-article-121490",
+      "name": "C22S-D-G-K11 — Pushbutton, flat, momentary, 1 N/O, 1 N/C, green, Screw connection, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121490",
+      "recordPath": "equipment/eaton-article-121490.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-121490.json"
+    },
+    {
+      "id": "eaton-article-121491",
+      "name": "C22S-D-G-K20 — Pushbutton, flat, momentary, 2 N/O, green, Screw connection, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-121491",
+      "recordPath": "equipment/eaton-article-121491.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-121491.json"
+    },
+    {
+      "id": "eaton-article-118912",
+      "name": "DILMP32-01(110V50HZ,120V60HZ) — Contactor, 4 pole, 32 A, 1 NC, 110 V 50 Hz, 120 V 60 Hz, AC operation",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-118912",
+      "recordPath": "equipment/eaton-article-118912.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-118912.json"
+    },
+    {
+      "id": "eaton-article-118913",
+      "name": "DILMP32-01(RDC24) — Contactor, 4 pole, 32 A, 1 NC, 24 V DC, DC operation",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-118913",
+      "recordPath": "equipment/eaton-article-118913.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-118913.json"
+    },
+    {
+      "id": "eaton-article-116299",
+      "name": "M22S-WRS-MS*-A21-* — Key-operated actuator, maintained, 2 positions, MS1–MS20, Key withdrawable:, I, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-116299",
+      "recordPath": "equipment/eaton-article-116299.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-116299.json"
+    },
+    {
+      "id": "eaton-article-116298",
+      "name": "M22-WRS-MS*-A21-* — Key-operated actuator, maintained, 2 positions, MS1–MS20, Key withdrawable:, I, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-116298",
+      "recordPath": "equipment/eaton-article-116298.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-116298.json"
+    },
+    {
+      "id": "eaton-article-118914",
+      "name": "DILMP45-01(230V50HZ,240V60HZ) — Contactor, 4 pole, 45 A, 1 NC, 230 V 50 Hz, 240 V 60 Hz, AC operation",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-118914",
+      "recordPath": "equipment/eaton-article-118914.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-118914.json"
+    },
+    {
+      "id": "eaton-article-132671",
+      "name": "M22-D-GR — Pushbutton, RMQ-Titan, Flat, momentary, gray, Blank, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-132671",
+      "recordPath": "equipment/eaton-article-132671.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-132671.json"
+    },
+    {
+      "id": "eaton-article-132431",
+      "name": "C22-D-G-K10 — Pushbutton, flat, momentary, 1 N/O, green, Screw connection, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-132431",
+      "recordPath": "equipment/eaton-article-132431.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-132431.json"
+    },
+    {
+      "id": "eaton-article-132469",
+      "name": "C22-D-X-K10 — Pushbutton, flat, momentary, 1 N/O, Screw connection, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-132469",
+      "recordPath": "equipment/eaton-article-132469.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-132469.json"
+    },
+    {
+      "id": "eaton-article-132620",
+      "name": "M22-D-Y-K10-BVP — Pushbutton, RMQ-Titan, flush, momentary, 1 NO, yellow, Blister pack for hanging",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-132620",
+      "recordPath": "equipment/eaton-article-132620.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-132620.json"
+    },
+    {
+      "id": "eaton-article-132605",
+      "name": "M22-DL-R-K10LED230-BVP — Illuminated pushbutton actuator, RMQ-Titan, flush, momentary, 1 NO, red, Blister pack for hanging",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-132605",
+      "recordPath": "equipment/eaton-article-132605.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-132605.json"
+    },
+    {
+      "id": "eaton-article-132619",
+      "name": "M22-D-W-K10-BVP — Pushbutton, RMQ-Titan, flush, momentary, 1 NO, white, Blister pack for hanging",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-132619",
+      "recordPath": "equipment/eaton-article-132619.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-132619.json"
+    },
+    {
+      "id": "eaton-article-132604",
+      "name": "M22-DL-W-K10LED230-BVP — Illuminated pushbutton actuator, RMQ-Titan, flush, momentary, 1 NO, white, Blister pack for hanging",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-132604",
+      "recordPath": "equipment/eaton-article-132604.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-132604.json"
+    },
+    {
+      "id": "eaton-article-132603",
+      "name": "M22-DL-G-K10LED230-BVP — Illuminated pushbutton actuator, RMQ-Titan, flush, momentary, 1 NO, green, Blister pack for hanging",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-132603",
+      "recordPath": "equipment/eaton-article-132603.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-132603.json"
+    },
+    {
+      "id": "eaton-article-132614",
+      "name": "M22-DL-B-K10LED-BVP — Illuminated pushbutton actuator, RMQ-Titan, flush, momentary, 1 NO, blue, Blister pack for hanging",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-132614",
+      "recordPath": "equipment/eaton-article-132614.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-132614.json"
+    },
+    {
+      "id": "eaton-article-136621",
+      "name": "C22-DL-G-K10-120 — Illuminated pushbutton actuator, flat, momentary, 1 N/O, green, 120 V AC, Screw connection, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-136621",
+      "recordPath": "equipment/eaton-article-136621.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-136621.json"
+    },
+    {
+      "id": "eaton-article-132621",
+      "name": "M22-D-B-K10-BVP — Pushbutton, RMQ-Titan, flush, momentary, 1 NO, blue, Blister pack for hanging",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-132621",
+      "recordPath": "equipment/eaton-article-132621.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-132621.json"
+    },
+    {
+      "id": "eaton-article-132465",
+      "name": "C22-D-X-K01 — Pushbutton, flat, momentary, 1 N/C, Screw connection, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-132465",
+      "recordPath": "equipment/eaton-article-132465.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-132465.json"
+    },
+    {
+      "id": "eaton-article-132617",
+      "name": "M22-DL-B-K10LED230-BVP — Illuminated pushbutton actuator, RMQ-Titan, flush, momentary, 1 NO, blue, LED 230 VAC, Blister pack for hanging",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-132617",
+      "recordPath": "equipment/eaton-article-132617.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-132617.json"
+    },
+    {
+      "id": "eaton-article-132672",
+      "name": "M22S-D-GR — Pushbutton, RMQ-Titan, Flat, momentary, gray, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-132672",
+      "recordPath": "equipment/eaton-article-132672.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-132672.json"
+    },
+    {
+      "id": "eaton-article-132616",
+      "name": "M22-DL-Y-K10LED230-BVP — Illuminated pushbutton actuator, RMQ-Titan, flush, momentary, 1 NO, yellow, LED 230 VAC, Blister pack for hanging",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-132616",
+      "recordPath": "equipment/eaton-article-132616.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-132616.json"
+    },
+    {
+      "id": "eaton-article-132612",
+      "name": "M22-DL-R-K01LED-BVP — Illuminated pushbutton actuator, RMQ-Titan, flush, momentary, 1 NC, red, Blister pack for hanging",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-132612",
+      "recordPath": "equipment/eaton-article-132612.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-132612.json"
+    },
+    {
+      "id": "eaton-article-132613",
+      "name": "M22-DL-Y-K10LED-BVP — Illuminated pushbutton actuator, RMQ-Titan, flush, momentary, 1 NO, yellow, Blister pack for hanging",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-132613",
+      "recordPath": "equipment/eaton-article-132613.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-132613.json"
+    },
+    {
+      "id": "eaton-article-132615",
+      "name": "M22-DL-R-K01LED230-BVP — Illuminated pushbutton actuator, RMQ-Titan, flush, momentary, 1 NC, red, LED 230 VAC, Blister pack for hanging",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-132615",
+      "recordPath": "equipment/eaton-article-132615.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-132615.json"
+    },
+    {
+      "id": "eaton-article-132618",
+      "name": "M22-D-R-K01-BVP — Pushbutton, RMQ-Titan, flush, momentary, 1 NC, red, Blister pack for hanging",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-132618",
+      "recordPath": "equipment/eaton-article-132618.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-132618.json"
+    },
+    {
+      "id": "eaton-article-152862",
+      "name": "M22-PV45P — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Palm-tree shape, 45 mm, Non-illuminated, Pull-to-release function, Red, yellow",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-152862",
+      "recordPath": "equipment/eaton-article-152862.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-152862.json"
+    },
+    {
+      "id": "eaton-article-152860",
+      "name": "M22-PVL45P — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Palm-tree shape, 45 mm, Illuminated with LED element, Pull-to-release function, Red, yellow",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-152860",
+      "recordPath": "equipment/eaton-article-152860.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-152860.json"
+    },
+    {
+      "id": "eaton-article-152863",
+      "name": "M22-PV45P-MPI — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Palm-tree shape, 45 mm, Non-illuminated, Pull-to-release function, Red, yellow, with mechanical switch position indication",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-152863",
+      "recordPath": "equipment/eaton-article-152863.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-152863.json"
+    },
+    {
+      "id": "eaton-article-153567",
+      "name": "M22-DLVHS-W-MCC — Pushbutton, RMQ-Titan, white, for padlock",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-153567",
+      "recordPath": "equipment/eaton-article-153567.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-153567.json"
+    },
+    {
+      "id": "eaton-article-152865",
+      "name": "M22-PV60P-MPI — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Palm-tree shape, 60 mm, Non-illuminated, Pull-to-release function, Red, yellow, with mechanical switch position indication",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-152865",
+      "recordPath": "equipment/eaton-article-152865.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-152865.json"
+    },
+    {
+      "id": "eaton-article-152864",
+      "name": "M22-PV60P — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Palm-tree shape, 60 mm, Non-illuminated, Pull-to-release function, Red, yellow",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-152864",
+      "recordPath": "equipment/eaton-article-152864.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-152864.json"
+    },
+    {
+      "id": "eaton-article-152861",
+      "name": "M22-PVL60P — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Palm-tree shape, 60 mm, Illuminated with LED element, Pull-to-release function, Red, yellow",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-152861",
+      "recordPath": "equipment/eaton-article-152861.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-152861.json"
+    },
+    {
+      "id": "eaton-article-158235",
+      "name": "DILMP20(120VDC) — Contactor, 4 pole, 22 A, 120 V DC, DC operation",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-158235",
+      "recordPath": "equipment/eaton-article-158235.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-158235.json"
+    },
+    {
+      "id": "eaton-article-167429",
+      "name": "M22-DL-A — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, orange, Blank, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167429",
+      "recordPath": "equipment/eaton-article-167429.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-167429.json"
+    },
+    {
+      "id": "eaton-article-167435",
+      "name": "M22-DRLH-A — Illuminated pushbutton actuator, RMQ-Titan, high, maintained, orange, Blank, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167435",
+      "recordPath": "equipment/eaton-article-167435.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-167435.json"
+    },
+    {
+      "id": "eaton-article-167431",
+      "name": "M22-DRL-A — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, orange, Blank, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167431",
+      "recordPath": "equipment/eaton-article-167431.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-167431.json"
+    },
+    {
+      "id": "eaton-article-167433",
+      "name": "M22-DLH-A — Illuminated pushbutton actuator, RMQ-Titan, Extended, momentary, orange, Blank, Bezel: titanium",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167433",
+      "recordPath": "equipment/eaton-article-167433.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-167433.json"
+    },
+    {
+      "id": "eaton-article-167512",
+      "name": "DILMP63(RAC240) — Contactor, 4 pole, 63 A, RAC 240: 190 - 240 V 50/60 Hz, AC operation",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167512",
+      "recordPath": "equipment/eaton-article-167512.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-167512.json"
+    },
+    {
+      "id": "eaton-article-171880",
+      "name": "M22-PVT-GVP50 — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Red",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-171880",
+      "recordPath": "equipment/eaton-article-171880.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-171880.json"
+    },
+    {
+      "id": "eaton-article-167430",
+      "name": "M22S-DL-A — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, orange, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167430",
+      "recordPath": "equipment/eaton-article-167430.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-167430.json"
+    },
+    {
+      "id": "eaton-article-167436",
+      "name": "M22S-DRLH-A — Illuminated pushbutton actuator, RMQ-Titan, high, maintained, orange, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167436",
+      "recordPath": "equipment/eaton-article-167436.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-167436.json"
+    },
+    {
+      "id": "eaton-article-167432",
+      "name": "M22S-DRL-A — Illuminated pushbutton actuator, RMQ-Titan, Flush, maintained, orange, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167432",
+      "recordPath": "equipment/eaton-article-167432.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-167432.json"
+    },
+    {
+      "id": "eaton-article-167513",
+      "name": "DILMP80(RAC240) — Contactor, 4 pole, 80 A, RAC 240: 190 - 240 V 50/60 Hz, AC operation",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167513",
+      "recordPath": "equipment/eaton-article-167513.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-167513.json"
+    },
+    {
+      "id": "eaton-article-167434",
+      "name": "M22S-DLH-A — Illuminated pushbutton actuator, RMQ-Titan, Extended, momentary, orange, Blank, Bezel: black",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-167434",
+      "recordPath": "equipment/eaton-article-167434.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-167434.json"
+    },
+    {
+      "id": "eaton-article-177363",
+      "name": "DE1-127D0NN-N20N — Variable speed starter, Rated operational voltage 230 V AC, 1-phase, Ie 7 A, 1.5 kW, 2 HP",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-177363",
+      "recordPath": "equipment/eaton-article-177363.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-177363.json"
+    },
+    {
+      "id": "eaton-article-177364",
+      "name": "DE1-129D6NN-N20N — Variable speed starter, Rated operational voltage 230 V AC, 1-phase, Ie 9.6 A, 2.2 kW, 3 HP",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-177364",
+      "recordPath": "equipment/eaton-article-177364.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-177364.json"
+    },
+    {
+      "id": "eaton-article-174338",
+      "name": "DE1-348D5FN-N20N — Variable speed starter, Rated operational voltage 400 V AC, 3-phase, Ie 8.5 A, 4 kW, 5 HP, Radio interference suppression filter",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174338",
+      "recordPath": "equipment/eaton-article-174338.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174338.json"
+    },
+    {
+      "id": "eaton-article-174334",
+      "name": "DE1-342D1FN-N20N — Variable speed starter, Rated operational voltage 400 V AC, 3-phase, Ie 2.1 A, 0.75 kW, 1 HP, Radio interference suppression filter",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174334",
+      "recordPath": "equipment/eaton-article-174334.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174334.json"
+    },
+    {
+      "id": "eaton-article-177360",
+      "name": "DE1-122D3NN-N20N — Variable speed starter, Rated operational voltage 230 V AC, 1-phase, Ie 2.3 A, 0.37 kW, 0.5 HP",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-177360",
+      "recordPath": "equipment/eaton-article-177360.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-177360.json"
+    },
+    {
+      "id": "eaton-article-177366",
+      "name": "DE1-342D1NN-N20N — Variable speed starter, Rated operational voltage 400 V AC, 3-phase, Ie 2.1 A, 0.75 kW, 1 HP",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-177366",
+      "recordPath": "equipment/eaton-article-177366.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-177366.json"
+    },
+    {
+      "id": "eaton-article-177367",
+      "name": "DE1-343D6NN-N20N — Variable speed starter, Rated operational voltage 400 V AC, 3-phase, Ie 3.6 A, 1.5 kW, 2 HP",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-177367",
+      "recordPath": "equipment/eaton-article-177367.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-177367.json"
+    },
+    {
+      "id": "eaton-article-174336",
+      "name": "DE1-345D0FN-N20N — Variable speed starter, Rated operational voltage 400 V AC, 3-phase, Ie 5 A, 2.2 kW, 3 HP, Radio interference suppression filter",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174336",
+      "recordPath": "equipment/eaton-article-174336.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174336.json"
+    },
+    {
+      "id": "eaton-article-174331",
+      "name": "DE1-127D0FN-N20N — Variable speed starter, Rated operational voltage 230 V AC, 1-phase, Ie 7 A, 1.5 kW, 2 HP, Radio interference suppression filter",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174331",
+      "recordPath": "equipment/eaton-article-174331.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174331.json"
+    },
+    {
+      "id": "eaton-article-177371",
+      "name": "DE1-34011NN-N20N — Variable speed starter, Rated operational voltage 400 V AC, 3-phase, Ie 11.3 A, 5.5 kW, 7.5 HP",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-177371",
+      "recordPath": "equipment/eaton-article-177371.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-177371.json"
+    },
+    {
+      "id": "eaton-article-174339",
+      "name": "DE1-34011FN-N20N — Variable speed starter, Rated operational voltage 400 V AC, 3-phase, Ie 11.3 A, 5.5 kW, 7.5 HP, Radio interference suppression filter",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174339",
+      "recordPath": "equipment/eaton-article-174339.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174339.json"
+    },
+    {
+      "id": "eaton-article-177359",
+      "name": "DE1-121D4NN-N20N — Variable speed starter, Rated operational voltage 230 V AC, 1-phase, Ie 1.4 A, 0.25 kW, 0.33 HP",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-177359",
+      "recordPath": "equipment/eaton-article-177359.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-177359.json"
+    },
+    {
+      "id": "eaton-article-174340",
+      "name": "DE1-34016FN-N20N — Variable speed starter, Rated operational voltage 400 V AC, 3-phase, Ie 16 A, 7.5 kW, 10 HP, Radio interference suppression filter",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174340",
+      "recordPath": "equipment/eaton-article-174340.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174340.json"
+    },
+    {
+      "id": "eaton-article-177362",
+      "name": "DE1-124D3NN-N20N — Variable speed starter, Rated operational voltage 230 V AC, 1-phase, Ie 4.3 A, 0.75 kW, 1 HP",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-177362",
+      "recordPath": "equipment/eaton-article-177362.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-177362.json"
+    },
+    {
+      "id": "eaton-article-177370",
+      "name": "DE1-348D5NN-N20N — Variable speed starter, Rated operational voltage 400 V AC, 3-phase, Ie 8.5 A, 4 kW, 5 HP",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-177370",
+      "recordPath": "equipment/eaton-article-177370.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-177370.json"
+    },
+    {
+      "id": "eaton-article-177368",
+      "name": "DE1-345D0NN-N20N — Variable speed starter, Rated operational voltage 400 V AC, 3-phase, Ie 5 A, 2.2 kW, 3 HP",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-177368",
+      "recordPath": "equipment/eaton-article-177368.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-177368.json"
+    },
+    {
+      "id": "eaton-article-177365",
+      "name": "DE1-341D3NN-N20N — Variable speed starter, Rated operational voltage 400 V AC, 3-phase, Ie 1.3 A, 0.37 kW, 0.5 HP",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-177365",
+      "recordPath": "equipment/eaton-article-177365.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-177365.json"
+    },
+    {
+      "id": "eaton-article-177372",
+      "name": "DE1-34016NN-N20N — Variable speed starter, Rated operational voltage 400 V AC, 3-phase, Ie 16 A, 7.5 kW, 10 HP",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-177372",
+      "recordPath": "equipment/eaton-article-177372.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-177372.json"
+    },
+    {
+      "id": "eaton-article-177361",
+      "name": "DE1-122D7NN-N20N — Variable speed starter, Rated operational voltage 230 V AC, 1-phase, Ie 2.7 A, 0.55 kW, 0.5 HP",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-177361",
+      "recordPath": "equipment/eaton-article-177361.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-177361.json"
+    },
+    {
+      "id": "eaton-article-174335",
+      "name": "DE1-343D6FN-N20N — Variable speed starter, Rated operational voltage 400 V AC, 3-phase, Ie 3.6 A, 1.5 kW, 2 HP, Radio interference suppression filter",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174335",
+      "recordPath": "equipment/eaton-article-174335.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174335.json"
+    },
+    {
+      "id": "eaton-article-174333",
+      "name": "DE1-341D3FN-N20N — Variable speed starter, Rated operational voltage 400 V AC, 3-phase, Ie 1.3 A, 0.37 kW, 0.5 HP, Radio interference suppression filter",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-174333",
+      "recordPath": "equipment/eaton-article-174333.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-174333.json"
+    },
+    {
+      "id": "eaton-article-177369",
+      "name": "DE1-346D6NN-N20N — Variable speed starter, Rated operational voltage 400 V AC, 3-phase, Ie 6.6 A, 3 kW, 3 HP",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-177369",
+      "recordPath": "equipment/eaton-article-177369.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-177369.json"
+    },
+    {
       "id": "eaton-article-174327",
       "name": "DE1-121D4FN-N20N — Variable speed starter, Rated operational voltage 230 V AC, 1-phase, Ie 1.4 A, 0.25 kW, 0.33 HP, Radio interference suppression filter",
       "manufacturer": "Eaton",
@@ -1785,1017 +2851,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188030",
       "recordPath": "equipment/eaton-article-188030.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188030.json"
-    },
-    {
-      "id": "eaton-article-187116",
-      "name": "M30C-FWLK3-G — Illuminated selector switch actuator, RMQ-Titan, With thumb-grip, momentary, 3 positions, green, Metal bezel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-187116",
-      "recordPath": "equipment/eaton-article-187116.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-187116.json"
-    },
-    {
-      "id": "eaton-article-187122",
-      "name": "M30C-FWLK-R — Illuminated selector switch actuator, RMQ-Titan, With thumb-grip, momentary, 2 positions, red, Metal bezel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-187122",
-      "recordPath": "equipment/eaton-article-187122.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-187122.json"
-    },
-    {
-      "id": "eaton-article-188080",
-      "name": "M30I-FWRLK-W — Illuminated selector switch actuator, RMQ-Titan, with thumb-grip, maintained, 2 positions, White, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188080",
-      "recordPath": "equipment/eaton-article-188080.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188080.json"
-    },
-    {
-      "id": "eaton-article-187119",
-      "name": "M30C-FWLK3-Y — Illuminated selector switch actuator, RMQ-Titan, With thumb-grip, momentary, 3 positions, yellow, Metal bezel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-187119",
-      "recordPath": "equipment/eaton-article-187119.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-187119.json"
-    },
-    {
-      "id": "eaton-article-188039",
-      "name": "M30I-FDRL-W-X1 — Illuminated pushbutton actuator, RMQ-Titan, flat, maintained, White, inscribed, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188039",
-      "recordPath": "equipment/eaton-article-188039.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188039.json"
-    },
-    {
-      "id": "eaton-article-188097",
-      "name": "M30I-FDR-B — Pushbutton, RMQ-Titan, flat, maintained, Blue, blank, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188097",
-      "recordPath": "equipment/eaton-article-188097.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188097.json"
-    },
-    {
-      "id": "eaton-article-187121",
-      "name": "M30C-FWLK-G — Illuminated selector switch actuator, RMQ-Titan, With thumb-grip, momentary, 2 positions, green, Metal bezel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-187121",
-      "recordPath": "equipment/eaton-article-187121.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-187121.json"
-    },
-    {
-      "id": "eaton-article-187108",
-      "name": "M30C-FWR3-X94 — Selector switch, RMQ-Titan, With rotary head, maintained, 3 positions, inscribed, Metal bezel, Auto 0 Man.",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-187108",
-      "recordPath": "equipment/eaton-article-187108.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-187108.json"
-    },
-    {
-      "id": "eaton-article-187113",
-      "name": "M30C-FWR-X91 — Selector switch, RMQ-Titan, With rotary head, maintained, 2 positions, inscribed, Metal bezel, AUTO HAND",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-187113",
-      "recordPath": "equipment/eaton-article-187113.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-187113.json"
-    },
-    {
-      "id": "eaton-article-188072",
-      "name": "M30I-FWRLK3-B — Illuminated selector switch actuator, RMQ-Titan, with thumb-grip, maintained, 3 positions, Blue, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188072",
-      "recordPath": "equipment/eaton-article-188072.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188072.json"
-    },
-    {
-      "id": "eaton-article-188106",
-      "name": "M30I-FD-S-X0 — Pushbutton, RMQ-Titan, flat, momentary, black, inscribed, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188106",
-      "recordPath": "equipment/eaton-article-188106.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188106.json"
-    },
-    {
-      "id": "eaton-article-188092",
-      "name": "M30I-FDR-S — Pushbutton, RMQ-Titan, flat, maintained, black, blank, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188092",
-      "recordPath": "equipment/eaton-article-188092.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188092.json"
-    },
-    {
-      "id": "eaton-article-188056",
-      "name": "M30I-FD-W-X11 — Pushbutton, RMQ-Titan, flat, momentary, White, inscribed, Front ring stainless steel, ON/OFF",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188056",
-      "recordPath": "equipment/eaton-article-188056.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188056.json"
-    },
-    {
-      "id": "eaton-article-188036",
-      "name": "M30I-FDRL-G-X1 — Illuminated pushbutton actuator, RMQ-Titan, flat, maintained, green, inscribed, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188036",
-      "recordPath": "equipment/eaton-article-188036.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188036.json"
-    },
-    {
-      "id": "eaton-article-188057",
-      "name": "M30I-FD-GR-X66 — Pushbutton, RMQ-Titan, flat, momentary, gray, inscribed, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188057",
-      "recordPath": "equipment/eaton-article-188057.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188057.json"
-    },
-    {
-      "id": "eaton-article-188031",
-      "name": "M30I-FDRL-X — Illuminated pushbutton actuator, RMQ-Titan, flat, maintained, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188031",
-      "recordPath": "equipment/eaton-article-188031.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188031.json"
-    },
-    {
-      "id": "eaton-article-188035",
-      "name": "M30I-FDL-W-X1 — Illuminated pushbutton actuator, RMQ-Titan, flat, momentary, White, inscribed 1, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188035",
-      "recordPath": "equipment/eaton-article-188035.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188035.json"
-    },
-    {
-      "id": "eaton-article-188102",
-      "name": "M30I-FDR-R-X0 — Pushbutton, RMQ-Titan, flat, maintained, red, inscribed, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188102",
-      "recordPath": "equipment/eaton-article-188102.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188102.json"
-    },
-    {
-      "id": "eaton-article-188096",
-      "name": "M30I-FDR-Y — Pushbutton, RMQ-Titan, flat, maintained, yellow, blank, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188096",
-      "recordPath": "equipment/eaton-article-188096.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188096.json"
-    },
-    {
-      "id": "eaton-article-188029",
-      "name": "M30I-FDRL-B — Illuminated pushbutton actuator, RMQ-Titan, flat, maintained, Blue, blank, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188029",
-      "recordPath": "equipment/eaton-article-188029.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188029.json"
-    },
-    {
-      "id": "eaton-article-188061",
-      "name": "M30I-FDL-Y — Illuminated pushbutton actuator, RMQ-Titan, flat, momentary, yellow, blank, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188061",
-      "recordPath": "equipment/eaton-article-188061.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188061.json"
-    },
-    {
-      "id": "eaton-article-187123",
-      "name": "M30C-FWLKV-B — Illuminated selector switch actuator, RMQ-Titan, With thumb-grip, maintained, 2 positions (V position), Blue, Metal bezel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-187123",
-      "recordPath": "equipment/eaton-article-187123.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-187123.json"
-    },
-    {
-      "id": "eaton-article-187114",
-      "name": "M30C-FWR-X92 — Selector switch, RMQ-Titan, With rotary head, maintained, 2 positions, inscribed, Metal bezel, II I",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-187114",
-      "recordPath": "equipment/eaton-article-187114.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-187114.json"
-    },
-    {
-      "id": "eaton-article-187115",
-      "name": "M30C-FWLK3-B — Illuminated selector switch actuator, RMQ-Titan, With thumb-grip, momentary, 3 positions, Blue, Metal bezel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-187115",
-      "recordPath": "equipment/eaton-article-187115.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-187115.json"
-    },
-    {
-      "id": "eaton-article-188078",
-      "name": "M30I-FWRLK-G — Illuminated selector switch actuator, RMQ-Titan, with thumb-grip, maintained, 2 positions, green, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188078",
-      "recordPath": "equipment/eaton-article-188078.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188078.json"
-    },
-    {
-      "id": "eaton-article-188076",
-      "name": "M30I-FWRLK3-Y — Illuminated selector switch actuator, RMQ-Titan, with thumb-grip, maintained, 3 positions, yellow, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188076",
-      "recordPath": "equipment/eaton-article-188076.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188076.json"
-    },
-    {
-      "id": "eaton-article-188073",
-      "name": "M30I-FWRLK3-G — Illuminated selector switch actuator, RMQ-Titan, with thumb-grip, maintained, 3 positions, green, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188073",
-      "recordPath": "equipment/eaton-article-188073.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188073.json"
-    },
-    {
-      "id": "eaton-article-188081",
-      "name": "M30I-FWRLK-Y — Illuminated selector switch actuator, RMQ-Titan, with thumb-grip, maintained, 2 positions, yellow, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188081",
-      "recordPath": "equipment/eaton-article-188081.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188081.json"
-    },
-    {
-      "id": "eaton-article-187117",
-      "name": "M30C-FWLK3-R — Illuminated selector switch actuator, RMQ-Titan, With thumb-grip, momentary, 3 positions, red, Metal bezel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-187117",
-      "recordPath": "equipment/eaton-article-187117.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-187117.json"
-    },
-    {
-      "id": "eaton-article-187112",
-      "name": "M30C-FWRK4 — Selector switch, RMQ-Titan, With thumb-grip, maintained, 4 positions, Metal bezel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-187112",
-      "recordPath": "equipment/eaton-article-187112.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-187112.json"
-    },
-    {
-      "id": "eaton-article-188074",
-      "name": "M30I-FWRLK3-R — Illuminated selector switch actuator, RMQ-Titan, with thumb-grip, maintained, 3 positions, red, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188074",
-      "recordPath": "equipment/eaton-article-188074.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188074.json"
-    },
-    {
-      "id": "eaton-article-188069",
-      "name": "M30I-FWLK-W — Illuminated selector switch actuator, RMQ-Titan, with thumb-grip, momentary, 2 positions, White, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188069",
-      "recordPath": "equipment/eaton-article-188069.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188069.json"
-    },
-    {
-      "id": "eaton-article-188077",
-      "name": "M30I-FWRLK-B — Illuminated selector switch actuator, RMQ-Titan, with thumb-grip, maintained, 2 positions, Blue, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188077",
-      "recordPath": "equipment/eaton-article-188077.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188077.json"
-    },
-    {
-      "id": "eaton-article-188093",
-      "name": "M30I-FDR-W — Pushbutton, RMQ-Titan, flat, maintained, White, blank, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188093",
-      "recordPath": "equipment/eaton-article-188093.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188093.json"
-    },
-    {
-      "id": "eaton-article-188059",
-      "name": "M30I-FDL-R — Illuminated pushbutton actuator, RMQ-Titan, flat, momentary, red, blank, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188059",
-      "recordPath": "equipment/eaton-article-188059.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188059.json"
-    },
-    {
-      "id": "eaton-article-188055",
-      "name": "M30I-FD-W-X1 — Pushbutton, RMQ-Titan, flat, momentary, White, inscribed 1, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188055",
-      "recordPath": "equipment/eaton-article-188055.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188055.json"
-    },
-    {
-      "id": "eaton-article-188041",
-      "name": "M30I-FDL-W-X100 — Illuminated pushbutton actuator, RMQ-Titan, flat, momentary, White, inscribed, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188041",
-      "recordPath": "equipment/eaton-article-188041.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188041.json"
-    },
-    {
-      "id": "eaton-article-188091",
-      "name": "M30I-FD-GR — Pushbutton, RMQ-Titan, flat, momentary, gray, blank, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188091",
-      "recordPath": "equipment/eaton-article-188091.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188091.json"
-    },
-    {
-      "id": "eaton-article-188064",
-      "name": "M30I-FDL-X — Illuminated pushbutton actuator, RMQ-Titan, flat, momentary, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188064",
-      "recordPath": "equipment/eaton-article-188064.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188064.json"
-    },
-    {
-      "id": "eaton-article-188027",
-      "name": "M30I-FDRL-G — Illuminated pushbutton actuator, RMQ-Titan, flat, maintained, green, blank, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188027",
-      "recordPath": "equipment/eaton-article-188027.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188027.json"
-    },
-    {
-      "id": "eaton-article-188034",
-      "name": "M30I-FDL-W-X0 — Illuminated pushbutton actuator, RMQ-Titan, flat, momentary, White, inscribed 0, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188034",
-      "recordPath": "equipment/eaton-article-188034.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188034.json"
-    },
-    {
-      "id": "eaton-article-188060",
-      "name": "M30I-FDL-G — Illuminated pushbutton actuator, RMQ-Titan, flat, momentary, green, blank, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188060",
-      "recordPath": "equipment/eaton-article-188060.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188060.json"
-    },
-    {
-      "id": "eaton-article-188191",
-      "name": "M30I-FWR-X92 — Selector switch, RMQ-Titan, with rotary head, maintained, 2 positions, inscribed, Front ring stainless steel, II I",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188191",
-      "recordPath": "equipment/eaton-article-188191.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188191.json"
-    },
-    {
-      "id": "eaton-article-188152",
-      "name": "M30I-FWRS-MS*-A21-* — Key-operated actuator, Flat Front, maintained, 2 positions, MS1–MS20, Key withdrawable:, I, Bezel: stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188152",
-      "recordPath": "equipment/eaton-article-188152.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188152.json"
-    },
-    {
-      "id": "eaton-article-188194",
-      "name": "M30I-FWLK3-R — Illuminated selector switch actuator, RMQ-Titan, with thumb-grip, momentary, 3 positions, red, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188194",
-      "recordPath": "equipment/eaton-article-188194.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188194.json"
-    },
-    {
-      "id": "eaton-article-188183",
-      "name": "M30I-FWR3-* — Selector switch, RMQ-Titan, with rotary head, maintained, 3 positions, individual facility for inscription, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188183",
-      "recordPath": "equipment/eaton-article-188183.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188183.json"
-    },
-    {
-      "id": "eaton-article-188200",
-      "name": "M30I-FWLKV-B — Illuminated selector switch actuator, RMQ-Titan, with thumb-grip, maintained, 2 positions (V position), Blue, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188200",
-      "recordPath": "equipment/eaton-article-188200.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188200.json"
-    },
-    {
-      "id": "eaton-article-188202",
-      "name": "M30I-FWLKV-R — Illuminated selector switch actuator, RMQ-Titan, with thumb-grip, maintained, 2 positions (V position), red, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188202",
-      "recordPath": "equipment/eaton-article-188202.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188202.json"
-    },
-    {
-      "id": "eaton-article-188196",
-      "name": "M30I-FWLK3-Y — Illuminated selector switch actuator, RMQ-Titan, with thumb-grip, momentary, 3 positions, yellow, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188196",
-      "recordPath": "equipment/eaton-article-188196.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188196.json"
-    },
-    {
-      "id": "eaton-article-188138",
-      "name": "M30I-FWR4 — Selector switch, RMQ-Titan, with rotary head, maintained, 4 positions, inscribed, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188138",
-      "recordPath": "equipment/eaton-article-188138.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188138.json"
-    },
-    {
-      "id": "eaton-article-188193",
-      "name": "M30I-FWLK3-G — Illuminated selector switch actuator, RMQ-Titan, with thumb-grip, momentary, 3 positions, green, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188193",
-      "recordPath": "equipment/eaton-article-188193.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188193.json"
-    },
-    {
-      "id": "eaton-article-188188",
-      "name": "M30I-FWRK3-* — Selector switch, RMQ-Titan, with thumb-grip, maintained, 3 positions, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188188",
-      "recordPath": "equipment/eaton-article-188188.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188188.json"
-    },
-    {
-      "id": "eaton-article-188201",
-      "name": "M30I-FWLKV-G — Illuminated selector switch actuator, RMQ-Titan, with thumb-grip, maintained, 2 positions (V position), green, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188201",
-      "recordPath": "equipment/eaton-article-188201.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188201.json"
-    },
-    {
-      "id": "eaton-article-188187",
-      "name": "M30I-FWRK3 — Selector switch, RMQ-Titan, with thumb-grip, maintained, 3 positions, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188187",
-      "recordPath": "equipment/eaton-article-188187.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188187.json"
-    },
-    {
-      "id": "eaton-article-188199",
-      "name": "M30I-FWLK-R — Illuminated selector switch actuator, RMQ-Titan, with thumb-grip, momentary, 2 positions, red, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188199",
-      "recordPath": "equipment/eaton-article-188199.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188199.json"
-    },
-    {
-      "id": "eaton-article-188184",
-      "name": "M30I-FWR3-X7 — Selector switch, RMQ-Titan, with thumb-grip, maintained, 3 positions, Front ring stainless steel, arrow up",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188184",
-      "recordPath": "equipment/eaton-article-188184.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188184.json"
-    },
-    {
-      "id": "eaton-article-188195",
-      "name": "M30I-FWLK3-W — Illuminated selector switch actuator, RMQ-Titan, with thumb-grip, momentary, 3 positions, White, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188195",
-      "recordPath": "equipment/eaton-article-188195.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188195.json"
-    },
-    {
-      "id": "eaton-article-188197",
-      "name": "M30I-FWLK-B — Illuminated selector switch actuator, RMQ-Titan, with thumb-grip, momentary, 2 positions, Blue, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188197",
-      "recordPath": "equipment/eaton-article-188197.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188197.json"
-    },
-    {
-      "id": "eaton-article-188179",
-      "name": "M30I-FWKV — Selector switch, RMQ-Titan, with thumb-grip, maintained, 2 positions (V position), Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188179",
-      "recordPath": "equipment/eaton-article-188179.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188179.json"
-    },
-    {
-      "id": "eaton-article-188185",
-      "name": "M30I-FWR3-X94 — Selector switch, RMQ-Titan, with rotary head, maintained, 3 positions, inscribed, Front ring stainless steel, Auto 0 Man.",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188185",
-      "recordPath": "equipment/eaton-article-188185.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188185.json"
-    },
-    {
-      "id": "eaton-article-188182",
-      "name": "M30I-FWR-* — Selector switch, RMQ-Titan, with rotary head, maintained, 2 positions, individual facility for inscription, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188182",
-      "recordPath": "equipment/eaton-article-188182.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188182.json"
-    },
-    {
-      "id": "eaton-article-188190",
-      "name": "M30I-FWR-X91 — Selector switch, RMQ-Titan, with rotary head, maintained, 2 positions, inscribed, Front ring stainless steel, AUTO HAND",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188190",
-      "recordPath": "equipment/eaton-article-188190.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188190.json"
-    },
-    {
-      "id": "eaton-article-188137",
-      "name": "M30I-FWR3 — Selector switch, RMQ-Titan, with rotary head, maintained, 3 positions, inscribed, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188137",
-      "recordPath": "equipment/eaton-article-188137.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188137.json"
-    },
-    {
-      "id": "eaton-article-188181",
-      "name": "M30I-FWK3 — Selector switch, RMQ-Titan, with thumb-grip, momentary, 3 positions, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188181",
-      "recordPath": "equipment/eaton-article-188181.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188181.json"
-    },
-    {
-      "id": "eaton-article-188192",
-      "name": "M30I-FWLK3-B — Illuminated selector switch actuator, RMQ-Titan, with thumb-grip, momentary, 3 positions, Blue, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188192",
-      "recordPath": "equipment/eaton-article-188192.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188192.json"
-    },
-    {
-      "id": "eaton-article-188186",
-      "name": "M30I-FWRK — Selector switch, RMQ-Titan, with thumb-grip, maintained, 2 positions, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188186",
-      "recordPath": "equipment/eaton-article-188186.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188186.json"
-    },
-    {
-      "id": "eaton-article-188180",
-      "name": "M30I-FWK — Selector switch, RMQ-Titan, with thumb-grip, momentary, 2 positions, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188180",
-      "recordPath": "equipment/eaton-article-188180.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188180.json"
-    },
-    {
-      "id": "eaton-article-188198",
-      "name": "M30I-FWLK-G — Illuminated selector switch actuator, RMQ-Titan, with thumb-grip, momentary, 2 positions, green, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188198",
-      "recordPath": "equipment/eaton-article-188198.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188198.json"
-    },
-    {
-      "id": "eaton-article-188189",
-      "name": "M30I-FWRK4 — Selector switch, RMQ-Titan, with thumb-grip, maintained, 4 positions, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-188189",
-      "recordPath": "equipment/eaton-article-188189.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-188189.json"
-    },
-    {
-      "id": "eaton-article-191975",
-      "name": "M22-PVT45P-GVP — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Palm shape, 45 mm, Non-illuminated, Turn-to-release function, Red, yellow, RAL 3000, big pack",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-191975",
-      "recordPath": "equipment/eaton-article-191975.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-191975.json"
-    },
-    {
-      "id": "eaton-article-191976",
-      "name": "M22-PVT45P-MPI-GVP — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Palm shape, 45 mm, Non-illuminated, Turn-to-release function, Red, yellow, RAL 3000, with mechanical switch position indication, big pack",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-191976",
-      "recordPath": "equipment/eaton-article-191976.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-191976.json"
-    },
-    {
-      "id": "eaton-article-191943",
-      "name": "DILMP32-01(24V50/60HZ) — Contactor, 4 pole, 32 A, 1 NC, 24 V 50/60 Hz, AC operation",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-191943",
-      "recordPath": "equipment/eaton-article-191943.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-191943.json"
-    },
-    {
-      "id": "eaton-article-197009",
-      "name": "M22-DL-B-SP — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, Sealed and undetachable pushbutton pressel, Blue, Blank, Bezel: titanium",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197009",
-      "recordPath": "equipment/eaton-article-197009.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-197009.json"
-    },
-    {
-      "id": "eaton-article-197008",
-      "name": "M22-DL-G-SP — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, Sealed and undetachable pushbutton pressel, green, Blank, Bezel: titanium",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197008",
-      "recordPath": "equipment/eaton-article-197008.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-197008.json"
-    },
-    {
-      "id": "eaton-article-197013",
-      "name": "M30I-FDL-G-SP — Illuminated pushbutton actuator, RMQ-Titan, flat, momentary, green, blank, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197013",
-      "recordPath": "equipment/eaton-article-197013.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-197013.json"
-    },
-    {
-      "id": "eaton-article-197014",
-      "name": "M30I-FDL-B-SP — Illuminated pushbutton actuator, RMQ-Titan, flat, momentary, Blue, blank, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197014",
-      "recordPath": "equipment/eaton-article-197014.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-197014.json"
-    },
-    {
-      "id": "eaton-article-197015",
-      "name": "M30I-FDL-Y-SP — Illuminated pushbutton actuator, RMQ-Titan, flat, momentary, yellow, blank, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197015",
-      "recordPath": "equipment/eaton-article-197015.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-197015.json"
-    },
-    {
-      "id": "eaton-article-197007",
-      "name": "M22-DL-R-SP — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, Sealed and undetachable pushbutton pressel, red, Blank, Bezel: titanium",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197007",
-      "recordPath": "equipment/eaton-article-197007.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-197007.json"
-    },
-    {
-      "id": "eaton-article-197006",
-      "name": "M22-DL-W-SP — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, Sealed and undetachable pushbutton pressel, White, Blank, Bezel: titanium",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197006",
-      "recordPath": "equipment/eaton-article-197006.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-197006.json"
-    },
-    {
-      "id": "eaton-article-197012",
-      "name": "M30I-FDL-R-SP — Illuminated pushbutton actuator, RMQ-Titan, flat, momentary, red, blank, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197012",
-      "recordPath": "equipment/eaton-article-197012.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-197012.json"
-    },
-    {
-      "id": "eaton-article-197011",
-      "name": "M30I-FDL-W-SP — Illuminated pushbutton actuator, RMQ-Titan, flat, momentary, White, blank, Front ring stainless steel",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197011",
-      "recordPath": "equipment/eaton-article-197011.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-197011.json"
-    },
-    {
-      "id": "eaton-article-197010",
-      "name": "M22-DL-Y-SP — Illuminated pushbutton actuator, RMQ-Titan, Flush, momentary, Sealed and undetachable pushbutton pressel, yellow, Blank, Bezel: titanium",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197010",
-      "recordPath": "equipment/eaton-article-197010.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-197010.json"
-    },
-    {
-      "id": "eaton-article-197536",
-      "name": "M22-PVT30 — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Mushroom-shaped, 30 mm, Non-illuminated, Turn-to-release function, Red, yellow",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197536",
-      "recordPath": "equipment/eaton-article-197536.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-197536.json"
-    },
-    {
-      "id": "eaton-article-197543",
-      "name": "M30-PV30 — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Mushroom-shaped, Pull-to-release function",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197543",
-      "recordPath": "equipment/eaton-article-197543.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-197543.json"
-    },
-    {
-      "id": "eaton-article-197544",
-      "name": "M30-PVT30 — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Mushroom-shaped, Turn-to-release function",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197544",
-      "recordPath": "equipment/eaton-article-197544.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-197544.json"
-    },
-    {
-      "id": "eaton-article-197639",
-      "name": "M22-FI2-* — Surface mounting enclosure, RAL 7035, Individually markable with pushbutton configurator, Number of locations: 2, Cable entry: rear: 1 x M20, lateral: 2 x M20 (1 x each side)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197639",
-      "recordPath": "equipment/eaton-article-197639.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-197639.json"
-    },
-    {
-      "id": "eaton-article-197632",
-      "name": "M22-IY1-* — Surface-mounting enclosure, RAL 1004, Individually markable with pushbutton configurator, Number of locations: 1, Cable entry: rear: 2 x M16, at top: 1 x M20, lateral: 2 x M20/M25 (1 x each side)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197632",
-      "recordPath": "equipment/eaton-article-197632.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-197632.json"
-    },
-    {
-      "id": "eaton-article-197633",
-      "name": "M22-I2-* — Surface-mounting enclosure, RAL 7035, Individually markable with pushbutton configurator, Number of locations: 2, Cable entry: rear: 2 x M20, at top: 1 x M20, lateral: 2 x M20/M25 (1 x each side)",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197633",
-      "recordPath": "equipment/eaton-article-197633.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-197633.json"
-    },
-    {
-      "id": "eaton-article-197645",
-      "name": "M30-FI4-* — Surface mounting enclosure, Insulated material, With high-grade steel screws, Individually markable with pushbutton configurator",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197645",
-      "recordPath": "equipment/eaton-article-197645.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-197645.json"
-    },
-    {
-      "id": "eaton-article-197546",
-      "name": "M30-PVLT30 — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Mushroom-shaped, Turn-to-release function",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197546",
-      "recordPath": "equipment/eaton-article-197546.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-197546.json"
-    },
-    {
-      "id": "eaton-article-197535",
-      "name": "M22-PV30 — Emergency stop/emergency switching off pushbutton, RMQ-Titan, Mushroom-shaped, 30 mm, Non-illuminated, Pull-to-release function, Red, yellow",
-      "manufacturer": "Eaton",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-197535",
-      "recordPath": "equipment/eaton-article-197535.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-197535.json"
     }
   ]
 }

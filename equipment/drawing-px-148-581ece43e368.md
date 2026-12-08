@@ -26,42 +26,35 @@ The verified native member is Other PLC Products/Protos X IO/PX-148.dwg. Its ide
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An input module brings measurements or on/off signals from equipment into a controller so its program can respond.
 
-For example, in a pump panel collecting status from level and position switches, use the PX-148 reference to coordinate field-input terminals, identification labels and module replacement. Show the neighbouring equipment and the connection route so the installer can understand the intended arrangement.
+pxio.zip is the original AutomationDirect archive. Open Other PLC Products/Protos X IO/PX-148.dwg inside it to insert the supplied editable drawing into your layout.
 
-The verified native member is Other PLC Products/Protos X IO/PX-148.dwg. Its identity was checked against the acquired manufacturer archive. Coordinate the field-I/O assembly and its cable approach, then map the selected hardware to the control drawing. The drawing is a mechanical coordination reference, not a circuit design or certification record.
+pxio.zip is the original AutomationDirect archive. Open Other PLC Products/Protos X IO/PX-148.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that the project schedule calls for PX-148 or an explicitly documented associated drawing identity.
-- Coordinate the field-I/O assembly and its cable approach, then map the selected hardware to the control drawing.
-- Check the units and drawing revision before measuring or inserting geometry into a project.
-- Map the shown hardware to the intended station position, terminal approach and control drawing; reserve access to ports and removable terminals.
-- Verify ratings, compatible accessories and installation clearances using the manufacturer documentation for the exact device.
+- Match AutomationDirect PX-148 digital input module and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the PX-148 reference verify?
+### Which original files are supplied for PX-148 digital input module?
 
-It verifies the acquired native drawing identity and its place in the official Protos X field-I/O hardware source collection. The source member and checksums identify the reviewed file; they do not establish the selected device rating or current revision.
+1 inspected original for AutomationDirect PX-148 digital input module: pxio.zip (ZIP).
 
-### How should I use the original file?
+### Where did these AutomationDirect files come from?
 
-Download the unchanged manufacturer archive from the official route and locate Other PLC Products/Protos X IO/PX-148.dwg. Check the drawing units and revision before using its geometry in the project.
-
-### Can grouped drawing identities replace one another electrically?
-
-No. Mechanical drawing grouping only avoids separate pages for matching geometry, views or voltage aliases. Confirm exact electrical function, connection arrangement and manufacturer compatibility separately.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The verified native member is Other PLC Products/Protos X IO/PX-148.dwg. Its identity was checked against the acquired manufacturer archive. Coordinate the field-I/O assembly and its cable approach, then map the selected hardware to the control drawing. The drawing is a mechanical coordination reference, not a circuit design or certification record.
+pxio.zip is the original AutomationDirect archive. Open Other PLC Products/Protos X IO/PX-148.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -79,22 +72,12 @@ The verified native member is Other PLC Products/Protos X IO/PX-148.dwg. Its ide
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Other PLC Products/Protos X IO/PX-148.dwg
-
-- Format: DWG
-- Original bytes: 234450
-- Original SHA-256: 18694a7d5c9c75307a6883a134984f180f9876327d9f9f70e7c166da28adc73c
-- Containing archive SHA-256: ecfac391a72e937ec5e91a111454d6f36c1427e88d7b1c345c9de8c0315f040f
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/pxio.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-px-148-581ece43e368)
 
 - pxio.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

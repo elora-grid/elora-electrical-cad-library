@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-In a substation marshalling cabinet, the enclosure houses terminals and interfaces between switchyard cables and control-building wiring.
+Use 1046410000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1046410000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 1046410000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1046410000.stp. 1046410000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1046410000\_back.DXF, 1046410000\_bottom.DXF, 1046410000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to AP MCZ1.5 SW 1683 — Enclosure side part / End plate (Small housing) Width: 1.5 , IP20 in installed state, PA 66/6, black before placing it. 1046410000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1046410000\_back.DWG, 1046410000\_bottom.DWG, 1046410000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to AP MCZ1.5 SW 1683 — Enclosure side part / End plate (Small housing) Width: 1.5 , IP20 in installed state, PA 66/6, black before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1046410000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for AP MCZ1.5 SW 1683 — Enclosure side part / End plate (Small housing) Width: 1.5 , IP20 in installed state, PA 66/6, black?
+
+3 inspected originals for Weidmüller AP MCZ1.5 SW 1683 — Enclosure side part / End plate (Small housing) Width: 1.5 , IP20 in installed state, PA 66/6, black: 1046410000.stp (STEP); 1046410000\_DXF.zip (ZIP); 1046410000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/ap-mcz1-5-sw-1683/p/1046410000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/ap-mcz1-5-sw-1683/p/1046410000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1046410000. The files above belong to Weidmüller's AP MCZ1.5 SW 1683 — Enclosure side part / End plate (Small housing) Width: 1.5 , IP20 in installed state, PA 66/6, black resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 1046410000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1046410000.stp. 1046410000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1046410000\_back.DXF, 1046410000\_bottom.DXF, 1046410000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to AP MCZ1.5 SW 1683 — Enclosure side part / End plate (Small housing) Width: 1.5 , IP20 in installed state, PA 66/6, black before placing it. 1046410000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1046410000\_back.DWG, 1046410000\_bottom.DWG, 1046410000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to AP MCZ1.5 SW 1683 — Enclosure side part / End plate (Small housing) Width: 1.5 , IP20 in installed state, PA 66/6, black before placing it.
 
 ## Preview
 
-![Weidmüller AP MCZ1.5 SW 1683 — Enclosure side part / End plate (Small housing) Width: 1.5 , IP20 in installed state, PA 66/6, black: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1046410000/native-22b54687d3c5e83f5f90f544-zip?asset=660e13db6d60c5cf0f82712991fe48001542909b981b8a85940d05f58262b9bd)
+![Weidmüller AP MCZ1.5 SW 1683 — Enclosure side part / End plate (Small housing) Width: 1.5 , IP20 in installed state, PA 66/6, black: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f4/f432c10f81662b3a7ada77ad42fd4f117eecc1be2c49ffa68412876ea64c289e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1046410000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -78,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 - 1046410000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1046410000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1046410000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

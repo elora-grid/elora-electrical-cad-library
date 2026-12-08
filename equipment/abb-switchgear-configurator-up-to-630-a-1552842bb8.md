@@ -30,40 +30,44 @@ Manufacturer reference 9AKK105713A7750 identifies this switchboard or switchgear
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK105713A7750 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7750&LanguageCode=pl&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7750&LanguageCode=pl&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Switchgear Configurator up to 630 A reference
+## What the equipment does
 
-ABB Switchgear Configurator up to 630 A: switchboard or switchgear reference for panel arrangement and interfaces to adjacent equipment. Manufacturer reference 9AKK105713A7750.
+Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-Use ABB\_Konfiguracja\_rozdzielnic\_do\_630A\_v2015.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use ABB\_Konfiguracja\_rozdzielnic\_do\_630A\_v2015.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use ABB\_Konfiguracja\_rozdzielnic\_do\_630A\_v2015.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use ABB\_Konfiguracja\_rozdzielnic\_do\_630A\_v2015.dwg (revision A) to insert the supplied editable drawing into your layout. Use ABB\_Konfiguracja\_rozdzielnic\_do\_630A\_v2015.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- Check enclosure arrangement, incoming connection position and the view used for the adjoining section. A single module drawing does not establish the dimensions or fault rating of an assembled board.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Switchgear Configurator up to 630 A reference for?
+- Match ABB Switchgear Configurator up to 630 A and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: ABB\_Konfiguracja\_rozdzielnic\_do\_630A\_v2015.dwg — A; ABB\_Konfiguracja\_rozdzielnic\_do\_630A\_v2015.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this switchboard or switchgear reference for panel arrangement and interfaces to adjacent equipment. Check enclosure arrangement, incoming connection position and the view used for the adjoining section. A single module drawing does not establish the dimensions or fault rating of an assembled board.
+### Which original files are supplied for Switchgear Configurator up to 630 A?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB Switchgear Configurator up to 630 A: ABB\_Konfiguracja\_rozdzielnic\_do\_630A\_v2015.dwg (DWG); ABB\_Konfiguracja\_rozdzielnic\_do\_630A\_v2015.dxf (DXF).
 
-ABB reference 9AKK105713A7750. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7750&LanguageCode=pl&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7750&LanguageCode=pl&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK105713A7750&LanguageCode=pl&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use ABB\_Konfiguracja\_rozdzielnic\_do\_630A\_v2015.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use ABB\_Konfiguracja\_rozdzielnic\_do\_630A\_v2015.dwg (revision A) to insert the supplied editable drawing into your layout. Use ABB\_Konfiguracja\_rozdzielnic\_do\_630A\_v2015.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB Switchgear Configurator up to 630 A: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-switchgear-configurator-up-to-630-a-1552842bb8/042190a4e52b957db581?asset=042190a4e52b957db581a375076199672a436e9b82253e5266b26705fdfbcc85)
+![ABB Switchgear Configurator up to 630 A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ea/ea166c1eab7b2c55ed3cc9406586ec55b52e0e9107323dfe52568cae4c327e75.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-switchgear-configurator-up-to-630-a-1552842bb8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - ABB\_Konfiguracja\_rozdzielnic\_do\_630A\_v2015.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - ABB\_Konfiguracja\_rozdzielnic\_do\_630A\_v2015.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

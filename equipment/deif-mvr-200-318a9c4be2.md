@@ -32,7 +32,7 @@ Manufacturer reference mvr-m257-data-sheet-4921240673-br.pdf; option-d-arc-prote
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -41,30 +41,33 @@ Manufacturer reference mvr-m257-data-sheet-4921240673-br.pdf; option-d-arc-prote
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
 - Manufacturer reference: mvr-m257-data-sheet-4921240673-br.pdf; option-d-arc-protection-4189341408-uk.pdf; mvr-21x-3d-step-file.stp; mvr-21x-2d-cad-drawing.dwg; mvr-200-series-autocad-dimensions-and-faceplates.zip ([source](https://www.deif.com/documentation/mvr-m2xx/))
 
-## Using the MVR-200 reference
+## What the equipment does
 
-DEIF MVR-200: control-equipment reference for control-panel arrangement. Manufacturer reference mvr-m257-data-sheet-4921240673-br.pdf; option-d-arc-protection-4189341408-uk.pdf; mvr-21x-3d-step-file.stp.
+An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-Use mvr-m257-data-sheet-4921240673-br.pdf to read the original manufacturer sheet and its annotations.
+Use mvr-m257-data-sheet-4921240673-br.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-Use mvr-m257-data-sheet-4921240673-br.pdf to read the original manufacturer sheet and its annotations. Use option-d-arc-protection-4189341408-uk.pdf to read the original manufacturer sheet and its annotations. Start with page 2, 13, 14 for the dimension or mounting references identified in the document. Use mvr-21x-3d-step-file.stp for the supplied solid assembly in your 3D layout. Use mvr-21x-2d-cad-drawing.dwg for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. mvr-200-series-autocad-dimensions-and-faceplates.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. Use mvr-21x-3d-step-file.stp for the supplied solid assembly in your 3D layout. Match the MVR-M2xx configuration named by DEIF.
+Use mvr-m257-data-sheet-4921240673-br.pdf to read the original sheet, including its annotations and any marked dimensions. Use option-d-arc-protection-4189341408-uk.pdf to read the original sheet, including its annotations and any marked dimensions. Use mvr-21x-3d-step-file.stp to place the original solid geometry in your 3D assembly. Use mvr-21x-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout. mvr-200-series-autocad-dimensions-and-faceplates.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to MVR-200 before placing it.
 
-- Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
-- This page groups 2 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the MVR-200 reference for?
+- Match DEIF MVR-200 and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-Use this control-equipment reference for control-panel arrangement. Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
+### Which original files are supplied for MVR-200?
 
-### Which manufacturer reference identifies this drawing?
+5 inspected originals for DEIF MVR-200: mvr-m257-data-sheet-4921240673-br.pdf (PDF); option-d-arc-protection-4189341408-uk.pdf (PDF); mvr-21x-3d-step-file.stp (STEP); mvr-21x-2d-cad-drawing.dwg (DWG); mvr-200-series-autocad-dimensions-and-faceplates.zip (ZIP).
 
-DEIF reference mvr-m257-data-sheet-4921240673-br.pdf; option-d-arc-protection-4189341408-uk.pdf; mvr-21x-3d-step-file.stp. The file list retains the original source and recorded revision.
+### Where did these DEIF files come from?
 
-- [DEIF source](https://www.deif.com/documentation/mvr-200/)
+DEIF supplied the original files through https://www.deif.com/documentation/mvr-200/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [DEIF official source](https://www.deif.com/documentation/mvr-200/)
 
 ## Choosing a file
 
-Use mvr-m257-data-sheet-4921240673-br.pdf to read the original manufacturer sheet and its annotations. Use option-d-arc-protection-4189341408-uk.pdf to read the original manufacturer sheet and its annotations. Start with page 2, 13, 14 for the dimension or mounting references identified in the document. Use mvr-21x-3d-step-file.stp for the supplied solid assembly in your 3D layout. Use mvr-21x-2d-cad-drawing.dwg for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. mvr-200-series-autocad-dimensions-and-faceplates.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. Use mvr-21x-3d-step-file.stp for the supplied solid assembly in your 3D layout. Match the MVR-M2xx configuration named by DEIF.
+Use mvr-m257-data-sheet-4921240673-br.pdf to read the original sheet, including its annotations and any marked dimensions. Use option-d-arc-protection-4189341408-uk.pdf to read the original sheet, including its annotations and any marked dimensions. Use mvr-21x-3d-step-file.stp to place the original solid geometry in your 3D assembly. Use mvr-21x-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout. mvr-200-series-autocad-dimensions-and-faceplates.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to MVR-200 before placing it.
 
 ## Equipment references and drawing guides
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 - mvr-21x-3d-step-file.stp: public (official\_source); delivered format STEP, contained formats STEP.
 - mvr-21x-2d-cad-drawing.dwg: public (official\_source); delivered format DWG, contained formats DWG.
 - mvr-200-series-autocad-dimensions-and-faceplates.zip: public (official\_source); delivered format ZIP, contained formats not recorded.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,41 +30,44 @@ The supplied configuration is “OH\_330”. Keep those frame, mounting and acce
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: OH\_330J\_PALIKKA.IGS ([source](https://search.abb.com/library/Download.aspx?DocumentID=OH_330J_PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OH_330J_PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OH\_330 reference
+## What the equipment does
 
-ABB OH\_330: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OH\_330J\_PALIKKA.IGS.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-OH\_330J\_palikka.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OH\_330J\_palikka.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-OH\_330J\_palikka.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OH\_330J\_palikka.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OH\_330”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OH\_330 reference for?
+- Match ABB OH\_330 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OH\_330J\_palikka.igs — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OH\_330”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OH\_330?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OH\_330: OH\_330J\_palikka.igs (IGS).
 
-ABB reference OH\_330J\_PALIKKA.IGS. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OH_330J_PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OH\_330J\_PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OH_330J_PALIKKA.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-OH\_330J\_palikka.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OH\_330J\_palikka.igs (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OH\_330: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-oh-330-igs-file-df9747304f/b4d07956bb340ca3bfc8?asset=b4d07956bb340ca3bfc82fc6de6c9f5daf80d3f7f405d589a095575b681c0375&view=thumb&v=3f478be423aef4e7)
+![ABB OH\_330: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b1/b13e64e81fc007cf5bfb5ea541a578a1117ac070ccfd2103ba8842fb1f5f47bb.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-oh-330-igs-file-df9747304f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-oh-330-igs-file-df9747304f)
 
 - OH\_330J\_palikka.igs: public (public\_original); delivered format IGS, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

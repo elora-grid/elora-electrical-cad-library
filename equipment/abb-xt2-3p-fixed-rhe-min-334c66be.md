@@ -30,7 +30,7 @@ Original STEP 3D geometry for XT2 3p FIXED RHE MIN; ABB document 1SDH001295R0185
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for XT2 3p FIXED RHE MIN; ABB document 1SDH001295R0185
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-When coordinating XT2 3p FIXED RHE MIN in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 71.0 × 136.3 × 75.8 mm along its own X, Y and Z axes.
+Use 1SDH001295R0185\_1PA\_001\_00\_XT2\_3P\_FIXED\_RHE\_MIN.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001295R0185\_1PA\_001\_00\_XT2\_3P\_FIXED\_RHE\_MIN.stp for XT2 3p FIXED RHE MIN. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001295R0185 revision A when checking a replacement.
+Use 1SDH001295R0185\_1PA\_001\_00\_XT2\_3P\_FIXED\_RHE\_MIN.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0185\_1PA\_001\_00\_XT2\_3P\_FIXED\_RHE\_MIN.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “XT2 3p FIXED RHE MIN”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH001295R0185, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 71.0 × 136.3 × 75.8 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB XT2 3p FIXED RHE MIN and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001295R0185\_1PA\_001\_00\_XT2\_3P\_FIXED\_RHE\_MIN.stp — A; 1SDH001295R0185\_1PA\_001\_00\_XT2\_3P\_FIXED\_RHE\_MIN.dxf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies XT2 3p FIXED RHE MIN?
+### Which original files are supplied for XT2 3p FIXED RHE MIN?
 
-The acquired file is 1SDH001295R0185\_1PA\_001\_00\_XT2\_3P\_FIXED\_RHE\_MIN.stp, document 1SDH001295R0185, revision A. The manufacturer source and pinned original link appear below.
+2 inspected originals for ABB XT2 3p FIXED RHE MIN: 1SDH001295R0185\_1PA\_001\_00\_XT2\_3P\_FIXED\_RHE\_MIN.stp (STEP); 1SDH001295R0185\_1PA\_001\_00\_XT2\_3P\_FIXED\_RHE\_MIN.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 71.0 × 136.3 × 75.8 mm along its own X, Y and Z axes. Use the installation requirements for XT2 3p FIXED RHE MIN and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0185&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0185&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001295R0185\_1PA\_001\_00\_XT2\_3P\_FIXED\_RHE\_MIN.stp for XT2 3p FIXED RHE MIN. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001295R0185 revision A when checking a replacement.
+Use 1SDH001295R0185\_1PA\_001\_00\_XT2\_3P\_FIXED\_RHE\_MIN.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0185\_1PA\_001\_00\_XT2\_3P\_FIXED\_RHE\_MIN.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT2 3p FIXED RHE MIN: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt2-3p-fixed-rhe-min-334c66be/original?asset=fb6d3d23d8728666e85f0be02a6a873689e52353cb58347f6ac6c36d4cb32fe3&view=thumb&v=04a50a51d3caf34d)
+![ABB XT2 3p FIXED RHE MIN: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3d/3df3d5ae063d621b05c509399a187b3581fd734ed1f7137ba57598363706337e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt2-3p-fixed-rhe-min-334c66be). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001295R0185\_1PA\_001\_00\_XT2\_3P\_FIXED\_RHE\_MIN.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001295R0185\_1PA\_001\_00\_XT2\_3P\_FIXED\_RHE\_MIN.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

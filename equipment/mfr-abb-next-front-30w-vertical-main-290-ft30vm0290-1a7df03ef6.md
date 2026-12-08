@@ -32,7 +32,7 @@ CAD model
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB NEXT FRONT 30W VERTICAL MAIN 290 - FT30VM0290: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-next-front-30w-vertical-main-290-ft30vm0290-1a7df03ef6/abb-49b5ee775de48e4b554d?asset=9909490a3afca3785a7004ea2cc18730489e92f2315d4b6e6bf71ad751610889&view=thumb&v=cac2d5bea96b9eeb)
+![ABB NEXT FRONT 30W VERTICAL MAIN 290 - FT30VM0290: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d9/d9bec705d58c85d14cf6455059650a255e9f13d04e1dadff33f29ea8c5d15f03.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-front-30w-vertical-main-290-ft30vm0290-1a7df03ef6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-next-front-30w-vertical-main-290-ft30vm0290-1a7df03ef6)
 
 - 1SQC900226D0201.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

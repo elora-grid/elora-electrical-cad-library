@@ -30,7 +30,7 @@ Original STEP 3D geometry for OZXB5; ABB document OZXB5.STP
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A, -
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,35 +40,33 @@ Original STEP 3D geometry for OZXB5; ABB document OZXB5.STP
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating OZXB5 in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 105.0 × 110.5 × 38.0 mm along its own X, Y and Z axes.
+Use OZXB5.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use S00187.PDF.pdf (PDF) to read the supplied 2D drawing, and OZXB5.stp (STEP) for the 3D layout. Both manufacturer source titles identify OZXB5. Match the document and revision shown on each file before coordinating the selected equipment.
+Use OZXB5.stp (revision A) to place the original solid geometry in your 3D assembly. Use S00187.PDF.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “OZXB5”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document OZXB5.STP, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 105.0 × 110.5 × 38.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
-- The 2D source is ABB document S00187.PDF, revision -. Check its fixing and connection details against the STEP geometry.
+- Match ABB OZXB5 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: OZXB5.stp — A; S00187.PDF.pdf — -. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies OZXB5?
+### Which original files are supplied for OZXB5?
 
-The acquired file is OZXB5.stp, document OZXB5.STP, revision A. The manufacturer source and pinned original link appear below.
+2 inspected originals for ABB OZXB5: OZXB5.stp (STEP); S00187.PDF.pdf (PDF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 105.0 × 110.5 × 38.0 mm along its own X, Y and Z axes. Use the installation requirements for OZXB5 and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OZXB5.STP&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OZXB5.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use S00187.PDF.pdf (PDF) to read the supplied 2D drawing, and OZXB5.stp (STEP) for the 3D layout. Both manufacturer source titles identify OZXB5. Match the document and revision shown on each file before coordinating the selected equipment.
+Use OZXB5.stp (revision A) to place the original solid geometry in your 3D assembly. Use S00187.PDF.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB OZXB5: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ozxb5-ab3ec55d/original?asset=ff119719bcde178d53688b823a382abd9b203606d1cda2c98c5ce79f15eb1991&view=thumb&v=580b071525493b27)
+![ABB OZXB5: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bc/bc6881a15e8f1f533f4c455fb46583ded18f91c5dd10d66f1765b04aa205db22.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ozxb5-ab3ec55d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - OZXB5.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - S00187.PDF.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

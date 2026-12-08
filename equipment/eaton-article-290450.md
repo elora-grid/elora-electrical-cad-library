@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A programmable controller reads equipment signals, follows its program and sends commands to other devices. Input and output modules connect it to the equipment.
 
-In a switchroom, it can read temperature and fan-status signals, then request ventilation and report an alarm if the fan fails to run.
+Use xc\_erweiterung.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified xc\_erweiterung.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use xc\_erweiterung.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified xc\_erweiterung.stp. Use eaton-module-mcad-drawings-xc-erweiterung.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-module-mcad-drawings-xc-erweiterung.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 290450 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for XIO-EXT121-1 — Expansion for compact PLC XC-CPU121, 10DI, 8DI/DO(T), 6AI, 2AO?
+
+2 inspected originals for Eaton XIO-EXT121-1 — Expansion for compact PLC XC-CPU121, 10DI, 8DI/DO(T), 6AI, 2AO: xc\_erweiterung.stp (STEP); eaton-module-mcad-drawings-xc-erweiterung.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/ecb5efea-86f1-4921-82c4-adb13f6464ab/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/ecb5efea-86f1-4921-82c4-adb13f6464ab/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 290450. The files above belong to Eaton's XIO-EXT121-1 — Expansion for compact PLC XC-CPU121, 10DI, 8DI/DO(T), 6AI, 2AO resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use xc\_erweiterung.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified xc\_erweiterung.stp. Use eaton-module-mcad-drawings-xc-erweiterung.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-module-mcad-drawings-xc-erweiterung.dwg.
 
 ## Preview
 
-![Eaton XIO-EXT121-1 — Expansion for compact PLC XC-CPU121, 10DI, 8DI/DO(T), 6AI, 2AO: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-290450/native-89ab0f11d27e0b3df3762b7d-dwg?asset=89ab0f11d27e0b3df3762b7d72bb752eb625634a1b9662ed3402346541e6dc30)
+![Eaton XIO-EXT121-1 — Expansion for compact PLC XC-CPU121, 10DI, 8DI/DO(T), 6AI, 2AO: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/93/93f659136686f2364d237259d7eb77f52cfe0421579acc5ce83198d869a09132.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290450). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - xc\_erweiterung.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-module-mcad-drawings-xc-erweiterung.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

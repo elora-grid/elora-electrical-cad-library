@@ -30,40 +30,44 @@ Manufacturer reference 1TQC163000Z0155 identifies this switchboard or switchgear
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1TQC163000Z0155 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163000Z0155&LanguageCode=en&DocumentPartId=TMQ1210CCU,%20TMQ1212CCU&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163000Z0155&LanguageCode=en&DocumentPartId=TMQ1210CCU,%20TMQ1212CCU&Action=Launch&DocumentRevisionId=A))
 
-## Using the ReliaHome T-Series Outline Drawing - TMQ1210CCU, TMQ1212CCU reference
+## What the equipment does
 
-ABB ReliaHome T-Series Outline Drawing - TMQ1210CCU, TMQ1212CCU: switchboard or switchgear reference for panel arrangement and interfaces to adjacent equipment. Manufacturer reference 1TQC163000Z0155.
+Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-Use 1TQC163000Z0155.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1TQC163000Z0155.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1TQC163000Z0155.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1TQC163000Z0155.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check enclosure arrangement, incoming connection position and the view used for the adjoining section. A single module drawing does not establish the dimensions or fault rating of an assembled board.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the ReliaHome T-Series Outline Drawing - TMQ1210CCU, TMQ1212CCU reference for?
+- Match ABB ReliaHome T-Series Outline Drawing - TMQ1210CCU, TMQ1212CCU and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1TQC163000Z0155.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this switchboard or switchgear reference for panel arrangement and interfaces to adjacent equipment. Check enclosure arrangement, incoming connection position and the view used for the adjoining section. A single module drawing does not establish the dimensions or fault rating of an assembled board.
+### Which original files are supplied for ReliaHome T-Series Outline Drawing - TMQ1210CCU, TMQ1212CCU?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB ReliaHome T-Series Outline Drawing - TMQ1210CCU, TMQ1212CCU: 1TQC163000Z0155.pdf (PDF).
 
-ABB reference 1TQC163000Z0155. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163000Z0155&LanguageCode=en&DocumentPartId=TMQ1210CCU,%20TMQ1212CCU&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1TQC163000Z0155&LanguageCode=en&DocumentPartId=TMQ1210CCU,%20TMQ1212CCU&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163000Z0155&LanguageCode=en&DocumentPartId=TMQ1210CCU,%20TMQ1212CCU&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1TQC163000Z0155.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1TQC163000Z0155.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB ReliaHome T-Series Outline Drawing - TMQ1210CCU, TMQ1212CCU: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-reliahome-t-series-outline-drawing-tmq1210ccu-tmq1212ccu-b4cfaffa83/54a7444b353f5dd6d9b8?asset=a297a8b27f102a21019d0a3455153c5e7304465f30e3484e8d7584817296a8ab)
+![ABB ReliaHome T-Series Outline Drawing - TMQ1210CCU, TMQ1212CCU: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/40/4010e6819abf600468f666200cb800129406d5bd3f835faa4d9fe9f58b5a7743.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-reliahome-t-series-outline-drawing-tmq1210ccu-tmq1212ccu-b4cfaffa83). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-reliahome-t-series-outline-drawing-tmq1210ccu-tmq1212ccu-b4cfaffa83)
 
 - 1TQC163000Z0155.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

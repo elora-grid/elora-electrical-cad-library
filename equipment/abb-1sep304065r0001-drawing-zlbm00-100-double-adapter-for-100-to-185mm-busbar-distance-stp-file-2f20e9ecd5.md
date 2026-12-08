@@ -31,7 +31,7 @@ Manufacturer reference 9AKK108468A1088 identifies this busbar-system reference.
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,34 +39,37 @@ Manufacturer reference 9AKK108468A1088 identifies this busbar-system reference.
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1088&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 9AKK108468A1088.stp: 100 × 51 × 437 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1088&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the 1SEP304065R0001\_drawing\_ZLBM00-100 Double adapter for 100 to 185mm busbar distance(STP-file) reference
+## What the equipment does
 
-ABB 1SEP304065R0001\_drawing\_ZLBM00-100 Double adapter for 100 to 185mm busbar distance(STP-file): busbar-system reference for distribution-bar arrangement and support interfaces. Manufacturer reference 9AKK108468A1088.
+A busbar is a common electrical connection that distributes power to several circuits. Its supports and enclosure keep the conductors in their intended positions.
 
-Use 9AKK108468A1088.stp revision A for the supplied solid assembly in your 3D layout. Match the 1SEP304065R0001\_drawing\_ZLBM00-100 Double adapter for 100 to 185mm busbar distance(STP-file) configuration named by ABB.
+Use 9AKK108468A1088.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 9AKK108468A1088.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK108468A1088.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- Match the bar system and named support or connector. Its shape alone does not establish current capacity, temperature rise or short-circuit withstand of the assembled system.
-- 9AKK108468A1088.stp has approximate model bounds of 100 × 51 × 437 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 1SEP304065R0001\_drawing\_ZLBM00-100 Double adapter for 100 to 185mm busbar distance(STP-file) reference for?
+- Match ABB 1SEP304065R0001\_drawing\_ZLBM00-100 Double adapter for 100 to 185mm busbar distance(STP-file) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK108468A1088.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this busbar-system reference for distribution-bar arrangement and support interfaces. Match the bar system and named support or connector. Its shape alone does not establish current capacity, temperature rise or short-circuit withstand of the assembled system.
+### Which original files are supplied for 1SEP304065R0001\_drawing\_ZLBM00-100 Double adapter for 100 to 185mm busbar distance(STP-file)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 1SEP304065R0001\_drawing\_ZLBM00-100 Double adapter for 100 to 185mm busbar distance(STP-file): 9AKK108468A1088.stp (STEP).
 
-ABB reference 9AKK108468A1088. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1088&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1088&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A1088&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK108468A1088.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK108468A1088.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB 1SEP304065R0001\_drawing\_ZLBM00-100 Double adapter for 100 to 185mm busbar distance(STP-file): drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-1sep304065r0001-drawing-zlbm00-100-double-adapter-for-100-to-185mm-busbar-distance-stp-file-2f20e9ecd5/ab8a79febae1c53bc842?asset=ab8a79febae1c53bc842ca762f27e64473d87edc491dd9920668dd09ab17a72e&view=thumb&v=3e2462e78fd1f7bb)
+![ABB 1SEP304065R0001\_drawing\_ZLBM00-100 Double adapter for 100 to 185mm busbar distance(STP-file): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6b/6b5d9d6c1acc21ba863a23eae9681f7553c2ced376b0ce85cd1579dca014aabd.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-1sep304065r0001-drawing-zlbm00-100-double-adapter-for-100-to-185mm-busbar-distance-stp-file-2f20e9ecd5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-1sep304065r0001-drawing-zlbm00-100-double-adapter-for-100-to-185mm-busbar-distance-stp-file-2f20e9ecd5)
 
 - 9AKK108468A1088.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

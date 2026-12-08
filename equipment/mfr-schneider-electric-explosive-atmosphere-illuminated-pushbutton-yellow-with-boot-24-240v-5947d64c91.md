@@ -31,7 +31,7 @@ Use the manufacturer configuration named Explosive atmosphere - illuminated push
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0002122\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Explosive atmosphere - illuminated pushbutton yellow with boot 24 240V: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-explosive-atmosphere-illuminated-pushbutton-yellow-with-boot-24-240v-5947d64c91/se-1e7b5a4646d7d6819e06?asset=4b6f8d241e5f532d18b2d01ca21312cce751b2d2c17d1ac2ac9b82b8e75e4b9f&view=thumb&v=c79641fc69190798)
+![Schneider Electric Explosive atmosphere - illuminated pushbutton yellow with boot 24 240V: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/85/850823fb4f2d93466cfb48ab6deafa5bfa8edbdbbf530d3ca92417a2461c2fc2.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-explosive-atmosphere-illuminated-pushbutton-yellow-with-boot-24-240v-5947d64c91). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002122\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0002122\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

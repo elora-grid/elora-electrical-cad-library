@@ -31,7 +31,7 @@ Use the manufacturer configuration named OSS160GG1L.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use OSS160GG1L.STP.stp (revision A) to place the original solid geometry in your
 
 ## Preview
 
-![ABB OSS160GG1L: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-oss160gg1l-2c2e139685/abb-b2afb98e4299d57afb85?asset=6f88cd6a6e8ab9961047f4572f4f37906dffea7df6a80f0db371120975816ad4&view=thumb&v=fd884519ced84ed2)
+![ABB OSS160GG1L: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7e/7e3334a7ce07bb176d9758a7cd08db8648cd187f27eabbd094c24a4e3380ef4e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-oss160gg1l-2c2e139685). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-oss160gg1l-2c2e139685)
 
 - OSS160GG1L.STP.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

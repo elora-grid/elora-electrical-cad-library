@@ -29,41 +29,39 @@ Original DXF drawing for T4 4p withdrawable version terminals for copper or copp
 - Available previews: 1 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating T4 4p withdrawable version terminals for copper or copper-aluminum cables in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 1SDH000436R0143.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-Use 1SDH000436R0143.dxf for T4 4p withdrawable version terminals for copper or copper-aluminum cables. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SDH000436R0143 revision E when checking a replacement.
+Use 1SDH000436R0143.dxf (revision E) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “T4 4p withdrawable version terminals for copper or copper-aluminum cables”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH000436R0143, revision E, to check the mounting and connection details before placing this item in the assembly.
-- This is the withdrawable arrangement named in the source. Coordinate the cradle and the space needed to withdraw the device; the model envelope does not include that movement.
-- Read the actual dimensions and notes in 1SDH000436R0143.dxf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB T4 4p withdrawable version terminals for copper or copper-aluminum cables and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH000436R0143.dxf — E. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies T4 4p withdrawable version terminals for copper or copper-aluminum cables?
+### Which original files are supplied for T4 4p withdrawable version terminals for copper or copper-aluminum cables?
 
-The acquired file is 1SDH000436R0143.dxf, document 1SDH000436R0143, revision E. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB T4 4p withdrawable version terminals for copper or copper-aluminum cables: 1SDH000436R0143.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for T4 4p withdrawable version terminals for copper or copper-aluminum cables and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH000436R0143&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000436R0143&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use 1SDH000436R0143.dxf for T4 4p withdrawable version terminals for copper or copper-aluminum cables. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SDH000436R0143 revision E when checking a replacement.
+Use 1SDH000436R0143.dxf (revision E) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB T4 4p withdrawable version terminals for copper or copper-aluminum cables: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-t4-4p-withdrawable-version-terminals-for-copper-or-copper-aluminum-cables-e2ac074a/original?asset=e122edadffc6317a15361909f1d702d0543915e7ba02ad2cf5dcf3de6e6a0e35)
+![ABB T4 4p withdrawable version terminals for copper or copper-aluminum cables: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/38/384283c6b97bb8afd0b54e22ceb5f11dd492f05b07eeb087e49a42a6050c4c31.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-t4-4p-withdrawable-version-terminals-for-copper-or-copper-aluminum-cables-e2ac074a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-t4-4p-withdrawable-version-terminals-for-copper-or-copper-aluminum-cables-e2ac074a)
 
 - 1SDH000436R0143.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

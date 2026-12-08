@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ ES2086VC2K.zip is the original ABB archive. Open ES2086VC2K.stp inside it to pla
 
 ## Preview
 
-![ABB IS2 component ES2086VC2K: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-is2-es2086vc2k/native-b165161c390d3fd54fae642a-dwg?asset=b165161c390d3fd54fae642afe1abb78724eaff2c8bd8d29fd2acc29a7632e3a)
+![ABB IS2 component ES2086VC2K: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0c/0ca78ec71d2aafbb4dfd289e101ef0ea34dd149568e3002d426348735bb84347.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-is2-es2086vc2k). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - ES2086VC2K.zip: public (public\_original); delivered format ZIP, contained formats STEP.
 - ES2086VC2K.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

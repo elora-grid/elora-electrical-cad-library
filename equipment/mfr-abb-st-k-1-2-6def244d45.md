@@ -29,7 +29,7 @@ ST/K 1.2 Electromotor Valve Drive CAD .dwg
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -67,7 +67,7 @@ Use 9AKK108464A0813.dxf (revision A) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB ST/K 1.2: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-st-k-1-2-6def244d45/abb-ce1ee6a0b302cefe0f52?asset=6f0a46864bcf0d8bb2ab8a6a076dd176ef3d0c6548abbc78d9d19e5f4faa324a)
+![ABB ST/K 1.2: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/96/965bd7555b96a4f57018f320e4c6c8350890d56c696ee6615c60fe73839d5ad6.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-st-k-1-2-6def244d45). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-st-k-1-2-6def244d45)
 
 - 9AKK108464A0813.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

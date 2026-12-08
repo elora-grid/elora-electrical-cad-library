@@ -31,7 +31,7 @@ Use the manufacturer configuration named PanelSeT SFN Partial door compart 4M 20
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: V0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYMPD4M6\_2D-front.dxf (revision V0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric PanelSeT SFN Partial door compart 4M 200x600: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-sfn-partial-door-compart-4m-200x600-88435a4f2a/se-4f6121011a1a9a0466cf?asset=2e0a03fdeb4fd8f3456f1a0360c970a4f04536265db429820fef64ad90d83b55&view=thumb&v=303af77ffed64f8c)
+![Schneider Electric PanelSeT SFN Partial door compart 4M 200x600: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a4/a46637d824c5adb4182bf8e4358697355fc9693fadb7e01783918083b6e64053.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-sfn-partial-door-compart-4m-200x600-88435a4f2a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYMPD4M6\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYMPD4M6\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

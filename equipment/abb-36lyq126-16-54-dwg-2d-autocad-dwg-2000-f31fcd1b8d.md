@@ -36,7 +36,7 @@ The supplied configuration is “36LYQ126\_16.54”. Keep those frame, mounting 
 - Available previews: 3 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -59,40 +59,37 @@ The supplied configuration is “36LYQ126\_16.54”. Keep those frame, mounting 
 - Manufacturer reference: 36LYQ126\_18.04; 36LYQ126 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ126_18.04&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ126_18.04&LanguageCode=en&DocumentPartId=sat&Action=Launch&DocumentRevisionId=A))
 
-## Using the 36LYQ126\_16.54 reference
+## What the equipment does
 
-ABB 36LYQ126\_16.54: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 36LYQ126\_16.54; 36LYQ126.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 36LYQ126\_16.54.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 36LYQ126\_16.54.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use 36LYQ126\_16.54.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 36LYQ126.pdf revision A to read the original manufacturer sheet and its annotations. Use 36LYQ126\_16.54.step revision A for the supplied solid assembly in your 3D layout. Use 36LYQ126\_18.04.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. 36LYQ126\_16.54.sat is the manufacturer’s ACIS SAT solid file for “36LYQ126\_16.54”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 36LYQ126\_16.54.sldprt is the manufacturer’s SOLIDWORKS part file for “36LYQ126\_16.54”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 36LYQ126\_18.04.sat is the manufacturer’s ACIS SAT solid file for “36LYQ126\_18.04”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 36LYQ126\_16.54.dwg (revision A) to insert the supplied editable drawing into your layout. Use 36LYQ126\_16.54.dxf (revision A) to insert the supplied editable drawing into your layout. Use 36LYQ126.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. Use 36LYQ126\_16.54.step (revision A) to place the original solid geometry in your 3D assembly. Use 36LYQ126\_18.04.dwg (revision A) to insert the supplied editable drawing into your layout. Use 36LYQ126\_18.04.dxf (revision A) to insert the supplied editable drawing into your layout. Use 36LYQ126\_16.54.sat (revision A) to open the manufacturer package and select its exact named drawing. Use 36LYQ126\_16.54.sldprt (revision A) to open the manufacturer package and select its exact named drawing. Use 36LYQ126\_18.04.sat (revision A) to open the manufacturer package and select its exact named drawing. Use 36LYQ126\_16.54.dxf (revision A) to insert the supplied editable drawing into your layout. Use 36LYQ126\_18.04.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “36LYQ126\_16.54”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 36LYQ126.pdf, page 1, includes drive end detail. Select the view matching your GA orientation.
-- The manufacturer sheet identifies motor drawing designation: HOR 182-4T TEFC M, BALDOR INT SHAFT GND.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- 36LYQ126\_16.54.step has approximate model bounds of 420.1 × 224.2 × 283.5 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “36LYQ126\_18.04”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The supplied configuration is “36LYQ126: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 7 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 36LYQ126\_16.54 reference for?
+- Match ABB 36LYQ126\_16.54 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 36LYQ126\_16.54.dwg — A; 36LYQ126\_16.54.dxf — A; 36LYQ126.pdf — A; 36LYQ126\_16.54.step — A; 36LYQ126\_18.04.dwg — A; 36LYQ126\_18.04.dxf — A; 36LYQ126\_16.54.sat — A; 36LYQ126\_16.54.sldprt — A; 36LYQ126\_18.04.sat — A; 36LYQ126\_16.54.dxf — A; 36LYQ126\_18.04.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “36LYQ126\_16.54”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 36LYQ126\_16.54?
 
-### Which manufacturer reference identifies this drawing?
+11 inspected originals for ABB 36LYQ126\_16.54: 36LYQ126\_16.54.dwg (DWG); 36LYQ126\_16.54.dxf (DXF); 36LYQ126.pdf (PDF); 36LYQ126\_16.54.step (STEP); 36LYQ126\_18.04.dwg (DWG); 36LYQ126\_18.04.dxf (DXF); 36LYQ126\_16.54.sat (SAT); 36LYQ126\_16.54.sldprt (SLDPRT); 36LYQ126\_18.04.sat (SAT); 36LYQ126\_16.54.dxf (DXF); 36LYQ126\_18.04.dxf (DXF).
 
-ABB reference 36LYQ126\_16.54; 36LYQ126. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ126_16.54&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=36LYQ126\_16.54&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYQ126_16.54&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 36LYQ126\_16.54.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 36LYQ126.pdf revision A to read the original manufacturer sheet and its annotations. Use 36LYQ126\_16.54.step revision A for the supplied solid assembly in your 3D layout. Use 36LYQ126\_18.04.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. 36LYQ126\_16.54.sat is the manufacturer’s ACIS SAT solid file for “36LYQ126\_16.54”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 36LYQ126\_16.54.sldprt is the manufacturer’s SOLIDWORKS part file for “36LYQ126\_16.54”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 36LYQ126\_18.04.sat is the manufacturer’s ACIS SAT solid file for “36LYQ126\_18.04”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 36LYQ126\_16.54.dwg (revision A) to insert the supplied editable drawing into your layout. Use 36LYQ126\_16.54.dxf (revision A) to insert the supplied editable drawing into your layout. Use 36LYQ126.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. Use 36LYQ126\_16.54.step (revision A) to place the original solid geometry in your 3D assembly. Use 36LYQ126\_18.04.dwg (revision A) to insert the supplied editable drawing into your layout. Use 36LYQ126\_18.04.dxf (revision A) to insert the supplied editable drawing into your layout. Use 36LYQ126\_16.54.sat (revision A) to open the manufacturer package and select its exact named drawing. Use 36LYQ126\_16.54.sldprt (revision A) to open the manufacturer package and select its exact named drawing. Use 36LYQ126\_18.04.sat (revision A) to open the manufacturer package and select its exact named drawing. Use 36LYQ126\_16.54.dxf (revision A) to insert the supplied editable drawing into your layout. Use 36LYQ126\_18.04.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 36LYQ126\_16.54: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-36lyq126-16-54-dwg-2d-autocad-dwg-2000-f31fcd1b8d/350422285ac5992660cc?asset=350422285ac5992660cc6452db66f958f3a3c9c577b52a73f98f97a0fcd50157&view=thumb&v=a696cf606698a5b0)
+![ABB 36LYQ126\_16.54: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7a/7acf1ac8863d71ba21d0edcef2e656ca9365574f1d1bb9f422ce333c6c6d0675.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-36lyq126-16-54-dwg-2d-autocad-dwg-2000-f31fcd1b8d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -119,7 +116,7 @@ Related GA references provide equipment context; a related category does not est
 - 36LYQ126\_18.04.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 36LYQ126\_16.54.dxf: public (official\_source); delivered format DXF, contained formats DXF.
 - 36LYQ126\_18.04.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

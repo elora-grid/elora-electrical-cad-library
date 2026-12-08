@@ -29,7 +29,7 @@ Use the manufacturer configuration named for 200A Enclosed Circuit Breakers.
 - Available previews: 1 drawing previews
 - Recorded revisions: AA
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 1TQC163000Z0242.pdf (revision AA) to read the original sheet, including its 
 
 ## Preview
 
-![ABB for 200A Enclosed Circuit Breakers: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-for-200a-enclosed-circuit-breakers-1443e53a10/abb-d978ff91d6bed7796665?asset=fcd143983afc4481db4ab128f8a6d5df1990cfe0c9255e96f9fef54ed716f0e2)
+![ABB for 200A Enclosed Circuit Breakers: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/63/637192251e83288aa806278aa00311e82b04a38f3f5a470734541e1eb4ef405f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-for-200a-enclosed-circuit-breakers-1443e53a10). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-for-200a-enclosed-circuit-breakers-1443e53a10)
 
 - 1TQC163000Z0242.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

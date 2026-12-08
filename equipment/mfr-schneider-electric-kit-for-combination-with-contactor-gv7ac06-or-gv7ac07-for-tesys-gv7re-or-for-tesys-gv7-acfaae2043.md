@@ -31,7 +31,7 @@ Use the manufacturer configuration named Kit for combination with contactor GV7A
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0004081\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Kit for combination with contactor GV7AC06 or GV7AC07 for TeSys GV7RE or for TeSys GV7RS: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-kit-for-combination-with-contactor-gv7ac06-or-gv7ac07-for-tesys-gv7re-or-for-tesys-gv7-acfaae2043/se-4ac789344e19409de8d1?asset=dfe7536799dff6a51f5a28e1959b00bda9c6edbd44ec343b8fbbdfa39f744fe6&view=thumb&v=b149c0ea1dd332d3)
+![Schneider Electric Kit for combination with contactor GV7AC06 or GV7AC07 for TeSys GV7RE or for TeSys GV7RS: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fe/fed674c5a0dcc07414a2ad1a12a880cc91e1b4aa1bab0f0c7732a515f20f524d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-kit-for-combination-with-contactor-gv7ac06-or-gv7ac07-for-tesys-gv7re-or-for-tesys-gv7-acfaae2043). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0004081\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0004081\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

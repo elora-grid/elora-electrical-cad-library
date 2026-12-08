@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An LED produces light when operated with the appropriate electrical current. It is commonly used to indicate an electronic device's state.
 
-On a switchgear control module, an LED can show that an input is active or that the module has power.
+1542370000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1542370000\_back.DWG, 1542370000\_bottom.DWG, 1542370000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to DRMKIT 220VDC 2CO LD — Standard all-or-nothing relay / Relay module, 220 V DC, Green LED, 2 CO contact (AgNi flash gold-plated) , 250 V AC, 10 A, Screw connection before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1542370000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1542370000\_back.DWG, 1542370000\_bottom.DWG, 1542370000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to DRMKIT 220VDC 2CO LD — Standard all-or-nothing relay / Relay module, 220 V DC, Green LED, 2 CO contact (AgNi flash gold-plated) , 250 V AC, 10 A, Screw connection before placing it. Use 1542360000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1542360000.stp. 1542370000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1542370000\_back.DXF, 1542370000\_bottom.DXF, 1542370000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to DRMKIT 220VDC 2CO LD — Standard all-or-nothing relay / Relay module, 220 V DC, Green LED, 2 CO contact (AgNi flash gold-plated) , 250 V AC, 10 A, Screw connection before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1542370000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for DRMKIT 220VDC 2CO LD — Standard all-or-nothing relay / Relay module, 220 V DC, Green LED, 2 CO contact (AgNi flash gold-plated) , 250 V AC, 10 A, Screw connection?
+
+3 inspected originals for Weidmüller DRMKIT 220VDC 2CO LD — Standard all-or-nothing relay / Relay module, 220 V DC, Green LED, 2 CO contact (AgNi flash gold-plated) , 250 V AC, 10 A, Screw connection: 1542370000\_DWG.zip (ZIP); 1542360000.stp (STEP); 1542370000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/drmkit-220vdc-2co-ld/p/1542370000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/drmkit-220vdc-2co-ld/p/1542370000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1542370000. The files above belong to Weidmüller's DRMKIT 220VDC 2CO LD — Standard all-or-nothing relay / Relay module, 220 V DC, Green LED, 2 CO contact (AgNi flash gold-plated) , 250 V AC, 10 A, Screw connection resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1542370000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1542370000\_back.DWG, 1542370000\_bottom.DWG, 1542370000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to DRMKIT 220VDC 2CO LD — Standard all-or-nothing relay / Relay module, 220 V DC, Green LED, 2 CO contact (AgNi flash gold-plated) , 250 V AC, 10 A, Screw connection before placing it. Use 1542360000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1542360000.stp. 1542370000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1542370000\_back.DXF, 1542370000\_bottom.DXF, 1542370000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to DRMKIT 220VDC 2CO LD — Standard all-or-nothing relay / Relay module, 220 V DC, Green LED, 2 CO contact (AgNi flash gold-plated) , 250 V AC, 10 A, Screw connection before placing it.
 
 ## Preview
 
-![Weidmüller DRMKIT 220VDC 2CO LD — Standard all-or-nothing relay / Relay module, 220 V DC, Green LED, 2 CO contact (AgNi flash gold-plated) , 250 V AC, 10 A, Screw connection: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1542370000/native-09aecc56c12bef1eeab96cf8-zip?asset=dbb40d648f145f8ff89049d84952368f474c1e455b2452556d3f97973d08146a)
+![Weidmüller DRMKIT 220VDC 2CO LD — Standard all-or-nothing relay / Relay module, 220 V DC, Green LED, 2 CO contact (AgNi flash gold-plated) , 250 V AC, 10 A, Screw connection: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c2/c24f343e079f555fae23508a9b2f1820216869609b410b3c5f48a4d0f61a2122.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1542370000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1542370000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1542360000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1542370000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A media converter changes a communication signal between supported physical connection types, such as copper Ethernet and optical fibre.
 
-In a substation, it can connect suitable copper-network equipment to a fibre link running to another location.
+Use 1324440000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1324440000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 1324440000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1324440000.stp. 1324440000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1324440000\_back.DXF, 1324440000\_bottom.DXF, 1324440000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to IE-CDM-V14MRJSCP/VAPM-C — Media converter (network technology, general application) / Media converter (RJ45 / FO) IP65, PROFINET PushPull Power, Connection 1: SCRJ, PushPull Power, Connection 2: SCRJ, PushPull Power before placing it. 1324440000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1324440000\_back.DWG, 1324440000\_bottom.DWG, 1324440000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to IE-CDM-V14MRJSCP/VAPM-C — Media converter (network technology, general application) / Media converter (RJ45 / FO) IP65, PROFINET PushPull Power, Connection 1: SCRJ, PushPull Power, Connection 2: SCRJ, PushPull Power before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1324440000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for IE-CDM-V14MRJSCP/VAPM-C — Media converter (network technology, general application) / Media converter (RJ45 / FO) IP65, PROFINET PushPull Power, Connection 1: SCRJ, PushPull Power, Connection 2: SCRJ, PushPull Power?
+
+3 inspected originals for Weidmüller IE-CDM-V14MRJSCP/VAPM-C — Media converter (network technology, general application) / Media converter (RJ45 / FO) IP65, PROFINET PushPull Power, Connection 1: SCRJ, PushPull Power, Connection 2: SCRJ, PushPull Power: 1324440000.stp (STEP); 1324440000\_DXF.zip (ZIP); 1324440000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/ie-cdm-v14mrjscpvapm-c/p/1324440000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/ie-cdm-v14mrjscpvapm-c/p/1324440000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1324440000. The files above belong to Weidmüller's IE-CDM-V14MRJSCP/VAPM-C — Media converter (network technology, general application) / Media converter (RJ45 / FO) IP65, PROFINET PushPull Power, Connection 1: SCRJ, PushPull Power, Connection 2: SCRJ, PushPull Power resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 1324440000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1324440000.stp. 1324440000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1324440000\_back.DXF, 1324440000\_bottom.DXF, 1324440000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to IE-CDM-V14MRJSCP/VAPM-C — Media converter (network technology, general application) / Media converter (RJ45 / FO) IP65, PROFINET PushPull Power, Connection 1: SCRJ, PushPull Power, Connection 2: SCRJ, PushPull Power before placing it. 1324440000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1324440000\_back.DWG, 1324440000\_bottom.DWG, 1324440000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to IE-CDM-V14MRJSCP/VAPM-C — Media converter (network technology, general application) / Media converter (RJ45 / FO) IP65, PROFINET PushPull Power, Connection 1: SCRJ, PushPull Power, Connection 2: SCRJ, PushPull Power before placing it.
 
 ## Preview
 
-![Weidmüller IE-CDM-V14MRJSCP/VAPM-C — Media converter (network technology, general application) / Media converter (RJ45 / FO) IP65, PROFINET PushPull Power, Connection 1: SCRJ, PushPull Power, Connection 2: SCRJ, PushPull Power: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1324440000/native-607e5333a2decd17c42731a4-zip?asset=375e210a77869e979a0d0e2702477d00771fa6576da1f84c737aaf2159e6d4e2)
+![Weidmüller IE-CDM-V14MRJSCP/VAPM-C — Media converter (network technology, general application) / Media converter (RJ45 / FO) IP65, PROFINET PushPull Power, Connection 1: SCRJ, PushPull Power, Connection 2: SCRJ, PushPull Power: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/28/280b13fa18ceec29b44b0a035da1be7b633cfafa51a520279bb6cbe82ea34b67.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1324440000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1324440000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1324440000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1324440000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,7 +39,7 @@ Automation equipment gathers information, follows control rules and passes comma
 
 Allen-Bradley-1756-EN4TRXT-STP-3D-CAD-Block.zip is the original Allen-Bradley archive. Open 10004446510\_asm.stp inside it to place the original solid geometry in your 3D assembly.
 
-Allen-Bradley-1756-EN4TRXT-STP-3D-CAD-Block.zip is the original Allen-Bradley archive. Open 10004446510\_asm.stp inside it to place the original solid geometry in your 3D assembly.
+Allen-Bradley-1756-EN4TRXT-STP-3D-CAD-Block.zip is the original Allen-Bradley archive. Open 10004446510\_asm.stp inside it to place the original solid geometry in your 3D assembly. Use Allen-Bradley-1756-EN4TRXT-2D-views.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -49,7 +49,7 @@ Allen-Bradley-1756-EN4TRXT-STP-3D-CAD-Block.zip is the original Allen-Bradley ar
 
 ### Which original files are supplied for 1756 EN4TRXT?
 
-1 inspected original for Allen-Bradley 1756 EN4TRXT: Allen-Bradley-1756-EN4TRXT-STP-3D-CAD-Block.zip (ZIP).
+2 inspected originals for Allen-Bradley 1756 EN4TRXT: Allen-Bradley-1756-EN4TRXT-STP-3D-CAD-Block.zip (ZIP); Allen-Bradley-1756-EN4TRXT-2D-views.dxf (DXF).
 
 ### Where did these Allen-Bradley files come from?
 
@@ -59,7 +59,7 @@ Allen-Bradley supplied the original files through https://www.nhpnz.co.nz/Resour
 
 ## Choosing a file
 
-Allen-Bradley-1756-EN4TRXT-STP-3D-CAD-Block.zip is the original Allen-Bradley archive. Open 10004446510\_asm.stp inside it to place the original solid geometry in your 3D assembly.
+Allen-Bradley-1756-EN4TRXT-STP-3D-CAD-Block.zip is the original Allen-Bradley archive. Open 10004446510\_asm.stp inside it to place the original solid geometry in your 3D assembly. Use Allen-Bradley-1756-EN4TRXT-2D-views.dxf to insert the supplied editable drawing into your layout.
 
 ## Equipment references and drawing guides
 
@@ -75,7 +75,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Allen-Bradley-1756-EN4TRXT-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
 - Allen-Bradley-1756-EN4TRXT-2D-views.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

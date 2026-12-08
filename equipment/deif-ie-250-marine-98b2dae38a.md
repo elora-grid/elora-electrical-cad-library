@@ -32,7 +32,7 @@ Manufacturer reference cnk-ta26269m-cybersecurity-uk.pdf; ie-250-base-mounted-wi
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -41,30 +41,33 @@ Manufacturer reference cnk-ta26269m-cybersecurity-uk.pdf; ie-250-base-mounted-wi
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
 - Manufacturer reference: cnk-ta26269m-cybersecurity-uk.pdf; ie-250-base-mounted-with-mio-2d-cad-drawing.dwg; ie-250-base-mounted-with-mio-3d-step-file.zip; ie-250-base-mounted-with-mio-2d-pdf.pdf ([source](https://www.deif.com/documentation/ie-250-plc/))
 
-## Using the iE 250 MARINE reference
+## What the equipment does
 
-DEIF iE 250 MARINE: control-equipment reference for control-panel arrangement. Manufacturer reference cnk-ta26269m-cybersecurity-uk.pdf; ie-250-base-mounted-with-mio-2d-cad-drawing.dwg; ie-250-base-mounted-with-mio-3d-step-file.zip.
+A synchronising controller helps generators connect to an AC system and share the load. It checks and adjusts their electrical output before a permitted connection.
 
-Use cnk-ta26269m-cybersecurity-uk.pdf to read the original manufacturer sheet and its annotations.
+Use cnk-ta26269m-cybersecurity-uk.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-Use cnk-ta26269m-cybersecurity-uk.pdf to read the original manufacturer sheet and its annotations. Use ie-250-base-mounted-with-mio-2d-cad-drawing.dwg for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. ie-250-base-mounted-with-mio-3d-step-file.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. Use ie-250-base-mounted-with-mio-2d-pdf.pdf to read the original manufacturer sheet and its annotations.
+Use cnk-ta26269m-cybersecurity-uk.pdf to read the original sheet, including its annotations and any marked dimensions. Use ie-250-base-mounted-with-mio-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout. ie-250-base-mounted-with-mio-3d-step-file.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to iE 250 MARINE before placing it. Use ie-250-base-mounted-with-mio-2d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
-- This page groups 2 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the iE 250 MARINE reference for?
+- Match DEIF iE 250 MARINE and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-Use this control-equipment reference for control-panel arrangement. Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
+### Which original files are supplied for iE 250 MARINE?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for DEIF iE 250 MARINE: cnk-ta26269m-cybersecurity-uk.pdf (PDF); ie-250-base-mounted-with-mio-2d-cad-drawing.dwg (DWG); ie-250-base-mounted-with-mio-3d-step-file.zip (ZIP); ie-250-base-mounted-with-mio-2d-pdf.pdf (PDF).
 
-DEIF reference cnk-ta26269m-cybersecurity-uk.pdf; ie-250-base-mounted-with-mio-2d-cad-drawing.dwg; ie-250-base-mounted-with-mio-3d-step-file.zip. The file list retains the original source and recorded revision.
+### Where did these DEIF files come from?
 
-- [DEIF source](https://www.deif.com/documentation/ie-250-marine/)
+DEIF supplied the original files through https://www.deif.com/documentation/ie-250-marine/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [DEIF official source](https://www.deif.com/documentation/ie-250-marine/)
 
 ## Choosing a file
 
-Use cnk-ta26269m-cybersecurity-uk.pdf to read the original manufacturer sheet and its annotations. Use ie-250-base-mounted-with-mio-2d-cad-drawing.dwg for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. ie-250-base-mounted-with-mio-3d-step-file.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. Use ie-250-base-mounted-with-mio-2d-pdf.pdf to read the original manufacturer sheet and its annotations.
+Use cnk-ta26269m-cybersecurity-uk.pdf to read the original sheet, including its annotations and any marked dimensions. Use ie-250-base-mounted-with-mio-2d-cad-drawing.dwg to insert the supplied editable drawing into your layout. ie-250-base-mounted-with-mio-3d-step-file.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to iE 250 MARINE before placing it. Use ie-250-base-mounted-with-mio-2d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 - ie-250-base-mounted-with-mio-2d-cad-drawing.dwg: public (official\_source); delivered format DWG, contained formats DWG.
 - ie-250-base-mounted-with-mio-3d-step-file.zip: public (official\_source); delivered format ZIP, contained formats not recorded.
 - ie-250-base-mounted-with-mio-2d-pdf.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

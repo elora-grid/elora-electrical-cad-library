@@ -34,7 +34,7 @@ Fusible disconnect switch OS400J11
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -77,7 +77,7 @@ Use 1SCC311614F0001.dxf (revision A) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB OS400J11: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os400j11-cfc7b1e603/abb-6d499708d6c8abc8169c?asset=caca347a41be3de7ef5e13dab9f93b6aaae3f5ed6d538c76c4030b61c0e23091&view=thumb&v=2fe392ab7927de38)
+![ABB OS400J11: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/52/5223523e1bc359fcdca8cf6d05275bbc83074506e20f62bb62ccc74e37af8a17.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os400j11-cfc7b1e603). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -96,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SCC311614F0001.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - OS400J11.IGS.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

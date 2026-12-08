@@ -26,32 +26,35 @@ Import the IP65-labelled file and compare it with the equipment being specified.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 00
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 The SmartShunt measures how much current flows into and out of a battery. This helps track charging and use, and estimate how much charge remains.
 
-A designer can check the selected shunt’s placement and cable approach without substituting the separately listed standard-version model.
+Use Dimension-Drawing-SmartShunt-300A-IP65-3D.STEP to place the original solid geometry in your 3D assembly.
 
-Import the IP65-labelled file and compare it with the equipment being specified. The model’s title identifies the version; the installation manual establishes the wiring and actual environmental-use requirements. A geometric model is not a substitute for that documentation.
+Use Dimension-Drawing-SmartShunt-300A-IP65-3D.STEP to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the IP65 equipment version and complete product reference.
-- Coordinate cable approach and access.
-- Use the matching installation manual and environmental conditions.
+- Match Victron Energy Victron SmartShunt 300A IP65 STEP model and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### Does the filename alone certify the installed assembly’s environmental protection?
+### Which original files are supplied for Victron SmartShunt 300A IP65 STEP model?
 
-No. It identifies the model resource. The equipment documentation and the actual installation determine what environmental conditions are permitted.
+1 inspected original for Victron Energy Victron SmartShunt 300A IP65 STEP model: Dimension-Drawing-SmartShunt-300A-IP65-3D.STEP (STEP).
+
+### Where did these Victron Energy files come from?
+
+Victron Energy supplied the original files through https://www.victronenergy.com/battery-monitors/smart-battery-shunt. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Victron Energy official source](https://www.victronenergy.com/battery-monitors/smart-battery-shunt)
 
 ## Choosing a file
 
-Import the IP65-labelled file and compare it with the equipment being specified. The model’s title identifies the version; the installation manual establishes the wiring and actual environmental-use requirements. A geometric model is not a substitute for that documentation.
+Use Dimension-Drawing-SmartShunt-300A-IP65-3D.STEP to place the original solid geometry in your 3D assembly.
 
 ## Drawing family
 
@@ -61,7 +64,7 @@ Import the IP65-labelled file and compare it with the equipment being specified.
 
 ## Preview
 
-![Victron Energy Victron SmartShunt 300A IP65 STEP model: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/drawing-dimension-drawing-smartshunt-300a-ip65-3d-8966993fdbcc/cad-dimension-drawing-smartshunt-300a-ip65-3d-step-7e8c312f2ac521?asset=2b5189d93617152d5e7b584579521c9f00dc772932668f4037008db17365029a&view=thumb&v=88e5c7692c10e75d)
+![Victron Energy Victron SmartShunt 300A IP65 STEP model: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/15/1548c670eab76a6d5f0c833bd7e0d8a46490c48a6765623e3727991e62bfbdc2.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/drawing-dimension-drawing-smartshunt-300a-ip65-3d-8966993fdbcc). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-dimension-drawing-smartshunt-300a-ip65-3d-8966993fdbcc)
 
 - Dimension-Drawing-SmartShunt-300A-IP65-3D.STEP: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

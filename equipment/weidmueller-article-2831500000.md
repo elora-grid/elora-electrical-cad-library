@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A fused terminal combines a wire connection point with a fuse holder so a branch circuit can be connected and protected in one assembly.
 
-In a switchgear control panel, it can provide an identified fused supply connection to an auxiliary device.
+2831500000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2831500000\_back.DWG, 2831500000\_bottom.DWG, 2831500000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to A2T 4 FS-FT — Fuse terminal block / Fuse terminal, PUSH IN, 4 mm², 250 V, 6.3 A, G-Si. 5 x 20, dark beige before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2831500000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2831500000\_back.DWG, 2831500000\_bottom.DWG, 2831500000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to A2T 4 FS-FT — Fuse terminal block / Fuse terminal, PUSH IN, 4 mm², 250 V, 6.3 A, G-Si. 5 x 20, dark beige before placing it. 2831500000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2831500000\_back.DXF, 2831500000\_bottom.DXF, 2831500000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to A2T 4 FS-FT — Fuse terminal block / Fuse terminal, PUSH IN, 4 mm², 250 V, 6.3 A, G-Si. 5 x 20, dark beige before placing it. Use 2831500000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2831500000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2831500000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for A2T 4 FS-FT — Fuse terminal block / Fuse terminal, PUSH IN, 4 mm², 250 V, 6.3 A, G-Si. 5 x 20, dark beige?
+
+3 inspected originals for Weidmüller A2T 4 FS-FT — Fuse terminal block / Fuse terminal, PUSH IN, 4 mm², 250 V, 6.3 A, G-Si. 5 x 20, dark beige: 2831500000\_DWG.zip (ZIP); 2831500000\_DXF.zip (ZIP); 2831500000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/a2t-4-fs-ft/p/2831500000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/a2t-4-fs-ft/p/2831500000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2831500000. The files above belong to Weidmüller's A2T 4 FS-FT — Fuse terminal block / Fuse terminal, PUSH IN, 4 mm², 250 V, 6.3 A, G-Si. 5 x 20, dark beige resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2831500000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2831500000\_back.DWG, 2831500000\_bottom.DWG, 2831500000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to A2T 4 FS-FT — Fuse terminal block / Fuse terminal, PUSH IN, 4 mm², 250 V, 6.3 A, G-Si. 5 x 20, dark beige before placing it. 2831500000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2831500000\_back.DXF, 2831500000\_bottom.DXF, 2831500000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to A2T 4 FS-FT — Fuse terminal block / Fuse terminal, PUSH IN, 4 mm², 250 V, 6.3 A, G-Si. 5 x 20, dark beige before placing it. Use 2831500000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2831500000.stp.
 
 ## Preview
 
-![Weidmüller A2T 4 FS-FT — Fuse terminal block / Fuse terminal, PUSH IN, 4 mm², 250 V, 6.3 A, G-Si. 5 x 20, dark beige: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2831500000/native-9f6f2fae489fe3263e8b404a-zip?asset=43df78704f6635cdd843007f1701f5a79434ba3c59ca54b8c682c464f54202e9)
+![Weidmüller A2T 4 FS-FT — Fuse terminal block / Fuse terminal, PUSH IN, 4 mm², 250 V, 6.3 A, G-Si. 5 x 20, dark beige: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8d/8d434c95f8cbb5f68144008d092100b314cd6dbdddec71aafcb8090e1f1d043f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2831500000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2831500000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2831500000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2831500000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

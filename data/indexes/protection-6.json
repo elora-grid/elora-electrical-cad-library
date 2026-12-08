@@ -4,1843 +4,366 @@
   "page": 6,
   "entries": [
     {
-      "id": "eplan-oem-699135",
-      "name": "Switch Disconnector,2/4-pole,800A for remote operation,1kVDC",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699135",
-      "recordPath": "equipment/eplan-oem-699135.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699135.json"
-    },
-    {
-      "id": "eplan-oem-699155",
-      "name": "Under Voltage Release 24VAC for MC4",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699155",
-      "recordPath": "equipment/eplan-oem-699155.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699155.json"
-    },
-    {
-      "id": "eplan-oem-699156",
-      "name": "Under Voltage Release 110-130VAC for MC4",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699156",
-      "recordPath": "equipment/eplan-oem-699156.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699156.json"
-    },
-    {
-      "id": "eplan-oem-699157",
-      "name": "Under Voltage Release 208-240VAC for MC4",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699157",
-      "recordPath": "equipment/eplan-oem-699157.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699157.json"
-    },
-    {
-      "id": "eplan-oem-699158",
-      "name": "Under Voltage Release 380-440VAC for MC4",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699158",
-      "recordPath": "equipment/eplan-oem-699158.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699158.json"
-    },
-    {
-      "id": "eplan-oem-699159",
-      "name": "Under Voltage Release 24VDC for MC4",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699159",
-      "recordPath": "equipment/eplan-oem-699159.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699159.json"
-    },
-    {
-      "id": "eplan-oem-699160",
-      "name": "Under Voltage Release 220-250VDC for MC4",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699160",
-      "recordPath": "equipment/eplan-oem-699160.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699160.json"
-    },
-    {
-      "id": "eplan-oem-699161",
-      "name": "Under Voltage Release w. 2 Early-make Contacts, 230VAC, MC4",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699161",
-      "recordPath": "equipment/eplan-oem-699161.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699161.json"
-    },
-    {
-      "id": "eplan-oem-699162",
-      "name": "Under Voltage Release w. 2 Early-make Contacts, 400VAC, MC4",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699162",
-      "recordPath": "equipment/eplan-oem-699162.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699162.json"
-    },
-    {
-      "id": "eplan-oem-699169",
-      "name": "Earth Leakage Release 0,03A",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699169",
-      "recordPath": "equipment/eplan-oem-699169.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699169.json"
-    },
-    {
-      "id": "eplan-oem-699170",
-      "name": "Earth Leakage Release 0,3A",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699170",
-      "recordPath": "equipment/eplan-oem-699170.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699170.json"
-    },
-    {
-      "id": "eplan-oem-699171",
-      "name": "Earth Leakage Release 0,03-5A, 0,02-5 sec., 1CO",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699171",
-      "recordPath": "equipment/eplan-oem-699171.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699171.json"
-    },
-    {
-      "id": "eplan-oem-699172",
-      "name": "Load breaker 3-p ML11 3x63A with door coupling rot. handle",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699172",
-      "recordPath": "equipment/eplan-oem-699172.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699172.json"
-    },
-    {
-      "id": "eplan-oem-699173",
-      "name": "Load breaker 3-p ML11 3x100A with door coupling rot. handle",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699173",
-      "recordPath": "equipment/eplan-oem-699173.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699173.json"
-    },
-    {
-      "id": "eplan-oem-699174",
-      "name": "Load breaker 3-p ML11 3x125A with door coupling rot. handle",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699174",
-      "recordPath": "equipment/eplan-oem-699174.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699174.json"
-    },
-    {
-      "id": "eplan-oem-699175",
-      "name": "Load breaker 3-p ML11 3x125A with direkt rotary handle",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699175",
-      "recordPath": "equipment/eplan-oem-699175.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699175.json"
-    },
-    {
-      "id": "eplan-oem-699176",
-      "name": "Load breaker 3-p ML11 3x125A without rotary handle",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699176",
-      "recordPath": "equipment/eplan-oem-699176.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699176.json"
-    },
-    {
-      "id": "eplan-oem-699177",
-      "name": "Load breaker 3-p ML12 3x160A with door coupling rot. handle",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699177",
-      "recordPath": "equipment/eplan-oem-699177.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699177.json"
-    },
-    {
-      "id": "eplan-oem-699178",
-      "name": "Load breaker 3-p ML12 3x160A without rotary handle",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699178",
-      "recordPath": "equipment/eplan-oem-699178.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699178.json"
-    },
-    {
-      "id": "eplan-oem-699179",
-      "name": "Load breaker 3-p ML12 3x200A without rotary handle",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699179",
-      "recordPath": "equipment/eplan-oem-699179.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699179.json"
-    },
-    {
-      "id": "eplan-oem-699180",
-      "name": "Load breaker 3-p ML12 3x250A with door coupling rot. handle",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699180",
-      "recordPath": "equipment/eplan-oem-699180.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699180.json"
-    },
-    {
-      "id": "eplan-oem-699181",
-      "name": "Load breaker 3-p ML12 3x250A without rotary handle",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699181",
-      "recordPath": "equipment/eplan-oem-699181.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699181.json"
-    },
-    {
-      "id": "eplan-oem-699182",
-      "name": "Load breaker 4-p ML12 4x200A without rotary handle",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699182",
-      "recordPath": "equipment/eplan-oem-699182.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699182.json"
-    },
-    {
-      "id": "eplan-oem-699183",
-      "name": "Load breaker 3-p ML13 3x315A with door coupling rot. handle",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699183",
-      "recordPath": "equipment/eplan-oem-699183.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699183.json"
-    },
-    {
-      "id": "eplan-oem-699184",
-      "name": "Load breaker 3-p ML13 3x315A without rotary handle",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699184",
-      "recordPath": "equipment/eplan-oem-699184.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699184.json"
-    },
-    {
-      "id": "eplan-oem-699185",
-      "name": "Load breaker 3-p ML13 3x400A with door coupling rot. handle",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699185",
-      "recordPath": "equipment/eplan-oem-699185.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699185.json"
-    },
-    {
-      "id": "eplan-oem-699186",
-      "name": "Load breaker 3-p ML13 3x400A without rotary handle",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699186",
-      "recordPath": "equipment/eplan-oem-699186.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699186.json"
-    },
-    {
-      "id": "eplan-oem-699187",
-      "name": "Load breaker 4-p ML13 4x400A without rotary handle",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699187",
-      "recordPath": "equipment/eplan-oem-699187.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699187.json"
-    },
-    {
-      "id": "eplan-oem-699188",
-      "name": "Load breaker 3-p ML14 3x630A with door coupling rot. handle",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699188",
-      "recordPath": "equipment/eplan-oem-699188.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699188.json"
-    },
-    {
-      "id": "eplan-oem-699189",
-      "name": "Load breaker 3-p ML14 3x630A without rotary handle",
-      "manufacturer": "Schrack",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699189",
-      "recordPath": "equipment/eplan-oem-699189.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eplan-oem-699189.json"
-    },
-    {
-      "id": "lovato-order-bd2fa992704e305d39726bed",
-      "name": "HR501CD024 — Miniature relay with led state indicator and mechanical actuator, 24VDC, 16A, 1C/O contact. fitting on socket 20 HR5XS2... (max 10A)",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1174670000",
+      "name": "RIM 5 6/230VAC — Relay and socket (accessories) / Protective suppressor circuit (relay) D-SERIES, 6...230 V AC, RC element, Status indicator: No",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-bd2fa992704e305d39726bed",
-      "recordPath": "equipment/lovato-order-bd2fa992704e305d39726bed.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-bd2fa992704e305d39726bed.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1174670000",
+      "recordPath": "equipment/weidmueller-article-1174670000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1174670000.json"
     },
     {
-      "id": "lovato-order-a879f9f721589e1fca419117",
-      "name": "HR302CA230 — Miniature relay, 230VAC, 8A, 2C/O contact. fitting on socket 20 HR5XS2...",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1123480000",
+      "name": "TRS 12VDC 2CO — Standard all-or-nothing relay / Relay module, 12 V DC ±20 %, Green LED, 2 CO contact (AgNi) , 250 V AC, 8 A, Screw connection",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-a879f9f721589e1fca419117",
-      "recordPath": "equipment/lovato-order-a879f9f721589e1fca419117.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-a879f9f721589e1fca419117.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1123480000",
+      "recordPath": "equipment/weidmueller-article-1123480000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1123480000.json"
     },
     {
-      "id": "lovato-order-026f35cf8f64e91be23e69c8",
-      "name": "HR602CA024 — Industrial relay with led state indicator and mechanical actuator, 24VAC, 7A, 2 C/O contact. fitting on socket HR6XS2...",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1123490000",
+      "name": "TRS 24VDC 2CO — Standard all-or-nothing relay / Relay module, 24 V DC ±20 %, Green LED, 2 CO contact (AgNi) , 250 V AC, 8 A, Screw connection",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-026f35cf8f64e91be23e69c8",
-      "recordPath": "equipment/lovato-order-026f35cf8f64e91be23e69c8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-026f35cf8f64e91be23e69c8.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1123490000",
+      "recordPath": "equipment/weidmueller-article-1123490000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1123490000.json"
     },
     {
-      "id": "lovato-order-1178046da20eb4f309bc6641",
-      "name": "HR702CA024 — 8-pin industrial relay with led state indicator and mechanical actuator, 24VAC, 10A, 2 C/O contacts, fitting on socket HR7XS1",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1510240000",
+      "name": "ACT20C-CMT-10-AO-RC-S — Current value transformer / Current-measuring transducer, Input: 0...5/10 A, Output: 0(4)-20 mA, 0-10 V, Relay",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-1178046da20eb4f309bc6641",
-      "recordPath": "equipment/lovato-order-1178046da20eb4f309bc6641.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-1178046da20eb4f309bc6641.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1510240000",
+      "recordPath": "equipment/weidmueller-article-1510240000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1510240000.json"
     },
     {
-      "id": "lovato-order-2ed933c1d98a565f2a140195",
-      "name": "TMPL — Modular time relay, recylcle work, independent timing, multiscale and multivoltage",
-      "manufacturer": "LOVATO Electric",
+      "id": "se-article-lrd07l6",
+      "name": "LRD07L6 — TeSys Deca thermal overload relays - 1.6...2.5 A - class 20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-lrd07l6",
+      "recordPath": "equipment/se-article-lrd07l6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-lrd07l6.json"
+    },
+    {
+      "id": "weidmueller-article-1479740000",
+      "name": "TRS 230VUC 1CO 16A — Standard all-or-nothing relay / Relay module, 230 V UC ±5 %, Green LED, 1 CO contact (AgNi) , 250 V AC, 16 A, Screw connection",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-2ed933c1d98a565f2a140195",
-      "recordPath": "equipment/lovato-order-2ed933c1d98a565f2a140195.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-2ed933c1d98a565f2a140195.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1479740000",
+      "recordPath": "equipment/weidmueller-article-1479740000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1479740000.json"
     },
     {
-      "id": "lovato-order-2c39cbd606f34afd3f667612",
-      "name": "HR201DS024 — Slim SSR relay, 24VDC, 4A, 1 SSR contact, output 3...28VDC",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-2c39cbd606f34afd3f667612",
-      "recordPath": "equipment/lovato-order-2c39cbd606f34afd3f667612.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-2c39cbd606f34afd3f667612.json"
-    },
-    {
-      "id": "lovato-order-c13c06a21feacda6b38aceb3",
-      "name": "HR302CA024 — Miniature relay, 24VAC, 8A, 2C/O contact. fitting on socket 20 HR5XS2...",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1479750000",
+      "name": "TRS 120VAC RC 1CO 16A — Standard all-or-nothing relay / Relay module, 120 V AC ±10 %, Green LED, 1 CO contact (AgNi) , 250 V AC, 16 A, Screw connection",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-c13c06a21feacda6b38aceb3",
-      "recordPath": "equipment/lovato-order-c13c06a21feacda6b38aceb3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-c13c06a21feacda6b38aceb3.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1479750000",
+      "recordPath": "equipment/weidmueller-article-1479750000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1479750000.json"
     },
     {
-      "id": "lovato-order-33dc3304926fcc21b876c2b1",
-      "name": "HR502CD048 — Miniature relay with led state indicator and mechanical actuator, 48VDC, 16A, 1C/O contact. fitting on socket 20 HR5XS2...",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-2152940000",
+      "name": "TRS 24VUC 1CO AGSNO — Standard all-or-nothing relay / Relay module, 24 V UC ±10 %, Green LED, 1 CO contact (AgSnO) , 250 V AC, 6 A, Screw connection",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-33dc3304926fcc21b876c2b1",
-      "recordPath": "equipment/lovato-order-33dc3304926fcc21b876c2b1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-33dc3304926fcc21b876c2b1.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2152940000",
+      "recordPath": "equipment/weidmueller-article-2152940000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2152940000.json"
     },
     {
-      "id": "lovato-order-8fee8e3bcc2e4aeb599daf08",
-      "name": "HR502CD024 — Miniature relay with led state indicator and mechanical actuator, 24VDC, 16A, 1C/O contact. fitting on socket 20 HR5XS2...",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1127140000",
+      "name": "TOS 5VDC 24VDC2A — Optocoupler (relay) / Solid-state relay, 5 V DC ±20 %, Free-wheeling diode, Reverse polarity protection 3...33 V DC, 2 A, Screw connection",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-8fee8e3bcc2e4aeb599daf08",
-      "recordPath": "equipment/lovato-order-8fee8e3bcc2e4aeb599daf08.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-8fee8e3bcc2e4aeb599daf08.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1127140000",
+      "recordPath": "equipment/weidmueller-article-1127140000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1127140000.json"
     },
     {
-      "id": "lovato-order-6ad1bbaa3013f30e85a9505a",
-      "name": "HR604CA110 — Industrial relay with led state indicator and mechanical actuator, 110/120VAC, 5A, 4 C/O contact. fitting on socket HR6XS4...",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1127150000",
+      "name": "TOS 12VDC 24VDC2A — Optocoupler (relay) / Solid-state relay, 12 V DC ±20 %, Free-wheeling diode, Reverse polarity protection 3...33 V DC, 2 A, Screw connection",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-6ad1bbaa3013f30e85a9505a",
-      "recordPath": "equipment/lovato-order-6ad1bbaa3013f30e85a9505a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-6ad1bbaa3013f30e85a9505a.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1127150000",
+      "recordPath": "equipment/weidmueller-article-1127150000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1127150000.json"
     },
     {
-      "id": "lovato-order-65be48bae0830cf630dafdab",
-      "name": "LRE08RD024 — Expansion module, 4 digital inputs, 4 digital relay outputs, supply 24VDC",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1123220000",
+      "name": "TRS 5VDC 1CO EMPTY — Relay socket / Relay socket, IP20, 5 V DC ±20 %, Free-wheeling diode, Reverse polarity protection, 1 CO contact , 10 A, Screw connection",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-65be48bae0830cf630dafdab",
-      "recordPath": "equipment/lovato-order-65be48bae0830cf630dafdab.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-65be48bae0830cf630dafdab.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1123220000",
+      "recordPath": "equipment/weidmueller-article-1123220000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1123220000.json"
     },
     {
-      "id": "lovato-order-faf045dfd6d2364ad1a8ca9b",
-      "name": "HR302CD024 — Miniature relay, 24VDC, 8A, 2C/O contact. fitting on socket 20 HR5XS2...",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1123230000",
+      "name": "TRS 12VDC 1CO EMPTY — Relay socket / Relay socket, IP20, 12 V DC ±20 %, Free-wheeling diode, Reverse polarity protection, 1 CO contact , 10 A, Screw connection",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-faf045dfd6d2364ad1a8ca9b",
-      "recordPath": "equipment/lovato-order-faf045dfd6d2364ad1a8ca9b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-faf045dfd6d2364ad1a8ca9b.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1123230000",
+      "recordPath": "equipment/weidmueller-article-1123230000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1123230000.json"
     },
     {
-      "id": "lovato-order-246fc231e5439b506eb530d8",
-      "name": "HR604CD024 — Industrial relay with led state indicator and mechanical actuator, 24VDC, 5A, 4 C/O contact. fitting on socket HR6XS4...",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1463530000",
+      "name": "TIA SUBD 15S — Interface module / Interface adapter (relay) Sub-D, 15-pole, DIN 41652 / IEC 60807, 24 V, 125 mA",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-246fc231e5439b506eb530d8",
-      "recordPath": "equipment/lovato-order-246fc231e5439b506eb530d8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-246fc231e5439b506eb530d8.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1463530000",
+      "recordPath": "equipment/weidmueller-article-1463530000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1463530000.json"
     },
     {
-      "id": "lovato-order-83693f8f06dcabded4039484",
-      "name": "EXM1001 — Expansion module EXM... type, 2 digital inputs and 2 relay outputs 5A 250VAC for DMG 300",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1989080000",
+      "name": "RCL424048T — Miniature industrial relay / Miniature industrial relay, 48 V DC, 2 CO contact (AgNi 90/10) , 250 V AC, 8 A, Pitch, in mm: 5.00",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-83693f8f06dcabded4039484",
-      "recordPath": "equipment/lovato-order-83693f8f06dcabded4039484.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-83693f8f06dcabded4039484.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1989080000",
+      "recordPath": "equipment/weidmueller-article-1989080000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1989080000.json"
     },
     {
-      "id": "lovato-order-9918e894d36cb76c61dc70da",
-      "name": "HR502CA230 — Miniature relay with led state indicator and mechanical actuator, 230VAC, 16A, 1C/O contact. fitting on socket 20 HR5XS2...",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1463520000",
+      "name": "TIA F10 — Interface module / Interface adapter (relay) 10-pole plug according to DIN EN 60603-13, long locking lever, 24 V, 125 mA",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9918e894d36cb76c61dc70da",
-      "recordPath": "equipment/lovato-order-9918e894d36cb76c61dc70da.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9918e894d36cb76c61dc70da.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1463520000",
+      "recordPath": "equipment/weidmueller-article-1463520000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1463520000.json"
     },
     {
-      "id": "lovato-order-8c8caa58f1bb4d8e320c82bd",
-      "name": "HR302CA110 — Miniature relay, 110/120VAC, 8A, 2C/O contact. fitting on socket 20 HR5XS2...",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1984030000",
+      "name": "RCL314012W — Standard all-or-nothing relay / Miniature industrial relay, 12 V DC, No, 1 CO contact (AgNi) , 250 V AC, 16 A, Test button available: No",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-8c8caa58f1bb4d8e320c82bd",
-      "recordPath": "equipment/lovato-order-8c8caa58f1bb4d8e320c82bd.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-8c8caa58f1bb4d8e320c82bd.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1984030000",
+      "recordPath": "equipment/weidmueller-article-1984030000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1984030000.json"
     },
     {
-      "id": "lovato-order-69275938deb333432f5c22f4",
-      "name": "DMED121 — Energy meter, single phase, non expandable, digital with backlight LCD display, 63A direct connection, 2U, RS485 interface, multi-measurements, 220-240VAC",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1984020000",
+      "name": "RCL314005W — Standard all-or-nothing relay / Miniature industrial relay, 5 V DC, No, 1 CO contact (AgNi) , 250 V AC, 16 A, Test button available: No",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-69275938deb333432f5c22f4",
-      "recordPath": "equipment/lovato-order-69275938deb333432f5c22f4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-69275938deb333432f5c22f4.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1984020000",
+      "recordPath": "equipment/weidmueller-article-1984020000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1984020000.json"
     },
     {
-      "id": "lovato-order-060717e60adf1e451ead750c",
-      "name": "HR101CE024 — Slim electromechanical relay, 24VDC, 6A, 1 C/O contact",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-060717e60adf1e451ead750c",
-      "recordPath": "equipment/lovato-order-060717e60adf1e451ead750c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-060717e60adf1e451ead750c.json"
-    },
-    {
-      "id": "lovato-order-615689ec49c873a50497cca7",
-      "name": "HR602CA110 — Industrial relay with led state indicator and mechanical actuator, 110/120VAC, 7A, 2 C/O contact. fitting on socket HR6XS2...",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1133560000",
+      "name": "DRR370220L — Industrial relay / Industrial relay, 220 V DC, Green LED, 3 CO contact (AgNi) , 250 V AC, 10 A",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-615689ec49c873a50497cca7",
-      "recordPath": "equipment/lovato-order-615689ec49c873a50497cca7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-615689ec49c873a50497cca7.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1133560000",
+      "recordPath": "equipment/weidmueller-article-1133560000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1133560000.json"
     },
     {
-      "id": "lovato-order-f3f9c3dcbb0ea1b40c16fc09",
-      "name": "HR703CA024 — 11-pin industrial relay with led state indicator and mechanical actuator, 24VAC, 10A, 3 C/O contacts, fitting on socket HR7XS2",
-      "manufacturer": "LOVATO Electric",
+      "id": "se-article-lr3d14l",
+      "name": "LR3D14L — Thermal overload relay, TeSys Deca, 690VAC, 7 to 10A, 1NO+1NC, class 20, for unbalanced loads",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-lr3d14l",
+      "recordPath": "equipment/se-article-lr3d14l.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-lr3d14l.json"
+    },
+    {
+      "id": "weidmueller-article-1132290000",
+      "name": "SSR 24VDC/MAX.240VAC 1A — Optocoupler (relay) / Solid-state relay, 10...32 V DC, 12...275 V AC, 1 A, Plug-in connection",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f3f9c3dcbb0ea1b40c16fc09",
-      "recordPath": "equipment/lovato-order-f3f9c3dcbb0ea1b40c16fc09.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f3f9c3dcbb0ea1b40c16fc09.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1132290000",
+      "recordPath": "equipment/weidmueller-article-1132290000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1132290000.json"
     },
     {
-      "id": "lovato-order-8ad7aca629b3bd328c80d205",
-      "name": "HR501CA024 — Miniature relay with led state indicator and mechanical actuator, 24VAC, 16A, 1C/O contact. fitting on socket 20 HR5XS2... (max 10A)",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1180900000",
+      "name": "RCM570548 — Miniature industrial relay / Miniature industrial relay, 48 V AC, 4 CO contact with test button (AgNi 90/10) , 240 V AC, 6 A",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-8ad7aca629b3bd328c80d205",
-      "recordPath": "equipment/lovato-order-8ad7aca629b3bd328c80d205.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-8ad7aca629b3bd328c80d205.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1180900000",
+      "recordPath": "equipment/weidmueller-article-1180900000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1180900000.json"
     },
     {
-      "id": "lovato-order-6981e5968cfd899cff23edcd",
-      "name": "HR501CD012 — Miniature relay with led state indicator and mechanical actuator, 12VDC, 16A, 1C/O contact. fitting on socket 20 HR5XS2... (max 10A)",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1391670000",
+      "name": "TRZ 24VDC ACT — Standard all-or-nothing relay / Relay module, Actuator version, 24 V DC ±20 %, Green LED, Free-wheeling diode, Reverse polarity protection, 1 NO contact (AgNi) , 250 V AC, 6 A",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-6981e5968cfd899cff23edcd",
-      "recordPath": "equipment/lovato-order-6981e5968cfd899cff23edcd.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-6981e5968cfd899cff23edcd.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1391670000",
+      "recordPath": "equipment/weidmueller-article-1391670000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1391670000.json"
     },
     {
-      "id": "lovato-order-8e999000375359c6ca06dfae",
-      "name": "HR703CA230 — 11-pin industrial relay with led state indicator and mechanical actuator, 230VAC, 10A, 3 C/O contacts, fitting on socket HR7XS2",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1542420000",
+      "name": "DRMKIT 220VDC 4CO LD — Standard all-or-nothing relay / Relay module, 220 V DC, Green LED, 4 CO contact (AgNi flash gold-plated) , 250 V AC, 5 A, Screw connection",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-8e999000375359c6ca06dfae",
-      "recordPath": "equipment/lovato-order-8e999000375359c6ca06dfae.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-8e999000375359c6ca06dfae.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1542420000",
+      "recordPath": "equipment/weidmueller-article-1542420000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1542420000.json"
     },
     {
-      "id": "lovato-order-ab8c0263eeebf8ff93ec070f",
-      "name": "HR301CD012 — Miniature relay, 12VDC, 16A, 1C/O contact. fitting on socket 20 HR5XS2... (max 10A)",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1127400000",
+      "name": "TOS 12VDC 230VAC1A — Optocoupler (relay) / Solid-state relay, 12 V DC ±20 %, Free-wheeling diode, Reverse polarity protection 24...240 V AC, 1 A, Screw connection",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-ab8c0263eeebf8ff93ec070f",
-      "recordPath": "equipment/lovato-order-ab8c0263eeebf8ff93ec070f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-ab8c0263eeebf8ff93ec070f.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1127400000",
+      "recordPath": "equipment/weidmueller-article-1127400000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1127400000.json"
     },
     {
-      "id": "lovato-order-31f1634e4fb7ec11c412e482",
-      "name": "HR502CA024 — Miniature relay with led state indicator and mechanical actuator, 24VAC, 16A, 1C/O contact. fitting on socket 20 HR5XS2...",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1542430000",
+      "name": "DRMKIT 24VAC 4CO LD — Standard all-or-nothing relay / Relay module, 24 V AC, red LED, 4 CO contact (AgNi flash gold-plated) , 250 V AC, 5 A, Screw connection",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-31f1634e4fb7ec11c412e482",
-      "recordPath": "equipment/lovato-order-31f1634e4fb7ec11c412e482.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-31f1634e4fb7ec11c412e482.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1542430000",
+      "recordPath": "equipment/weidmueller-article-1542430000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1542430000.json"
     },
     {
-      "id": "lovato-order-c9bedf8b4a27d5fee52d986e",
-      "name": "HR301CA230 — Miniature relay, 230VAC, 16A, 1C/O contact. fitting on socket 20 HR5XS2... (max 10A)",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1127410000",
+      "name": "TOS 24VDC 230VAC1A — Optocoupler (relay) / Solid-state relay, 24 V DC ±20 %, Free-wheeling diode, Reverse polarity protection 24...240 V AC, 1 A, Screw connection",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-c9bedf8b4a27d5fee52d986e",
-      "recordPath": "equipment/lovato-order-c9bedf8b4a27d5fee52d986e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-c9bedf8b4a27d5fee52d986e.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1127410000",
+      "recordPath": "equipment/weidmueller-article-1127410000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1127410000.json"
     },
     {
-      "id": "lovato-order-eb515d6e74422262eb410ac7",
-      "name": "HR502CD012 — Miniature relay with led state indicator and mechanical actuator, 12VDC, 16A, 1C/O contact. fitting on socket 20 HR5XS2...",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1479690000",
+      "name": "TRS 24VUC 1CO 16A — Standard all-or-nothing relay / Relay module, 24 V UC ±10 %, Green LED, 1 CO contact (AgNi) , 250 V AC, 16 A, Screw connection",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-eb515d6e74422262eb410ac7",
-      "recordPath": "equipment/lovato-order-eb515d6e74422262eb410ac7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-eb515d6e74422262eb410ac7.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1479690000",
+      "recordPath": "equipment/weidmueller-article-1479690000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1479690000.json"
     },
     {
-      "id": "lovato-order-a8b9c5f1b46edfa0cb607a73",
-      "name": "HR301CA024 — Miniature relay, 24VAC, 16A, 1C/O contact. fitting on socket 20 HR5XS2... (max 10A)",
-      "manufacturer": "LOVATO Electric",
+      "id": "weidmueller-article-1479680000",
+      "name": "TRS 24VDC 1CO 16A — Standard all-or-nothing relay / Relay module, 24 V DC ±20 %, Green LED, 1 CO contact (AgNi) , 250 V AC, 16 A, Screw connection",
+      "manufacturer": "Weidmüller",
       "formats": [
         "DWG",
         "DXF",
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-a8b9c5f1b46edfa0cb607a73",
-      "recordPath": "equipment/lovato-order-a8b9c5f1b46edfa0cb607a73.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-a8b9c5f1b46edfa0cb607a73.json"
-    },
-    {
-      "id": "lovato-order-0a8e66713efa35a9902c6cba",
-      "name": "HR101CE012 — Slim electromechanical relay, 12VDC, 6A, 1 C/O contact",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-0a8e66713efa35a9902c6cba",
-      "recordPath": "equipment/lovato-order-0a8e66713efa35a9902c6cba.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-0a8e66713efa35a9902c6cba.json"
-    },
-    {
-      "id": "lovato-order-ed09a6ebb4ace4410b21d9db",
-      "name": "HR702CD024 — 8-pin industrial relay with led state indicator and mechanical actuator, 24VDC, 10A, 2 C/O contacts, fitting on socket HR7XS1",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-ed09a6ebb4ace4410b21d9db",
-      "recordPath": "equipment/lovato-order-ed09a6ebb4ace4410b21d9db.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-ed09a6ebb4ace4410b21d9db.json"
-    },
-    {
-      "id": "lovato-order-f7edccdf53a1b34213a94c7b",
-      "name": "TMD — Modular time relay, off delay, multiscale and multivoltage",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f7edccdf53a1b34213a94c7b",
-      "recordPath": "equipment/lovato-order-f7edccdf53a1b34213a94c7b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f7edccdf53a1b34213a94c7b.json"
-    },
-    {
-      "id": "lovato-order-72f19968a213b7c2d8450558",
-      "name": "EXP1003 — Expansion module EXP... type, 2 relay outputs 5A 250VAC (for DMG 700, DMG 800..., DMG 900... and DMG 900 T...)",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-72f19968a213b7c2d8450558",
-      "recordPath": "equipment/lovato-order-72f19968a213b7c2d8450558.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-72f19968a213b7c2d8450558.json"
-    },
-    {
-      "id": "lovato-order-0d7c0bbcbfb1ee5203b12b38",
-      "name": "HR602CD012 — Industrial relay with led state indicator and mechanical actuator, 12VDC, 7A, 2 C/O contact. fitting on socket HR6XS2...",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-0d7c0bbcbfb1ee5203b12b38",
-      "recordPath": "equipment/lovato-order-0d7c0bbcbfb1ee5203b12b38.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-0d7c0bbcbfb1ee5203b12b38.json"
-    },
-    {
-      "id": "lovato-order-63ab294a56954b2946de3b8a",
-      "name": "HR604CA024 — Industrial relay with led state indicator and mechanical actuator, 24VAC, 5A, 4 C/O contact. fitting on socket HR6XS4...",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-63ab294a56954b2946de3b8a",
-      "recordPath": "equipment/lovato-order-63ab294a56954b2946de3b8a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-63ab294a56954b2946de3b8a.json"
-    },
-    {
-      "id": "lovato-order-69af902e50d23c00639d618c",
-      "name": "HR703CD110 — 11-pin industrial relay with led state indicator and mechanical actuator, 110VDC, 10A, 3 C/O contacts, fitting on socket HR7XS2",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-69af902e50d23c00639d618c",
-      "recordPath": "equipment/lovato-order-69af902e50d23c00639d618c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-69af902e50d23c00639d618c.json"
-    },
-    {
-      "id": "lovato-order-e387428e544864ef4bf2d571",
-      "name": "HR703CA110 — 11-pin industrial relay with led state indicator and mechanical actuator, 110/120VAC, 10A, 3 C/O contacts, fitting on socket HR7XS2",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-e387428e544864ef4bf2d571",
-      "recordPath": "equipment/lovato-order-e387428e544864ef4bf2d571.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-e387428e544864ef4bf2d571.json"
-    },
-    {
-      "id": "lovato-order-6d98cfb0aa8b323a01403b30",
-      "name": "HR501CA110 — Miniature relay with led state indicator and mechanical actuator, 110/120VAC, 16A, 1C/O contact. fitting on socket 20 HR5XS2... (max 10A)",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-6d98cfb0aa8b323a01403b30",
-      "recordPath": "equipment/lovato-order-6d98cfb0aa8b323a01403b30.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-6d98cfb0aa8b323a01403b30.json"
-    },
-    {
-      "id": "lovato-order-5b284acf127968e6b321c3f7",
-      "name": "DMED301 — Energy meter, three phase with neutral, non expandable, 80A direct connection, 4U, RS485 interface, multi-measurements",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-5b284acf127968e6b321c3f7",
-      "recordPath": "equipment/lovato-order-5b284acf127968e6b321c3f7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-5b284acf127968e6b321c3f7.json"
-    },
-    {
-      "id": "lovato-order-8e0c83ec430325e5c7613561",
-      "name": "HR702CA110 — 8-pin industrial relay with led state indicator and mechanical actuator, 110/120VAC, 10A, 2 c/o contacts, fitting on socket HR7XS1",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-8e0c83ec430325e5c7613561",
-      "recordPath": "equipment/lovato-order-8e0c83ec430325e5c7613561.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-8e0c83ec430325e5c7613561.json"
-    },
-    {
-      "id": "lovato-order-93d1255942bbaddf3016f3f5",
-      "name": "HR604CD012 — Industrial relay with led state indicator and mechanical actuator, 12VDC, 5A, 4 C/O contact. fitting on socket HR6XS4...",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-93d1255942bbaddf3016f3f5",
-      "recordPath": "equipment/lovato-order-93d1255942bbaddf3016f3f5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-93d1255942bbaddf3016f3f5.json"
-    },
-    {
-      "id": "lovato-order-355f242d61a1cfad55137083",
-      "name": "LVM20A024 — Level monitoring relay, in modular housing, 24VAC, 1 contact C/O",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-355f242d61a1cfad55137083",
-      "recordPath": "equipment/lovato-order-355f242d61a1cfad55137083.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-355f242d61a1cfad55137083.json"
-    },
-    {
-      "id": "lovato-order-ed5f74f1a4cfe6d943b65bae",
-      "name": "HR602CA230 — Industrial relay with led state indicator and mechanical actuator, 230VAC, 7A, 2 C/O contact. fitting on socket HR6XS2...",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-ed5f74f1a4cfe6d943b65bae",
-      "recordPath": "equipment/lovato-order-ed5f74f1a4cfe6d943b65bae.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-ed5f74f1a4cfe6d943b65bae.json"
-    },
-    {
-      "id": "lovato-order-7a012607527dbebd85e55103",
-      "name": "HR604CA230 — Industrial relay with led state indicator and mechanical actuator, 230VAC, 5A, 4 C/O contact. fitting on socket HR6XS4...",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-7a012607527dbebd85e55103",
-      "recordPath": "equipment/lovato-order-7a012607527dbebd85e55103.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-7a012607527dbebd85e55103.json"
-    },
-    {
-      "id": "lovato-order-f64164740b2c8c580b82ec1c",
-      "name": "BF0031D024 — Control relay, BF00 31 D024, 3NO+1NC, coil DC",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f64164740b2c8c580b82ec1c",
-      "recordPath": "equipment/lovato-order-f64164740b2c8c580b82ec1c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f64164740b2c8c580b82ec1c.json"
-    },
-    {
-      "id": "lovato-order-6f64c8329a6ec0c952c26f1c",
-      "name": "HR201AS024 — Slim SSR relay, 24VDC, 2A, 1 SSR contact, output 24...280VAC",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-6f64c8329a6ec0c952c26f1c",
-      "recordPath": "equipment/lovato-order-6f64c8329a6ec0c952c26f1c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-6f64c8329a6ec0c952c26f1c.json"
-    },
-    {
-      "id": "lovato-order-fa575b213063c4f76a06fdf4",
-      "name": "DMED300T2 — Energy meter, three phase with neutral, non expandable, 63A direct connection, 4U, 2 programmable static outputs, multi-measurements",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-fa575b213063c4f76a06fdf4",
-      "recordPath": "equipment/lovato-order-fa575b213063c4f76a06fdf4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-fa575b213063c4f76a06fdf4.json"
-    },
-    {
-      "id": "lovato-order-2b759e5e938897a7a29e2933",
-      "name": "HR501CD110 — Miniature relay with led state indicator and mechanical actuator, 110VDC, 16A, 1C/O contact. fitting on socket 20 HR5XS2... (max 10A)",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-2b759e5e938897a7a29e2933",
-      "recordPath": "equipment/lovato-order-2b759e5e938897a7a29e2933.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-2b759e5e938897a7a29e2933.json"
-    },
-    {
-      "id": "lovato-order-933b6c034da63f7841dc657e",
-      "name": "HR301CA110 — Miniature relay, 110/120VAC, 16A, 1C/O contact. fitting on socket 20 HR5XS2... (max 10A)",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-933b6c034da63f7841dc657e",
-      "recordPath": "equipment/lovato-order-933b6c034da63f7841dc657e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-933b6c034da63f7841dc657e.json"
-    },
-    {
-      "id": "lovato-order-575de1e773b7c28fda26ed9b",
-      "name": "HR702CD110 — 8-pin industrial relay with led state indicator and mechanical actuator, 110VDC, 10A, 2 C/O contacts, fitting on socket HR7XS1",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-575de1e773b7c28fda26ed9b",
-      "recordPath": "equipment/lovato-order-575de1e773b7c28fda26ed9b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-575de1e773b7c28fda26ed9b.json"
-    },
-    {
-      "id": "lovato-order-94bb557b24aa236539b702b7",
-      "name": "HR502CD110 — Miniature relay with led state indicator and mechanical actuator, 110VDC, 16A, 1C/O contact. fitting on socket 20 HR5XS2...",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-94bb557b24aa236539b702b7",
-      "recordPath": "equipment/lovato-order-94bb557b24aa236539b702b7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-94bb557b24aa236539b702b7.json"
-    },
-    {
-      "id": "lovato-order-80319805f7131cb5245690e1",
-      "name": "HR501CA230 — Miniature relay with led state indicator and mechanical actuator, 230VAC, 16A, 1C/O contact. fitting on socket 20 HR5XS2... (max 10A)",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-80319805f7131cb5245690e1",
-      "recordPath": "equipment/lovato-order-80319805f7131cb5245690e1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-80319805f7131cb5245690e1.json"
-    },
-    {
-      "id": "lovato-order-e789e660565bca113731795a",
-      "name": "TMP — Modular time relay, on delay, multiscale and multivoltage",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-e789e660565bca113731795a",
-      "recordPath": "equipment/lovato-order-e789e660565bca113731795a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-e789e660565bca113731795a.json"
-    },
-    {
-      "id": "lovato-order-86c37219ec19dcddd5f8df2d",
-      "name": "DMG600 — Compact LCD metering device",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-86c37219ec19dcddd5f8df2d",
-      "recordPath": "equipment/lovato-order-86c37219ec19dcddd5f8df2d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-86c37219ec19dcddd5f8df2d.json"
-    },
-    {
-      "id": "lovato-order-9a186db9698cbeb71aa7a640",
-      "name": "HR501CD048 — Miniature relay with led state indicator and mechanical actuator, 48VDC, 16A, 1C/O contact. fitting on socket 20 HR5XS2... (max 10A)",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9a186db9698cbeb71aa7a640",
-      "recordPath": "equipment/lovato-order-9a186db9698cbeb71aa7a640.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9a186db9698cbeb71aa7a640.json"
-    },
-    {
-      "id": "lovato-order-51dbc292bda15848ed1f80cc",
-      "name": "HR301CD024 — Miniature relay, 24VDC, 16A, 1C/O contact. fitting on socket 20 HR5XS2... (max 10A)",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-51dbc292bda15848ed1f80cc",
-      "recordPath": "equipment/lovato-order-51dbc292bda15848ed1f80cc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-51dbc292bda15848ed1f80cc.json"
-    },
-    {
-      "id": "lovato-order-bff70aac8d3e63672a654604",
-      "name": "HR502CA110 — Miniature relay with led state indicator and mechanical actuator, 110/120VAC, 16A, 1C/O contact. fitting on socket 20 HR5XS2...",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-bff70aac8d3e63672a654604",
-      "recordPath": "equipment/lovato-order-bff70aac8d3e63672a654604.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-bff70aac8d3e63672a654604.json"
-    },
-    {
-      "id": "lovato-order-e28aac68ea6c97a0287023fb",
-      "name": "EXP1008 — Expansion module EXP... type, 2 digital inputs and 2 relay outputs 5A 250VAC",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-e28aac68ea6c97a0287023fb",
-      "recordPath": "equipment/lovato-order-e28aac68ea6c97a0287023fb.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-e28aac68ea6c97a0287023fb.json"
-    },
-    {
-      "id": "lovato-order-4f5a69bdb302c46331b4527b",
-      "name": "HR101CE060 — Slim electromechanical relay, 60VDC, 6A, 1 C/O contact",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-4f5a69bdb302c46331b4527b",
-      "recordPath": "equipment/lovato-order-4f5a69bdb302c46331b4527b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-4f5a69bdb302c46331b4527b.json"
-    },
-    {
-      "id": "lovato-order-9d89158a7612c85e09d40c85",
-      "name": "HR302CD012 — Miniature relay, 12VDC, 8A, 2C/O contact. fitting on socket 20 HR5XS2...",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9d89158a7612c85e09d40c85",
-      "recordPath": "equipment/lovato-order-9d89158a7612c85e09d40c85.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9d89158a7612c85e09d40c85.json"
-    },
-    {
-      "id": "lovato-order-c0abeac64ff478d659a59ac0",
-      "name": "TMM1 — Modular time relay, multifunction, multiscale and multivoltage, 1 contact",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-c0abeac64ff478d659a59ac0",
-      "recordPath": "equipment/lovato-order-c0abeac64ff478d659a59ac0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-c0abeac64ff478d659a59ac0.json"
-    },
-    {
-      "id": "lovato-order-b57210faab7297aa3836bb89",
-      "name": "DMG610 — Compact LCD metering device with built in RS485",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-b57210faab7297aa3836bb89",
-      "recordPath": "equipment/lovato-order-b57210faab7297aa3836bb89.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-b57210faab7297aa3836bb89.json"
-    },
-    {
-      "id": "lovato-order-46a4b0e2cbca64c6b0a1103a",
-      "name": "HR702CA230 — 8-pin industrial relay with led state indicator and mechanical actuator, 230VAC, 10A, 2 C/O contacts, fitting on socket HR7XS1",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-46a4b0e2cbca64c6b0a1103a",
-      "recordPath": "equipment/lovato-order-46a4b0e2cbca64c6b0a1103a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-46a4b0e2cbca64c6b0a1103a.json"
-    },
-    {
-      "id": "lovato-order-d3d53f2eea447711a7d5864b",
-      "name": "HR602CD024 — Industrial relay with led state indicator and mechanical actuator, 24VDC, 7A, 2 C/O contact. fitting on socket HR6XS2...",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-d3d53f2eea447711a7d5864b",
-      "recordPath": "equipment/lovato-order-d3d53f2eea447711a7d5864b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-d3d53f2eea447711a7d5864b.json"
-    },
-    {
-      "id": "lovato-order-01a71dbf1847248b7fd264b3",
-      "name": "HR703CD024 — 11-pin industrial relay with led state indicator and mechanical actuator, 24VDC, 10A, 3 C/O contacts, fitting on socket HR7XS2",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-01a71dbf1847248b7fd264b3",
-      "recordPath": "equipment/lovato-order-01a71dbf1847248b7fd264b3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-01a71dbf1847248b7fd264b3.json"
-    },
-    {
-      "id": "lovato-order-e295015d9a2f2e71df334c9f",
-      "name": "DMK00R1 — Digital voltmeter, single phase, with programmable relay output, flush-mount version, housing 96x48mm",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-e295015d9a2f2e71df334c9f",
-      "recordPath": "equipment/lovato-order-e295015d9a2f2e71df334c9f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-e295015d9a2f2e71df334c9f.json"
-    },
-    {
-      "id": "lovato-order-16b1761f51b5c42c9de3178f",
-      "name": "DMK01R1 — Digital ammeter, single phase, with programmable relay output, flush-mount version, housing 96x48mm",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-16b1761f51b5c42c9de3178f",
-      "recordPath": "equipment/lovato-order-16b1761f51b5c42c9de3178f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-16b1761f51b5c42c9de3178f.json"
-    },
-    {
-      "id": "lovato-order-03f9b427e7b6f2886ede1d4e",
-      "name": "DMK03 — Digital frequency meter, single phase, flush-mount version, housing 96x48mm",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-03f9b427e7b6f2886ede1d4e",
-      "recordPath": "equipment/lovato-order-03f9b427e7b6f2886ede1d4e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-03f9b427e7b6f2886ede1d4e.json"
-    },
-    {
-      "id": "lovato-order-fad34e5340eb9930514eb08a",
-      "name": "DMK03R1 — Digital frequency meter, single phase, with programmable relay output, flush-mount version, housing 96x48mm",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-fad34e5340eb9930514eb08a",
-      "recordPath": "equipment/lovato-order-fad34e5340eb9930514eb08a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-fad34e5340eb9930514eb08a.json"
-    },
-    {
-      "id": "lovato-order-3b23883baaff4c855a4e7794",
-      "name": "DMK04 — Digital cosphi meter, single phase, flush-mount version, housing 96x48mm",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-3b23883baaff4c855a4e7794",
-      "recordPath": "equipment/lovato-order-3b23883baaff4c855a4e7794.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-3b23883baaff4c855a4e7794.json"
-    },
-    {
-      "id": "lovato-order-2038c093be16675d8827f689",
-      "name": "DMK04R1 — Digital cosphi meter, single phase, with programmable relay output, flush-mount version, housing 96x48mm",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-2038c093be16675d8827f689",
-      "recordPath": "equipment/lovato-order-2038c093be16675d8827f689.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-2038c093be16675d8827f689.json"
-    },
-    {
-      "id": "lovato-order-d6ee0517284673fa91658f4e",
-      "name": "DMK10R1 — Digital voltmeter, three phase, with programmable relay output, flush-mount version, housing 96x48mm",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-d6ee0517284673fa91658f4e",
-      "recordPath": "equipment/lovato-order-d6ee0517284673fa91658f4e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-d6ee0517284673fa91658f4e.json"
-    },
-    {
-      "id": "lovato-order-928f315f53bdf014088276ff",
-      "name": "DMK11R1 — Digital ammeter, three phase, with programmable relay output, flush-mount version, housing 96x48mm",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-928f315f53bdf014088276ff",
-      "recordPath": "equipment/lovato-order-928f315f53bdf014088276ff.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-928f315f53bdf014088276ff.json"
-    },
-    {
-      "id": "lovato-order-64396a892d1ce3e398f3c6f9",
-      "name": "DMK15R1 — Digital voltmeter, ammeter and wattmeter, three phase, with programmable relay output, flush-mount version, housing 96x48mm",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-64396a892d1ce3e398f3c6f9",
-      "recordPath": "equipment/lovato-order-64396a892d1ce3e398f3c6f9.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-64396a892d1ce3e398f3c6f9.json"
-    },
-    {
-      "id": "lovato-order-9a08731f95b083c7ba55cba6",
-      "name": "DMK16R1 — Digital multimeter, 72 electrical parameters, three phase, with programmable relay output, flush-mount version, housing 96x48mm",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9a08731f95b083c7ba55cba6",
-      "recordPath": "equipment/lovato-order-9a08731f95b083c7ba55cba6.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9a08731f95b083c7ba55cba6.json"
-    },
-    {
-      "id": "lovato-order-74d0be9c6cc7ea52c55f28b5",
-      "name": "DMK80R1 — Digital voltmeter, single phase, with programmable relay output, modular version",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-74d0be9c6cc7ea52c55f28b5",
-      "recordPath": "equipment/lovato-order-74d0be9c6cc7ea52c55f28b5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-74d0be9c6cc7ea52c55f28b5.json"
-    },
-    {
-      "id": "lovato-order-fa04754569ba8d2413f0eef5",
-      "name": "DMK81R1 — Digital ammeter, single phase, with programmable relay output, modular version",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-fa04754569ba8d2413f0eef5",
-      "recordPath": "equipment/lovato-order-fa04754569ba8d2413f0eef5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-fa04754569ba8d2413f0eef5.json"
-    },
-    {
-      "id": "lovato-order-d37a20301c56613dc0c9403d",
-      "name": "DMK83 — Digital frequency meter, single phase, modular version",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-d37a20301c56613dc0c9403d",
-      "recordPath": "equipment/lovato-order-d37a20301c56613dc0c9403d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-d37a20301c56613dc0c9403d.json"
-    },
-    {
-      "id": "lovato-order-850a03447931bc95676e2d23",
-      "name": "DMK83R1 — Digital frequency meter, single phase, with programmable relay output, modular version",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-850a03447931bc95676e2d23",
-      "recordPath": "equipment/lovato-order-850a03447931bc95676e2d23.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-850a03447931bc95676e2d23.json"
-    },
-    {
-      "id": "lovato-order-c4c2c35b3531aa0611014f75",
-      "name": "DMK84 — Digital cosphi meter, single phase, modular version",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-c4c2c35b3531aa0611014f75",
-      "recordPath": "equipment/lovato-order-c4c2c35b3531aa0611014f75.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-c4c2c35b3531aa0611014f75.json"
-    },
-    {
-      "id": "lovato-order-4f5fb30cce70e0fcb0702c47",
-      "name": "DMK84R1 — Digital cosphi meter, single phase, with programmable relay output, modular version",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-4f5fb30cce70e0fcb0702c47",
-      "recordPath": "equipment/lovato-order-4f5fb30cce70e0fcb0702c47.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-4f5fb30cce70e0fcb0702c47.json"
-    },
-    {
-      "id": "lovato-order-5159b201adb51e764b351777",
-      "name": "DMK70R1 — Digital voltmeter, three phase, with programmable relay output, modular version",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-5159b201adb51e764b351777",
-      "recordPath": "equipment/lovato-order-5159b201adb51e764b351777.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-5159b201adb51e764b351777.json"
-    },
-    {
-      "id": "lovato-order-d95e66ea422aacc800122041",
-      "name": "DMK71R1 — Digital ammeter, three phase, with programmable relay output, modular version",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-d95e66ea422aacc800122041",
-      "recordPath": "equipment/lovato-order-d95e66ea422aacc800122041.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-d95e66ea422aacc800122041.json"
-    },
-    {
-      "id": "lovato-order-7f15e2ae87363125c564769b",
-      "name": "DMK75R1 — Digital voltmeter, ammeter and wattmeter, three phase, with programmable relay output, modular version",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-7f15e2ae87363125c564769b",
-      "recordPath": "equipment/lovato-order-7f15e2ae87363125c564769b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-7f15e2ae87363125c564769b.json"
-    },
-    {
-      "id": "lovato-order-b3dff3f2fabf1c93e18f0439",
-      "name": "EXP1006 — Expansion module EXP... type, 2 relay outputs to increase number of steps",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-b3dff3f2fabf1c93e18f0439",
-      "recordPath": "equipment/lovato-order-b3dff3f2fabf1c93e18f0439.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-b3dff3f2fabf1c93e18f0439.json"
-    },
-    {
-      "id": "lovato-order-dcdd12d5928fe523e23f3041",
-      "name": "EXM1002 — Expansion module EXM... type, 4 digital inputs and 2 relay outputs 5A 250VAC for DMG 300",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-dcdd12d5928fe523e23f3041",
-      "recordPath": "equipment/lovato-order-dcdd12d5928fe523e23f3041.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-dcdd12d5928fe523e23f3041.json"
-    },
-    {
-      "id": "lovato-order-eb5222d7236e859345e09458",
-      "name": "EXM1020 — Expansion module EXM... type, interface RS485 and 2 relay outputs 5A 250VAC for DMG 300",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-eb5222d7236e859345e09458",
-      "recordPath": "equipment/lovato-order-eb5222d7236e859345e09458.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-eb5222d7236e859345e09458.json"
-    },
-    {
-      "id": "lovato-order-6fb4f48c8609b8eae5070e8e",
-      "name": "TMM2 — Modular time relay, multifunction, multiscale and multivoltage, 2 contacts",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-6fb4f48c8609b8eae5070e8e",
-      "recordPath": "equipment/lovato-order-6fb4f48c8609b8eae5070e8e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-6fb4f48c8609b8eae5070e8e.json"
-    },
-    {
-      "id": "lovato-order-52be127664506fcc0a2d8cd6",
-      "name": "TMLS — Modular time relay, staircase",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-52be127664506fcc0a2d8cd6",
-      "recordPath": "equipment/lovato-order-52be127664506fcc0a2d8cd6.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-52be127664506fcc0a2d8cd6.json"
-    },
-    {
-      "id": "lovato-order-c1c99ff6726ca30bada3bcad",
-      "name": "31L48T3S24 — Time relay, plug-in and flush mount version 48x48mm, on delay, 1 contact, 3s, 24VAC/DC",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-c1c99ff6726ca30bada3bcad",
-      "recordPath": "equipment/lovato-order-c1c99ff6726ca30bada3bcad.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-c1c99ff6726ca30bada3bcad.json"
-    },
-    {
-      "id": "lovato-order-b295221479958ab3fbf376f4",
-      "name": "31L48T6S24 — Time relay, plug-in and flush mount version 48x48mm, on delay, 1 contact, 6s, 24VAC/DC",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-b295221479958ab3fbf376f4",
-      "recordPath": "equipment/lovato-order-b295221479958ab3fbf376f4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-b295221479958ab3fbf376f4.json"
-    },
-    {
-      "id": "lovato-order-92222fd307bfa81d3eb3218b",
-      "name": "31L48T30S24 — Time relay, plug-in and flush mount version 48x48mm, on delay, 1 contact, 30s, 24VAC/DC",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-92222fd307bfa81d3eb3218b",
-      "recordPath": "equipment/lovato-order-92222fd307bfa81d3eb3218b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-92222fd307bfa81d3eb3218b.json"
-    },
-    {
-      "id": "lovato-order-e4e056772d410067f0d4943e",
-      "name": "31L48T60S24 — Time relay, plug-in and flush mount version 48x48mm, on delay, 1 contact, 60s, 24VAC/DC",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-e4e056772d410067f0d4943e",
-      "recordPath": "equipment/lovato-order-e4e056772d410067f0d4943e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-e4e056772d410067f0d4943e.json"
-    },
-    {
-      "id": "lovato-order-3d973e78631bb3895198a907",
-      "name": "31L48T3M24 — Time relay, plug-in and flush mount version 48x48mm, on delay, 1 contact, 3min, 24VAC/DC",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-3d973e78631bb3895198a907",
-      "recordPath": "equipment/lovato-order-3d973e78631bb3895198a907.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-3d973e78631bb3895198a907.json"
-    },
-    {
-      "id": "lovato-order-da1d8c785c98da0a1a792c52",
-      "name": "31L48T6M24 — Time relay, plug-in and flush mount version 48x48mm, on delay, 1 contact, 6min, 24VAC/DC",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-da1d8c785c98da0a1a792c52",
-      "recordPath": "equipment/lovato-order-da1d8c785c98da0a1a792c52.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-da1d8c785c98da0a1a792c52.json"
-    },
-    {
-      "id": "lovato-order-bde2a9b299f98a3c804e7a49",
-      "name": "31L48T30M24 — Time relay, plug-in and flush mount version 48x48mm, on delay, 1 contact, 30min, 24VAC/DC",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-bde2a9b299f98a3c804e7a49",
-      "recordPath": "equipment/lovato-order-bde2a9b299f98a3c804e7a49.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-bde2a9b299f98a3c804e7a49.json"
-    },
-    {
-      "id": "lovato-order-f86464cd811d06672d76374f",
-      "name": "31L48T60M24 — Time relay, plug-in and flush mount version 48x48mm, on delay, 1 contact, 60min, 24VAC/DC",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f86464cd811d06672d76374f",
-      "recordPath": "equipment/lovato-order-f86464cd811d06672d76374f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f86464cd811d06672d76374f.json"
-    },
-    {
-      "id": "lovato-order-550de5fb463284ceecc6cdbe",
-      "name": "31L48T3H24 — Time relay, plug-in and flush mount version 48x48mm, on delay, 1 contact, 3h, 24VAC/DC",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-550de5fb463284ceecc6cdbe",
-      "recordPath": "equipment/lovato-order-550de5fb463284ceecc6cdbe.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-550de5fb463284ceecc6cdbe.json"
-    },
-    {
-      "id": "lovato-order-0695aee30891680d81b4b047",
-      "name": "PMV20A240 — Protection relay, voltage monitoring for three phase systems without neutral, modular version, phase loss and incorrect phase sequence, 100-240VAC, 2U",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-0695aee30891680d81b4b047",
-      "recordPath": "equipment/lovato-order-0695aee30891680d81b4b047.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-0695aee30891680d81b4b047.json"
-    },
-    {
-      "id": "lovato-order-7eadb43565c198af8a3925d6",
-      "name": "PMV30A600 — Protection relay, voltage monitoring for three phase systems without neutral, modular version, minimum voltage, phase loss and incorrect phase sequence, 600VAC, 2U",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-7eadb43565c198af8a3925d6",
-      "recordPath": "equipment/lovato-order-7eadb43565c198af8a3925d6.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-7eadb43565c198af8a3925d6.json"
-    },
-    {
-      "id": "lovato-order-5ec1f9f85cb4360468996655",
-      "name": "PMV40A600 — Protection relay, voltage monitoring for three phase systems without neutral, modular version, asymmetry, phase loss and incorrect phase sequence, 600VAC, 2U",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-5ec1f9f85cb4360468996655",
-      "recordPath": "equipment/lovato-order-5ec1f9f85cb4360468996655.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-5ec1f9f85cb4360468996655.json"
-    },
-    {
-      "id": "lovato-order-3a49aafb8238a5b3d516625f",
-      "name": "PMV50A600 — Protection relay, voltage monitoring for three phase systems without neutral, modular version, min/max voltage, phase loss and incorrect phase sequence, 600VAC, 2U",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-3a49aafb8238a5b3d516625f",
-      "recordPath": "equipment/lovato-order-3a49aafb8238a5b3d516625f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-3a49aafb8238a5b3d516625f.json"
-    },
-    {
-      "id": "lovato-order-99e6f6c4eb5eb3af423af4bd",
-      "name": "PMV60A600 — Protection relay, voltage monitoring for three phase systems without neutral, modular version, minimum voltage, asymmetry, phase loss and incorrect phase sequence, 600VAC, 2U",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-99e6f6c4eb5eb3af423af4bd",
-      "recordPath": "equipment/lovato-order-99e6f6c4eb5eb3af423af4bd.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-99e6f6c4eb5eb3af423af4bd.json"
-    },
-    {
-      "id": "lovato-order-4deb0edbd35e3a1f8d377f34",
-      "name": "PMV70A600 — Protection relay, voltage monitoring for three phase systems without neutral, modular version, min/max voltage, phase loss and incorrect phase sequence, 600VAC, 2U",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-4deb0edbd35e3a1f8d377f34",
-      "recordPath": "equipment/lovato-order-4deb0edbd35e3a1f8d377f34.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-4deb0edbd35e3a1f8d377f34.json"
-    },
-    {
-      "id": "lovato-order-90596f993b78b470900234af",
-      "name": "LVM40A024 — Level monitoring relay, in modular housing, 24VAC, multifunctions, high sensitivity, 2 relay outputs: 1 C/O + 1NO",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-90596f993b78b470900234af",
-      "recordPath": "equipment/lovato-order-90596f993b78b470900234af.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-90596f993b78b470900234af.json"
-    },
-    {
-      "id": "lovato-order-f1d4745b39479580aeb8a069",
-      "name": "31LV1E24 — Level monitoring relay, plug-in housing, single voltage, 24VAC, automatic reset",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f1d4745b39479580aeb8a069",
-      "recordPath": "equipment/lovato-order-f1d4745b39479580aeb8a069.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f1d4745b39479580aeb8a069.json"
-    },
-    {
-      "id": "lovato-order-eda3dd5071779d3d8e57b4d7",
-      "name": "31LV1E110 — Level monitoring relay, plug-in housing, single voltage, 110-120VAC, automatic reset",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-eda3dd5071779d3d8e57b4d7",
-      "recordPath": "equipment/lovato-order-eda3dd5071779d3d8e57b4d7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-eda3dd5071779d3d8e57b4d7.json"
-    },
-    {
-      "id": "lovato-order-bf14fc8a029975066a9d56d8",
-      "name": "31LV1E230 — Level monitoring relay, plug-in housing, single voltage, 220-230-240VAC, automatic reset",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-bf14fc8a029975066a9d56d8",
-      "recordPath": "equipment/lovato-order-bf14fc8a029975066a9d56d8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-bf14fc8a029975066a9d56d8.json"
-    },
-    {
-      "id": "lovato-order-8792eab2fd43d7be89bb98ed",
-      "name": "31LV1E400 — Level monitoring relay, plug-in housing, single voltage, 380-400-415VAC, automatic reset",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-8792eab2fd43d7be89bb98ed",
-      "recordPath": "equipment/lovato-order-8792eab2fd43d7be89bb98ed.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-8792eab2fd43d7be89bb98ed.json"
-    },
-    {
-      "id": "lovato-order-36491c383ead788551d46ece",
-      "name": "31LV2E48 — Level monitoring relay, plug-in housing, dual voltage, 24-48VAC, automatic reset",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-36491c383ead788551d46ece",
-      "recordPath": "equipment/lovato-order-36491c383ead788551d46ece.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-36491c383ead788551d46ece.json"
-    },
-    {
-      "id": "lovato-order-050f87b6712a01912fea2d68",
-      "name": "31LV2E220 — Level monitoring relay, plug-in housing, dual voltage, 110/120-220/230/240VAC, automatic reset",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-050f87b6712a01912fea2d68",
-      "recordPath": "equipment/lovato-order-050f87b6712a01912fea2d68.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-050f87b6712a01912fea2d68.json"
-    },
-    {
-      "id": "lovato-order-8261aa71fdccb15879c52537",
-      "name": "31LV2E400 — Level monitoring relay, plug-in housing, dual voltage, 220/230/240-380/400/415VAC, automatic reset",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-8261aa71fdccb15879c52537",
-      "recordPath": "equipment/lovato-order-8261aa71fdccb15879c52537.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-8261aa71fdccb15879c52537.json"
-    },
-    {
-      "id": "lovato-order-94b4867b261a8cacabb8c2d7",
-      "name": "LVMP10A024 — Priority change relay in modular housing, 24VAC, 2 outputs",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-94b4867b261a8cacabb8c2d7",
-      "recordPath": "equipment/lovato-order-94b4867b261a8cacabb8c2d7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-94b4867b261a8cacabb8c2d7.json"
-    },
-    {
-      "id": "lovato-order-3caf2a119b5866f33182abac",
-      "name": "31CSP2E24 — Priority change relay, plug-in housing, 24VAC, 2 outputs",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-3caf2a119b5866f33182abac",
-      "recordPath": "equipment/lovato-order-3caf2a119b5866f33182abac.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-3caf2a119b5866f33182abac.json"
-    },
-    {
-      "id": "lovato-order-b6e51879512119bef6cbafe0",
-      "name": "31CSP2E110 — Priority change relay, plug-in housing, 110VAC, 2 outputs",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-b6e51879512119bef6cbafe0",
-      "recordPath": "equipment/lovato-order-b6e51879512119bef6cbafe0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-b6e51879512119bef6cbafe0.json"
-    },
-    {
-      "id": "lovato-order-42e1408d1628a98f1c47c8cd",
-      "name": "31CSP2E220 — Priority change relay, plug-in housing, 220VAC, 2 outputs",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-42e1408d1628a98f1c47c8cd",
-      "recordPath": "equipment/lovato-order-42e1408d1628a98f1c47c8cd.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-42e1408d1628a98f1c47c8cd.json"
-    },
-    {
-      "id": "lovato-order-f83d5c89e2d43e3117f35cb4",
-      "name": "31CSP2E230 — Priority change relay, plug-in housing, 230-240VAC, 2 outputs",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f83d5c89e2d43e3117f35cb4",
-      "recordPath": "equipment/lovato-order-f83d5c89e2d43e3117f35cb4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f83d5c89e2d43e3117f35cb4.json"
-    },
-    {
-      "id": "lovato-order-39865d086362117db6a52ce6",
-      "name": "31RE014 — Relay socket retention bracket, only for S8 or S11",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-39865d086362117db6a52ce6",
-      "recordPath": "equipment/lovato-order-39865d086362117db6a52ce6.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-39865d086362117db6a52ce6.json"
-    },
-    {
-      "id": "lovato-order-ffc27cf6af5e9620db237620",
-      "name": "31G216 — Flush mount frame complete with fixing accessories for plug in relays LV1E-LV2E-LV2EM",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-ffc27cf6af5e9620db237620",
-      "recordPath": "equipment/lovato-order-ffc27cf6af5e9620db237620.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-ffc27cf6af5e9620db237620.json"
-    },
-    {
-      "id": "lovato-order-eb434eb0155db2707b56a7e0",
-      "name": "LRE08RA024 — Expansion module, 4 digital inputs, 4 digital relay outputs, supply 24VAC",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-eb434eb0155db2707b56a7e0",
-      "recordPath": "equipment/lovato-order-eb434eb0155db2707b56a7e0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-eb434eb0155db2707b56a7e0.json"
-    },
-    {
-      "id": "lovato-order-125ae391d53ab3a4406f820a",
-      "name": "RFE450200 — Electronic thermal overload relays phase failure, single phase sensitive. Three pole (Three phase), manual or automatic resetting, 0,4...2A",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-125ae391d53ab3a4406f820a",
-      "recordPath": "equipment/lovato-order-125ae391d53ab3a4406f820a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-125ae391d53ab3a4406f820a.json"
-    },
-    {
-      "id": "lovato-order-fc033697cbdceb112d480131",
-      "name": "RFE450800 — Electronic thermal overload relays phase failure, single phase sensitive. Three pole (Three phase), manual or automatic resetting, 1,6...8A",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-fc033697cbdceb112d480131",
-      "recordPath": "equipment/lovato-order-fc033697cbdceb112d480131.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-fc033697cbdceb112d480131.json"
-    },
-    {
-      "id": "lovato-order-510d6938efd22fd309bc2511",
-      "name": "RFE453200 — Electronic thermal overload relays phase failure, single phase sensitive. Three pole (Three phase), manual or automatic resetting, 6,4...32A",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-510d6938efd22fd309bc2511",
-      "recordPath": "equipment/lovato-order-510d6938efd22fd309bc2511.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-510d6938efd22fd309bc2511.json"
-    },
-    {
-      "id": "lovato-order-76c91bfadbc535e831d0884b",
-      "name": "RFE454500 — Electronic thermal overload relays phase failure, single phase sensitive. Three pole (Three phase), manual or automatic resetting, 9...45A",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-76c91bfadbc535e831d0884b",
-      "recordPath": "equipment/lovato-order-76c91bfadbc535e831d0884b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-76c91bfadbc535e831d0884b.json"
-    },
-    {
-      "id": "lovato-order-3568b26779a0736de79288c3",
-      "name": "31DRPTC24 — Thermistor protection relay, 24VDC",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-3568b26779a0736de79288c3",
-      "recordPath": "equipment/lovato-order-3568b26779a0736de79288c3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-3568b26779a0736de79288c3.json"
-    },
-    {
-      "id": "lovato-order-18ee7b5b3fd87dc3ba8248aa",
-      "name": "31DRPT24 — Thermistor protection relay, 24VAC",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-18ee7b5b3fd87dc3ba8248aa",
-      "recordPath": "equipment/lovato-order-18ee7b5b3fd87dc3ba8248aa.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-18ee7b5b3fd87dc3ba8248aa.json"
-    },
-    {
-      "id": "lovato-order-02ab1ec5d0cac215cb278c61",
-      "name": "31DRPT110 — Thermistor protection relay, 110VAC",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-02ab1ec5d0cac215cb278c61",
-      "recordPath": "equipment/lovato-order-02ab1ec5d0cac215cb278c61.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-02ab1ec5d0cac215cb278c61.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1479680000",
+      "recordPath": "equipment/weidmueller-article-1479680000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1479680000.json"
     },
     {
       "id": "lovato-order-78a137c661573ef09cba39fd",
@@ -1898,6 +421,19 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-c59767495000bc90c9db0053.json"
     },
     {
+      "id": "weidmueller-article-1510390000",
+      "name": "ACT20P-CMT-60-RC-S — Current value transformer / Current-measuring transducer, Relay output, Input: 0...40/50/60 A, Output: Relay",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1510390000",
+      "recordPath": "equipment/weidmueller-article-1510390000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1510390000.json"
+    },
+    {
       "id": "lovato-order-4278b9ea2deb1cdf14810806",
       "name": "ADXC045600R2 — 45A 2ph control soft starter 187-660VAC motor control voltage and 100-240VAC auxiliary voltage, 2 output relays",
       "manufacturer": "LOVATO Electric",
@@ -1907,6 +443,19 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-4278b9ea2deb1cdf14810806",
       "recordPath": "equipment/lovato-order-4278b9ea2deb1cdf14810806.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-4278b9ea2deb1cdf14810806.json"
+    },
+    {
+      "id": "weidmueller-article-1123550000",
+      "name": "TRS 120VAC RC 2CO — Standard all-or-nothing relay / Relay module, 120 V AC ±10 %, Green LED, 2 CO contact (AgNi) , 250 V AC, 8 A, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1123550000",
+      "recordPath": "equipment/weidmueller-article-1123550000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1123550000.json"
     },
     {
       "id": "lovato-order-6772b55bee500ec8d86d529d",
@@ -1929,6 +478,19 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-05a2eae348aedcbf4cbcd080",
       "recordPath": "equipment/lovato-order-05a2eae348aedcbf4cbcd080.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-05a2eae348aedcbf4cbcd080.json"
+    },
+    {
+      "id": "weidmueller-article-1123540000",
+      "name": "TRS 230VUC  2CO — Standard all-or-nothing relay / Relay module, 230 V UC ±5 %, Green LED, 2 CO contact (AgNi) , 250 V AC, 8 A, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1123540000",
+      "recordPath": "equipment/weidmueller-article-1123540000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1123540000.json"
     },
     {
       "id": "lovato-order-2eebd15692861a3081e7c037",
@@ -2041,6 +603,108 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-7d1f10bf7a3cf6729c80cea2.json"
     },
     {
+      "id": "weidmueller-article-1126930000",
+      "name": "TOS 12VDC 48VDC0,1A — Optocoupler (relay) / Solid-state relay, 12 V DC ±20 %, Rectifier 3... 48 V DC, 100 mA, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1126930000",
+      "recordPath": "equipment/weidmueller-article-1126930000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1126930000.json"
+    },
+    {
+      "id": "weidmueller-article-1126920000",
+      "name": "TOS 5VDC 48VDC0,1A — Optocoupler (relay) / Solid-state relay, 5 V DC ±20 %, Free-wheeling diode, Reverse polarity protection 3... 48 V DC, 100 mA, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1126920000",
+      "recordPath": "equipment/weidmueller-article-1126920000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1126920000.json"
+    },
+    {
+      "id": "weidmueller-article-2152880000",
+      "name": "TRS 12VDC 1CO AGSNO — Standard all-or-nothing relay / Relay module, 12 V DC ±20 %, Green LED, 1 CO contact (AgSnO) , 250 V AC, 6 A, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2152880000",
+      "recordPath": "equipment/weidmueller-article-2152880000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2152880000.json"
+    },
+    {
+      "id": "weidmueller-article-1984090000",
+      "name": "RSS110024 — Standard all-or-nothing relay / Miniature switching relay, 24 V DC, No, 1 CO contact (AgSnO) , 250 V AC, 6 A, Test button available: No",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1984090000",
+      "recordPath": "equipment/weidmueller-article-1984090000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1984090000.json"
+    },
+    {
+      "id": "weidmueller-article-1984080000",
+      "name": "RCLS3L024W — Standard all-or-nothing relay / Miniature industrial relay, 24 V DC, No, 1 NO contact (AgSnO) , 250 V AC, 16 A, Test button available: No",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1984080000",
+      "recordPath": "equipment/weidmueller-article-1984080000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1984080000.json"
+    },
+    {
+      "id": "se-article-lrd123",
+      "name": "LRD123 — TeSys Deca thermal overload relays - 5.5...8 A - class 10A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-lrd123",
+      "recordPath": "equipment/se-article-lrd123.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-lrd123.json"
+    },
+    {
+      "id": "weidmueller-article-1123610000",
+      "name": "TRZ 24VDC 2CO — Standard all-or-nothing relay / Relay module, 24 V DC ±20 %, Green LED, Free-wheeling diode, Reverse polarity protection, 2 CO contact (AgNi) , 250 V AC, 8 A",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1123610000",
+      "recordPath": "equipment/weidmueller-article-1123610000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1123610000.json"
+    },
+    {
+      "id": "se-article-lrd046",
+      "name": "LRD046 — TeSys Deca thermal overload relays - 0.4...0.63 A - class 10A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-lrd046",
+      "recordPath": "equipment/se-article-lrd046.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-lrd046.json"
+    },
+    {
       "id": "lovato-order-1d9501d5ff7c3f28d7271108",
       "name": "11BG0040A024 — Control relay, 11BG00 40 A024, 4NO, coil AC",
       "manufacturer": "LOVATO Electric",
@@ -2061,6 +725,19 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-67f790bd0f3463543a7ac6e4",
       "recordPath": "equipment/lovato-order-67f790bd0f3463543a7ac6e4.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-67f790bd0f3463543a7ac6e4.json"
+    },
+    {
+      "id": "weidmueller-article-1303760000",
+      "name": "SCS 24VDC P1SIL3DS M — Device for monitoring of safety-related circuits / Safety relay, Max. switching current, internal fuse [safety circuit]: 5 A (refer to derating curve) SIL 3, EN 61508:2010",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1303760000",
+      "recordPath": "equipment/weidmueller-article-1303760000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1303760000.json"
     },
     {
       "id": "lovato-order-33c3e12099b94b5b8ef90563",
@@ -2239,6 +916,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-bdad8e77a69999aadd9af161.json"
     },
     {
+      "id": "se-article-33682",
+      "name": "33682 — adjustable time delay relay for voltage release MN, 200-250 VAC 50/60 Hz, 200-250 VDC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-33682",
+      "recordPath": "equipment/se-article-33682.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-33682.json"
+    },
+    {
       "id": "lovato-order-5cc1158757912d6464f5f837",
       "name": "11BG0031A04860 — Control relay, 11BG00 31 A048 60, 3NO+1NC, coil AC",
       "manufacturer": "LOVATO Electric",
@@ -2283,6 +972,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-e5fc04b08343edf0323fe23e.json"
     },
     {
+      "id": "se-article-lr3d066",
+      "name": "LR3D066 — TeSys Deca thermal overload relays - 1...1.6 A - class 10A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-lr3d066",
+      "recordPath": "equipment/se-article-lr3d066.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-lr3d066.json"
+    },
+    {
       "id": "lovato-order-7bc36675c2c4bebdbe1dd315",
       "name": "11BG0031A46060 — Control relay, 11BG00 31 A460 60, 3NO+1NC, coil AC",
       "manufacturer": "LOVATO Electric",
@@ -2303,6 +1004,19 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-66a3acec267e903791298a43",
       "recordPath": "equipment/lovato-order-66a3acec267e903791298a43.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-66a3acec267e903791298a43.json"
+    },
+    {
+      "id": "weidmueller-article-1510440000",
+      "name": "ACT20P-CMT-60-AO-RC-S — Current value transformer / Current-measuring transducer, Analogue output, Relay output, Input: 0...40/50/60 A, Output: 0(4)-20 mA, Relay",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1510440000",
+      "recordPath": "equipment/weidmueller-article-1510440000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1510440000.json"
     },
     {
       "id": "lovato-order-a27766aa6247fa73407212d9",
@@ -2415,6 +1129,19 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-756ebe4d64d433487219e31c.json"
     },
     {
+      "id": "weidmueller-article-1123280000",
+      "name": "TRS 60VUC 1CO EMPTY — Relay socket / Relay socket, IP20, 60 V UC ±10 %, Rectifier, 1 CO contact , 10 A, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1123280000",
+      "recordPath": "equipment/weidmueller-article-1123280000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1123280000.json"
+    },
+    {
       "id": "lovato-order-d139920f34e17575c2d0b3af",
       "name": "11BG0022A46060 — Control relay, 11BG00 22 A460 60, 2NO+2NC, coil AC",
       "manufacturer": "LOVATO Electric",
@@ -2435,6 +1162,81 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-dd395b72583ed83e4bb24909",
       "recordPath": "equipment/lovato-order-dd395b72583ed83e4bb24909.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-dd395b72583ed83e4bb24909.json"
+    },
+    {
+      "id": "weidmueller-article-1123290000",
+      "name": "TRS 120VUC 1CO EMPTY — Relay socket / Relay socket, IP20, 120 V UC ±10 %, Rectifier, 1 CO contact , 10 A, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1123290000",
+      "recordPath": "equipment/weidmueller-article-1123290000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1123290000.json"
+    },
+    {
+      "id": "se-article-lr3d3256",
+      "name": "LR3D3256 — TeSys Deca thermal overload relays - 17...25 A - class 10A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-lr3d3256",
+      "recordPath": "equipment/se-article-lr3d3256.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-lr3d3256.json"
+    },
+    {
+      "id": "se-article-lrd350l",
+      "name": "LRD350L — Thermal overload relay, TeSys Deca, 690VAC, 37 to 50A, 1NO+1NC, class 20, for D40A to D65A, EverLink springs",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-lrd350l",
+      "recordPath": "equipment/se-article-lrd350l.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-lrd350l.json"
+    },
+    {
+      "id": "weidmueller-article-1126990000",
+      "name": "TOS 230VUC 48VDC0,1A — Optocoupler (relay) / Solid-state relay, 230 V UC ±10%, Rectifier 3... 48 V DC, 100 mA, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1126990000",
+      "recordPath": "equipment/weidmueller-article-1126990000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1126990000.json"
+    },
+    {
+      "id": "weidmueller-article-1126980000",
+      "name": "TOS 120VUC 48VDC0,1A — Optocoupler (relay) / Solid-state relay, 120 V UC ±10 %, Rectifier 3... 48 V DC, 100 mA, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1126980000",
+      "recordPath": "equipment/weidmueller-article-1126980000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1126980000.json"
+    },
+    {
+      "id": "se-article-lr3d21l6",
+      "name": "LR3D21L6 — TeSys Deca thermal overload relays - 12...18 A - class 20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-lr3d21l6",
+      "recordPath": "equipment/se-article-lr3d21l6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-lr3d21l6.json"
     },
     {
       "id": "lovato-order-38f8b6fef7cf976f8f5ebdb9",
@@ -2534,6 +1336,19 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-364a9fb645504b0220d0834c",
       "recordPath": "equipment/lovato-order-364a9fb645504b0220d0834c.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-364a9fb645504b0220d0834c.json"
+    },
+    {
+      "id": "weidmueller-article-1127020000",
+      "name": "TOS 24-230VUC 48VDC0,1A — Optocoupler (relay) / Solid-state relay, 24...230 V UC ±10 %, Rectifier 3... 48 V DC, 100 mA, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1127020000",
+      "recordPath": "equipment/weidmueller-article-1127020000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1127020000.json"
     },
     {
       "id": "lovato-order-aca01b8ce8252c4bdb9b18f9",
@@ -2668,6 +1483,57 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-0d9ceb54c090932ab7be9f14.json"
     },
     {
+      "id": "weidmueller-article-1510330000",
+      "name": "ACT20P-CMT-10-AO-RC-P — Current value transformer / Current-measuring transducer, Analogue output, Relay output, Input: 0...5/10 A, Output: 0(4)-20 mA, Relay",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1510330000",
+      "recordPath": "equipment/weidmueller-article-1510330000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1510330000.json"
+    },
+    {
+      "id": "se-article-lrd325l",
+      "name": "LRD325L — Thermal overload relay, TeSys Deca, 690VAC, 17 to 25A, 1NO+1NC, class 20, for D40A to D65A, EverLink BTR screw",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-lrd325l",
+      "recordPath": "equipment/se-article-lrd325l.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-lrd325l.json"
+    },
+    {
+      "id": "weidmueller-article-1510320000",
+      "name": "ACT20P-CMT-30-AO-RC-P — Current value transformer / Current-measuring transducer, Analogue output, Relay output, Input: 0...20/25/30 A, Output: 0(4)-20 mA, Relay",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1510320000",
+      "recordPath": "equipment/weidmueller-article-1510320000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1510320000.json"
+    },
+    {
+      "id": "weidmueller-article-2476800000",
+      "name": "DRIKIT 230VAC 1CO LD/PB — Standard all-or-nothing relay / Relay module, 230 V AC, red LED, 1 CO contact (AgSnO) , 250 V AC, 10 A, Screw connection, Test button available: Yes",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2476800000",
+      "recordPath": "equipment/weidmueller-article-2476800000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2476800000.json"
+    },
+    {
       "id": "lovato-order-d764bc2ae8b555da25e63cdc",
       "name": "11BG0040L024 — Control relay, 11BG00 40 L024, 4NO, coil DC, low consumption",
       "manufacturer": "LOVATO Electric",
@@ -2677,6 +1543,19 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-d764bc2ae8b555da25e63cdc",
       "recordPath": "equipment/lovato-order-d764bc2ae8b555da25e63cdc.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-d764bc2ae8b555da25e63cdc.json"
+    },
+    {
+      "id": "weidmueller-article-2476810000",
+      "name": "DRIKIT 12VDC 2CO LD — Standard all-or-nothing relay / Relay module, 12 V DC, Green LED, Free-wheeling diode, 2 CO contact (AgSnO) , 250 V AC, 5 A, Screw connection, Test button available: No",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2476810000",
+      "recordPath": "equipment/weidmueller-article-2476810000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2476810000.json"
     },
     {
       "id": "lovato-order-49519d00b1607452cbdb97cd",
@@ -2734,6 +1613,334 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-e083fc39932e347f21eacf22.json"
     },
     {
+      "id": "se-article-lr3d3136",
+      "name": "LR3D3136 — TeSys Deca thermal overload relays - 9...13 A - class 10A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-lr3d3136",
+      "recordPath": "equipment/se-article-lr3d3136.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-lr3d3136.json"
+    },
+    {
+      "id": "se-article-lr3d22",
+      "name": "LR3D22 — TeSys Deca thermal overload relays - 16...24 A - class 10A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-lr3d22",
+      "recordPath": "equipment/se-article-lr3d22.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-lr3d22.json"
+    },
+    {
+      "id": "weidmueller-article-1542480000",
+      "name": "DRMKIT 24VAC 2CO LD/PB — Standard all-or-nothing relay / Relay module, 24 V AC, red LED, 2 CO contact (AgNi flash gold-plated) , 250 V AC, 10 A, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1542480000",
+      "recordPath": "equipment/weidmueller-article-1542480000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1542480000.json"
+    },
+    {
+      "id": "weidmueller-article-1542490000",
+      "name": "DRMKIT 230VAC 2CO LD/PB — Standard all-or-nothing relay / Relay module, 230 V AC, red LED, 2 CO contact (AgNi flash gold-plated) , 250 V AC, 10 A, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1542490000",
+      "recordPath": "equipment/weidmueller-article-1542490000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1542490000.json"
+    },
+    {
+      "id": "se-article-lrd22l6",
+      "name": "LRD22L6 — TeSys Deca thermal overload relays - 17...24 A - class 20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-lrd22l6",
+      "recordPath": "equipment/se-article-lrd22l6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-lrd22l6.json"
+    },
+    {
+      "id": "se-article-65291",
+      "name": "65291 — Control unit MicroLogic 6.0P, ComPacT NS630b/NS1600, fixed, selective and earth fault protections (LSIG), power meter",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-65291",
+      "recordPath": "equipment/se-article-65291.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-65291.json"
+    },
+    {
+      "id": "se-article-lr3d12l",
+      "name": "LR3D12L — Thermal overload relay, TeSys Deca, 690VAC, 5.5 to 8A, 1NO+1NC, class 20, for unbalanced loads",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-lr3d12l",
+      "recordPath": "equipment/se-article-lr3d12l.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-lr3d12l.json"
+    },
+    {
+      "id": "se-article-lrd350",
+      "name": "LRD350 — Thermal overload relay, TeSys LR.D, TeSys Deca, 690VAC, 37 to 50A, 1NO+1NC, class 10A, EverLink BTR screw",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-lrd350",
+      "recordPath": "equipment/se-article-lrd350.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-lrd350.json"
+    },
+    {
+      "id": "weidmueller-article-2476680000",
+      "name": "DRIKIT 24VDC 1CO LD — Standard all-or-nothing relay / Relay module, 24 V DC, Green LED, Free-wheeling diode, 1 CO contact (AgSnO) , 250 V AC, 10 A, Screw connection, Test button available: No",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2476680000",
+      "recordPath": "equipment/weidmueller-article-2476680000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2476680000.json"
+    },
+    {
+      "id": "weidmueller-article-1132820000",
+      "name": "SRD ECO 3CO — Relay socket / Relay socket, IP20, 3 CO contact , 12 A, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1132820000",
+      "recordPath": "equipment/weidmueller-article-1132820000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1132820000.json"
+    },
+    {
+      "id": "weidmueller-article-1123250000",
+      "name": "TRS 24VUC 1CO EMPTY — Relay socket / Relay socket, IP20, 24 V UC ±10 %, Rectifier, 1 CO contact , 10 A, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1123250000",
+      "recordPath": "equipment/weidmueller-article-1123250000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1123250000.json"
+    },
+    {
+      "id": "weidmueller-article-1123240000",
+      "name": "TRS 24VDC 1CO EMPTY — Relay socket / Relay socket, IP20, 24 V DC ±20 %, Free-wheeling diode, Reverse polarity protection, 1 CO contact , 10 A, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1123240000",
+      "recordPath": "equipment/weidmueller-article-1123240000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1123240000.json"
+    },
+    {
+      "id": "weidmueller-article-1463540000",
+      "name": "TIAL F10 — Interface module / Interface adapter (relay) 10-pole plug according to DIN EN 60603-13, long locking lever, 24 V, 125 mA",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1463540000",
+      "recordPath": "equipment/weidmueller-article-1463540000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1463540000.json"
+    },
+    {
+      "id": "weidmueller-article-1463550000",
+      "name": "TIAL F20 — Interface module / Interface adapter (relay) 20-pole plug according to DIN EN 60603-13, long locking lever, 24 V, 60 mA",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1463550000",
+      "recordPath": "equipment/weidmueller-article-1463550000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1463550000.json"
+    },
+    {
+      "id": "weidmueller-article-1984040000",
+      "name": "RCL314024W — Standard all-or-nothing relay / Miniature industrial relay, 24 V DC, No, 1 CO contact (AgNi) , 250 V AC, 16 A, Test button available: No",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1984040000",
+      "recordPath": "equipment/weidmueller-article-1984040000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1984040000.json"
+    },
+    {
+      "id": "weidmueller-article-1984050000",
+      "name": "RCL314048W — Standard all-or-nothing relay / Miniature industrial relay, 48 V DC, No, 1 CO contact (AgNi) , 250 V AC, 16 A, Test button available: No",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1984050000",
+      "recordPath": "equipment/weidmueller-article-1984050000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1984050000.json"
+    },
+    {
+      "id": "se-article-lr3d07l",
+      "name": "LR3D07L — Thermal overload relay, TeSys Deca, 690VAC, 1.6 to 2.5A, 1NO+1NC, class 20, for unbalanced loads",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-lr3d07l",
+      "recordPath": "equipment/se-article-lr3d07l.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-lr3d07l.json"
+    },
+    {
+      "id": "eaton-article-290168",
+      "name": "ZB12-16 — Overload relay, ZB12, Ir= 12 - 16 A, 1 N/O, 1 N/C, Direct mounting, IP20",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-290168",
+      "recordPath": "equipment/eaton-article-290168.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-290168.json"
+    },
+    {
+      "id": "weidmueller-article-1542450000",
+      "name": "DRMKIT 230VAC 4CO LD — Standard all-or-nothing relay / Relay module, 230 V AC, red LED, 4 CO contact (AgNi flash gold-plated) , 250 V AC, 5 A, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1542450000",
+      "recordPath": "equipment/weidmueller-article-1542450000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1542450000.json"
+    },
+    {
+      "id": "weidmueller-article-1127470000",
+      "name": "TOS 230VUC 230VAC1A — Optocoupler (relay) / Solid-state relay, 230 V UC +5 %/ -10 %, Rectifier 24...240 V AC, 1 A, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1127470000",
+      "recordPath": "equipment/weidmueller-article-1127470000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1127470000.json"
+    },
+    {
+      "id": "weidmueller-article-1122810000",
+      "name": "TRS 120VUC 1CO — Standard all-or-nothing relay / Relay module, 120 V UC ±10 %, Green LED, 1 CO contact (AgNi) , 250 V AC, 6 A, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1122810000",
+      "recordPath": "equipment/weidmueller-article-1122810000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1122810000.json"
+    },
+    {
+      "id": "weidmueller-article-1122800000",
+      "name": "TRS 60VUC 1CO — Standard all-or-nothing relay / Relay module, 60 V UC ±10 %, Green LED, 1 CO contact (AgNi) , 250 V AC, 6 A, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1122800000",
+      "recordPath": "equipment/weidmueller-article-1122800000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1122800000.json"
+    },
+    {
+      "id": "se-article-lr2d3522",
+      "name": "LR2D3522 — TeSys Deca thermal overload relays,17...25A,class 20,for D80/95(3P)",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-lr2d3522",
+      "recordPath": "equipment/se-article-lr2d3522.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-lr2d3522.json"
+    },
+    {
+      "id": "weidmueller-article-1126940000",
+      "name": "TOS 24VDC 48VDC0,1A — Optocoupler (relay) / Solid-state relay, 24 V DC ±20 %, Free-wheeling diode, Reverse polarity protection 3... 48 V DC, 100 mA, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1126940000",
+      "recordPath": "equipment/weidmueller-article-1126940000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1126940000.json"
+    },
+    {
+      "id": "weidmueller-article-1126950000",
+      "name": "TOS 24VUC 48VDC0,1A — Optocoupler (relay) / Solid-state relay, 24 V UC ±10 %, Rectifier 3... 48 V DC, 100 mA, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1126950000",
+      "recordPath": "equipment/weidmueller-article-1126950000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1126950000.json"
+    },
+    {
+      "id": "weidmueller-article-1123520000",
+      "name": "TRS 60VUC 2CO — Standard all-or-nothing relay / Relay module, 60 V UC ±10 %, Green LED, 2 CO contact (AgNi) , 250 V AC, 8 A, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1123520000",
+      "recordPath": "equipment/weidmueller-article-1123520000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1123520000.json"
+    },
+    {
       "id": "lovato-order-e272ecfd41938c35be54a1a4",
       "name": "BF0004A024 — Control relay, BF00 04 A024, 4NC, coil AC",
       "manufacturer": "LOVATO Electric",
@@ -2754,6 +1961,19 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-123cc94b1d271397eaf9497c",
       "recordPath": "equipment/lovato-order-123cc94b1d271397eaf9497c.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-123cc94b1d271397eaf9497c.json"
+    },
+    {
+      "id": "weidmueller-article-1123530000",
+      "name": "TRS 120VUC  2CO — Standard all-or-nothing relay / Relay module, 120 V UC ±10 %, Green LED, 2 CO contact (AgNi) , 250 V AC, 8 A, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1123530000",
+      "recordPath": "equipment/weidmueller-article-1123530000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1123530000.json"
     },
     {
       "id": "lovato-order-2b9eb681cdec0353ef47e195",
@@ -2875,6 +2095,819 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-7ce51cb910f45c52597089f4",
       "recordPath": "equipment/lovato-order-7ce51cb910f45c52597089f4.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-7ce51cb910f45c52597089f4.json"
+    },
+    {
+      "id": "lovato-order-9fc2432d04d84a69c920dda2",
+      "name": "BF0022A048 — Control relay, BF00 22 A048, 2NO+2NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9fc2432d04d84a69c920dda2",
+      "recordPath": "equipment/lovato-order-9fc2432d04d84a69c920dda2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9fc2432d04d84a69c920dda2.json"
+    },
+    {
+      "id": "lovato-order-9a553c53a59c4795ead59854",
+      "name": "BF0022A110 — Control relay, BF00 22 A110, 2NO+2NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9a553c53a59c4795ead59854",
+      "recordPath": "equipment/lovato-order-9a553c53a59c4795ead59854.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9a553c53a59c4795ead59854.json"
+    },
+    {
+      "id": "lovato-order-eb93717a880b78e5f56c5265",
+      "name": "BF0022A230 — Control relay, BF00 22 A230, 2NO+2NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-eb93717a880b78e5f56c5265",
+      "recordPath": "equipment/lovato-order-eb93717a880b78e5f56c5265.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-eb93717a880b78e5f56c5265.json"
+    },
+    {
+      "id": "lovato-order-129cf02e31fbda44879d7c06",
+      "name": "BF0022A400 — Control relay, BF00 22 A400, 2NO+2NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-129cf02e31fbda44879d7c06",
+      "recordPath": "equipment/lovato-order-129cf02e31fbda44879d7c06.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-129cf02e31fbda44879d7c06.json"
+    },
+    {
+      "id": "lovato-order-8b32e10a562aec4dda255d5a",
+      "name": "BF0022A02460 — Control relay, BF00 22 A024 60, 2NO+2NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-8b32e10a562aec4dda255d5a",
+      "recordPath": "equipment/lovato-order-8b32e10a562aec4dda255d5a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-8b32e10a562aec4dda255d5a.json"
+    },
+    {
+      "id": "lovato-order-563506e0685cc42aa761069e",
+      "name": "BF0022A04860 — Control relay, BF00 22 A048 60, 2NO+2NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-563506e0685cc42aa761069e",
+      "recordPath": "equipment/lovato-order-563506e0685cc42aa761069e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-563506e0685cc42aa761069e.json"
+    },
+    {
+      "id": "lovato-order-2b9469a2f9ca3e126a3ef54f",
+      "name": "BF0022A12060 — Control relay, BF00 22 A120 60, 2NO+2NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-2b9469a2f9ca3e126a3ef54f",
+      "recordPath": "equipment/lovato-order-2b9469a2f9ca3e126a3ef54f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-2b9469a2f9ca3e126a3ef54f.json"
+    },
+    {
+      "id": "lovato-order-07af6633abca6e00779703f3",
+      "name": "BF0022A22060 — Control relay, BF00 22 A220 60, 2NO+2NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-07af6633abca6e00779703f3",
+      "recordPath": "equipment/lovato-order-07af6633abca6e00779703f3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-07af6633abca6e00779703f3.json"
+    },
+    {
+      "id": "lovato-order-06ad8b5bb3842c0549a18ab9",
+      "name": "BF0022A23060 — Control relay, BF00 22 A230 60, 2NO+2NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-06ad8b5bb3842c0549a18ab9",
+      "recordPath": "equipment/lovato-order-06ad8b5bb3842c0549a18ab9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-06ad8b5bb3842c0549a18ab9.json"
+    },
+    {
+      "id": "lovato-order-c5ce7c7bea6cb111469e7817",
+      "name": "BF0022A46060 — Control relay, BF00 22 A460 60, 2NO+2NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-c5ce7c7bea6cb111469e7817",
+      "recordPath": "equipment/lovato-order-c5ce7c7bea6cb111469e7817.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-c5ce7c7bea6cb111469e7817.json"
+    },
+    {
+      "id": "lovato-order-ca0c67a6241787bf87eb1f35",
+      "name": "BF0022A57560 — Control relay, BF00 22 A575 60, 2NO+2NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-ca0c67a6241787bf87eb1f35",
+      "recordPath": "equipment/lovato-order-ca0c67a6241787bf87eb1f35.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-ca0c67a6241787bf87eb1f35.json"
+    },
+    {
+      "id": "lovato-order-4fc97c039483300743048610",
+      "name": "BF0031A024 — Control relay, BF00 31 A024, 3NO+1NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-4fc97c039483300743048610",
+      "recordPath": "equipment/lovato-order-4fc97c039483300743048610.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-4fc97c039483300743048610.json"
+    },
+    {
+      "id": "lovato-order-26de36a3738f6ff18b237c42",
+      "name": "BF0031A048 — Control relay, BF00 31 A048, 3NO+1NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-26de36a3738f6ff18b237c42",
+      "recordPath": "equipment/lovato-order-26de36a3738f6ff18b237c42.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-26de36a3738f6ff18b237c42.json"
+    },
+    {
+      "id": "lovato-order-2b765581a4b81b358e58fe96",
+      "name": "BF0031A110 — Control relay, BF00 31 A110, 3NO+1NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-2b765581a4b81b358e58fe96",
+      "recordPath": "equipment/lovato-order-2b765581a4b81b358e58fe96.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-2b765581a4b81b358e58fe96.json"
+    },
+    {
+      "id": "lovato-order-c3ac4a97f0425980a179be9f",
+      "name": "BF0031A230 — Control relay, BF00 31 A230, 3NO+1NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-c3ac4a97f0425980a179be9f",
+      "recordPath": "equipment/lovato-order-c3ac4a97f0425980a179be9f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-c3ac4a97f0425980a179be9f.json"
+    },
+    {
+      "id": "lovato-order-ccc52dbd8a411926b8218f45",
+      "name": "BF0031A400 — Control relay, BF00 31 A400, 3NO+1NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-ccc52dbd8a411926b8218f45",
+      "recordPath": "equipment/lovato-order-ccc52dbd8a411926b8218f45.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-ccc52dbd8a411926b8218f45.json"
+    },
+    {
+      "id": "lovato-order-15fd4f263165d42a0fd9a3a0",
+      "name": "BF0031A02460 — Control relay, BF00 31 A024 60, 3NO+1NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-15fd4f263165d42a0fd9a3a0",
+      "recordPath": "equipment/lovato-order-15fd4f263165d42a0fd9a3a0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-15fd4f263165d42a0fd9a3a0.json"
+    },
+    {
+      "id": "lovato-order-5f6ba029b1ab21b60cb2ef10",
+      "name": "BF0031A04860 — Control relay, BF00 31 A048 60, 3NO+1NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-5f6ba029b1ab21b60cb2ef10",
+      "recordPath": "equipment/lovato-order-5f6ba029b1ab21b60cb2ef10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-5f6ba029b1ab21b60cb2ef10.json"
+    },
+    {
+      "id": "lovato-order-e60c830b549a08e4f29657dd",
+      "name": "BF0031A12060 — Control relay, BF00 31 A120 60, 3NO+1NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-e60c830b549a08e4f29657dd",
+      "recordPath": "equipment/lovato-order-e60c830b549a08e4f29657dd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-e60c830b549a08e4f29657dd.json"
+    },
+    {
+      "id": "lovato-order-ca706e8372eb562e9913d6ca",
+      "name": "BF0031A22060 — Control relay, BF00 31 A220 60, 3NO+1NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-ca706e8372eb562e9913d6ca",
+      "recordPath": "equipment/lovato-order-ca706e8372eb562e9913d6ca.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-ca706e8372eb562e9913d6ca.json"
+    },
+    {
+      "id": "lovato-order-cb2f007624d65e24541b2066",
+      "name": "BF0031A23060 — Control relay, BF00 31 A230 60, 3NO+1NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-cb2f007624d65e24541b2066",
+      "recordPath": "equipment/lovato-order-cb2f007624d65e24541b2066.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-cb2f007624d65e24541b2066.json"
+    },
+    {
+      "id": "lovato-order-130398144ef6a3d095b8860e",
+      "name": "BF0031A46060 — Control relay, BF00 31 A460 60, 3NO+1NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-130398144ef6a3d095b8860e",
+      "recordPath": "equipment/lovato-order-130398144ef6a3d095b8860e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-130398144ef6a3d095b8860e.json"
+    },
+    {
+      "id": "lovato-order-45cc2e23a117799a50e4a379",
+      "name": "BF0031A57560 — Control relay, BF00 31 A575 60, 3NO+1NC, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-45cc2e23a117799a50e4a379",
+      "recordPath": "equipment/lovato-order-45cc2e23a117799a50e4a379.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-45cc2e23a117799a50e4a379.json"
+    },
+    {
+      "id": "lovato-order-a182b4c78c48d34afad138c1",
+      "name": "BF0040A024 — Control relay, BF00 40 A024, 4NO, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-a182b4c78c48d34afad138c1",
+      "recordPath": "equipment/lovato-order-a182b4c78c48d34afad138c1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-a182b4c78c48d34afad138c1.json"
+    },
+    {
+      "id": "lovato-order-3fbf6cedbb77b2539d4e61de",
+      "name": "BF0040A048 — Control relay, BF00 40 A048, 4NO, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-3fbf6cedbb77b2539d4e61de",
+      "recordPath": "equipment/lovato-order-3fbf6cedbb77b2539d4e61de.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-3fbf6cedbb77b2539d4e61de.json"
+    },
+    {
+      "id": "weidmueller-article-1542380000",
+      "name": "DRMKIT 24VAC 2CO LD — Standard all-or-nothing relay / Relay module, 24 V AC, red LED, 2 CO contact (AgNi flash gold-plated) , 250 V AC, 10 A, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1542380000",
+      "recordPath": "equipment/weidmueller-article-1542380000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1542380000.json"
+    },
+    {
+      "id": "lovato-order-0da3c92f14c0380e9b3c0d72",
+      "name": "BF0040A110 — Control relay, BF00 40 A110, 4NO, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-0da3c92f14c0380e9b3c0d72",
+      "recordPath": "equipment/lovato-order-0da3c92f14c0380e9b3c0d72.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-0da3c92f14c0380e9b3c0d72.json"
+    },
+    {
+      "id": "lovato-order-9ec8015be6add197a4e76c97",
+      "name": "BF0040A230 — Control relay, BF00 40 A230, 4NO, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9ec8015be6add197a4e76c97",
+      "recordPath": "equipment/lovato-order-9ec8015be6add197a4e76c97.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9ec8015be6add197a4e76c97.json"
+    },
+    {
+      "id": "lovato-order-1d1d20cb866dee73ee5a2c8d",
+      "name": "BF0040A400 — Control relay, BF00 40 A400, 4NO, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-1d1d20cb866dee73ee5a2c8d",
+      "recordPath": "equipment/lovato-order-1d1d20cb866dee73ee5a2c8d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-1d1d20cb866dee73ee5a2c8d.json"
+    },
+    {
+      "id": "weidmueller-article-1542390000",
+      "name": "DRMKIT 230VAC 2CO LD — Standard all-or-nothing relay / Relay module, 230 V AC, red LED, 2 CO contact (AgNi flash gold-plated) , 250 V AC, 10 A, Screw connection",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1542390000",
+      "recordPath": "equipment/weidmueller-article-1542390000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1542390000.json"
+    },
+    {
+      "id": "lovato-order-3eae2a6772cf2a7c33f4a8b6",
+      "name": "BF0040A02460 — Control relay, BF00 40 A024 60, 4NO, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-3eae2a6772cf2a7c33f4a8b6",
+      "recordPath": "equipment/lovato-order-3eae2a6772cf2a7c33f4a8b6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-3eae2a6772cf2a7c33f4a8b6.json"
+    },
+    {
+      "id": "lovato-order-de3f9d686b5afb94f2594ad0",
+      "name": "BF0040A04860 — Control relay, BF00 40 A048 60, 4NO, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-de3f9d686b5afb94f2594ad0",
+      "recordPath": "equipment/lovato-order-de3f9d686b5afb94f2594ad0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-de3f9d686b5afb94f2594ad0.json"
+    },
+    {
+      "id": "lovato-order-2ed61f682933ead862008764",
+      "name": "BF0040A12060 — Control relay, BF00 40 A120 60, 4NO, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-2ed61f682933ead862008764",
+      "recordPath": "equipment/lovato-order-2ed61f682933ead862008764.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-2ed61f682933ead862008764.json"
+    },
+    {
+      "id": "weidmueller-article-1989040000",
+      "name": "RCL424024T — Miniature industrial relay / Miniature industrial relay, 24 V DC, 2 CO contact (AgNi 90/10) , 250 V AC, 8 A, Pitch, in mm: 5.00",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1989040000",
+      "recordPath": "equipment/weidmueller-article-1989040000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1989040000.json"
+    },
+    {
+      "id": "lovato-order-6bd83afb8fa64c5b9eb527f9",
+      "name": "BF0040A22060 — Control relay, BF00 40 A220 60, 4NO, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-6bd83afb8fa64c5b9eb527f9",
+      "recordPath": "equipment/lovato-order-6bd83afb8fa64c5b9eb527f9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-6bd83afb8fa64c5b9eb527f9.json"
+    },
+    {
+      "id": "lovato-order-36fbc9734276530efbf90986",
+      "name": "BF0040A23060 — Control relay, BF00 40 A230 60, 4NO, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-36fbc9734276530efbf90986",
+      "recordPath": "equipment/lovato-order-36fbc9734276530efbf90986.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-36fbc9734276530efbf90986.json"
+    },
+    {
+      "id": "lovato-order-5d584f781abe217cc07371f8",
+      "name": "BF0040A46060 — Control relay, BF00 40 A460 60, 4NO, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-5d584f781abe217cc07371f8",
+      "recordPath": "equipment/lovato-order-5d584f781abe217cc07371f8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-5d584f781abe217cc07371f8.json"
+    },
+    {
+      "id": "lovato-order-6068b9e81c65d2d26ddf9620",
+      "name": "BF0040A57560 — Control relay, BF00 40 A575 60, 4NO, coil AC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-6068b9e81c65d2d26ddf9620",
+      "recordPath": "equipment/lovato-order-6068b9e81c65d2d26ddf9620.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-6068b9e81c65d2d26ddf9620.json"
+    },
+    {
+      "id": "weidmueller-article-1989050000",
+      "name": "RCL424110T — Miniature industrial relay / Miniature industrial relay, 110 V DC, 2 CO contact (AgNi 90/10) , 250 V AC, 8 A, Pitch, in mm: 5.00",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1989050000",
+      "recordPath": "equipment/weidmueller-article-1989050000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1989050000.json"
+    },
+    {
+      "id": "lovato-order-3c81c95e65762962b9158953",
+      "name": "BF0004D012 — Control relay, BF00 04 D012, 4NC, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-3c81c95e65762962b9158953",
+      "recordPath": "equipment/lovato-order-3c81c95e65762962b9158953.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-3c81c95e65762962b9158953.json"
+    },
+    {
+      "id": "lovato-order-848aac93a6315301b5aa81d3",
+      "name": "BF0004D024 — Control relay, BF00 04 D024, 4NC, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-848aac93a6315301b5aa81d3",
+      "recordPath": "equipment/lovato-order-848aac93a6315301b5aa81d3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-848aac93a6315301b5aa81d3.json"
+    },
+    {
+      "id": "lovato-order-35cde274a59c3a73d79cc4c1",
+      "name": "BF0004D048 — Control relay, BF00 04 D048, 4NC, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-35cde274a59c3a73d79cc4c1",
+      "recordPath": "equipment/lovato-order-35cde274a59c3a73d79cc4c1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-35cde274a59c3a73d79cc4c1.json"
+    },
+    {
+      "id": "lovato-order-520e8ee45631b0ca1585eabd",
+      "name": "BF0004D060 — Control relay, BF00 04 D060, 4NC, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-520e8ee45631b0ca1585eabd",
+      "recordPath": "equipment/lovato-order-520e8ee45631b0ca1585eabd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-520e8ee45631b0ca1585eabd.json"
+    },
+    {
+      "id": "lovato-order-9009ebb3060eefaaf3a49472",
+      "name": "BF0004D110 — Control relay, BF00 04 D110, 4NC, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9009ebb3060eefaaf3a49472",
+      "recordPath": "equipment/lovato-order-9009ebb3060eefaaf3a49472.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9009ebb3060eefaaf3a49472.json"
+    },
+    {
+      "id": "lovato-order-6388f60e59b0959296902fa0",
+      "name": "BF0004D125 — Control relay, BF00 04 D125, 4NC, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-6388f60e59b0959296902fa0",
+      "recordPath": "equipment/lovato-order-6388f60e59b0959296902fa0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-6388f60e59b0959296902fa0.json"
+    },
+    {
+      "id": "lovato-order-84f4ae88aa80eb6b1adad0b3",
+      "name": "BF0004D220 — Control relay, BF00 04 D220, 4NC, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-84f4ae88aa80eb6b1adad0b3",
+      "recordPath": "equipment/lovato-order-84f4ae88aa80eb6b1adad0b3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-84f4ae88aa80eb6b1adad0b3.json"
+    },
+    {
+      "id": "lovato-order-4a5b0351d0750cb8cb06353f",
+      "name": "BF0022D012 — Control relay, BF00 22 D012, 2NO+2NC, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-4a5b0351d0750cb8cb06353f",
+      "recordPath": "equipment/lovato-order-4a5b0351d0750cb8cb06353f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-4a5b0351d0750cb8cb06353f.json"
+    },
+    {
+      "id": "lovato-order-749f2b60b7e682e757be4dfe",
+      "name": "BF0022D024 — Control relay, BF00 22 D024, 2NO+2NC, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-749f2b60b7e682e757be4dfe",
+      "recordPath": "equipment/lovato-order-749f2b60b7e682e757be4dfe.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-749f2b60b7e682e757be4dfe.json"
+    },
+    {
+      "id": "lovato-order-81ae2c4059982e5ac5b318bc",
+      "name": "BF0022D048 — Control relay, BF00 22 D048, 2NO+2NC, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-81ae2c4059982e5ac5b318bc",
+      "recordPath": "equipment/lovato-order-81ae2c4059982e5ac5b318bc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-81ae2c4059982e5ac5b318bc.json"
+    },
+    {
+      "id": "lovato-order-eaacee00b3f9dcc7a6e09249",
+      "name": "BF0022D060 — Control relay, BF00 22 D060, 2NO+2NC, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-eaacee00b3f9dcc7a6e09249",
+      "recordPath": "equipment/lovato-order-eaacee00b3f9dcc7a6e09249.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-eaacee00b3f9dcc7a6e09249.json"
+    },
+    {
+      "id": "lovato-order-e981eb5e1b2800d2d8d2dfda",
+      "name": "BF0022D110 — Control relay, BF00 22 D110, 2NO+2NC, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-e981eb5e1b2800d2d8d2dfda",
+      "recordPath": "equipment/lovato-order-e981eb5e1b2800d2d8d2dfda.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-e981eb5e1b2800d2d8d2dfda.json"
+    },
+    {
+      "id": "lovato-order-d3d394d6ac4b39a0e1cf6d93",
+      "name": "BF0022D125 — Control relay, BF00 22 D125, 2NO+2NC, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-d3d394d6ac4b39a0e1cf6d93",
+      "recordPath": "equipment/lovato-order-d3d394d6ac4b39a0e1cf6d93.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-d3d394d6ac4b39a0e1cf6d93.json"
+    },
+    {
+      "id": "lovato-order-785aa1ea91f2da4d27bb4546",
+      "name": "BF0022D220 — Control relay, BF00 22 D220, 2NO+2NC, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-785aa1ea91f2da4d27bb4546",
+      "recordPath": "equipment/lovato-order-785aa1ea91f2da4d27bb4546.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-785aa1ea91f2da4d27bb4546.json"
+    },
+    {
+      "id": "lovato-order-340443c0088e78a5bcf843b3",
+      "name": "BF0031D012 — Control relay, BF00 31 D012, 3NO+1NC, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-340443c0088e78a5bcf843b3",
+      "recordPath": "equipment/lovato-order-340443c0088e78a5bcf843b3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-340443c0088e78a5bcf843b3.json"
+    },
+    {
+      "id": "lovato-order-1b88ffa3b1996bb14d06bcde",
+      "name": "BF0031D048 — Control relay, BF00 31 D048, 3NO+1NC, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-1b88ffa3b1996bb14d06bcde",
+      "recordPath": "equipment/lovato-order-1b88ffa3b1996bb14d06bcde.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-1b88ffa3b1996bb14d06bcde.json"
+    },
+    {
+      "id": "weidmueller-article-1510420000",
+      "name": "ACT20C-CMT-60-AO-RC-S — Current value transformer / Current-measuring transducer, Input: 0...40/50/60 A, Output: 0(4)-20 mA, 0-10 V, Relay",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1510420000",
+      "recordPath": "equipment/weidmueller-article-1510420000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1510420000.json"
+    },
+    {
+      "id": "lovato-order-86c790a42053ccb27e8d903c",
+      "name": "BF0031D060 — Control relay, BF00 31 D060, 3NO+1NC, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-86c790a42053ccb27e8d903c",
+      "recordPath": "equipment/lovato-order-86c790a42053ccb27e8d903c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-86c790a42053ccb27e8d903c.json"
+    },
+    {
+      "id": "lovato-order-862b15b6ef02edbb626c7296",
+      "name": "BF0031D110 — Control relay, BF00 31 D110, 3NO+1NC, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-862b15b6ef02edbb626c7296",
+      "recordPath": "equipment/lovato-order-862b15b6ef02edbb626c7296.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-862b15b6ef02edbb626c7296.json"
+    },
+    {
+      "id": "lovato-order-09cd3f79d3d81625a9c48ebf",
+      "name": "BF0031D125 — Control relay, BF00 31 D125, 3NO+1NC, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-09cd3f79d3d81625a9c48ebf",
+      "recordPath": "equipment/lovato-order-09cd3f79d3d81625a9c48ebf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-09cd3f79d3d81625a9c48ebf.json"
+    },
+    {
+      "id": "lovato-order-2b68ff889badf700e91a849a",
+      "name": "BF0031D220 — Control relay, BF00 31 D220, 3NO+1NC, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-2b68ff889badf700e91a849a",
+      "recordPath": "equipment/lovato-order-2b68ff889badf700e91a849a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-2b68ff889badf700e91a849a.json"
+    },
+    {
+      "id": "lovato-order-8a614d154b1b71889d8c4046",
+      "name": "BF0040D012 — Control relay, BF00 40 D012, 4NO, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-8a614d154b1b71889d8c4046",
+      "recordPath": "equipment/lovato-order-8a614d154b1b71889d8c4046.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-8a614d154b1b71889d8c4046.json"
+    },
+    {
+      "id": "lovato-order-d3fb14453b77a89577ff0570",
+      "name": "BF0040D024 — Control relay, BF00 40 D024, 4NO, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-d3fb14453b77a89577ff0570",
+      "recordPath": "equipment/lovato-order-d3fb14453b77a89577ff0570.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-d3fb14453b77a89577ff0570.json"
+    },
+    {
+      "id": "lovato-order-fd7dab7c54df948ff56d25c5",
+      "name": "BF0040D048 — Control relay, BF00 40 D048, 4NO, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-fd7dab7c54df948ff56d25c5",
+      "recordPath": "equipment/lovato-order-fd7dab7c54df948ff56d25c5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-fd7dab7c54df948ff56d25c5.json"
+    },
+    {
+      "id": "lovato-order-5457f60221b92934914bdf53",
+      "name": "BF0040D060 — Control relay, BF00 40 D060, 4NO, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-5457f60221b92934914bdf53",
+      "recordPath": "equipment/lovato-order-5457f60221b92934914bdf53.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-5457f60221b92934914bdf53.json"
+    },
+    {
+      "id": "lovato-order-234e72402e517d5976cf76e7",
+      "name": "BF0040D110 — Control relay, BF00 40 D110, 4NO, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-234e72402e517d5976cf76e7",
+      "recordPath": "equipment/lovato-order-234e72402e517d5976cf76e7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-234e72402e517d5976cf76e7.json"
+    },
+    {
+      "id": "lovato-order-2a6ca0788864c2e238f42265",
+      "name": "BF0040D125 — Control relay, BF00 40 D125, 4NO, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-2a6ca0788864c2e238f42265",
+      "recordPath": "equipment/lovato-order-2a6ca0788864c2e238f42265.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-2a6ca0788864c2e238f42265.json"
+    },
+    {
+      "id": "lovato-order-efbfc65a6f935ac3b6aed0d9",
+      "name": "BF0040D220 — Control relay, BF00 40 D220, 4NO, coil DC",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-efbfc65a6f935ac3b6aed0d9",
+      "recordPath": "equipment/lovato-order-efbfc65a6f935ac3b6aed0d9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-efbfc65a6f935ac3b6aed0d9.json"
+    },
+    {
+      "id": "lovato-order-9259c01e18408292480d0b41",
+      "name": "BF0004L024 — Control relay, BF00 04 L024, 4NC, coil DC, low consumption",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-9259c01e18408292480d0b41",
+      "recordPath": "equipment/lovato-order-9259c01e18408292480d0b41.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-9259c01e18408292480d0b41.json"
+    },
+    {
+      "id": "lovato-order-f84b3917f8004d2ae0b69f03",
+      "name": "BF0004L048 — Control relay, BF00 04 L048, 4NC, coil DC, low consumption",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f84b3917f8004d2ae0b69f03",
+      "recordPath": "equipment/lovato-order-f84b3917f8004d2ae0b69f03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f84b3917f8004d2ae0b69f03.json"
+    },
+    {
+      "id": "lovato-order-51e3f7f624162f3c54f78ab9",
+      "name": "BF0022L024 — Control relay, BF00 22 L024, 2NO+2NC, coil DC, low consumption",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-51e3f7f624162f3c54f78ab9",
+      "recordPath": "equipment/lovato-order-51e3f7f624162f3c54f78ab9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-51e3f7f624162f3c54f78ab9.json"
+    },
+    {
+      "id": "lovato-order-a865fda10b82e2b6617799e8",
+      "name": "BF0022L048 — Control relay, BF00 22 L048, 2NO+2NC, coil DC, low consumption",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-a865fda10b82e2b6617799e8",
+      "recordPath": "equipment/lovato-order-a865fda10b82e2b6617799e8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-a865fda10b82e2b6617799e8.json"
+    },
+    {
+      "id": "lovato-order-6e9f63522bd44491b7ed18c9",
+      "name": "BF0031L024 — Control relay, BF00 31 L024, 3NO+1NC, coil DC, low consumption",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-6e9f63522bd44491b7ed18c9",
+      "recordPath": "equipment/lovato-order-6e9f63522bd44491b7ed18c9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-6e9f63522bd44491b7ed18c9.json"
+    },
+    {
+      "id": "lovato-order-af917668706e33bd0925c8d9",
+      "name": "BF0031L048 — Control relay, BF00 31 L048, 3NO+1NC, coil DC, low consumption",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-af917668706e33bd0925c8d9",
+      "recordPath": "equipment/lovato-order-af917668706e33bd0925c8d9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-af917668706e33bd0925c8d9.json"
     }
   ]
 }

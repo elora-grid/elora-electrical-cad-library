@@ -32,7 +32,7 @@ Use the manufacturer configuration named Door mounting kit - for remote graphic 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use MCADID0001185\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Door mounting kit - for remote graphic terminal - variable speed drive - IP65 /: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-door-mounting-kit-for-remote-graphic-terminal-variable-speed-drive-ip65-b0fc6bb9a9/se-ecc3e15e0049a7bfe6c8?asset=b32f81158bc1cebf927b88aaccb4f63f83b5469c81df5ca5bbfb41379b209c8e&view=thumb&v=74a01dde65a4a727)
+![Schneider Electric Door mounting kit - for remote graphic terminal - variable speed drive - IP65 /: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/59/591dd7ea8176ea016dfff62c99dba5c87c15cacc6f5761f9b463d22b5121787f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-door-mounting-kit-for-remote-graphic-terminal-variable-speed-drive-ip65-b0fc6bb9a9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0001185\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0001185\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

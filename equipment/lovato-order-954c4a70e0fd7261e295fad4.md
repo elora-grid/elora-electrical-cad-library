@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_SOST\_014.dxf to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![LOVATO Electric ADXC045400 — 45A 2ph control soft starter 187-440VAC motor control voltage and 110-400VAC auxiliary voltage: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-954c4a70e0fd7261e295fad4/native-691e181148f91ac0d23153a3-dxf?asset=691e181148f91ac0d23153a371fded08ab7576a3202eed214afe51639f68732c)
+![LOVATO Electric ADXC045400 — 45A 2ph control soft starter 187-440VAC motor control voltage and 110-400VAC auxiliary voltage: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/37/37a0b85214348099d519355f9a0d9f290aa3f0312e845bdbb65ab45f6d9e5df4.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-954c4a70e0fd7261e295fad4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/lovato-order-954c4a70e0fd7261e295fad4)
 
 - 2D\_SOST\_014.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

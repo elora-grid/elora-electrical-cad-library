@@ -32,7 +32,7 @@ Use the manufacturer configuration named XT4 3p FIXED FLANGE OPTIONAL.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,7 +48,7 @@ A circuit breaker opens and closes a power circuit and can interrupt it when its
 
 Use 1SDH001295R0575.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001295R0575.stp (revision A) to place the original solid geometry in your 3D assembly.
+Use 1SDH001295R0575.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0575.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001295R0575.3mf (revision A) to open the manufacturer package and select its exact named drawing. Use 1SDH001295R0575.igs (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0575.stl (revision A) to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -57,11 +57,11 @@ Use 1SDH001295R0575.stp (revision A) to place the original solid geometry in you
 - Named pole configuration: 3p
 - The supplied model has approximate X × Y × Z bounds of 61 × 5.6 × 78 mm. These are source-model axes; mounting holes and installation clearances must come from the matching manufacturer sheet.
 - The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions.
-- The source was checked on 2026-11-11; recorded file revisions: 1SDH001295R0575.stp — A. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 1SDH001295R0575.stp — A; 1SDH001295R0575.dxf — A; 1SDH001295R0575.3mf — A; 1SDH001295R0575.igs — A; 1SDH001295R0575.stl — A. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for XT4 3p FIXED FLANGE OPTIONAL?
 
-1 inspected original for ABB XT4 3p FIXED FLANGE OPTIONAL: 1SDH001295R0575.stp (STEP).
+5 inspected originals for ABB XT4 3p FIXED FLANGE OPTIONAL: 1SDH001295R0575.stp (STEP); 1SDH001295R0575.dxf (DXF); 1SDH001295R0575.3mf (3MF); 1SDH001295R0575.igs (IGES); 1SDH001295R0575.stl (STL).
 
 ### Where did these ABB files come from?
 
@@ -71,11 +71,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 1SDH001295R0575.stp (revision A) to place the original solid geometry in your 3D assembly.
+Use 1SDH001295R0575.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0575.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001295R0575.3mf (revision A) to open the manufacturer package and select its exact named drawing. Use 1SDH001295R0575.igs (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0575.stl (revision A) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB XT4 3p FIXED FLANGE OPTIONAL: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-xt4-3p-fixed-flange-optional-dc174a818c/abb-ecdcfe753a1d7187c4e1?asset=f071f3e61586abab94220bcfbc953eabd82ea3824552f46e1a264e189f9e3ad1&view=thumb&v=8c7d293d2158c860)
+![ABB XT4 3p FIXED FLANGE OPTIONAL: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/13/1320bbd11e3b86e5f4fd3ed092d51e8cfab9b87d7583af8f24ab8ca476cdcf01.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-xt4-3p-fixed-flange-optional-dc174a818c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -96,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SDH001295R0575.3mf: cad_account (exclusive\_conversion); delivered format 3MF, contained formats 3MF.
 - 1SDH001295R0575.igs: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
 - 1SDH001295R0575.stl: cad_account (exclusive\_conversion); delivered format STL, contained formats STL.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

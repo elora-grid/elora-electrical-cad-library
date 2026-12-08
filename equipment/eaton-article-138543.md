@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use mccb3\_400\_i45e\_200.stp to place the original solid geometry in your 3D as
 
 ## Preview
 
-![Eaton MCCB3-400/I45E-200 — Housing, insulated material, for molded-case circuit-breaker NZM3 size, HxWxD=500x375x225mm: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-138543/native-e68b6b9ca078142c8b6111b3-dwg?asset=e68b6b9ca078142c8b6111b367cfe96aee80e58e95477966d6bac71947a4704c)
+![Eaton MCCB3-400/I45E-200 — Housing, insulated material, for molded-case circuit-breaker NZM3 size, HxWxD=500x375x225mm: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/29/29c03d096a8b4e48b5adae2ffeec267e81f7c9cf93b4297a5d89f539c6b76d53.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-138543). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - mccb3\_400\_i45e\_200.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-enclosure-mcad-drawings-mccb3-400-i45e-200.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

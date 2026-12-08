@@ -32,7 +32,7 @@ The supplied configuration is “OSZT4L”. Keep those frame, mounting and acces
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,35 +40,37 @@ The supplied configuration is “OSZT4L”. Keep those frame, mounting and acces
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSZT4L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: OSZT4L.stp: 275 × 84 × 204.7 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OSZT4L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OSZT4L reference
+## What the equipment does
 
-ABB OSZT4L: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OSZT4L.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OSZT4L.stp revision A for the supplied solid assembly in your 3D layout. Match the OSZT4L configuration named by ABB.
+Use OSZT4L.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OSZT4L.stp revision A for the supplied solid assembly in your 3D layout.
+Use OSZT4L.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OSZT4L”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- OSZT4L.stp has approximate model bounds of 275 × 84 × 204.7 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OSZT4L reference for?
+- Match ABB 1SCA106531R1001 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OSZT4L.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OSZT4L”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OSZT4L?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OSZT4L: OSZT4L.stp (STEP).
 
-ABB reference OSZT4L.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OSZT4L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OSZT4L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OSZT4L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OSZT4L.stp revision A for the supplied solid assembly in your 3D layout.
+Use OSZT4L.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OSZT4L: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-oszt4l-276e0af5b8/10ea1953e36b6ff1f31f?asset=10ea1953e36b6ff1f31fde90204641640596e5d115ce714f45a8081ede4f016a&view=thumb&v=de17b2a7664ab8fc)
+![ABB OSZT4L: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6e/6e32ba0e7cf11beb53d3a84e2684a5d1459e57a4ccede6f055b23c2fb7c1b6d8.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-oszt4l-276e0af5b8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-oszt4l-276e0af5b8)
 
 - OSZT4L.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

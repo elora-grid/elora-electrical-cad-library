@@ -33,7 +33,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-27
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,23 +48,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A cable support carries and organises cables along a route. Trays, ladders, baskets and wiring ducts suit different cable sizes and locations.
 
-In a switchroom, a cable ladder can carry power cables above the switchgear while smaller wiring ducts organise wires inside the panels.
+Use FT03509 — MTCE Adjustable Bend 105 × 300 EZ to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use FT03509 — MTCE Adjustable Bend 105 × 300 EZ to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Niedax MTCE 105.300 V and the exact source filename shown above.
+- The source was checked on 2026-11-27. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for MTCE 105.300 V — Niedax wire mesh cable tray elbow?
+
+1 inspected original for Niedax MTCE 105.300 V — Niedax wire mesh cable tray elbow: FT03509 — MTCE Adjustable Bend 105 × 300 EZ (PDF).
+
+### Where did these Niedax files come from?
+
+Niedax supplied the original files through https://niedaxfrance.fr/en/product/mesh-tray/cito-automatic-mesh-tray/connecting-units/mtce-adjust-bend-105x300-ez. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Niedax official source](https://niedaxfrance.fr/en/product/mesh-tray/cito-automatic-mesh-tray/connecting-units/mtce-adjust-bend-105x300-ez)
 
 ## Choosing a file
 
-Start with MTCE 105.300 V. The files above belong to Niedax's MTCE 105.300 V — Niedax wire mesh cable tray elbow resource; match any model or option suffix in the filename to your selected unit.
-Available here: PDF. The original filename is FT03509 — MTCE Adjustable Bend 105 × 300 EZ.
+Use FT03509 — MTCE Adjustable Bend 105 × 300 EZ to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![Niedax MTCE 105.300 V — Niedax wire mesh cable tray elbow: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/niedax-article-mtce-105-300-v/native-05f4776d13a7b447df4f8535-pdf?asset=05f4776d13a7b447df4f8535681104f822fa2d7cda58912fbfd6e1a4e9feaf4b-0eb236e50de35c59)
+![Niedax MTCE 105.300 V — Niedax wire mesh cable tray elbow: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a8/a873b4a4691bf310e4e8d9e5b4e6b261b960c621840345e89ad5204496a739e1.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/niedax-article-mtce-105-300-v). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/niedax-article-mtce-105-300-v)
 
 - FT03509 — MTCE Adjustable Bend 105 × 300 EZ: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

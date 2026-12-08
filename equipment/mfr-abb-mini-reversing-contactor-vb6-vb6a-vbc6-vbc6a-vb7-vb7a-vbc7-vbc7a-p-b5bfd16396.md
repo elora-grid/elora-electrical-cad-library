@@ -29,7 +29,7 @@ Use the manufacturer configuration named Mini Reversing Contactor VB6 / VB6A / V
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use GJL1200449F0001.pdf to read the original sheet, including its annotations an
 
 ## Preview
 
-![ABB Mini Reversing Contactor VB6 / VB6A / VBC6 / VBC6A / VB7 / VB7A / VBC7 / VBC7A (-P): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-mini-reversing-contactor-vb6-vb6a-vbc6-vbc6a-vb7-vb7a-vbc7-vbc7a-p-b5bfd16396/abb-87f4a36888df3d3a7878?asset=df9af3aaf1ee3a8400e50206b16a879716cbf80857ba71303fda87c4bb2e21e1)
+![ABB Mini Reversing Contactor VB6 / VB6A / VBC6 / VBC6A / VB7 / VB7A / VBC7 / VBC7A (-P): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c0/c096784ad5372e793b7323ab2be25c4ac40c90219126fb9ce3fa2f98a1a80026.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-mini-reversing-contactor-vb6-vb6a-vbc6-vbc6a-vb7-vb7a-vbc7-vbc7a-p-b5bfd16396). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-mini-reversing-contactor-vb6-vb6a-vbc6-vbc6a-vb7-vb7a-vbc7-vbc7a-p-b5bfd16396)
 
 - GJL1200449F0001.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

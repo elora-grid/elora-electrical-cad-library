@@ -29,40 +29,39 @@ Original DXF drawing for (T)AL9 ... (T)AL16, AL9Z ... AL16Z Contactors + LD16 Ad
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating (T)AL9 ... (T)AL16, AL9Z ... AL16Z Contactors + LD16 Additional Terminal Block in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use FPTE307926.dxf (revision -) to insert the supplied editable drawing into your layout.
 
-Use FPTE307926.dxf for (T)AL9 ... (T)AL16, AL9Z ... AL16Z Contactors + LD16 Additional Terminal Block. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document FPTE307926.DXF revision - when checking a replacement.
+Use FPTE307926.dxf (revision -) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “(T)AL9 ... (T)AL16, AL9Z ... AL16Z Contactors + LD16 Additional Terminal Block”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document FPTE307926.DXF, revision -, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in FPTE307926.dxf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB (T)AL9 ... (T)AL16, AL9Z ... AL16Z Contactors + LD16 Additional Terminal Block and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: FPTE307926.dxf — -. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies (T)AL9 ... (T)AL16, AL9Z ... AL16Z Contactors + LD16 Additional Terminal Block?
+### Which original files are supplied for (T)AL9 ... (T)AL16, AL9Z ... AL16Z Contactors + LD16 Additional Terminal Block?
 
-The acquired file is FPTE307926.dxf, document FPTE307926.DXF, revision -. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB (T)AL9 ... (T)AL16, AL9Z ... AL16Z Contactors + LD16 Additional Terminal Block: FPTE307926.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for (T)AL9 ... (T)AL16, AL9Z ... AL16Z Contactors + LD16 Additional Terminal Block and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=FPTE307926.DXF&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307926.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use FPTE307926.dxf for (T)AL9 ... (T)AL16, AL9Z ... AL16Z Contactors + LD16 Additional Terminal Block. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document FPTE307926.DXF revision - when checking a replacement.
+Use FPTE307926.dxf (revision -) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB (T)AL9 ... (T)AL16, AL9Z ... AL16Z Contactors + LD16 Additional Terminal Block: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-t-al9-t-al16-al9z-al16z-contactors-ld16-additional-terminal-block-27e5ab1d/original?asset=bf92dca78e4c086239f3c7255e780859ba99aea029ab54bc5f16493e6cca05be)
+![ABB (T)AL9 ... (T)AL16, AL9Z ... AL16Z Contactors + LD16 Additional Terminal Block: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d7/d746bb36b4c6568b58f9fb8e76ff1a1e1051bdf45cd9bca2771ff8825e9e41b4.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-t-al9-t-al16-al9z-al16z-contactors-ld16-additional-terminal-block-27e5ab1d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-t-al9-t-al16-al9z-al16z-contactors-ld16-additional-terminal-block-27e5ab1d)
 
 - FPTE307926.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

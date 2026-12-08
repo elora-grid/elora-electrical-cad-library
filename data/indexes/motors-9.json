@@ -4,6 +4,1026 @@
   "page": 9,
   "entries": [
     {
+      "id": "abb-m3bj-315sm-4-12-b3-with-terminal-box-370-sep-cooling-motor-m3bp80-b86089fd93",
+      "name": "M3BJ 315SM_4-12 B3, WITH TERMINAL BOX 370, SEP. COOLING MOTOR M3BP80",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500731-568",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bj-315sm-4-12-b3-with-terminal-box-370-sep-cooling-motor-m3bp80-b86089fd93",
+      "recordPath": "equipment/abb-m3bj-315sm-4-12-b3-with-terminal-box-370-sep-cooling-motor-m3bp80-b86089fd93.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bj-315sm-4-12-b3-with-terminal-box-370-sep-cooling-motor-m3bp80-b86089fd93.json"
+    },
+    {
+      "id": "abb-m3bp112-2-12-b-gen-mb-2-mc-2-mb-4-mb-6-m-8-mb-8-k-gen-mg-2-mg-4-mh-6-mc-8-l-gen-me-2-me-4-m-65052b2282",
+      "name": "M3BP112 2-12 (B-gen) MB 2,MC 2,MB 4,MB 6,M 8,MB 8;(K-gen) MG 2,MG 4,MH 6,MC 8;(L-gen) ME 2,ME 4,MJ 6,MF 8;(M-gen) MB 2,MB 4,MB 6;IMB35/IM2001;IMV35/IM2031;TOP NA",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500011-62",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp112-2-12-b-gen-mb-2-mc-2-mb-4-mb-6-m-8-mb-8-k-gen-mg-2-mg-4-mh-6-mc-8-l-gen-me-2-me-4-m-65052b2282",
+      "recordPath": "equipment/abb-m3bp112-2-12-b-gen-mb-2-mc-2-mb-4-mb-6-m-8-mb-8-k-gen-mg-2-mg-4-mh-6-mc-8-l-gen-me-2-me-4-m-65052b2282.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp112-2-12-b-gen-mb-2-mc-2-mb-4-mb-6-m-8-mb-8-k-gen-mg-2-mg-4-mh-6-mc-8-l-gen-me-2-me-4-m-65052b2282.json"
+    },
+    {
+      "id": "abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-39e80b9dd8",
+      "name": "M3BP225 motor outline, drawing 3GZF500022-829",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500022-829",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-39e80b9dd8",
+      "recordPath": "equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-39e80b9dd8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-39e80b9dd8.json"
+    },
+    {
+      "id": "abb-m3et-180-c4-b35-t-box-lhs-da2a0163fa",
+      "name": "M3ET 180 C4 B35, t.box LHS",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500618-52",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3et-180-c4-b35-t-box-lhs-da2a0163fa",
+      "recordPath": "equipment/abb-m3et-180-c4-b35-t-box-lhs-da2a0163fa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3et-180-c4-b35-t-box-lhs-da2a0163fa.json"
+    },
+    {
+      "id": "abb-m3ft-180-c4-b35-t-box-rhs-8ccd621bc8",
+      "name": "M3FT 180 C4 B35, t. box RHS",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500618-24",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3ft-180-c4-b35-t-box-rhs-8ccd621bc8",
+      "recordPath": "equipment/abb-m3ft-180-c4-b35-t-box-rhs-8ccd621bc8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3ft-180-c4-b35-t-box-rhs-8ccd621bc8.json"
+    },
+    {
+      "id": "abb-m3gp112-2-12-b-gen-mb-2-mb-4-mb-6-mb-8-k-gen-mg-2-mg-4-mh-6-l-gen-me-2-me-4-mj-6-mf-8-imb35-87a9b180c7",
+      "name": "M3GP112 2-12 (B-gen) MB 2,MB 4,MB 6,MB 8;(K-gen) MG 2,MG 4,MH 6;(L-gen) ME 2,ME 4,MJ 6,MF 8;IMB35/IM2001;IMV35/IM2031;IMV15/IM2011;TOP NA",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500011-62",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3gp112-2-12-b-gen-mb-2-mb-4-mb-6-mb-8-k-gen-mg-2-mg-4-mh-6-l-gen-me-2-me-4-mj-6-mf-8-imb35-87a9b180c7",
+      "recordPath": "equipment/abb-m3gp112-2-12-b-gen-mb-2-mb-4-mb-6-mb-8-k-gen-mg-2-mg-4-mh-6-l-gen-me-2-me-4-mj-6-mf-8-imb35-87a9b180c7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3gp112-2-12-b-gen-mb-2-mb-4-mb-6-mb-8-k-gen-mg-2-mg-4-mh-6-l-gen-me-2-me-4-mj-6-mf-8-imb35-87a9b180c7.json"
+    },
+    {
+      "id": "abb-m3kp-315-355-dim-print-for-open-deck-terminal-box-inner-dimensions-option-334-335-336-337-3-fb0e33587f",
+      "name": "M3KP 315-355; Dim.Print for open deck terminal box, inner dimensions; Option 334/335/336/337/338/339",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500728-219",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3kp-315-355-dim-print-for-open-deck-terminal-box-inner-dimensions-option-334-335-336-337-3-fb0e33587f",
+      "recordPath": "equipment/abb-m3kp-315-355-dim-print-for-open-deck-terminal-box-inner-dimensions-option-334-335-336-337-3-fb0e33587f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3kp-315-355-dim-print-for-open-deck-terminal-box-inner-dimensions-option-334-335-336-337-3-fb0e33587f.json"
+    },
+    {
+      "id": "abb-m3lt-180-c4-b35-t-box-lhs-829dac30e7",
+      "name": "M3LT 180 C4 B35, t.box LHS",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500618-53",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3lt-180-c4-b35-t-box-lhs-829dac30e7",
+      "recordPath": "equipment/abb-m3lt-180-c4-b35-t-box-lhs-829dac30e7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3lt-180-c4-b35-t-box-lhs-829dac30e7.json"
+    },
+    {
+      "id": "abb-m3lt-180-c4-b35-t-box-rhs-1479a5419f",
+      "name": "M3LT 180 C4 B35, t.box RHS",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500618-55",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3lt-180-c4-b35-t-box-rhs-1479a5419f",
+      "recordPath": "equipment/abb-m3lt-180-c4-b35-t-box-rhs-1479a5419f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3lt-180-c4-b35-t-box-rhs-1479a5419f.json"
+    },
+    {
+      "id": "abb-terminal-box-m2bax-200-250-7a8a25bcb6",
+      "name": "Terminal box M2BAX 200-250",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZH101722-15",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-terminal-box-m2bax-200-250-7a8a25bcb6",
+      "recordPath": "equipment/abb-terminal-box-m2bax-200-250-7a8a25bcb6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-terminal-box-m2bax-200-250-7a8a25bcb6.json"
+    },
+    {
+      "id": "abb-wiring-diagram-magnetic-2-spd-2-wnd-controller-nema-size-0-1-for-open-delta-motor-nema-size-24314f758a",
+      "name": "WIRING DIAGRAM MAGNETIC 2 SPD- 2 WND CONTROLLER NEMA SIZE 0 & 1 FOR OPEN DELTA MOTOR NEMA SIZE 0 & 1(55-536215S1)",
+      "manufacturer": "ABB",
+      "drawingNumber": "1SQC913788D0201",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-wiring-diagram-magnetic-2-spd-2-wnd-controller-nema-size-0-1-for-open-delta-motor-nema-size-24314f758a",
+      "recordPath": "equipment/abb-wiring-diagram-magnetic-2-spd-2-wnd-controller-nema-size-0-1-for-open-delta-motor-nema-size-24314f758a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-wiring-diagram-magnetic-2-spd-2-wnd-controller-nema-size-0-1-for-open-delta-motor-nema-size-24314f758a.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847891sp",
+      "name": "LV847891SP — Electric motor MCH, MasterPact MTZ2/MTZ3",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847891sp",
+      "recordPath": "equipment/schneider-electric-article-lv847891sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847891sp.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847895sp",
+      "name": "LV847895SP — Electric motor MCH, MasterPact MTZ2/MTZ3",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847895sp",
+      "recordPath": "equipment/schneider-electric-article-lv847895sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847895sp.json"
+    },
+    {
+      "id": "abb-iec-vacuum-servo-motor-circuit-breaker-vd4-af-3d-dimensional-drawing-633b1b38ba",
+      "name": "IEC Vacuum Servo Motor Circuit Breaker VD4-AF - 3D Dimensional drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "2RDA030843_3D; 2RDA042149_3D; 2RDA034677_3D",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-iec-vacuum-servo-motor-circuit-breaker-vd4-af-3d-dimensional-drawing-633b1b38ba",
+      "recordPath": "equipment/abb-iec-vacuum-servo-motor-circuit-breaker-vd4-af-3d-dimensional-drawing-633b1b38ba.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-iec-vacuum-servo-motor-circuit-breaker-vd4-af-3d-dimensional-drawing-633b1b38ba.json"
+    },
+    {
+      "id": "abb-iec-vacuum-servo-motor-controlled-switching-circuit-breaker-vd4-cs-3d-dimensional-drawing-2f14a6e89c",
+      "name": "IEC Vacuum Servo Motor Controlled Switching Circuit Breaker VD4-CS - 3D Dimensional drawing",
+      "manufacturer": "ABB",
+      "drawingNumber": "2RDA038365_3D",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-iec-vacuum-servo-motor-controlled-switching-circuit-breaker-vd4-cs-3d-dimensional-drawing-2f14a6e89c",
+      "recordPath": "equipment/abb-iec-vacuum-servo-motor-controlled-switching-circuit-breaker-vd4-cs-3d-dimensional-drawing-2f14a6e89c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-iec-vacuum-servo-motor-controlled-switching-circuit-breaker-vd4-cs-3d-dimensional-drawing-2f14a6e89c.json"
+    },
+    {
+      "id": "abb-m3bp-225-4-12-m-gen-smc-4-imb35-im2001-imv15-im2011-imv35-im2031-left-160-021-terminal-box-dffaf88241",
+      "name": "M3BP 225 4-12 (M-gen) SMC 4;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal box LHS;183 Sep cooling fan motor",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500022-1469",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp-225-4-12-m-gen-smc-4-imb35-im2001-imv15-im2011-imv35-im2031-left-160-021-terminal-box-dffaf88241",
+      "recordPath": "equipment/abb-m3bp-225-4-12-m-gen-smc-4-imb35-im2001-imv15-im2011-imv35-im2031-left-160-021-terminal-box-dffaf88241.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp-225-4-12-m-gen-smc-4-imb35-im2001-imv15-im2011-imv35-im2031-left-160-021-terminal-box-dffaf88241.json"
+    },
+    {
+      "id": "abb-m3bp180-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlc-4-k-gen-mla-2-mla-4-mla-6-d71df55159",
+      "name": "M3BP180 motor outline, drawing 3GZF500018-422",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500018-422",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp180-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlc-4-k-gen-mla-2-mla-4-mla-6-d71df55159",
+      "recordPath": "equipment/abb-m3bp180-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlc-4-k-gen-mla-2-mla-4-mla-6-d71df55159.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp180-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlc-4-k-gen-mla-2-mla-4-mla-6-d71df55159.json"
+    },
+    {
+      "id": "abb-m3bp180-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlc-4-k-gen-mla-2-mla-4-mla-6-3b86438bb7",
+      "name": "M3BP180 motor outline, drawing 3GZF500018-457",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500018-457",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp180-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlc-4-k-gen-mla-2-mla-4-mla-6-3b86438bb7",
+      "recordPath": "equipment/abb-m3bp180-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlc-4-k-gen-mla-2-mla-4-mla-6-3b86438bb7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp180-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlc-4-k-gen-mla-2-mla-4-mla-6-3b86438bb7.json"
+    },
+    {
+      "id": "abb-m3bp180-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlc-4-k-gen-mla-2-mla-4-mla-6-2072c072dc",
+      "name": "M3BP180 motor outline, drawing 3GZF500018-438",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500018-438",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp180-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlc-4-k-gen-mla-2-mla-4-mla-6-2072c072dc",
+      "recordPath": "equipment/abb-m3bp180-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlc-4-k-gen-mla-2-mla-4-mla-6-2072c072dc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp180-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlc-4-k-gen-mla-2-mla-4-mla-6-2072c072dc.json"
+    },
+    {
+      "id": "abb-m3bp180-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlc-4-k-gen-mla-2-mla-4-mla-6-4f005ecd8c",
+      "name": "M3BP180 motor outline, drawing 3GZF500018-274",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500018-274",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp180-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlc-4-k-gen-mla-2-mla-4-mla-6-4f005ecd8c",
+      "recordPath": "equipment/abb-m3bp180-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlc-4-k-gen-mla-2-mla-4-mla-6-4f005ecd8c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp180-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlc-4-k-gen-mla-2-mla-4-mla-6-4f005ecd8c.json"
+    },
+    {
+      "id": "abb-m3bp180-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlc-4-k-gen-mla-2-mla-4-mla-6-bd74e5ed85",
+      "name": "M3BP180 motor outline, drawing 3GZF500018-439",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500018-439",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp180-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlc-4-k-gen-mla-2-mla-4-mla-6-bd74e5ed85",
+      "recordPath": "equipment/abb-m3bp180-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlc-4-k-gen-mla-2-mla-4-mla-6-bd74e5ed85.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp180-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlc-4-k-gen-mla-2-mla-4-mla-6-bd74e5ed85.json"
+    },
+    {
+      "id": "abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imb6-im1051-imb7-im1061-imb8-i-0cac398f9e",
+      "name": "M3BP180 2-12 (M-gen) MLA 6,MLB 4,MLC 4;IMB3/IM1001;IMV5/IM1011;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;RIGHT 63;005 Protective roof;180 Terminal box RHS",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500018-664",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imb6-im1051-imb7-im1061-imb8-i-0cac398f9e",
+      "recordPath": "equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imb6-im1051-imb7-im1061-imb8-i-0cac398f9e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imb6-im1051-imb7-im1061-imb8-i-0cac398f9e.json"
+    },
+    {
+      "id": "abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-4a3fc29eba",
+      "name": "M3BP180 2-12 (M-gen) MLA 6,MLB 4,MLC 4;IMB3/IM1001;IMV5/IM1011;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;LEFT 63;021 Terminal box LHS",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500018-630",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-4a3fc29eba",
+      "recordPath": "equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-4a3fc29eba.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-4a3fc29eba.json"
+    },
+    {
+      "id": "abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-108f79947a",
+      "name": "M3BP180 2-12 (M-gen) MLA 6,MLB 4,MLC 4;IMB3/IM1001;IMV5/IM1011;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;LEFT 63;021 Terminal box LHS;183 Sep cooling fan motor",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500018-1232",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-108f79947a",
+      "recordPath": "equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-108f79947a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-108f79947a.json"
+    },
+    {
+      "id": "abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-1f7bf175c6",
+      "name": "M3BP180 2-12 (M-gen) MLA 6,MLB 4,MLC 4;IMB3/IM1001;IMV5/IM1011;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;LEFT 63;021 Terminal box LHS;418 Sep auxil tbox",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500018-1239",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-1f7bf175c6",
+      "recordPath": "equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-1f7bf175c6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-1f7bf175c6.json"
+    },
+    {
+      "id": "abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-61f5e4218b",
+      "name": "M3BP180 2-12 (M-gen) MLA 6,MLB 4,MLC 4;IMB3/IM1001;IMV5/IM1011;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;RIGHT 63;180 Terminal box RHS",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500018-649",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-61f5e4218b",
+      "recordPath": "equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-61f5e4218b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-61f5e4218b.json"
+    },
+    {
+      "id": "abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-5c72996b5c",
+      "name": "M3BP180 2-12 (M-gen) MLA 6,MLB 4,MLC 4;IMB3/IM1001;IMV5/IM1011;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;RIGHT 63;180 Terminal box RHS;183 Sep cooling fan motor",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500018-1234",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-5c72996b5c",
+      "recordPath": "equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-5c72996b5c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-5c72996b5c.json"
+    },
+    {
+      "id": "abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-108c84d685",
+      "name": "M3BP180 2-12 (M-gen) MLA 6,MLB 4,MLC 4;IMB3/IM1001;IMV5/IM1011;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;RIGHT 63;180 Terminal box RHS;418 Sep auxil tbox",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500018-1241",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-108c84d685",
+      "recordPath": "equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-108c84d685.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-i-108c84d685.json"
+    },
+    {
+      "id": "abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-imv35-im2031-left-63-021-ter-bc426991c7",
+      "name": "M3BP180 2-12 (M-gen) MLA 6,MLB 4,MLC 4;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 63;021 Terminal box LHS;183 Sep cooling fan motor",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500018-1233",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-imv35-im2031-left-63-021-ter-bc426991c7",
+      "recordPath": "equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-imv35-im2031-left-63-021-ter-bc426991c7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-imv35-im2031-left-63-021-ter-bc426991c7.json"
+    },
+    {
+      "id": "abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-imv35-im2031-left-63-021-ter-ff7e90bc1d",
+      "name": "M3BP180 2-12 (M-gen) MLA 6,MLB 4,MLC 4;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 63;021 Terminal box LHS;418 Sep auxil tbox",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500018-1240",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-imv35-im2031-left-63-021-ter-ff7e90bc1d",
+      "recordPath": "equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-imv35-im2031-left-63-021-ter-ff7e90bc1d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-imv35-im2031-left-63-021-ter-ff7e90bc1d.json"
+    },
+    {
+      "id": "abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-imv35-im2031-right-63-180-te-ec0d551be7",
+      "name": "M3BP180 2-12 (M-gen) MLA 6,MLB 4,MLC 4;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;RIGHT 63;180 Terminal box RHS",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500018-655",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-imv35-im2031-right-63-180-te-ec0d551be7",
+      "recordPath": "equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-imv35-im2031-right-63-180-te-ec0d551be7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-imv35-im2031-right-63-180-te-ec0d551be7.json"
+    },
+    {
+      "id": "abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-imv35-im2031-right-63-180-te-2795baa7d1",
+      "name": "M3BP180 2-12 (M-gen) MLA 6,MLB 4,MLC 4;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;RIGHT 63;180 Terminal box RHS;183 Sep cooling fan motor",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500018-1235",
+      "formats": [
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-imv35-im2031-right-63-180-te-2795baa7d1",
+      "recordPath": "equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-imv35-im2031-right-63-180-te-2795baa7d1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-imv35-im2031-right-63-180-te-2795baa7d1.json"
+    },
+    {
+      "id": "abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-right-63-005-protective-roof-787cd0f5a6",
+      "name": "M3BP180 2-12 (M-gen) MLA 6,MLB 4,MLC 4;IMB35/IM2001;IMV15/IM2011;RIGHT 63;005 Protective roof;180 Terminal box RHS",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500018-667",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-right-63-005-protective-roof-787cd0f5a6",
+      "recordPath": "equipment/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-right-63-005-protective-roof-787cd0f5a6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp180-2-12-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-right-63-005-protective-roof-787cd0f5a6.json"
+    },
+    {
+      "id": "abb-m3bp180-6-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-left-63-021-terminal-box-lhs-770eb02152",
+      "name": "M3BP180 6 (M-gen) MLA 6,MLB 4,MLC 4;IMB35/IM2001;IMV15/IM2011;LEFT 63;021 Terminal box LHS",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500018-651",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp180-6-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-left-63-021-terminal-box-lhs-770eb02152",
+      "recordPath": "equipment/abb-m3bp180-6-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-left-63-021-terminal-box-lhs-770eb02152.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp180-6-m-gen-mla-6-mlb-4-mlc-4-imb35-im2001-imv15-im2011-left-63-021-terminal-box-lhs-770eb02152.json"
+    },
+    {
+      "id": "abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-29d9c3b8af",
+      "name": "M3BP200 motor outline, drawing 3GZF500020-617",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500020-617",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-29d9c3b8af",
+      "recordPath": "equipment/abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-29d9c3b8af.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-29d9c3b8af.json"
+    },
+    {
+      "id": "abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-eaaf902b42",
+      "name": "M3BP200 motor outline, drawing 3GZF500020-609",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500020-609",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-eaaf902b42",
+      "recordPath": "equipment/abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-eaaf902b42.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-eaaf902b42.json"
+    },
+    {
+      "id": "abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-2e1949009d",
+      "name": "M3BP200 motor outline, drawing 3GZF500020-618",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500020-618",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-2e1949009d",
+      "recordPath": "equipment/abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-2e1949009d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-2e1949009d.json"
+    },
+    {
+      "id": "abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-7cb0718e88",
+      "name": "M3BP200 motor outline, drawing 3GZF500020-612",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500020-612",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-7cb0718e88",
+      "recordPath": "equipment/abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-7cb0718e88.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-7cb0718e88.json"
+    },
+    {
+      "id": "abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-dff78b1cd0",
+      "name": "M3BP200 motor outline, drawing 3GZF500020-340",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500020-340",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-dff78b1cd0",
+      "recordPath": "equipment/abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-dff78b1cd0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp200-2-12-g-gen-mla-2-mla-4-mla-6-mla-8-mlb-2-mlb-4-mlb-6-mlb-8-mlc-4-k-gen-mla-2-mla-4-dff78b1cd0.json"
+    },
+    {
+      "id": "abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imb6-im1051-imb7-im1061-imb8-im1071-left-1-a0146ff009",
+      "name": "M3BP200 2-12 (M-gen) MLC 6;IMB3/IM1001;IMV5/IM1011;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;LEFT 160;021 Terminal box LHS;005 Protective roof",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500020-1267",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imb6-im1051-imb7-im1061-imb8-im1071-left-1-a0146ff009",
+      "recordPath": "equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imb6-im1051-imb7-im1061-imb8-im1071-left-1-a0146ff009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imb6-im1051-imb7-im1061-imb8-im1071-left-1-a0146ff009.json"
+    },
+    {
+      "id": "abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imb6-im1051-imb7-im1061-imb8-im1071-right-5cec841521",
+      "name": "M3BP200 2-12 (M-gen) MLC 6;IMB3/IM1001;IMV5/IM1011;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;RIGHT 160;005 Protective roof;180 Terminal box RHS",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500020-1270",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imb6-im1051-imb7-im1061-imb8-im1071-right-5cec841521",
+      "recordPath": "equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imb6-im1051-imb7-im1061-imb8-im1071-right-5cec841521.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imb6-im1051-imb7-im1061-imb8-im1071-right-5cec841521.json"
+    },
+    {
+      "id": "abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-a9b2c3fa83",
+      "name": "M3BP200 2-12 (M-gen) MLC 6;IMB3/IM1001;IMV5/IM1011;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;LEFT 160;021 Terminal box LHS",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500020-1255",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-a9b2c3fa83",
+      "recordPath": "equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-a9b2c3fa83.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-a9b2c3fa83.json"
+    },
+    {
+      "id": "abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-f988cf1a9e",
+      "name": "M3BP200 2-12 (M-gen) MLC 6;IMB3/IM1001;IMV5/IM1011;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;LEFT 160;021 Terminal box LHS;183 Sep cooling fan motor",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500020-1281",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-f988cf1a9e",
+      "recordPath": "equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-f988cf1a9e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-f988cf1a9e.json"
+    },
+    {
+      "id": "abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-88dc0feed2",
+      "name": "M3BP200 2-12 (M-gen) MLC 6;IMB3/IM1001;IMV5/IM1011;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;LEFT 160;021 Terminal box LHS;418 Sep auxil tbox",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500020-1275",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-88dc0feed2",
+      "recordPath": "equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-88dc0feed2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-88dc0feed2.json"
+    },
+    {
+      "id": "abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-eba803046b",
+      "name": "M3BP200 2-12 (M-gen) MLC 6;IMB3/IM1001;IMV5/IM1011;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;RIGHT 160;180 Terminal box RHS",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500020-1256",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-eba803046b",
+      "recordPath": "equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-eba803046b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-eba803046b.json"
+    },
+    {
+      "id": "abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-316e5ce052",
+      "name": "M3BP200 2-12 (M-gen) MLC 6;IMB3/IM1001;IMV5/IM1011;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;RIGHT 160;180 Terminal box RHS;183 Sep cooling fan motor",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500020-1279",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-316e5ce052",
+      "recordPath": "equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-316e5ce052.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-316e5ce052.json"
+    },
+    {
+      "id": "abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-75ad075b44",
+      "name": "M3BP200 2-12 (M-gen) MLC 6;IMB3/IM1001;IMV5/IM1011;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;RIGHT 160;418 Sep auxil tbox;180 Terminal box RHS",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500020-1276",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-75ad075b44",
+      "recordPath": "equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-75ad075b44.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp200-2-12-m-gen-mlc-6-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-75ad075b44.json"
+    },
+    {
+      "id": "abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-left-160-021-terminal-box-l-9277b7969b",
+      "name": "M3BP200 2-12 (M-gen) MLC 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal box LHS",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500020-1258",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-left-160-021-terminal-box-l-9277b7969b",
+      "recordPath": "equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-left-160-021-terminal-box-l-9277b7969b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-left-160-021-terminal-box-l-9277b7969b.json"
+    },
+    {
+      "id": "abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-left-160-021-terminal-box-l-58ffb7f858",
+      "name": "M3BP200 2-12 (M-gen) MLC 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal box LHS;183 Sep cooling fan motor",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500020-1290",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-left-160-021-terminal-box-l-58ffb7f858",
+      "recordPath": "equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-left-160-021-terminal-box-l-58ffb7f858.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-left-160-021-terminal-box-l-58ffb7f858.json"
+    },
+    {
+      "id": "abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-left-160-021-terminal-box-l-148c1f1b4c",
+      "name": "M3BP200 2-12 (M-gen) MLC 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal box LHS;418 Sep auxil tbox",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500020-1286",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-left-160-021-terminal-box-l-148c1f1b4c",
+      "recordPath": "equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-left-160-021-terminal-box-l-148c1f1b4c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-left-160-021-terminal-box-l-148c1f1b4c.json"
+    },
+    {
+      "id": "abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-left-160-180-terminal-box-r-e285fe34e2",
+      "name": "M3BP200 2-12 (M-gen) MLC 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;180 Terminal box RHS;418 Sep auxil tbox",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500020-1287",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-left-160-180-terminal-box-r-e285fe34e2",
+      "recordPath": "equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-left-160-180-terminal-box-r-e285fe34e2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-left-160-180-terminal-box-r-e285fe34e2.json"
+    },
+    {
+      "id": "abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-right-160-180-terminal-box-8e64d224b4",
+      "name": "M3BP200 2-12 (M-gen) MLC 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;RIGHT 160;180 Terminal box RHS",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500020-1259",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-right-160-180-terminal-box-8e64d224b4",
+      "recordPath": "equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-right-160-180-terminal-box-8e64d224b4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-right-160-180-terminal-box-8e64d224b4.json"
+    },
+    {
+      "id": "abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-right-160-180-terminal-box-af35f07ae2",
+      "name": "M3BP200 2-12 (M-gen) MLC 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;RIGHT 160;180 Terminal box RHS;183 Sep cooling fan motor",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500020-1291",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-right-160-180-terminal-box-af35f07ae2",
+      "recordPath": "equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-right-160-180-terminal-box-af35f07ae2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-right-160-180-terminal-box-af35f07ae2.json"
+    },
+    {
+      "id": "abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-left-160-021-terminal-box-lhs-005-protec-4c92e8e575",
+      "name": "M3BP200 2-12 (M-gen) MLC 6;IMB35/IM2001;IMV15/IM2011;LEFT 160;021 Terminal box LHS;005 Protective roof",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500020-1282",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-left-160-021-terminal-box-lhs-005-protec-4c92e8e575",
+      "recordPath": "equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-left-160-021-terminal-box-lhs-005-protec-4c92e8e575.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-left-160-021-terminal-box-lhs-005-protec-4c92e8e575.json"
+    },
+    {
+      "id": "abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-right-160-180-terminal-box-rhs-005-prote-f19031ff6c",
+      "name": "M3BP200 2-12 (M-gen) MLC 6;IMB35/IM2001;IMV15/IM2011;RIGHT 160;180 Terminal box RHS;005 Protective roof",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500020-1283",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-right-160-180-terminal-box-rhs-005-prote-f19031ff6c",
+      "recordPath": "equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-right-160-180-terminal-box-rhs-005-prote-f19031ff6c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-right-160-180-terminal-box-rhs-005-prote-f19031ff6c.json"
+    },
+    {
+      "id": "abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-b1e82a3686",
+      "name": "M3BP225 motor outline, drawing 3GZF500022-796",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500022-796",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-b1e82a3686",
+      "recordPath": "equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-b1e82a3686.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-b1e82a3686.json"
+    },
+    {
+      "id": "abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-1539374a40",
+      "name": "M3BP225 motor outline, drawing 3GZF500022-794",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500022-794",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-1539374a40",
+      "recordPath": "equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-1539374a40.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-1539374a40.json"
+    },
+    {
+      "id": "abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-ef71fdd006",
+      "name": "M3BP225 motor outline, drawing 3GZF500022-788",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500022-788",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-ef71fdd006",
+      "recordPath": "equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-ef71fdd006.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-ef71fdd006.json"
+    },
+    {
+      "id": "abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-9edba3f07c",
+      "name": "M3BP225 motor outline, drawing 3GZF500022-804",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500022-804",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-9edba3f07c",
+      "recordPath": "equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-9edba3f07c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-9edba3f07c.json"
+    },
+    {
+      "id": "abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-2fe77642d8",
+      "name": "M3BP225 motor outline, drawing 3GZF500022-801",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500022-801",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-2fe77642d8",
+      "recordPath": "equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-2fe77642d8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-2fe77642d8.json"
+    },
+    {
+      "id": "abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-69437c3587",
+      "name": "M3BP225 motor outline, drawing 3GZF500022-792",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500022-792",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-69437c3587",
+      "recordPath": "equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-69437c3587.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-69437c3587.json"
+    },
+    {
+      "id": "abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-9ec02ea76a",
+      "name": "M3BP225 motor outline, drawing 3GZF500022-803",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500022-803",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-9ec02ea76a",
+      "recordPath": "equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-9ec02ea76a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-9ec02ea76a.json"
+    },
+    {
+      "id": "abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-7063b50cbf",
+      "name": "M3BP225 motor outline, drawing 3GZF500022-802",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500022-802",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-7063b50cbf",
+      "recordPath": "equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-7063b50cbf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-7063b50cbf.json"
+    },
+    {
+      "id": "abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-8dba98d90f",
+      "name": "M3BP225 motor outline, drawing 3GZF500022-799",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500022-799",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-8dba98d90f",
+      "recordPath": "equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-8dba98d90f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-8dba98d90f.json"
+    },
+    {
+      "id": "abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-337b21f229",
+      "name": "M3BP225 motor outline, drawing 3GZF500022-836",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500022-836",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-337b21f229",
+      "recordPath": "equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-337b21f229.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-337b21f229.json"
+    },
+    {
+      "id": "abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-66aad35ca5",
+      "name": "M3BP225 motor outline, drawing 3GZF500022-831",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500022-831",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-66aad35ca5",
+      "recordPath": "equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-66aad35ca5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-66aad35ca5.json"
+    },
+    {
+      "id": "abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-2f89349ae7",
+      "name": "M3BP225 motor outline, drawing 3GZF500022-812",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500022-812",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-2f89349ae7",
+      "recordPath": "equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-2f89349ae7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-2f89349ae7.json"
+    },
+    {
+      "id": "abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-ab59d6befa",
+      "name": "M3BP225 motor outline, drawing 3GZF500022-786",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500022-786",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-ab59d6befa",
+      "recordPath": "equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-ab59d6befa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-ab59d6befa.json"
+    },
+    {
+      "id": "abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-622e6fe2ac",
+      "name": "M3BP225 motor outline, drawing 3GZF500022-808",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500022-808",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-622e6fe2ac",
+      "recordPath": "equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-622e6fe2ac.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-622e6fe2ac.json"
+    },
+    {
+      "id": "abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-16c4a02ba2",
+      "name": "M3BP225 motor outline, drawing 3GZF500022-793",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500022-793",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-16c4a02ba2",
+      "recordPath": "equipment/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-16c4a02ba2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp225-4-12-g-gen-sma-4-sma-6-sma-8-smb-4-smb-6-smb-8-smc-4-smc-6-smc-8-smd-4-smd-6-k-gen-16c4a02ba2.json"
+    },
+    {
+      "id": "abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imb6-im1051-imb7-im1061-imb8-im1071-left-1-c3dd009b8e",
+      "name": "M3BP225 4-12 (M-gen) SMC 4;IMB3/IM1001;IMV5/IM1011;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;LEFT 160;021 Terminal box LHS;005 Protective roof",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500022-1459",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imb6-im1051-imb7-im1061-imb8-im1071-left-1-c3dd009b8e",
+      "recordPath": "equipment/abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imb6-im1051-imb7-im1061-imb8-im1071-left-1-c3dd009b8e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imb6-im1051-imb7-im1061-imb8-im1071-left-1-c3dd009b8e.json"
+    },
+    {
+      "id": "abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-00f689157f",
+      "name": "M3BP225 4-12 (M-gen) SMC 4;IMB3/IM1001;IMV5/IM1011;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;LEFT 160;021 Terminal box LHS",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500022-1453",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-00f689157f",
+      "recordPath": "equipment/abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-00f689157f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-00f689157f.json"
+    },
+    {
+      "id": "abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-681df69b1d",
+      "name": "M3BP225 4-12 (M-gen) SMC 4;IMB3/IM1001;IMV5/IM1011;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;LEFT 160;021 Terminal box LHS;183 Sep cooling fan motor",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500022-1466",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-681df69b1d",
+      "recordPath": "equipment/abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-681df69b1d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-681df69b1d.json"
+    },
+    {
+      "id": "abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-2f656470ca",
+      "name": "M3BP225 4-12 (M-gen) SMC 4;IMB3/IM1001;IMV5/IM1011;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;RIGHT 160;180 Terminal box RHS",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500022-1454",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-2f656470ca",
+      "recordPath": "equipment/abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-2f656470ca.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-2f656470ca.json"
+    },
+    {
+      "id": "abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-6b605ec874",
+      "name": "M3BP225 4-12 (M-gen) SMC 4;IMB3/IM1001;IMV5/IM1011;IMV6/IM1031;IMB6/IM1051;IMB7/IM1061;IMB8/IM1071;RIGHT 160;180 Terminal box RHS;183 Sep cooling fan motor",
+      "manufacturer": "ABB",
+      "drawingNumber": "3GZF500022-1467",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-6b605ec874",
+      "recordPath": "equipment/abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-6b605ec874.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-m3bp225-4-12-m-gen-smc-4-imb3-im1001-imv5-im1011-imv6-im1031-imb6-im1051-imb7-im1061-imb8-i-6b605ec874.json"
+    },
+    {
+      "id": "abb-article-3gbp091323-adb",
+      "name": "IE2 High Efficiency Cast Iron Motors, 2.2 kW, 400 V (3GBP091323-ADB)",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp091323-adb",
+      "recordPath": "equipment/abb-article-3gbp091323-adb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp091323-adb.json"
+    },
+    {
+      "id": "abb-article-3gbp092325-adb",
+      "name": "3GBP092325-ADB — ABB three-phase squirrel cage induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp092325-adb",
+      "recordPath": "equipment/abb-article-3gbp092325-adb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp092325-adb.json"
+    },
+    {
+      "id": "abb-article-3gbp111322-adb",
+      "name": "3GBP111322-ADB — M3BP 112MB 2",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp111322-adb",
+      "recordPath": "equipment/abb-article-3gbp111322-adb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp111322-adb.json"
+    },
+    {
+      "id": "abb-article-3gbp113322-bsb",
+      "name": "3GBP113322-BSB — ABB cast iron induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp113322-bsb",
+      "recordPath": "equipment/abb-article-3gbp113322-bsb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp113322-bsb.json"
+    },
+    {
+      "id": "abb-article-3gbp114101-bsb",
+      "name": "3GBP114101-BSB — ABB cast iron induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp114101-bsb",
+      "recordPath": "equipment/abb-article-3gbp114101-bsb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp114101-bsb.json"
+    },
+    {
+      "id": "abb-article-3gbp229221-bdg",
+      "name": "3GBP229221-BDG — M3BP 225SMB 2/4",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp229221-bdg",
+      "recordPath": "equipment/abb-article-3gbp229221-bdg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp229221-bdg.json"
+    },
+    {
+      "id": "abb-article-3gbp229222-adg",
+      "name": "3GBP229222-ADG — M3BP 225SMB 4/8",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp229222-adg",
+      "recordPath": "equipment/abb-article-3gbp229222-adg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp229222-adg.json"
+    },
+    {
+      "id": "abb-article-3gbp229228-adg",
+      "name": "3GBP229228-ADG — M3BP 225SMB 2-4 B3",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp229228-adg",
+      "recordPath": "equipment/abb-article-3gbp229228-adg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp229228-adg.json"
+    },
+    {
+      "id": "abb-article-3gbp251210-bsk",
+      "name": "3GBP251210-BSK — M3BP 250SMA 2",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp251210-bsk",
+      "recordPath": "equipment/abb-article-3gbp251210-bsk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp251210-bsk.json"
+    },
+    {
+      "id": "abb-article-3gbp283230-adg",
+      "name": "3GBP283230-ADG — ABB cast iron induction motor",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp283230-adg",
+      "recordPath": "equipment/abb-article-3gbp283230-adg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp283230-adg.json"
+    },
+    {
+      "id": "abb-article-3gbp183420-adl",
+      "name": "3GBP183420-ADL — M3BP 180MLB 6",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-3gbp183420-adl",
+      "recordPath": "equipment/abb-article-3gbp183420-adl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp183420-adl.json"
+    },
+    {
       "id": "abb-article-3gaa092520-bsj",
       "name": "3GAA092520-BSJ — M3AA 90LB 4",
       "manufacturer": "ABB",
@@ -266,567 +1286,6 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-07-0206a-4",
       "recordPath": "equipment/abb-article-acs580-07-0206a-4.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-07-0206a-4.json"
-    },
-    {
-      "id": "danfoss-article-131b1274",
-      "name": "131B1274 — VLT® HVAC Drive FC- 102, (P11K) 11kW / 15HP, Triphasé, 380 - 480VCA, IP55 / Type 12 + Plaque, B1",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1274",
-      "recordPath": "equipment/danfoss-article-131b1274.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1274.json"
-    },
-    {
-      "id": "danfoss-article-131b1275",
-      "name": "131B1275 — VLT® HVAC Drive FC- 102, (P11K) 11kW / 15HP, Triphasé, 380 - 480VCA, IP55 / Type 12, B1",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1275",
-      "recordPath": "equipment/danfoss-article-131b1275.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1275.json"
-    },
-    {
-      "id": "danfoss-article-131b1276",
-      "name": "131B1276 — VLT® HVAC Drive FC- 102, (P11K) 11kW / 15HP, Triphasé, 380 - 480VCA, IP55 / Type 12, B1",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1276",
-      "recordPath": "equipment/danfoss-article-131b1276.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1276.json"
-    },
-    {
-      "id": "danfoss-article-131b1277",
-      "name": "131B1277 — VLT® HVAC Drive FC- 102, (P11K) 11kW / 15HP, Triphasé, 380 - 480VCA, IP55 / Type 12, B1",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1277",
-      "recordPath": "equipment/danfoss-article-131b1277.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1277.json"
-    },
-    {
-      "id": "danfoss-article-131b1280",
-      "name": "131B1280 — VLT® HVAC Drive FC- 102, (P11K) 11kW / 15HP, Triphasé, 380 - 480VCA, IP55 / Type 12, B1",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1280",
-      "recordPath": "equipment/danfoss-article-131b1280.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1280.json"
-    },
-    {
-      "id": "danfoss-article-131f0698",
-      "name": "131F0698 — VLT® HVAC Drive FC-102",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f0698",
-      "recordPath": "equipment/danfoss-article-131f0698.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f0698.json"
-    },
-    {
-      "id": "danfoss-article-131f0700",
-      "name": "131F0700 — VLT® HVAC Drive FC-102",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f0700",
-      "recordPath": "equipment/danfoss-article-131f0700.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f0700.json"
-    },
-    {
-      "id": "danfoss-article-131f0719",
-      "name": "131F0719 — FC-102P3K7T2E21H2XGX3XXSXXXXAXBXCXXXXDX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f0719",
-      "recordPath": "equipment/danfoss-article-131f0719.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f0719.json"
-    },
-    {
-      "id": "danfoss-article-131b7376",
-      "name": "131B7376 — FC-102P3K7T2E20H2XGXXXXSXXXXAXBXCXXXXDX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b7376",
-      "recordPath": "equipment/danfoss-article-131b7376.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b7376.json"
-    },
-    {
-      "id": "danfoss-article-131b4651",
-      "name": "131B4651 — FC-102P1K1T2E55H1XGX1XXSXXXXAXBXCXXXXD0",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b4651",
-      "recordPath": "equipment/danfoss-article-131b4651.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b4651.json"
-    },
-    {
-      "id": "danfoss-article-131b6732",
-      "name": "131B6732 — VLT® HVAC Drive FC-102",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b6732",
-      "recordPath": "equipment/danfoss-article-131b6732.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b6732.json"
-    },
-    {
-      "id": "danfoss-article-131f5460",
-      "name": "131F5460 — VLT® HVAC Drive FC-102",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f5460",
-      "recordPath": "equipment/danfoss-article-131f5460.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f5460.json"
-    },
-    {
-      "id": "danfoss-article-131h3897",
-      "name": "131H3897 — FC-102P15KT2E20H2XGXXXXSXXXXAXBXCXXXXDX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131h3897",
-      "recordPath": "equipment/danfoss-article-131h3897.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131h3897.json"
-    },
-    {
-      "id": "danfoss-article-131g3938",
-      "name": "131G3938 — FC-102P22KT2E20H2XGCXXXSXXXXAXBXCXXXXDX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131g3938",
-      "recordPath": "equipment/danfoss-article-131g3938.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131g3938.json"
-    },
-    {
-      "id": "danfoss-article-131b4207",
-      "name": "131B4207 — VLT® HVAC Drive FC- 102",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b4207",
-      "recordPath": "equipment/danfoss-article-131b4207.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b4207.json"
-    },
-    {
-      "id": "danfoss-article-131b9877",
-      "name": "131B9877 — FC-102P5K5T2P21H2XGXXXXSXXXXAXBXCXXXXDX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b9877",
-      "recordPath": "equipment/danfoss-article-131b9877.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b9877.json"
-    },
-    {
-      "id": "danfoss-article-131f5448",
-      "name": "131F5448 — VLT® HVAC Drive FC-102, (P90K) 90 KW / 125 HP, Three phase, 380 - 480 VAC, (E20) IP20 / Chassis, C4",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f5448",
-      "recordPath": "equipment/danfoss-article-131f5448.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f5448.json"
-    },
-    {
-      "id": "danfoss-article-131b3730",
-      "name": "131B3730 — VLT® HVAC Drive FC- 102, (P2K2) 2.2 KW / 3.0 HP, Three phase, 380 - 480 VAC, IP55 / Type 12, A5",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b3730",
-      "recordPath": "equipment/danfoss-article-131b3730.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b3730.json"
-    },
-    {
-      "id": "danfoss-article-131b4221",
-      "name": "131B4221 — VLT® HVAC Drive FC- 102, (P1K1) 1.1 KW / 1.5 HP, Three phase, 380 - 480 VAC, IP55 / Type 12, A5",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b4221",
-      "recordPath": "equipment/danfoss-article-131b4221.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b4221.json"
-    },
-    {
-      "id": "danfoss-article-131b4226",
-      "name": "131B4226 — VLT® HVAC Drive FC- 102, (P1K5) 1.5 KW / 2.0 HP, Three phase, 380 - 480 VAC, IP55 / Type 12, A5",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b4226",
-      "recordPath": "equipment/danfoss-article-131b4226.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b4226.json"
-    },
-    {
-      "id": "danfoss-article-131z8292",
-      "name": "131Z8292 — FC-102P7K5T4P55H1XGX1OXSXXXXA0BXCXXXXDX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131z8292",
-      "recordPath": "equipment/danfoss-article-131z8292.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131z8292.json"
-    },
-    {
-      "id": "danfoss-article-131b6662",
-      "name": "131B6662 — FC-102P37KT4P55H1XGXXXXSXXXXAXBXCXXXXDX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b6662",
-      "recordPath": "equipment/danfoss-article-131b6662.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b6662.json"
-    },
-    {
-      "id": "danfoss-article-131b7064",
-      "name": "131B7064 — FC-102P45KT4E55H1XNXXXXSXXXXAXBXCXXXXDX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b7064",
-      "recordPath": "equipment/danfoss-article-131b7064.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b7064.json"
-    },
-    {
-      "id": "danfoss-article-136g6158",
-      "name": "136G6158 — VLT® HVAC Drive FC- 102, (N250) 250 KW / 350 HP, Trifásica, 380-480V CA, IP54/NEMA12, D2H",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-136g6158",
-      "recordPath": "equipment/danfoss-article-136g6158.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-136g6158.json"
-    },
-    {
-      "id": "danfoss-article-136l0048",
-      "name": "136L0048 — VLT® HVAC Drive FC- 102, (N250) 250 KW / 350 HP, Three phase, 380 - 480 VAC, IP54/Type 12+main shield, D2H",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-136l0048",
-      "recordPath": "equipment/danfoss-article-136l0048.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-136l0048.json"
-    },
-    {
-      "id": "danfoss-article-135u2886",
-      "name": "135U2886 — VLT® HVAC Drive FC- 102, (N450) 450 KW / 600 HP, Three phase, 380 - 480 VAC, (E20) IP20 / Chassis, E3H",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-135u2886",
-      "recordPath": "equipment/danfoss-article-135u2886.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-135u2886.json"
-    },
-    {
-      "id": "danfoss-article-134u7792",
-      "name": "134U7792 — FC-102N110T4E21H2XGC7XXSXXXXAJBXCXXXXDX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7792",
-      "recordPath": "equipment/danfoss-article-134u7792.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7792.json"
-    },
-    {
-      "id": "danfoss-article-131b9158",
-      "name": "131B9158 — FC-202PK75T2E66H2XGXXXXSXXXXAXBXCXXXXDX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b9158",
-      "recordPath": "equipment/danfoss-article-131b9158.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b9158.json"
-    },
-    {
-      "id": "danfoss-article-135u3589",
-      "name": "135U3589 — VLT® AQUA Drive FC- 202, (N400) 400 KW / 550 HP, Three phase, 380 - 480 VAC, (E20) IP20 / Chassis, E3H",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-135u3589",
-      "recordPath": "equipment/danfoss-article-135u3589.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-135u3589.json"
-    },
-    {
-      "id": "danfoss-article-132x0414",
-      "name": "132X0414 — FC-202N450T4E2MH2TLC3XQSXXXXAXBKCXXXXDX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132x0414",
-      "recordPath": "equipment/danfoss-article-132x0414.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132x0414.json"
-    },
-    {
-      "id": "danfoss-article-135u3667",
-      "name": "135U3667 — FC-202N450T4E20H2XGCXXXSXXXXAXBKCXXXXDX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-135u3667",
-      "recordPath": "equipment/danfoss-article-135u3667.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-135u3667.json"
-    },
-    {
-      "id": "danfoss-article-137n7567",
-      "name": "137N7567 — FC-202N500T4E54H4XGC7XXSXXXXA0BXCXXXXDX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-137n7567",
-      "recordPath": "equipment/danfoss-article-137n7567.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-137n7567.json"
-    },
-    {
-      "id": "danfoss-article-136u7751",
-      "name": "136U7751 — FC-202N710T7E54H2XGC7XXSXXXXAXB0CXXXXDX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-136u7751",
-      "recordPath": "equipment/danfoss-article-136u7751.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-136u7751.json"
-    },
-    {
-      "id": "danfoss-article-137g2245",
-      "name": "137G2245 — FC-202N560T7E54H2TGC3XXSXXXXA0BKCXXXXD0",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-137g2245",
-      "recordPath": "equipment/danfoss-article-137g2245.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-137g2245.json"
-    },
-    {
-      "id": "danfoss-article-137g3429",
-      "name": "137G3429 — FC-202N250T7E20H2XGRXXXSXXXXALBXCXXXXD0",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-137g3429",
-      "recordPath": "equipment/danfoss-article-137g3429.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-137g3429.json"
-    },
-    {
-      "id": "danfoss-article-167g1471",
-      "name": "167G1471 — FC-202N132T7E54H2XGCXXXSXXXXANBXCXXXXDX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-167g1471",
-      "recordPath": "equipment/danfoss-article-167g1471.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-167g1471.json"
-    },
-    {
-      "id": "danfoss-article-132f0007",
-      "name": "132F0007 — VLT® Micro Drive FC-51",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0007",
-      "recordPath": "equipment/danfoss-article-132f0007.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0007.json"
-    },
-    {
-      "id": "danfoss-article-134u3001",
-      "name": "134U3001 — VLT® Midi Drive FC- 280, 7.5 kW / 10 HP, Three phase 380-480 VAC, IP20 / Chassis, K3",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u3001",
-      "recordPath": "equipment/danfoss-article-134u3001.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u3001.json"
-    },
-    {
-      "id": "danfoss-article-131n0205",
-      "name": "131N0205 — VLT® HVAC Basic Drive FC 101",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0205",
-      "recordPath": "equipment/danfoss-article-131n0205.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0205.json"
-    },
-    {
-      "id": "danfoss-article-131n0206",
-      "name": "131N0206 — VLT® HVAC Basic Drive FC 101",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0206",
-      "recordPath": "equipment/danfoss-article-131n0206.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0206.json"
-    },
-    {
-      "id": "danfoss-article-131n0207",
-      "name": "131N0207 — VLT® HVAC Basic Drive FC 101",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0207",
-      "recordPath": "equipment/danfoss-article-131n0207.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0207.json"
-    },
-    {
-      "id": "danfoss-article-131n0208",
-      "name": "131N0208 — VLT® HVAC Basic Drive FC 101",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0208",
-      "recordPath": "equipment/danfoss-article-131n0208.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0208.json"
-    },
-    {
-      "id": "danfoss-article-131n0209",
-      "name": "131N0209 — VLT® HVAC Basic Drive FC 101",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0209",
-      "recordPath": "equipment/danfoss-article-131n0209.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0209.json"
-    },
-    {
-      "id": "danfoss-article-131n0210",
-      "name": "131N0210 — VLT® HVAC Basic Drive FC 101",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0210",
-      "recordPath": "equipment/danfoss-article-131n0210.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0210.json"
-    },
-    {
-      "id": "danfoss-article-131n0211",
-      "name": "131N0211 — VLT® HVAC Basic Drive FC 101",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0211",
-      "recordPath": "equipment/danfoss-article-131n0211.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0211.json"
-    },
-    {
-      "id": "danfoss-article-131n0212",
-      "name": "131N0212 — VLT® HVAC Basic Drive FC 101",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0212",
-      "recordPath": "equipment/danfoss-article-131n0212.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0212.json"
-    },
-    {
-      "id": "danfoss-article-131n0215",
-      "name": "131N0215 — FC-101P55KT4P5AH2XAXXXXSXXXXAXBXCXXXXDX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0215",
-      "recordPath": "equipment/danfoss-article-131n0215.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0215.json"
-    },
-    {
-      "id": "danfoss-article-131n0225",
-      "name": "131N0225 — VLT® HVAC Drive FC-101",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0225",
-      "recordPath": "equipment/danfoss-article-131n0225.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0225.json"
-    },
-    {
-      "id": "danfoss-article-131g5604",
-      "name": "131G5604 — VLT® AQUA Drive FC-202",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131g5604",
-      "recordPath": "equipment/danfoss-article-131g5604.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131g5604.json"
-    },
-    {
-      "id": "schneider-electric-article-lv847891sp",
-      "name": "LV847891SP — Electric motor MCH, MasterPact MTZ2/MTZ3",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847891sp",
-      "recordPath": "equipment/schneider-electric-article-lv847891sp.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847891sp.json"
-    },
-    {
-      "id": "schneider-electric-article-lv847895sp",
-      "name": "LV847895SP — Electric motor MCH, MasterPact MTZ2/MTZ3",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847895sp",
-      "recordPath": "equipment/schneider-electric-article-lv847895sp.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847895sp.json"
     },
     {
       "id": "abb-article-3gbp101322-bsb",
@@ -1786,204 +2245,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-01-363a-4-b056.json"
     },
     {
-      "id": "danfoss-article-131b4224",
-      "name": "131B4224 — VLT® HVAC Drive FC-102, (P5K5) 5.5 kW / 7.5 HP, Three phase, 380–480 VAC, IP55 / Type 12, A5",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b4224",
-      "recordPath": "equipment/danfoss-article-131b4224.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b4224.json"
-    },
-    {
-      "id": "danfoss-article-130b5778",
-      "name": "130B5778 — Brake Resistor, 1750 ohm, 10W/100%",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5778",
-      "recordPath": "equipment/danfoss-article-130b5778.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5778.json"
-    },
-    {
-      "id": "danfoss-article-130b5780",
-      "name": "130B5780 — Brake Resistor, 350 ohm, 10W/100%",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5780",
-      "recordPath": "equipment/danfoss-article-130b5780.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5780.json"
-    },
-    {
-      "id": "danfoss-article-141f4231",
-      "name": "141F4231 — Vacon100 MM4 Motor Mount Flange",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-141f4231",
-      "recordPath": "equipment/danfoss-article-141f4231.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-141f4231.json"
-    },
-    {
-      "id": "danfoss-article-131b1273",
-      "name": "131B1273 — VLT® HVAC Drive FC-102, (P11K) 11 kW / 15 HP, Triphasé, 380–480 VCA, IP21 / Type 1, B1",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1273",
-      "recordPath": "equipment/danfoss-article-131b1273.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1273.json"
-    },
-    {
-      "id": "danfoss-article-131b1278",
-      "name": "131B1278 — VLT® HVAC Drive FC-102, (P11K) 11 kW / 15 HP, Triphasé, 380–480 VCA, IP21 / Type 1, B1",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1278",
-      "recordPath": "equipment/danfoss-article-131b1278.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1278.json"
-    },
-    {
-      "id": "danfoss-article-131b1279",
-      "name": "131B1279 — VLT® HVAC Drive FC-102, (P11K) 11 kW / 15 HP, Three phase, 380–480 VAC, IP21 / Type 1, B1",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1279",
-      "recordPath": "equipment/danfoss-article-131b1279.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1279.json"
-    },
-    {
-      "id": "danfoss-article-131b3531",
-      "name": "131B3531 — VLT® HVAC Drive FC-102, (P18K) 18.5 kW / 25 HP, Three phase, 380–480 VAC, IP21 / Type 1 Backplate, B1",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b3531",
-      "recordPath": "equipment/danfoss-article-131b3531.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b3531.json"
-    },
-    {
-      "id": "danfoss-article-131b4249",
-      "name": "131B4249 — FC-102P18KT4P55H1XGXXXXSXXXXAXBXCXXXXDX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b4249",
-      "recordPath": "equipment/danfoss-article-131b4249.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b4249.json"
-    },
-    {
-      "id": "danfoss-article-135u2214",
-      "name": "135U2214 — VLT® HVAC Drive FC- 102, (N355) 355 KW / 500 HP, Three phase, 380 - 480 VAC, (E20) IP20 / Chassis, E3H",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-135u2214",
-      "recordPath": "equipment/danfoss-article-135u2214.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-135u2214.json"
-    },
-    {
-      "id": "danfoss-article-131b8885",
-      "name": "131B8885 — VLT® AQUA Drive FC-202, 0.75 kW, three-phase, 380–480 V AC, IP20, A2",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b8885",
-      "recordPath": "equipment/danfoss-article-131b8885.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b8885.json"
-    },
-    {
-      "id": "danfoss-article-136u5243",
-      "name": "136U5243 — VLT® AQUA Drive FC- 202, (N500) 500 KW / 650 HP, Three phase, 380 - 480 VAC, (E54) IP54 / Type 12, E2H",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-136u5243",
-      "recordPath": "equipment/danfoss-article-136u5243.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-136u5243.json"
-    },
-    {
-      "id": "danfoss-article-137x9849",
-      "name": "137X9849 — FC-202N560T4E20H2XGCXXXSXXXXAQBPCXXXXDX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-137x9849",
-      "recordPath": "equipment/danfoss-article-137x9849.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-137x9849.json"
-    },
-    {
-      "id": "danfoss-article-132x3881",
-      "name": "132X3881 — VACON0100-3L-0046-5-X+FBIE+HMGR+SDE9+QDSS+GSSE",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132x3881",
-      "recordPath": "equipment/danfoss-article-132x3881.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132x3881.json"
-    },
-    {
-      "id": "danfoss-article-135x2232",
-      "name": "135X2232 — VACON0100-3L-0012-4-X-R02",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-135x2232",
-      "recordPath": "equipment/danfoss-article-135x2232.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-135x2232.json"
-    },
-    {
-      "id": "danfoss-article-132h2138",
-      "name": "132H2138 — NXP00416-A2T1SSV-A8A3A5B200",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132h2138",
-      "recordPath": "equipment/danfoss-article-132h2138.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132h2138.json"
-    },
-    {
-      "id": "danfoss-article-132h2447",
-      "name": "132H2447 — NXP01405-A5H0SSV-A1A2000000",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132h2447",
-      "recordPath": "equipment/danfoss-article-132h2447.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132h2447.json"
-    },
-    {
-      "id": "danfoss-article-132h2937",
-      "name": "132H2937 — NXP06505-A2L0SSB-A1A30000CI",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132h2937",
-      "recordPath": "equipment/danfoss-article-132h2937.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132h2937.json"
-    },
-    {
       "id": "abb-article-3gbp286230-bdg",
       "name": "3GBP286230-BDG — M3BP 280SMC 12",
       "manufacturer": "ABB",
@@ -1995,180 +2256,94 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-3gbp286230-bdg.json"
     },
     {
-      "id": "danfoss-article-131b6126",
-      "name": "131B6126 — FC-102P15KT4E55H1XGXXXXSXXXXAXBXCXXXXDX",
-      "manufacturer": "Danfoss",
+      "id": "schneider-electric-article-lc1d256bd",
+      "name": "LC1D256BD — Contactor, TeSys Deca, 3P(3NO), AC-3/AC-3e, <=440V, 25A, 24V DC coil, lugs-ring terminals",
+      "manufacturer": "Schneider Electric",
       "formats": [
         "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b6126",
-      "recordPath": "equipment/danfoss-article-131b6126.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b6126.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lc1d256bd",
+      "recordPath": "equipment/schneider-electric-article-lc1d256bd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lc1d256bd.json"
     },
     {
-      "id": "danfoss-article-131b6816",
-      "name": "131B6816 — FC-102P15KT4E55H1XGCXXXSXXXXAXBXCXXXXDX",
-      "manufacturer": "Danfoss",
+      "id": "abb-article-1sam201903r1002",
+      "name": "1SAM201903R1002 — SK1-20",
+      "manufacturer": "ABB",
       "formats": [
+        "EDZ",
         "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b6816",
-      "recordPath": "equipment/danfoss-article-131b6816.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b6816.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam201903r1002",
+      "recordPath": "equipment/abb-article-1sam201903r1002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam201903r1002.json"
     },
     {
-      "id": "danfoss-article-131b7578",
-      "name": "131B7578 — FC-102P15KT4E55H3XGX1XXSXXXXAXBXCXXXXDX",
-      "manufacturer": "Danfoss",
+      "id": "abb-article-1sam201901r1201",
+      "name": "1SAM201901R1201 — HKF1-11K",
+      "manufacturer": "ABB",
       "formats": [
+        "EDZ",
         "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b7578",
-      "recordPath": "equipment/danfoss-article-131b7578.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b7578.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam201901r1201",
+      "recordPath": "equipment/abb-article-1sam201901r1201.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam201901r1201.json"
     },
     {
-      "id": "danfoss-article-131b3318",
-      "name": "131B3318 — FC-102P4K0T4E55H1XGXXXXSXXXXAXBXCXXXXDX",
-      "manufacturer": "Danfoss",
+      "id": "schneider-electric-article-atv630c25n4f",
+      "name": "ATV630C25N4F — variable speed drive ATV630 - 250kW - 380...440V - IP21",
+      "manufacturer": "Schneider Electric",
       "formats": [
         "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b3318",
-      "recordPath": "equipment/danfoss-article-131b3318.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b3318.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv630c25n4f",
+      "recordPath": "equipment/schneider-electric-article-atv630c25n4f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv630c25n4f.json"
     },
     {
-      "id": "danfoss-article-131b4234",
-      "name": "131B4234 — FC-102P3K0T4E55H2XGCXXXSXXXXAXBXCXXXXDX",
+      "id": "danfoss-article-134u7958",
+      "name": "134U7958 — VLT® Midi Drive FC-280",
       "manufacturer": "Danfoss",
       "formats": [
         "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b4234",
-      "recordPath": "equipment/danfoss-article-131b4234.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b4234.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7958",
+      "recordPath": "equipment/danfoss-article-134u7958.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7958.json"
     },
     {
-      "id": "danfoss-article-131f1617",
-      "name": "131F1617 — VLT® HVAC Drive FC-102",
+      "id": "danfoss-article-131b1177",
+      "name": "131B1177 — VLT® AutomationDrive FC-302",
       "manufacturer": "Danfoss",
       "formats": [
         "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f1617",
-      "recordPath": "equipment/danfoss-article-131f1617.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f1617.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1177",
+      "recordPath": "equipment/danfoss-article-131b1177.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1177.json"
     },
     {
-      "id": "danfoss-article-131f7571",
-      "name": "131F7571 — VLT® HVAC Drive FC-102",
-      "manufacturer": "Danfoss",
+      "id": "fuji-electric-article-frn15ar1l-2j",
+      "name": "FRENIC-HVAC FRN15AR1L-2J",
+      "manufacturer": "Fuji Electric",
       "formats": [
         "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f7571",
-      "recordPath": "equipment/danfoss-article-131f7571.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f7571.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fuji-electric-article-frn15ar1l-2j",
+      "recordPath": "equipment/fuji-electric-article-frn15ar1l-2j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fuji-electric-article-frn15ar1l-2j.json"
     },
     {
-      "id": "danfoss-article-131b8903",
-      "name": "131B8903 — FC-202P2K2T4E20H2XGXXXXSXXXXAXBXCXXXXDX",
-      "manufacturer": "Danfoss",
+      "id": "ls-electric-article-lslv0185s100-4exnns",
+      "name": "S100 LSLV0185S100-4EXNNS",
+      "manufacturer": "LS ELECTRIC",
       "formats": [
         "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b8903",
-      "recordPath": "equipment/danfoss-article-131b8903.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b8903.json"
-    },
-    {
-      "id": "danfoss-article-134f9935",
-      "name": "134F9935 — VLT® AQUA Drive FC- 202, (N110) 110 kW / 150 hk, Trefaset, 380 - 480 VAC, IP54 med terminalafskærmning, D1H",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134f9935",
-      "recordPath": "equipment/danfoss-article-134f9935.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134f9935.json"
-    },
-    {
-      "id": "danfoss-article-132f0058",
-      "name": "132F0058 — VLT® Micro Drive FC- 51, (P11K) 11 KW / 15 HP, Three phase, 380 - 480 VAC, (E20) IP20 / Chassis, M4-FRAME",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0058",
-      "recordPath": "equipment/danfoss-article-132f0058.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0058.json"
-    },
-    {
-      "id": "danfoss-article-132f0059",
-      "name": "132F0059 — FC-051P15KT4E20H3BXCXXXSXXX",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0059",
-      "recordPath": "equipment/danfoss-article-132f0059.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0059.json"
-    },
-    {
-      "id": "danfoss-article-132f0060",
-      "name": "132F0060 — VLT® Micro Drive FC- 51, (P18K) 18.5 KW / 25 HP, Three phase, 380 - 480 VAC, (E20) IP20 / Chassis, M5-FRAME",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132f0060",
-      "recordPath": "equipment/danfoss-article-132f0060.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132f0060.json"
-    },
-    {
-      "id": "danfoss-article-131n0177",
-      "name": "131N0177 — VLT® HVAC Drive FC- 101",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0177",
-      "recordPath": "equipment/danfoss-article-131n0177.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0177.json"
-    },
-    {
-      "id": "danfoss-article-132h4255",
-      "name": "132H4255 — NXP02055-A5T0BSV-A1A2BC00CI+QGLM+FL21+APFIFF09V172",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132h4255",
-      "recordPath": "equipment/danfoss-article-132h4255.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132h4255.json"
-    },
-    {
-      "id": "danfoss-article-134h3257",
-      "name": "134H3257 — VLT® HVAC Drive FC-102",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134h3257",
-      "recordPath": "equipment/danfoss-article-134h3257.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134h3257.json"
-    },
-    {
-      "id": "danfoss-article-131n0227",
-      "name": "131N0227 — VLT® HVAC Drive FC- 101",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131n0227",
-      "recordPath": "equipment/danfoss-article-131n0227.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131n0227.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0185s100-4exnns",
+      "recordPath": "equipment/ls-electric-article-lslv0185s100-4exnns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0185s100-4exnns.json"
     }
   ]
 }

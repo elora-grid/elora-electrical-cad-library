@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Mounting hardware holds equipment in its intended position. Rails, plates, adapters and supports each provide a particular attachment or support arrangement.
 
-In a switchroom control cabinet, a mounting plate and DIN rail can support terminals, relays and power supplies in an organised layout.
+1193870000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1193870000\_back.DWG, 1193870000\_bottom.DWG, 1193870000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to KTB MOPL 4848 S2N — Mounting plate (Housing) / Mounting plate (Housing), Klippon TB (Terminal Box), 419 x 425 x 12 mm, Stainless steel 1.4301 (304), untreated, silver before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1193870000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1193870000\_back.DWG, 1193870000\_bottom.DWG, 1193870000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to KTB MOPL 4848 S2N — Mounting plate (Housing) / Mounting plate (Housing), Klippon TB (Terminal Box), 419 x 425 x 12 mm, Stainless steel 1.4301 (304), untreated, silver before placing it. Use 1193870000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1193870000.stp. 1193870000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1193870000\_back.DXF, 1193870000\_bottom.DXF, 1193870000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to KTB MOPL 4848 S2N — Mounting plate (Housing) / Mounting plate (Housing), Klippon TB (Terminal Box), 419 x 425 x 12 mm, Stainless steel 1.4301 (304), untreated, silver before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1193870000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for KTB MOPL 4848 S2N — Mounting plate (Housing) / Mounting plate (Housing), Klippon TB (Terminal Box), 419 x 425 x 12 mm, Stainless steel 1.4301 (304), untreated, silver?
+
+3 inspected originals for Weidmüller KTB MOPL 4848 S2N — Mounting plate (Housing) / Mounting plate (Housing), Klippon TB (Terminal Box), 419 x 425 x 12 mm, Stainless steel 1.4301 (304), untreated, silver: 1193870000\_DWG.zip (ZIP); 1193870000.stp (STEP); 1193870000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/ktb-mopl-4848-s2n/p/1193870000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/ktb-mopl-4848-s2n/p/1193870000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1193870000. The files above belong to Weidmüller's KTB MOPL 4848 S2N — Mounting plate (Housing) / Mounting plate (Housing), Klippon TB (Terminal Box), 419 x 425 x 12 mm, Stainless steel 1.4301 (304), untreated, silver resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1193870000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1193870000\_back.DWG, 1193870000\_bottom.DWG, 1193870000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to KTB MOPL 4848 S2N — Mounting plate (Housing) / Mounting plate (Housing), Klippon TB (Terminal Box), 419 x 425 x 12 mm, Stainless steel 1.4301 (304), untreated, silver before placing it. Use 1193870000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1193870000.stp. 1193870000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1193870000\_back.DXF, 1193870000\_bottom.DXF, 1193870000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to KTB MOPL 4848 S2N — Mounting plate (Housing) / Mounting plate (Housing), Klippon TB (Terminal Box), 419 x 425 x 12 mm, Stainless steel 1.4301 (304), untreated, silver before placing it.
 
 ## Preview
 
-![Weidmüller KTB MOPL 4848 S2N — Mounting plate (Housing) / Mounting plate (Housing), Klippon TB (Terminal Box), 419 x 425 x 12 mm, Stainless steel 1.4301 (304), untreated, silver: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1193870000/native-e048ac7b50f12082b7775e31-zip?asset=603cc938f7b3a5a7b183dd1b23c9ec9315f26a0112c48ec968dd6ae0f6ebe2ee)
+![Weidmüller KTB MOPL 4848 S2N — Mounting plate (Housing) / Mounting plate (Housing), Klippon TB (Terminal Box), 419 x 425 x 12 mm, Stainless steel 1.4301 (304), untreated, silver: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/77/77b09cafb5199a9ce0bcf422481ebd50e386ea8a380d9c9578d0475a551b57e6.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1193870000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1193870000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1193870000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1193870000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

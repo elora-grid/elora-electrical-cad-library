@@ -29,40 +29,39 @@ Original DXF drawing for (T)AL26 Contactors + LD26 Additional Terminal Block; AB
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating (T)AL26 Contactors + LD26 Additional Terminal Block in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use FPTE307927.dxf (revision -) to insert the supplied editable drawing into your layout.
 
-Use FPTE307927.dxf for (T)AL26 Contactors + LD26 Additional Terminal Block. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document FPTE307927.DXF revision - when checking a replacement.
+Use FPTE307927.dxf (revision -) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “(T)AL26 Contactors + LD26 Additional Terminal Block”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document FPTE307927.DXF, revision -, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in FPTE307927.dxf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB (T)AL26 Contactors + LD26 Additional Terminal Block and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: FPTE307927.dxf — -. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies (T)AL26 Contactors + LD26 Additional Terminal Block?
+### Which original files are supplied for (T)AL26 Contactors + LD26 Additional Terminal Block?
 
-The acquired file is FPTE307927.dxf, document FPTE307927.DXF, revision -. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB (T)AL26 Contactors + LD26 Additional Terminal Block: FPTE307927.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for (T)AL26 Contactors + LD26 Additional Terminal Block and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=FPTE307927.DXF&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307927.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use FPTE307927.dxf for (T)AL26 Contactors + LD26 Additional Terminal Block. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document FPTE307927.DXF revision - when checking a replacement.
+Use FPTE307927.dxf (revision -) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB (T)AL26 Contactors + LD26 Additional Terminal Block: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-t-al26-contactors-ld26-additional-terminal-block-ed0fa1f5/original?asset=3f617d5061954d739b936c596acd862e484505bfc7d13f2f5b2503f0de1debed)
+![ABB (T)AL26 Contactors + LD26 Additional Terminal Block: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/37/37c3f25891686052a2fc29bc163952bc3cdea3b022bdf03bb27f0c04c5c1cfca.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-t-al26-contactors-ld26-additional-terminal-block-ed0fa1f5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-t-al26-contactors-ld26-additional-terminal-block-ed0fa1f5)
 
 - FPTE307927.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

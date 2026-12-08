@@ -30,7 +30,7 @@ Original STEP 3D geometry for E6.2 III F TERMINALS SVR UPPER 7200A; ABB document
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for E6.2 III F TERMINALS SVR UPPER 7200A; ABB document
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating E6.2 III F TERMINALS SVR UPPER 7200A in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 710.0 × 83.0 × 124.0 mm along its own X, Y and Z axes.
+Use 1sdh001252r0651.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1sdh001252r0651.stp for E6.2 III F TERMINALS SVR UPPER 7200A. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001252R0651 revision A when checking a replacement.
+Use 1sdh001252r0651.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1sdh001252r0651.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “E6.2 III F TERMINALS SVR UPPER 7200A”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH001252R0651, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 710.0 × 83.0 × 124.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB E6.2 III F TERMINALS SVR UPPER 7200A and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1sdh001252r0651.stp — A; 1sdh001252r0651.dxf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies E6.2 III F TERMINALS SVR UPPER 7200A?
+### Which original files are supplied for E6.2 III F TERMINALS SVR UPPER 7200A?
 
-The acquired file is 1sdh001252r0651.stp, document 1SDH001252R0651, revision A. The manufacturer source and pinned original link appear below.
+2 inspected originals for ABB E6.2 III F TERMINALS SVR UPPER 7200A: 1sdh001252r0651.stp (STEP); 1sdh001252r0651.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 710.0 × 83.0 × 124.0 mm along its own X, Y and Z axes. Use the installation requirements for E6.2 III F TERMINALS SVR UPPER 7200A and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0651&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0651&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1sdh001252r0651.stp for E6.2 III F TERMINALS SVR UPPER 7200A. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001252R0651 revision A when checking a replacement.
+Use 1sdh001252r0651.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1sdh001252r0651.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E6.2 III F TERMINALS SVR UPPER 7200A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e6-2-iii-f-terminals-svr-upper-7200a-6812c605/original?asset=a0f213500d3a04bbf6e6e8f5c0dd89d129eb3d7e40f52cedd08c3c9c1f6031fc&view=thumb&v=886516fd1ebcd4dc)
+![ABB E6.2 III F TERMINALS SVR UPPER 7200A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/19/1966fedda0f34f5a5a137527d7f44937f69c1e218513de9b427efc9892a0232f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e6-2-iii-f-terminals-svr-upper-7200a-6812c605). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1sdh001252r0651.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1sdh001252r0651.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named CMS143 Fuse Holder.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -45,7 +45,7 @@ A fuse holder supports a replaceable fuse and connects it into the circuit. The 
 
 Use Mersen-CMS143-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified Mersen-CMS143-DWG-2D-CAD-Block.dwg.
 
-Use Mersen-CMS143-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified Mersen-CMS143-DWG-2D-CAD-Block.dwg. Use Mersen-CMS143-STP-3D-CAD-Block.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified Mersen-CMS143-STP-3D-CAD-Block.stp.
+Use Mersen-CMS143-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified Mersen-CMS143-DWG-2D-CAD-Block.dwg. Use Mersen-CMS143-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use Mersen-CMS143-STP-3D-CAD-Block.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified Mersen-CMS143-STP-3D-CAD-Block.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -57,7 +57,7 @@ Use Mersen-CMS143-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing i
 
 ### Which original files are supplied for CMS143 Fuse Holder?
 
-2 inspected originals for Mersen CMS143 Fuse Holder: Mersen-CMS143-DWG-2D-CAD-Block.dwg (DWG); Mersen-CMS143-STP-3D-CAD-Block.stp (STEP).
+3 inspected originals for Mersen CMS143 Fuse Holder: Mersen-CMS143-DWG-2D-CAD-Block.dwg (DWG); Mersen-CMS143-DWG-2D-CAD-Block.dxf (DXF); Mersen-CMS143-STP-3D-CAD-Block.stp (STEP).
 
 ### Where did these Mersen files come from?
 
@@ -67,11 +67,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use Mersen-CMS143-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified Mersen-CMS143-DWG-2D-CAD-Block.dwg. Use Mersen-CMS143-STP-3D-CAD-Block.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified Mersen-CMS143-STP-3D-CAD-Block.stp.
+Use Mersen-CMS143-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified Mersen-CMS143-DWG-2D-CAD-Block.dwg. Use Mersen-CMS143-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use Mersen-CMS143-STP-3D-CAD-Block.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified Mersen-CMS143-STP-3D-CAD-Block.stp.
 
 ## Preview
 
-![Mersen CMS143 Fuse Holder: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-mersen-cms143-fuse-holder-ceae74d175/nhp-196047?asset=461f8b116685638843b0ec2ddcaac1aa36269cd14786d97e34658bcbc0ccd349&view=thumb&v=02ab280d71762bb5)
+![Mersen CMS143 Fuse Holder: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/53/53b837335229fb7a7525356dfa33004e8f4ba1e5b1b27a288da1b24226bdac1b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-mersen-cms143-fuse-holder-ceae74d175). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 - Mersen-CMS143-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - Mersen-CMS143-DWG-2D-CAD-Block.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - Mersen-CMS143-STP-3D-CAD-Block.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

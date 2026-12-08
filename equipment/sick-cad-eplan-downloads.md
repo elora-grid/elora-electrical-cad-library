@@ -26,32 +26,31 @@ Search the official CAD download area using the exact product reference or part 
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-27
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What this resource helps you do
 
 This manufacturer resource helps you find drawings or select versions of industrial sensors, encoders, safety devices. Use it to locate the matching equipment outline or model for your design.
 
-An engineer can use a sensor STEP model to check placement while importing the matching device data separately into an electrical project.
-
-Search the official CAD download area using the exact product reference or part number. Match any listed STEP/EPLAN resource to that product and revision. For LiDAR or safety-related equipment, also obtain the selected operating and installation documents rather than treating a model as proof of its application suitability.
+SICK equipment includes sensors, encoders, LiDAR and safety-related devices. Mechanical CAD describes physical geometry; EPLAN resources support the selected electrical-documentation workflow. Neither file type makes different product variants interchangeable.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Provide the full part number and product variant.
-- Choose mechanical CAD and electrical data according to the task.
-- Match revision, connector and mounting options before use.
+- Match SICK SICK CAD and EPLAN download guide and the exact source filename shown above.
+- The source was checked on 2026-10-27. Use Documentation & sources to check for a newer issue.
 
-### Is an EPLAN file a substitute for the operating instructions?
+### Which original files are supplied for SICK CAD and EPLAN download guide?
 
-No. It supports documentation of the selected device. Installation, configuration and permitted use remain governed by the actual equipment documents.
+0 inspected originals for SICK SICK CAD and EPLAN download guide: .
+
+### Where did these SICK files come from?
+
+SICK supplied the original files through https://www.sick.com/nl/nl/downloads/s/downloads?category=g569837. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [SICK official source](https://www.sick.com/nl/nl/downloads/s/downloads?category=g569837)
 
 ## Choosing a file
-
-Search the official CAD download area using the exact product reference or part number. Match any listed STEP/EPLAN resource to that product and revision. For LiDAR or safety-related equipment, also obtain the selected operating and installation documents rather than treating a model as proof of its application suitability.
 
 ## Equipment references and drawing guides
 
@@ -65,7 +64,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/sick-cad-eplan-downloads)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

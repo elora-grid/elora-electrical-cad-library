@@ -31,7 +31,7 @@ Use the manufacturer configuration named TQZS731O1SWVD Cable Pull Wire Switches.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Steute-TQZS731O1SWVD-Cable-Pull-Wire-Switches-STEP-3D-CAD-Block.zip is the origi
 
 ## Preview
 
-![Steute TQZS731O1SWVD Cable Pull Wire Switches: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-tqzs731o1swvd-cable-pull-wire-switches-54b15d2120/nhp-186083?asset=1758179a08b3764dce4e17bdb5d22b09f007533c3e54d9815abc16fe327df7b3&view=thumb&v=266975e352a2b0cd)
+![Steute TQZS731O1SWVD Cable Pull Wire Switches: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/55/558ac16890be275d7a47fffc58c1df621749d6acf5d357820ceb5e300d95472c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-tqzs731o1swvd-cable-pull-wire-switches-54b15d2120). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-tqzs731o1swvd-cable-pull-wire-switches-54b15d2120)
 
 - Steute-TQZS731O1SWVD-Cable-Pull-Wire-Switches-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

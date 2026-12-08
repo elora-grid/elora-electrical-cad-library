@@ -31,7 +31,7 @@ UD/2104956.pdf, page 1, includes front view, rear view. Select the view matching
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,34 +39,37 @@ UD/2104956.pdf, page 1, includes front view, rear view. Select the view matching
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104956&LanguageCode=en&DocumentPartId=2104956&Action=Launch&DocumentRevisionId=A))
 - Drawing views (UD/2104956.pdf, page 1): front view, rear view ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104956&LanguageCode=en&DocumentPartId=2104956&Action=Launch&DocumentRevisionId=A))
 
-## Using the User drawing - 2104956- XFC G4 to K-TEK MT5000 (4-20ma) using AI Module (rev.AA) reference
+## What the equipment does
 
-ABB User drawing - 2104956- XFC G4 to K-TEK MT5000 (4-20ma) using AI Module (rev.AA): instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference UD/2104956.
+Automation equipment gathers information, follows control rules and passes commands between the equipment and the people operating it.
 
-Use UD/2104956.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2104956.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use UD/2104956.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2104956.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- UD/2104956.pdf, page 1, includes front view, rear view. Select the view matching your GA orientation.
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the User drawing - 2104956- XFC G4 to K-TEK MT5000 (4-20ma) using AI Module (rev.AA) reference for?
+- Match ABB User drawing - 2104956- XFC G4 to K-TEK MT5000 (4-20ma) using AI Module (rev.AA) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: UD/2104956.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. UD/2104956.pdf, page 1, includes front view, rear view. Select the view matching your GA orientation.
+### Which original files are supplied for User drawing - 2104956- XFC G4 to K-TEK MT5000 (4-20ma) using AI Module (rev.AA)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB User drawing - 2104956- XFC G4 to K-TEK MT5000 (4-20ma) using AI Module (rev.AA): UD/2104956.pdf (PDF).
 
-ABB reference UD/2104956. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104956&LanguageCode=en&DocumentPartId=2104956&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104956&LanguageCode=en&DocumentPartId=2104956&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104956&LanguageCode=en&DocumentPartId=2104956&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use UD/2104956.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2104956.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB User drawing - 2104956- XFC G4 to K-TEK MT5000 (4-20ma) using AI Module (rev.AA): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-user-drawing-2104956-xfc-g4-to-k-tek-mt5000-4-20ma-using-ai-module-rev-aa-08d835cb25/ad156036ca4f26ccbdce?asset=20d07107a17d44d9e819138bf9d841d16ab626357685c5f53e0b381aed9fbd69)
+![ABB User drawing - 2104956- XFC G4 to K-TEK MT5000 (4-20ma) using AI Module (rev.AA): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a4/a422e38a848aa0722f417c3482dbe9fd9ac45a7e8bc1cd5995519487b8777956.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2104956-xfc-g4-to-k-tek-mt5000-4-20ma-using-ai-module-rev-aa-08d835cb25). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-user-drawing-2104956-xfc-g4-to-k-tek-mt5000-4-20ma-using-ai-module-rev-aa-08d835cb25)
 
 - UD/2104956.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

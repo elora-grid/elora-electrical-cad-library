@@ -31,7 +31,7 @@ Use the manufacturer configuration named PanelSeT S3DC - H600xL600xP250 plain do
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: V0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYS3DC6625\_2D-front.dxf (revision V0) to insert the supplied editable draw
 
 ## Preview
 
-![Schneider Electric PanelSeT S3DC - H600xL600xP250 plain door: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-s3dc-h600xl600xp250-plain-door-4ba76d8854/se-c01a744bf8f459393111?asset=0d1f81b9b3df2366af6d81cec709e5c8e91a57f808bb5f3c8a234ee412802751&view=thumb&v=2057399f5efec405)
+![Schneider Electric PanelSeT S3DC - H600xL600xP250 plain door: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/85/85c1e2afaa0bfe0c0b07480494c3085fbd28f1907771a58e44d384cd1c820d3e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-s3dc-h600xl600xp250-plain-door-4ba76d8854). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYS3DC6625\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYS3DC6625\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

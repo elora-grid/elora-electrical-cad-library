@@ -31,7 +31,7 @@ This reference covers the connection or accessory named in “E2.2/E2.3 IV W TER
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,36 +39,38 @@ This reference covers the connection or accessory named in “E2.2/E2.3 IV W TER
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0156&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001252R0156\_1PA\_001\_00\_E2.2\_IV\_W\_TERMINALS\_SVR\_LOWER\_2500A.stp: 330 × 78.4 × 100 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0156&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the E2.2/E2.3 IV W TERMINALS SVR LOWER 2500A reference
+## What the equipment does
 
-ABB E2.2/E2.3 IV W TERMINALS SVR LOWER 2500A: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001252R0156.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001252R0156\_1PA\_001\_00\_E2.2\_IV\_W\_TERMINALS\_SVR\_LOWER\_2500A.stp revision A for the supplied solid assembly in your 3D layout. Match the E2.2/E2.3 IV W TERMINALS SVR LOWER 2500A configuration named by ABB.
+Use 1SDH001252R0156\_1PA\_001\_00\_E2.2\_IV\_W\_TERMINALS\_SVR\_LOWER\_2500A.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001252R0156\_1PA\_001\_00\_E2.2\_IV\_W\_TERMINALS\_SVR\_LOWER\_2500A.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH001252R0156\_1PA\_001\_00\_E2.2\_IV\_W\_TERMINALS\_SVR\_LOWER\_2500A.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0156\_1PA\_001\_00\_E2.2\_IV\_W\_TERMINALS\_SVR\_LOWER\_2500A.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- This reference covers the connection or accessory named in “E2.2/E2.3 IV W TERMINALS SVR LOWER 2500A”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E2.2/E2.3 IV W TERMINALS SVR LOWER 2500A”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001252R0156\_1PA\_001\_00\_E2.2\_IV\_W\_TERMINALS\_SVR\_LOWER\_2500A.stp has approximate model bounds of 330 × 78.4 × 100 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E2.2/E2.3 IV W TERMINALS SVR LOWER 2500A reference for?
+- Match ABB E2.2/E2.3 IV W TERMINALS SVR LOWER 2500A and the exact source filename shown above.
+- Model envelope: 1SDH001252R0156\_1PA\_001\_00\_E2.2\_IV\_W\_TERMINALS\_SVR\_LOWER\_2500A.stp: 330 × 78.4 × 100 mm (approximate X × Y × Z bounds of the tessellated source model)
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001252R0156\_1PA\_001\_00\_E2.2\_IV\_W\_TERMINALS\_SVR\_LOWER\_2500A.stp — A; 1SDH001252R0156\_1PA\_001\_00\_E2.2\_IV\_W\_TERMINALS\_SVR\_LOWER\_2500A.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “E2.2/E2.3 IV W TERMINALS SVR LOWER 2500A”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for E2.2/E2.3 IV W TERMINALS SVR LOWER 2500A?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB E2.2/E2.3 IV W TERMINALS SVR LOWER 2500A: 1SDH001252R0156\_1PA\_001\_00\_E2.2\_IV\_W\_TERMINALS\_SVR\_LOWER\_2500A.stp (STEP); 1SDH001252R0156\_1PA\_001\_00\_E2.2\_IV\_W\_TERMINALS\_SVR\_LOWER\_2500A.dxf (DXF).
 
-ABB reference 1SDH001252R0156. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0156&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0156&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0156&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001252R0156\_1PA\_001\_00\_E2.2\_IV\_W\_TERMINALS\_SVR\_LOWER\_2500A.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH001252R0156\_1PA\_001\_00\_E2.2\_IV\_W\_TERMINALS\_SVR\_LOWER\_2500A.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0156\_1PA\_001\_00\_E2.2\_IV\_W\_TERMINALS\_SVR\_LOWER\_2500A.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E2.2/E2.3 IV W TERMINALS SVR LOWER 2500A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e2-2-e2-3-iv-w-terminals-svr-lower-2500a-94ec750d05/f5cc9b7700d23fdc20ae?asset=f5cc9b7700d23fdc20ae63938409db648f7f8aeb5827e11f5425c82ab392cca9&view=thumb&v=858637f8e3a8b91f)
+![ABB E2.2/E2.3 IV W TERMINALS SVR LOWER 2500A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f3/f3540929ae7e12f4add09ce6bf1c403a89bf5527df84fd5dd2d14e2f61873e74.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e2-2-e2-3-iv-w-terminals-svr-lower-2500a-94ec750d05). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001252R0156\_1PA\_001\_00\_E2.2\_IV\_W\_TERMINALS\_SVR\_LOWER\_2500A.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001252R0156\_1PA\_001\_00\_E2.2\_IV\_W\_TERMINALS\_SVR\_LOWER\_2500A.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

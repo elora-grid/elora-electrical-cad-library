@@ -31,7 +31,7 @@ Use the manufacturer configuration named PanelSeT PLA - NSYPTZ3 - PLA adapt plat
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: V1
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYPTZ3\_2D-front.dxf (revision V1) to insert the supplied editable drawing 
 
 ## Preview
 
-![Schneider Electric PanelSeT PLA - NSYPTZ3 - PLA adapt plate 320 depth 1 door: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-pla-nsyptz3-pla-adapt-plate-320-depth-1-door-5c437b5b66/se-ee45ed6528bab7541041?asset=77ced7c950812081b9a819978ee0a9a173898a6f1b9adc5eddb3f300f2ce8f3b&view=thumb&v=bb704ab99780056a)
+![Schneider Electric PanelSeT PLA - NSYPTZ3 - PLA adapt plate 320 depth 1 door: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/33/33b48c10b4f24e755d40195fc0c544eb457bcedba3ac9f934ef0174f82ed7779.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-pla-nsyptz3-pla-adapt-plate-320-depth-1-door-5c437b5b66). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYPTZ3\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYPTZ3\_3D-Simplified.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

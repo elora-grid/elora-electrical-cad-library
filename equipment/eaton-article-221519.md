@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A transformer transfers electrical energy between coils of wire, commonly to change an AC supply from one voltage to another.
 
-In a microgrid substation, a transformer can connect a lower-voltage generator or inverter system to a higher-voltage distribution network.
+Use stn0\_8\_24.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified stn0\_8\_24.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use stn0\_8\_24.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified stn0\_8\_24.stp. Use eaton-single-phase-control-transformers-mcad-drawings-sti-stn0-8.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-single-phase-control-transformers-mcad-drawings-sti-stn0-8.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 221519 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for STN0,8(230/24) — Control transformer, 0.8 kVA, Rated input voltage 230± 5 % V, Rated output voltage 24 V?
+
+2 inspected originals for Eaton STN0,8(230/24) — Control transformer, 0.8 kVA, Rated input voltage 230± 5 % V, Rated output voltage 24 V: stn0\_8\_24.stp (STEP); eaton-single-phase-control-transformers-mcad-drawings-sti-stn0-8.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/7049b4fd-ab03-44a2-9620-105d9b406b83/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/7049b4fd-ab03-44a2-9620-105d9b406b83/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 221519. The files above belong to Eaton's STN0,8(230/24) — Control transformer, 0.8 kVA, Rated input voltage 230± 5 % V, Rated output voltage 24 V resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use stn0\_8\_24.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified stn0\_8\_24.stp. Use eaton-single-phase-control-transformers-mcad-drawings-sti-stn0-8.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-single-phase-control-transformers-mcad-drawings-sti-stn0-8.dwg.
 
 ## Preview
 
-![Eaton STN0,8(230/24) — Control transformer, 0.8 kVA, Rated input voltage 230± 5 % V, Rated output voltage 24 V: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-221519/native-6941c0a0b202e2e4787e8bfc-dwg?asset=6941c0a0b202e2e4787e8bfca85b8e52dac3f8fb299c2c9b05779157313242fb)
+![Eaton STN0,8(230/24) — Control transformer, 0.8 kVA, Rated input voltage 230± 5 % V, Rated output voltage 24 V: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ab/ab9b7f2b234db0128fc937afcd1a0fb71a01681dc48a51a67248d99a7ad815a8.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-221519). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - stn0\_8\_24.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-single-phase-control-transformers-mcad-drawings-sti-stn0-8.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

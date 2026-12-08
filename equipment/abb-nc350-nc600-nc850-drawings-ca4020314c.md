@@ -30,40 +30,44 @@ Manufacturer reference 9AKK107492A6054 identifies this connection-hardware refer
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK107492A6054 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A6054&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A6054&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the NC350, NC600, NC850\_drawings reference
+## What the equipment does
 
-ABB NC350, NC600, NC850\_drawings: connection-hardware reference for terminal and conductor routing. Manufacturer reference 9AKK107492A6054.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-Use 9AKK107492A6054.pdf revision B to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 9AKK107492A6054.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 9AKK107492A6054.pdf revision B to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 9AKK107492A6054.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the NC350, NC600, NC850\_drawings reference for?
+- Match ABB NC350, NC600, NC850\_drawings and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK107492A6054.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this connection-hardware reference for terminal and conductor routing. Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+### Which original files are supplied for NC350, NC600, NC850\_drawings?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB NC350, NC600, NC850\_drawings: 9AKK107492A6054.pdf (PDF).
 
-ABB reference 9AKK107492A6054. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A6054&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A6054&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A6054&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 9AKK107492A6054.pdf revision B to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 9AKK107492A6054.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB NC350, NC600, NC850\_drawings: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-nc350-nc600-nc850-drawings-ca4020314c/b0cd53b8cf5bbe9be8ec?asset=98b1628e19c7d0ea57cba4080e1903cafd970056483fc45b9518c5c9737eb5ab)
+![ABB NC350, NC600, NC850\_drawings: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9d/9d83c958d4a19a403cbf1cf7a85112db28df7ceef988b9a92a8070a126f60695.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-nc350-nc600-nc850-drawings-ca4020314c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-nc350-nc600-nc850-drawings-ca4020314c)
 
 - 9AKK107492A6054.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

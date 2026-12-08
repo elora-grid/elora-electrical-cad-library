@@ -33,7 +33,7 @@ The supplied configuration is “35LYE5291\_13.38”. Keep those frame, mounting
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: G
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,37 +48,37 @@ The supplied configuration is “35LYE5291\_13.38”. Keep those frame, mounting
 - Manufacturer reference: 35LYE5291\_13.38; 35LYE5291 ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291_13.38&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G))
 - Document revision: G ([source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291_13.38&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=G))
 
-## Using the 35LYE5291\_13.38 reference
+## What the equipment does
 
-ABB 35LYE5291\_13.38: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 35LYE5291\_13.38; 35LYE5291.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 35LYE5291\_13.38.dxf revision G for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 35LYE5291\_13.38.dxf (revision G) to insert the supplied editable drawing into your layout.
 
-Use 35LYE5291\_13.38.dxf revision G for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 35LYE5291.pdf revision G to read the original manufacturer sheet and its annotations. Use 35LYE5291\_13.38.step revision G for the supplied solid assembly in your 3D layout. 35LYE5291\_13.38.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 35LYE5291\_13.38.dxf (revision G) to insert the supplied editable drawing into your layout. Use 35LYE5291.pdf (revision G) to read the original sheet, including its annotations and any marked dimensions. Use 35LYE5291\_13.38.step (revision G) to place the original solid geometry in your 3D assembly. Use 35LYE5291\_13.38.sldprt (revision G) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “35LYE5291\_13.38”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: HORZ 143-5TC TEFC B TOP MOUNT DRV INT SH GND ECS.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “35LYE5291: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 4 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 35LYE5291\_13.38 reference for?
+- Match ABB 35LYE5291\_13.38 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 35LYE5291\_13.38.dxf — G; 35LYE5291.pdf — G; 35LYE5291\_13.38.step — G; 35LYE5291\_13.38.sldprt — G. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “35LYE5291\_13.38”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 35LYE5291\_13.38?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for ABB 35LYE5291\_13.38: 35LYE5291\_13.38.dxf (DXF); 35LYE5291.pdf (PDF); 35LYE5291\_13.38.step (STEP); 35LYE5291\_13.38.sldprt (SLDPRT).
 
-ABB reference 35LYE5291\_13.38; 35LYE5291. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291_13.38&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=G)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291\_13.38&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=G. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=35LYE5291_13.38&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=G)
 
 ## Choosing a file
 
-Use 35LYE5291\_13.38.dxf revision G for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 35LYE5291.pdf revision G to read the original manufacturer sheet and its annotations. Use 35LYE5291\_13.38.step revision G for the supplied solid assembly in your 3D layout. 35LYE5291\_13.38.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 35LYE5291\_13.38.dxf (revision G) to insert the supplied editable drawing into your layout. Use 35LYE5291.pdf (revision G) to read the original sheet, including its annotations and any marked dimensions. Use 35LYE5291\_13.38.step (revision G) to place the original solid geometry in your 3D assembly. Use 35LYE5291\_13.38.sldprt (revision G) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 35LYE5291\_13.38: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-35lye5291-13-38-dxf-2d-autocad-dxf-2000-9b43f2354b/14ce5438c2eee3a39956?asset=14ce5438c2eee3a39956eb1257926639b404c653d2e74b112c9ef012c5ae4020&view=thumb&v=20795de3382b3933)
+![ABB 35LYE5291\_13.38: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/23/2304ea3830fffd482c55834e15a68a1d362b48a126e2a9b4e3dc22a68a5268b6.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-35lye5291-13-38-dxf-2d-autocad-dxf-2000-9b43f2354b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -98,7 +98,7 @@ Related GA references provide equipment context; a related category does not est
 - 35LYE5291.pdf: public (public\_original); delivered format PDF, contained formats PDF.
 - 35LYE5291\_13.38.step: public (public\_original); delivered format STEP, contained formats STEP.
 - 35LYE5291\_13.38.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -27,25 +27,31 @@ Use exact hardware/configuration/revision. Regional voltage alone does not estab
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A battery power conversion system controls the exchange of electrical power between a DC battery and an AC network.
 
-In a microgrid, it can charge the battery when solar output exceeds demand and deliver power from the battery when demand rises.
-
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Official product index names SC5000UD-MV-US-P3. Exact product CAD has not been located or acquired; account restrictions are not established. Separate USA utility PCS discovery from the existing generic Sungrow card.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
+- Match Sungrow SC5000UD-MV-US-P3 and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SC5000UD-MV-US-P3 utility PCS discovery?
+
+0 inspected originals for Sungrow SC5000UD-MV-US-P3 utility PCS discovery: .
+
+### Where did these Sungrow files come from?
+
+Sungrow supplied the original files through https://dl.sungrowpower.com/en/products. The source reference, revision, original bytes and checksum are retained with each download.
+
 - [Sungrow official source](https://dl.sungrowpower.com/en/products)
 
 ## Choosing a file
-
-Start with SC5000UD-MV-US-P3. The files above belong to Sungrow's SC5000UD-MV-US-P3 utility PCS discovery resource; match any model or option suffix in the filename to your selected unit.
-No individual CAD file is currently listed. Use the source or request drawings for your catalogue number.
 
 ## Equipment references and drawing guides
 
@@ -60,7 +66,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/audit-power-sungrow-sc5000ud-mv-us-p3-utility-pcs-discovery)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

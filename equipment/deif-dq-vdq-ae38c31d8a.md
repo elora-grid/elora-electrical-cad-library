@@ -35,7 +35,7 @@ Manufacturer reference dq72-3d-pdf.pdf; dq72-3d-step-file.stp; dq96-vdq96-3d-pdf
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,32 +46,33 @@ Manufacturer reference dq72-3d-pdf.pdf; dq72-3d-step-file.stp; dq96-vdq96-3d-pdf
 - Model envelope: dq96-vdq96-3d-step-file.stp: 96 × 68.5 × 96 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://deif-cdn-umbraco.azureedge.net/media/n33imaj3/dq96-vdq96-3d-step-file.stp?rnd=133628382066330000&v=9))
 - Manufacturer reference: dq96-vdq96-3d-pdf.pdf; dq96-vdq96-3d-step-file.stp ([source](https://www.deif.com/documentation/vdq96-sw/))
 
-## Using the DQ & VDQ reference
+## What the equipment does
 
-DEIF DQ & VDQ: control-equipment reference for control-panel arrangement. Manufacturer reference dq72-3d-pdf.pdf; dq72-3d-step-file.stp; dq96-vdq96-3d-pdf.pdf.
+An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-dq72-3d-pdf.pdf contains interactive 3D PDF content. Use a compatible PDF application. It is not supplied as a flat browser drawing; choose the matching STEP file where listed.
+Use dq72-3d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-dq72-3d-pdf.pdf contains interactive 3D PDF content. Use a compatible PDF application. It is not supplied as a flat browser drawing; choose the matching STEP file where listed. Use dq72-3d-step-file.stp for the supplied solid assembly in your 3D layout. dq96-vdq96-3d-pdf.pdf contains interactive 3D PDF content. Use a compatible PDF application. It is not supplied as a flat browser drawing; choose the matching STEP file where listed. Use dq96-vdq96-3d-step-file.stp for the supplied solid assembly in your 3D layout. Use dq96-vdq96-3d-step-file.stp for the supplied solid assembly in your 3D layout. Match the VDQ96-sw configuration named by DEIF.
+Use dq72-3d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions. Use dq72-3d-step-file.stp to place the original solid geometry in your 3D assembly. Use dq96-vdq96-3d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions. Use dq96-vdq96-3d-step-file.stp to place the original solid geometry in your 3D assembly.
 
-- Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
-- dq72-3d-step-file.stp has approximate model bounds of 88.8 × 71.1 × 76.4 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- dq96-vdq96-3d-step-file.stp has approximate model bounds of 96 × 68.5 × 96 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- This page groups 2 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the DQ & VDQ reference for?
+- Match DEIF DQ & VDQ and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-Use this control-equipment reference for control-panel arrangement. Check the exact controller hardware and mounting option. A front-panel view, rear-terminal view and panel cutout serve different purposes and should not be substituted for one another.
+### Which original files are supplied for DQ & VDQ?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for DEIF DQ & VDQ: dq72-3d-pdf.pdf (PDF); dq72-3d-step-file.stp (STEP); dq96-vdq96-3d-pdf.pdf (PDF); dq96-vdq96-3d-step-file.stp (STEP).
 
-DEIF reference dq72-3d-pdf.pdf; dq72-3d-step-file.stp; dq96-vdq96-3d-pdf.pdf. The file list retains the original source and recorded revision.
+### Where did these DEIF files come from?
 
-- [DEIF source](https://www.deif.com/documentation/dq-vdq/)
+DEIF supplied the original files through https://www.deif.com/documentation/dq-vdq/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [DEIF official source](https://www.deif.com/documentation/dq-vdq/)
 
 ## Choosing a file
 
-dq72-3d-pdf.pdf contains interactive 3D PDF content. Use a compatible PDF application. It is not supplied as a flat browser drawing; choose the matching STEP file where listed. Use dq72-3d-step-file.stp for the supplied solid assembly in your 3D layout. dq96-vdq96-3d-pdf.pdf contains interactive 3D PDF content. Use a compatible PDF application. It is not supplied as a flat browser drawing; choose the matching STEP file where listed. Use dq96-vdq96-3d-step-file.stp for the supplied solid assembly in your 3D layout. Use dq96-vdq96-3d-step-file.stp for the supplied solid assembly in your 3D layout. Match the VDQ96-sw configuration named by DEIF.
+Use dq72-3d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions. Use dq72-3d-step-file.stp to place the original solid geometry in your 3D assembly. Use dq96-vdq96-3d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions. Use dq96-vdq96-3d-step-file.stp to place the original solid geometry in your 3D assembly.
 
 ## Equipment references and drawing guides
 
@@ -89,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 - dq72-3d-step-file.stp: public (official\_source); delivered format STEP, contained formats STEP.
 - dq96-vdq96-3d-pdf.pdf: public (official\_source); delivered format PDF, contained formats PDF.
 - dq96-vdq96-3d-step-file.stp: public (official\_source); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

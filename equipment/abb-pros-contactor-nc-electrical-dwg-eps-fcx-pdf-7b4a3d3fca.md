@@ -30,36 +30,40 @@ Manufacturer reference 1SQC914113D0202 identifies this switchboard or switchgear
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SQC914113D0202 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC914113D0202&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC914113D0202&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A))
 
-## Using the ProS Contactor NC Electrical dwg(EPS-FCX) reference
+## What the equipment does
 
-ABB ProS Contactor NC Electrical dwg(EPS-FCX): switchboard or switchgear reference for panel arrangement and interfaces to adjacent equipment. Manufacturer reference 1SQC914113D0202.
+Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-Use 1SQC914113D0202.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SQC914113D0202.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SQC914113D0202.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SQC914113D0202.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check enclosure arrangement, incoming connection position and the view used for the adjoining section. A single module drawing does not establish the dimensions or fault rating of an assembled board.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the ProS Contactor NC Electrical dwg(EPS-FCX) reference for?
+- Match ABB ProS Contactor NC Electrical dwg(EPS-FCX) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SQC914113D0202.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this switchboard or switchgear reference for panel arrangement and interfaces to adjacent equipment. Check enclosure arrangement, incoming connection position and the view used for the adjoining section. A single module drawing does not establish the dimensions or fault rating of an assembled board.
+### Which original files are supplied for ProS Contactor NC Electrical dwg(EPS-FCX)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB ProS Contactor NC Electrical dwg(EPS-FCX): 1SQC914113D0202.pdf (PDF).
 
-ABB reference 1SQC914113D0202. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC914113D0202&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SQC914113D0202&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC914113D0202&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SQC914113D0202.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SQC914113D0202.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -75,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-pros-contactor-nc-electrical-dwg-eps-fcx-pdf-7b4a3d3fca)
 
 - 1SQC914113D0202.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

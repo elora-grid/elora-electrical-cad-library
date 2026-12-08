@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Communication equipment carries measurements, status and commands between devices. The devices must support the same connection and communication method.
 
-In a microgrid, communication links let the controller receive battery status and send operating requests to an inverter.
+Use 1010850100.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1010850100.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 1010850100.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1010850100.stp. 1010850250\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1010850250\_back.DWG, 1010850250\_bottom.DWG, 1010850250\_front.DWG. Open the unmodified archive for its complete contents. Match the member to IE-C5DB4RE0250MCSMCS-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) M12 D-code – IP 67 straight pin, M12 D-code – IP 67 straight pin, Number of poles: 4, Length: 25 m before placing it. 1010850250\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1010850250\_back.DXF, 1010850250\_bottom.DXF, 1010850250\_front.DXF. Open the unmodified archive for its complete contents. Match the member to IE-C5DB4RE0250MCSMCS-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) M12 D-code – IP 67 straight pin, M12 D-code – IP 67 straight pin, Number of poles: 4, Length: 25 m before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1010850250 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for IE-C5DB4RE0250MCSMCS-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) M12 D-code – IP 67 straight pin, M12 D-code – IP 67 straight pin, Number of poles: 4, Length: 25 m?
+
+3 inspected originals for Weidmüller IE-C5DB4RE0250MCSMCS-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) M12 D-code – IP 67 straight pin, M12 D-code – IP 67 straight pin, Number of poles: 4, Length: 25 m: 1010850100.stp (STEP); 1010850250\_DWG.zip (ZIP); 1010850250\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/ie-c5db4re0250mcsmcs-e/p/1010850250/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/ie-c5db4re0250mcsmcs-e/p/1010850250/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1010850250. The files above belong to Weidmüller's IE-C5DB4RE0250MCSMCS-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) M12 D-code – IP 67 straight pin, M12 D-code – IP 67 straight pin, Number of poles: 4, Length: 25 m resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 1010850100.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1010850100.stp. 1010850250\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1010850250\_back.DWG, 1010850250\_bottom.DWG, 1010850250\_front.DWG. Open the unmodified archive for its complete contents. Match the member to IE-C5DB4RE0250MCSMCS-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) M12 D-code – IP 67 straight pin, M12 D-code – IP 67 straight pin, Number of poles: 4, Length: 25 m before placing it. 1010850250\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1010850250\_back.DXF, 1010850250\_bottom.DXF, 1010850250\_front.DXF. Open the unmodified archive for its complete contents. Match the member to IE-C5DB4RE0250MCSMCS-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) M12 D-code – IP 67 straight pin, M12 D-code – IP 67 straight pin, Number of poles: 4, Length: 25 m before placing it.
 
 ## Preview
 
-![Weidmüller IE-C5DB4RE0250MCSMCS-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) M12 D-code – IP 67 straight pin, M12 D-code – IP 67 straight pin, Number of poles: 4, Length: 25 m: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1010850250/native-e4df4cc607a9ede88fa436e3-zip?asset=672be3cdca2a912426b33e610f5cb29b75a448b35eb1f9f1a73f8b6887e70bd8)
+![Weidmüller IE-C5DB4RE0250MCSMCS-E — Patch cord copper (data cable ) / Ethernet Railway Cable (assembled) M12 D-code – IP 67 straight pin, M12 D-code – IP 67 straight pin, Number of poles: 4, Length: 25 m: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ee/eeb7e6e7d896d87df0428ea2b6d21aeca51863a1fb7f5d147f6dd254fe7d646c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1010850250). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1010850100.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1010850250\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1010850250\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

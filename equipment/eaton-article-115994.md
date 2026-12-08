@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use leiterplatte\_gr6.stp to place the original solid geometry in your 3D assemb
 
 ## Preview
 
-![Eaton M22-SWD-I6-LP01 — Card, SmartWire-DT, for enclosure with 6 mounting locations: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-115994/native-15a2e1ff993b19e21677a9a4-dwg?asset=15a2e1ff993b19e21677a9a46546021c937c15f810f9f4575c7dc61aeef12e33)
+![Eaton M22-SWD-I6-LP01 — Card, SmartWire-DT, for enclosure with 6 mounting locations: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ef/ef337a02876dfcb4ebc4aeb5d6eb8853a96f801a70fe04cb34f31dde95bd1c07.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115994). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - leiterplatte\_gr6.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-accessory-mcad-drawings-leiterplatte-gr6.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

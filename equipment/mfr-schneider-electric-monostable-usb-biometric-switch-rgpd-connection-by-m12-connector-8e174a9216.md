@@ -31,7 +31,7 @@ Use the manufacturer configuration named Monostable USB Biometric switch RGPD - 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0002213\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Monostable USB Biometric switch RGPD - connection by M12 connector: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-monostable-usb-biometric-switch-rgpd-connection-by-m12-connector-8e174a9216/se-7a1185ee22e71ce4ef9a?asset=c2d8b05974b3e118446304eba8a8e07eaeed80eaa915f651953537e28d5a35e4&view=thumb&v=21dc10702c3b2e83)
+![Schneider Electric Monostable USB Biometric switch RGPD - connection by M12 connector: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/86/86ed351b6e5f6a3179fb61f0908d92f7fbffda4c895b658830e424e53b0b75d1.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-monostable-usb-biometric-switch-rgpd-connection-by-m12-connector-8e174a9216). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002213\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0002213\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

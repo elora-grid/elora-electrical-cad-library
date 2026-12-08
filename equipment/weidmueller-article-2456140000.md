@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A transformer transfers electrical energy between coils of wire, commonly to change an AC supply from one voltage to another.
 
-In a microgrid substation, a transformer can connect a lower-voltage generator or inverter system to a higher-voltage distribution network.
+2456140000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2456140000\_back.DWG, 2456140000\_bottom.DWG, 2456140000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to ACT20X-HAI-SAO-P — Input isolator / Signal converter/insulator, Ex-input: 4 - 20 mA, Safe-output: 4-20mA, HART®, 1-channel, Output: 4-20 mA before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2456140000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2456140000\_back.DWG, 2456140000\_bottom.DWG, 2456140000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to ACT20X-HAI-SAO-P — Input isolator / Signal converter/insulator, Ex-input: 4 - 20 mA, Safe-output: 4-20mA, HART®, 1-channel, Output: 4-20 mA before placing it. Use 2456160000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2456160000.stp. 2456140000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2456140000\_back.DXF, 2456140000\_bottom.DXF, 2456140000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to ACT20X-HAI-SAO-P — Input isolator / Signal converter/insulator, Ex-input: 4 - 20 mA, Safe-output: 4-20mA, HART®, 1-channel, Output: 4-20 mA before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2456140000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for ACT20X-HAI-SAO-P — Input isolator / Signal converter/insulator, Ex-input: 4 - 20 mA, Safe-output: 4-20mA, HART®, 1-channel, Output: 4-20 mA?
+
+3 inspected originals for Weidmüller ACT20X-HAI-SAO-P — Input isolator / Signal converter/insulator, Ex-input: 4 - 20 mA, Safe-output: 4-20mA, HART®, 1-channel, Output: 4-20 mA: 2456140000\_DWG.zip (ZIP); 2456160000.stp (STEP); 2456140000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/act20x-hai-sao-p/p/2456140000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/act20x-hai-sao-p/p/2456140000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2456140000. The files above belong to Weidmüller's ACT20X-HAI-SAO-P — Input isolator / Signal converter/insulator, Ex-input: 4 - 20 mA, Safe-output: 4-20mA, HART®, 1-channel, Output: 4-20 mA resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2456140000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2456140000\_back.DWG, 2456140000\_bottom.DWG, 2456140000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to ACT20X-HAI-SAO-P — Input isolator / Signal converter/insulator, Ex-input: 4 - 20 mA, Safe-output: 4-20mA, HART®, 1-channel, Output: 4-20 mA before placing it. Use 2456160000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2456160000.stp. 2456140000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2456140000\_back.DXF, 2456140000\_bottom.DXF, 2456140000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to ACT20X-HAI-SAO-P — Input isolator / Signal converter/insulator, Ex-input: 4 - 20 mA, Safe-output: 4-20mA, HART®, 1-channel, Output: 4-20 mA before placing it.
 
 ## Preview
 
-![Weidmüller ACT20X-HAI-SAO-P — Input isolator / Signal converter/insulator, Ex-input: 4 - 20 mA, Safe-output: 4-20mA, HART®, 1-channel, Output: 4-20 mA: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2456140000/native-83a16c84f652cb81a90b690a-zip?asset=eb53eb1c8afa8c7939ee3ba2133389b16bc3cfebb26dd5f0020e742f3b2e751e)
+![Weidmüller ACT20X-HAI-SAO-P — Input isolator / Signal converter/insulator, Ex-input: 4 - 20 mA, Safe-output: 4-20mA, HART®, 1-channel, Output: 4-20 mA: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bb/bb15e93a0230de29378144e1c0637ce8220b282b71480bd4859caaf70446c4ec.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2456140000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2456140000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2456160000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2456140000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named 140G-K FRAME HANDLE BELLCRANK 22JA25.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Allen-Bradley-140G-K-FRAME-HANDLE-BELLCRANK-22JA25-STEP-3D-CAD-Block.zip is the 
 
 ## Preview
 
-![Allen-Bradley 140G-K FRAME HANDLE BELLCRANK 22JA25: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-140g-k-frame-handle-bellcrank-22ja25-23074f80c7/nhp-194818?asset=6cd2acad0a07163a6ca9d8539b84fde9e3e5973749f643553f0472d4488352ae&view=thumb&v=01f2162403bd6e00)
+![Allen-Bradley 140G-K FRAME HANDLE BELLCRANK 22JA25: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fd/fd9730bba99643858f8781b1cd30b3e4b4b712139ea8e82f1cba1c3bec1d5d57.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-140g-k-frame-handle-bellcrank-22ja25-23074f80c7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-140g-k-frame-handle-bellcrank-22ja25-23074f80c7)
 
 - Allen-Bradley-140G-K-FRAME-HANDLE-BELLCRANK-22JA25-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

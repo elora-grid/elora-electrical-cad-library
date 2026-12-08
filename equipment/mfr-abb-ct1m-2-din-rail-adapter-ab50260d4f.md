@@ -32,7 +32,7 @@ Use the manufacturer configuration named CT1M-2 DIN Rail Adapter.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use 9AKK108470A9520.pdf (revision A) to read the original sheet, including its a
 
 ## Preview
 
-![ABB CT1M-2 DIN Rail Adapter: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-ct1m-2-din-rail-adapter-ab50260d4f/abb-0a110c5d96950e3d0b2a?asset=a7f7039bdfe2748457e330cc19fcb45f9abd5cfc14e5dd02fdb9b35fde8261fa&view=thumb&v=ca7a2eed5051ad64)
+![ABB CT1M-2 DIN Rail Adapter: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/19/19747e63c6d6307458cba2c429813501eb5c5a10a7e5eb62b7f4ae5ef03f1f44.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ct1m-2-din-rail-adapter-ab50260d4f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 9AKK108470A9520.pdf: public (public\_original); delivered format PDF, contained formats PDF.
 - 9AKK108470A9517.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

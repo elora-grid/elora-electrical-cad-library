@@ -31,7 +31,7 @@ Use the manufacturer configuration named Selector switch head\_key.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.2
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use ZB5AG4\_3DCAD.stp (revision 1.2) to place the original solid geometry in you
 
 ## Preview
 
-![Schneider Electric Selector switch head\_key: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-selector-switch-head-key-ec668a1c60/se-26b06e7d36ae1e6d9f0b?asset=a60a7dccd1912af30cbb8c79d91a6d801496a3132f3a7643977be987dda25131&view=thumb&v=c8426e36ff879237)
+![Schneider Electric Selector switch head\_key: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/31/3129f0d146c41fa39fe44fe0b84709661c54ace310f00494ca1aff9971c16b09.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-selector-switch-head-key-ec668a1c60). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-selector-switch-head-key-ec668a1c60)
 
 - ZB5AG4\_3DCAD.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

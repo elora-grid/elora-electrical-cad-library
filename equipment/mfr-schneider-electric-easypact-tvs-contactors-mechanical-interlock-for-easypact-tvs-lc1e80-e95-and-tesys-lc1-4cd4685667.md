@@ -31,7 +31,7 @@ Use the manufacturer configuration named EasyPact TVS contactors - Mechanical in
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0004218\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric EasyPact TVS contactors - Mechanical interlock for Easypact TVS LC1E80/E95 and TeSys LC1D80/D95 contactors: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-easypact-tvs-contactors-mechanical-interlock-for-easypact-tvs-lc1e80-e95-and-tesys-lc1-4cd4685667/se-3f11539d39eacc0e81e9?asset=fdd63c6d276fa5b15de92a2bf7ca8cb4ef520dac4d8f01f205d8afe76d87fee9&view=thumb&v=010b17afd5677d8c)
+![Schneider Electric EasyPact TVS contactors - Mechanical interlock for Easypact TVS LC1E80/E95 and TeSys LC1D80/D95 contactors: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b4/b4f79a7fbe786a0416299bc9cd1b0cbc33e0edb4931c6fd65036021b97b163f2.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-easypact-tvs-contactors-mechanical-interlock-for-easypact-tvs-lc1e80-e95-and-tesys-lc1-4cd4685667). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0004218\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0004218\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,7 +44,7 @@ Switchgear groups the devices that connect, disconnect and protect power circuit
 
 Use eaton-insulation-shield-mcad-3d-models-z-rc-ak-4te.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-insulation-shield-mcad-3d-models-z-rc-ak-4te.stp.
 
-Use eaton-insulation-shield-mcad-3d-models-z-rc-ak-4te.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-insulation-shield-mcad-3d-models-z-rc-ak-4te.stp. Use eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp. Use eaton-insulation-shield-mcad-drawings-z-rc-ak-4te.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-insulation-shield-mcad-drawings-z-rc-ak-4te.dwg.
+Use eaton-insulation-shield-mcad-3d-models-z-rc-ak-4te.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-insulation-shield-mcad-3d-models-z-rc-ak-4te.stp. Use eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp. Use eaton-insulation-shield-mcad-drawings-z-rc-ak-4te.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-insulation-shield-mcad-drawings-z-rc-ak-4te.dwg. Use eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.3mf to open the manufacturer package and select its exact named drawing. Use eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.igs to place the original solid geometry in your 3D assembly. Use eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stl to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -54,7 +54,7 @@ Use eaton-insulation-shield-mcad-3d-models-z-rc-ak-4te.stp to place the original
 
 ### Which original files are supplied for Z-RC/AK-4TE — FI lead-seal cap set, 4HP?
 
-3 inspected originals for Eaton Z-RC/AK-4TE — FI lead-seal cap set, 4HP: eaton-insulation-shield-mcad-3d-models-z-rc-ak-4te.stp (STEP); eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp (STEP); eaton-insulation-shield-mcad-drawings-z-rc-ak-4te.dwg (DWG).
+6 inspected originals for Eaton Z-RC/AK-4TE — FI lead-seal cap set, 4HP: eaton-insulation-shield-mcad-3d-models-z-rc-ak-4te.stp (STEP); eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp (STEP); eaton-insulation-shield-mcad-drawings-z-rc-ak-4te.dwg (DWG); eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.3mf (3MF); eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.igs (IGES); eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stl (STL).
 
 ### Where did these Eaton files come from?
 
@@ -64,11 +64,11 @@ Eaton supplied the original files through https://ecat.eaton.com/downloads/35185
 
 ## Choosing a file
 
-Use eaton-insulation-shield-mcad-3d-models-z-rc-ak-4te.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-insulation-shield-mcad-3d-models-z-rc-ak-4te.stp. Use eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp. Use eaton-insulation-shield-mcad-drawings-z-rc-ak-4te.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-insulation-shield-mcad-drawings-z-rc-ak-4te.dwg.
+Use eaton-insulation-shield-mcad-3d-models-z-rc-ak-4te.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-insulation-shield-mcad-3d-models-z-rc-ak-4te.stp. Use eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stp. Use eaton-insulation-shield-mcad-drawings-z-rc-ak-4te.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-insulation-shield-mcad-drawings-z-rc-ak-4te.dwg. Use eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.3mf to open the manufacturer package and select its exact named drawing. Use eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.igs to place the original solid geometry in your 3D assembly. Use eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stl to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![Eaton Z-RC/AK-4TE — FI lead-seal cap set, 4HP: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-101062/native-8e39e6ac7ee1961c19d13b80-dwg?asset=8e39e6ac7ee1961c19d13b804973783b5a037eabc09c4b1c983217adc52b7c27)
+![Eaton Z-RC/AK-4TE — FI lead-seal cap set, 4HP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e1/e1f1a4a25bdfb720047143068bcd6dd892a2f584fbc05409384e7dc595fcd2a5.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101062). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 - eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.3mf: cad_account (exclusive\_conversion); delivered format 3MF, contained formats 3MF.
 - eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.igs: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
 - eaton-insulation-shield-mcad-3d-models-z-is-ak-1te.stl: cad_account (exclusive\_conversion); delivered format STL, contained formats STL.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

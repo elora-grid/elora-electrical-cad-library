@@ -30,40 +30,44 @@ Manufacturer reference UD/2104335 identifies this instrumentation or control-con
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: UD/2104335 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104335&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104335&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the User drawing - 2104335 - XFCG4EX (2103344 BD) AI TO 2-WIRE XMV (ANALOG INPUT) W/EXTERNAL 12/24VDC POWER (rev AA) reference
+## What the equipment does
 
-ABB User drawing - 2104335 - XFCG4EX (2103344 BD) AI TO 2-WIRE XMV (ANALOG INPUT) W/EXTERNAL 12/24VDC POWER (rev AA): instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference UD/2104335.
+An analogue input module measures changing signals, such as a sensor voltage or current, and gives the controller a numerical reading.
 
-Use UD/2104335.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2104335.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use UD/2104335.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2104335.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the User drawing - 2104335 - XFCG4EX (2103344 BD) AI TO 2-WIRE XMV (ANALOG INPUT) W/EXTERNAL 12/24VDC POWER (rev AA) reference for?
+- Match ABB User drawing - 2104335 - XFCG4EX (2103344 BD) AI TO 2-WIRE XMV (ANALOG INPUT) W/EXTERNAL 12/24VDC POWER (rev AA) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: UD/2104335.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+### Which original files are supplied for User drawing - 2104335 - XFCG4EX (2103344 BD) AI TO 2-WIRE XMV (ANALOG INPUT) W/EXTERNAL 12/24VDC POWER (rev AA)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB User drawing - 2104335 - XFCG4EX (2103344 BD) AI TO 2-WIRE XMV (ANALOG INPUT) W/EXTERNAL 12/24VDC POWER (rev AA): UD/2104335.pdf (PDF).
 
-ABB reference UD/2104335. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104335&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104335&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104335&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use UD/2104335.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2104335.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB User drawing - 2104335 - XFCG4EX (2103344 BD) AI TO 2-WIRE XMV (ANALOG INPUT) W/EXTERNAL 12/24VDC POWER (rev AA): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-user-drawing-2104335-xfcg4ex-2103344-bd-ai-to-2-wire-xmv-analog-input-w-external-12-24vdc-p-ae474f0e1c/2e0e2ddf28a9d8b1814d?asset=aff90424f9976268ccc006a4dec56d3cb024d268af9d17d922517e2f3889dea6)
+![ABB User drawing - 2104335 - XFCG4EX (2103344 BD) AI TO 2-WIRE XMV (ANALOG INPUT) W/EXTERNAL 12/24VDC POWER (rev AA): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f1/f1ea38ea9abea4508b039abe0d544ff0e016907172ce0f901397bfb4df0ff1dd.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2104335-xfcg4ex-2103344-bd-ai-to-2-wire-xmv-analog-input-w-external-12-24vdc-p-ae474f0e1c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-user-drawing-2104335-xfcg4ex-2103344-bd-ai-to-2-wire-xmv-analog-input-w-external-12-24vdc-p-ae474f0e1c)
 
 - UD/2104335.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

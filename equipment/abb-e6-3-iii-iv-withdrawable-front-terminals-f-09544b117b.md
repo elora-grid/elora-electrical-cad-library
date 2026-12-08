@@ -30,42 +30,44 @@ This reference covers the connection or accessory named in “E6.3 III-IV Withdr
 - Available previews: 1 drawing previews
 - Recorded revisions: D
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH002310A1231 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1231&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1231&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 
-## Using the E6.3 III-IV Withdrawable Front Terminals F reference
+## What the equipment does
 
-ABB E6.3 III-IV Withdrawable Front Terminals F: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH002310A1231.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1sdh002310a1231.dxf revision D for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1sdh002310a1231.dxf (revision D) to insert the supplied editable drawing into your layout.
 
-Use 1sdh002310a1231.dxf revision D for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 1SDH002310A1231.pdf revision D to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1sdh002310a1231.dxf (revision D) to insert the supplied editable drawing into your layout. Use 1SDH002310A1231.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
-- This reference covers the connection or accessory named in “E6.3 III-IV Withdrawable Front Terminals F”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E6.3 III-IV Withdrawable Front Terminals F”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E6.3 III-IV Withdrawable Front Terminals F reference for?
+- Match ABB E6.3 III-IV Withdrawable Front Terminals F and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1sdh002310a1231.dxf — D; 1SDH002310A1231.pdf — D. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “E6.3 III-IV Withdrawable Front Terminals F”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for E6.3 III-IV Withdrawable Front Terminals F?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB E6.3 III-IV Withdrawable Front Terminals F: 1sdh002310a1231.dxf (DXF); 1SDH002310A1231.pdf (PDF).
 
-ABB reference 1SDH002310A1231. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1231&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1231&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1231&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
 
 ## Choosing a file
 
-Use 1sdh002310a1231.dxf revision D for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 1SDH002310A1231.pdf revision D to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1sdh002310a1231.dxf (revision D) to insert the supplied editable drawing into your layout. Use 1SDH002310A1231.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB E6.3 III-IV Withdrawable Front Terminals F: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-e6-3-iii-iv-withdrawable-front-terminals-f-09544b117b/616b356d32d9d8d9b253?asset=65dfc8a80079efc98936d78c80f33aa8adbcd4364d613d4f13ac9de458c97b70)
+![ABB E6.3 III-IV Withdrawable Front Terminals F: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/53/53e4df4e3e2aa77e61ec93572a9c1ec7a9cea65f5bc339081dd493ff20355c59.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e6-3-iii-iv-withdrawable-front-terminals-f-09544b117b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1sdh002310a1231.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - 1SDH002310A1231.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

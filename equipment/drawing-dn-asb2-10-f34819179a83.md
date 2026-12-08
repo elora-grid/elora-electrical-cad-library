@@ -26,43 +26,35 @@ The acquired source archive contains Other PLC Products/DINnectors/Accessories a
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When placing DN-ASB2-10 in a rail-mounted electrical assembly, import the original file into the project model and establish the installation orientation before positioning adjacent equipment. Check the accessory attachment, release direction and supported interface before placing nearby devices. Compare the selected item with its complete manufacturer assembly before issuing a fabrication layout.
+dinnectors.zip is the original AutomationDirect archive. Open Other PLC Products/DINnectors/Accessories and DIN Rail/DN-ASB2-10.dwg inside it to insert the supplied editable drawing into your layout.
 
-The acquired source archive contains Other PLC Products/DINnectors/Accessories and DIN Rail/DN-ASB2-10.dwg, a 134,587-byte DWG native file. Its file signature and SHA-256 were checked against the held original. Native non-text geometry was also compared to identify repeated mechanical outlines. This accessory outline does not establish the geometry or load capacity of the complete supporting rail assembly. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+dinnectors.zip is the original AutomationDirect archive. Open Other PLC Products/DINnectors/Accessories and DIN Rail/DN-ASB2-10.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that DN-ASB2-10 is the intended drawing identity for the selected rail support bracket.
-- Check native drawing units and import scale before taking any dimensions.
-- Check the accessory attachment, release direction and supported interface before placing nearby devices.
-- Check the complete assembly and its current installation instructions, including any omitted hardware.
-- Retain the manufacturer drawing revision and the source archive identity with the project record.
+- Match AutomationDirect DN-ASB2-10 rail support bracket drawing and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the DN-ASB2-10 file identify?
+### Which original files are supplied for DN-ASB2-10 rail support bracket drawing?
 
-It identifies the named rail support bracket drawing in the official DINnectors and DIN Rail archive. Its native member path and checksum are recorded below; this is stronger evidence than a search result or an inferred catalogue number.
+1 inspected original for AutomationDirect DN-ASB2-10 rail support bracket drawing: dinnectors.zip (ZIP).
 
-### Does this drawing include the complete installation?
+### Where did these AutomationDirect files come from?
 
-This accessory outline does not establish the geometry or load capacity of the complete supporting rail assembly. Coordinate adjacent components, wiring and required working space separately.
-
-### Which file should I use?
-
-Download the official original archive and select the recorded native member. Follow publisher access terms; this page does not replace the current manufacturer drawing or grant redistribution rights.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
-- [Manufacturer rail support and mounting accessories](https://cdn.automationdirect.com/static/specs/oldspec/screwlessdinacc_10_13.pdf)
 
 ## Choosing a file
 
-The acquired source archive contains Other PLC Products/DINnectors/Accessories and DIN Rail/DN-ASB2-10.dwg, a 134,587-byte DWG native file. Its file signature and SHA-256 were checked against the held original. Native non-text geometry was also compared to identify repeated mechanical outlines. This accessory outline does not establish the geometry or load capacity of the complete supporting rail assembly. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+dinnectors.zip is the original AutomationDirect archive. Open Other PLC Products/DINnectors/Accessories and DIN Rail/DN-ASB2-10.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -79,22 +71,12 @@ The acquired source archive contains Other PLC Products/DINnectors/Accessories a
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Other PLC Products/DINnectors/Accessories and DIN Rail/DN-ASB2-10.dwg
-
-- Format: DWG
-- Original bytes: 134587
-- Original SHA-256: 25d6dbda121865fc8a2cfccd5de2b0ce7bcacfefbbd6cbc72ea9b05bcbbe640e
-- Containing archive SHA-256: 62ffc8996c8e69ebf1afd779395e4eaa6b052597283c8b81899e693d1169f884
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/dinnectors.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-dn-asb2-10-f34819179a83)
 
 - dinnectors.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

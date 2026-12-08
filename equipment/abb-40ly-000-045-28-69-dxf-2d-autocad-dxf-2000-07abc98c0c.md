@@ -34,7 +34,7 @@ The supplied configuration is “40LY-000-045\_28.69”. Keep those frame, mount
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -57,38 +57,37 @@ The supplied configuration is “40LY-000-045\_28.69”. Keep those frame, mount
 - Manufacturer reference: 40LY-000-045\_27.69; 40LY-000-045 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_27.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_27.69&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A))
 
-## Using the 40LY-000-045\_28.69 reference
+## What the equipment does
 
-ABB 40LY-000-045\_28.69: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 40LY-000-045\_28.69; 40LY-000-045.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 40LY\_000\_045\_28.69.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 40LY\_000\_045\_28.69.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-Use 40LY\_000\_045\_28.69.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 40LY-000-045.pdf revision A to read the original manufacturer sheet and its annotations. Use 40LY\_000\_045\_28.69.step revision A for the supplied solid assembly in your 3D layout. 40LY\_000\_045\_27.69.sat is the manufacturer’s ACIS SAT solid file for “40LY-000-045\_27.69”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. Use 40LY\_000\_045\_27.69.step revision A for the supplied solid assembly in your 3D layout. Match the 40LY-000-045\_27.69.sat: 3D ACIS configuration named by ABB. 40LY\_000\_045\_27.69.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. Use 40LY\_000\_045\_27.69.step revision A for the supplied solid assembly in your 3D layout. Match the 40LY-000-045\_27.69.SLDPRT: 3D SOLIDWORKS 2018 configuration named by ABB. 40LY\_000\_045\_28.69.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 40LY\_000\_045\_28.69.sat is the manufacturer’s ACIS SAT solid file for “40LY-000-045\_28.69”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 40LY\_000\_045\_28.69.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. Use 40LY\_000\_045\_27.69.step revision A for the supplied solid assembly in your 3D layout. Match the 40LY-000-045\_27.69.STEP: 3D STEP configuration named by ABB.
+Use 40LY\_000\_045\_28.69.dxf (revision A) to insert the supplied editable drawing into your layout. Use 40LY-000-045.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. Use 40LY\_000\_045\_28.69.step (revision A) to place the original solid geometry in your 3D assembly. Use 40LY\_000\_045\_27.69.sat (revision A) to open the manufacturer package and select its exact named drawing. Use 40LY\_000\_045\_27.69.step (revision A) to place the original solid geometry in your 3D assembly. Use 40LY\_000\_045\_27.69.sldprt (revision A) to open the manufacturer package and select its exact named drawing. Use 40LY\_000\_045\_28.69.igs (revision A) to place the original solid geometry in your 3D assembly. Use 40LY\_000\_045\_28.69.sat (revision A) to open the manufacturer package and select its exact named drawing. Use 40LY\_000\_045\_28.69.sldprt (revision A) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “40LY-000-045\_28.69”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 40LY-000-045.pdf, page 1, includes drive end detail. Select the view matching your GA orientation.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “40LY-000-045: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The supplied configuration is “40LY-000-045\_27.69”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 8 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 40LY-000-045\_28.69 reference for?
+- Match ABB 40LY-000-045\_28.69 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 40LY\_000\_045\_28.69.dxf — A; 40LY-000-045.pdf — A; 40LY\_000\_045\_28.69.step — A; 40LY\_000\_045\_27.69.sat — A; 40LY\_000\_045\_27.69.step — A; 40LY\_000\_045\_27.69.sldprt — A; 40LY\_000\_045\_28.69.igs — A; 40LY\_000\_045\_28.69.sat — A; 40LY\_000\_045\_28.69.sldprt — A. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “40LY-000-045\_28.69”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 40LY-000-045\_28.69?
 
-### Which manufacturer reference identifies this drawing?
+9 inspected originals for ABB 40LY-000-045\_28.69: 40LY\_000\_045\_28.69.dxf (DXF); 40LY-000-045.pdf (PDF); 40LY\_000\_045\_28.69.step (STEP); 40LY\_000\_045\_27.69.sat (SAT); 40LY\_000\_045\_27.69.step (STEP); 40LY\_000\_045\_27.69.sldprt (SLDPRT); 40LY\_000\_045\_28.69.igs (IGS); 40LY\_000\_045\_28.69.sat (SAT); 40LY\_000\_045\_28.69.sldprt (SLDPRT).
 
-ABB reference 40LY-000-045\_28.69; 40LY-000-045. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045\_28.69&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=40LY-000-045_28.69&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 40LY\_000\_045\_28.69.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 40LY-000-045.pdf revision A to read the original manufacturer sheet and its annotations. Use 40LY\_000\_045\_28.69.step revision A for the supplied solid assembly in your 3D layout. 40LY\_000\_045\_27.69.sat is the manufacturer’s ACIS SAT solid file for “40LY-000-045\_27.69”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. Use 40LY\_000\_045\_27.69.step revision A for the supplied solid assembly in your 3D layout. Match the 40LY-000-045\_27.69.sat: 3D ACIS configuration named by ABB. 40LY\_000\_045\_27.69.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. Use 40LY\_000\_045\_27.69.step revision A for the supplied solid assembly in your 3D layout. Match the 40LY-000-045\_27.69.SLDPRT: 3D SOLIDWORKS 2018 configuration named by ABB. 40LY\_000\_045\_28.69.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 40LY\_000\_045\_28.69.sat is the manufacturer’s ACIS SAT solid file for “40LY-000-045\_28.69”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 40LY\_000\_045\_28.69.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. Use 40LY\_000\_045\_27.69.step revision A for the supplied solid assembly in your 3D layout. Match the 40LY-000-045\_27.69.STEP: 3D STEP configuration named by ABB.
+Use 40LY\_000\_045\_28.69.dxf (revision A) to insert the supplied editable drawing into your layout. Use 40LY-000-045.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. Use 40LY\_000\_045\_28.69.step (revision A) to place the original solid geometry in your 3D assembly. Use 40LY\_000\_045\_27.69.sat (revision A) to open the manufacturer package and select its exact named drawing. Use 40LY\_000\_045\_27.69.step (revision A) to place the original solid geometry in your 3D assembly. Use 40LY\_000\_045\_27.69.sldprt (revision A) to open the manufacturer package and select its exact named drawing. Use 40LY\_000\_045\_28.69.igs (revision A) to place the original solid geometry in your 3D assembly. Use 40LY\_000\_045\_28.69.sat (revision A) to open the manufacturer package and select its exact named drawing. Use 40LY\_000\_045\_28.69.sldprt (revision A) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 40LY-000-045\_28.69: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c/191faef69228d32a5123?asset=191faef69228d32a512378262564010742a73905b96a2dbd0d7e51d423aad2e9&view=thumb&v=4ece02d8f356066a)
+![ABB 40LY-000-045\_28.69: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d5/d574e8ba943d95c6bcd7c4e1f4ee34cbbbb82263fad5649e9fb57c51c74be8d4.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-40ly-000-045-28-69-dxf-2d-autocad-dxf-2000-07abc98c0c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -113,7 +112,7 @@ Related GA references provide equipment context; a related category does not est
 - 40LY\_000\_045\_28.69.igs: public (public\_original); delivered format IGS, contained formats IGES.
 - 40LY\_000\_045\_28.69.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 40LY\_000\_045\_28.69.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

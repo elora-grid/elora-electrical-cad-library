@@ -32,7 +32,7 @@ Automatic Transfer Switches TruONE, OX\_400U3X4\_T\_, stp-file, 3D
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use OX\_400U3X4\_T\_.STP.stp (revision A) to place the original solid geometry i
 
 ## Preview
 
-![ABB OX 400U3X4 T: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-ox-400u3x4-t-f20128d8d2/abb-9049a4f2af125ba80788?asset=948c95e60182cf1e168c6bfd06b1ac8cc4651d2d00b6e9de05be762812a28486&view=thumb&v=9fe6946232de7002)
+![ABB OX 400U3X4 T: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/84/84f408c3acbce62cab37a116cdb3a4e4460a3676352747788f0ca7d87a4f022a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ox-400u3x4-t-f20128d8d2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-ox-400u3x4-t-f20128d8d2)
 
 - OX\_400U3X4\_T\_.STP.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

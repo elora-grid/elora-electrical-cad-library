@@ -31,7 +31,7 @@ Use the manufacturer configuration named contact block with body/fixing collar f
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0002876\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric contact block with body/fixing collar for 2-direction joystick controller: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-contact-block-with-body-fixing-collar-for-2-direction-joystick-controller-23b5c85b1e/se-13688d0e4fab19079dbe?asset=9c22a48730549a511ebaf4912f71729f95f28c83e97f1a39972036e88f71c9f1&view=thumb&v=352f1bfda57b05a9)
+![Schneider Electric contact block with body/fixing collar for 2-direction joystick controller: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/29/297de0f9b3fe8bf737de5d3c96f0c70e5f3b909bf3be9471e3ae3924e3d914e3.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-contact-block-with-body-fixing-collar-for-2-direction-joystick-controller-23b5c85b1e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002876\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0002876\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named 60mm,24V,R,No Buzzer,3 pin.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use XV6\_C6\_1\_LENS\_3DCAD\_front.dxf (revision 1.0) to insert the supplied edi
 
 ## Preview
 
-![Schneider Electric 60mm,24V,R,No Buzzer,3 pin: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-60mm-24v-r-no-buzzer-3-pin-b0dd58b885/se-de9cbdeb7ba0e6301b86?asset=d9ec8d46f50b4b9e167eae778d384e5a9b27dc99a88eca09c41d5ef70e525a0a&view=thumb&v=8ca93da26c347017)
+![Schneider Electric 60mm,24V,R,No Buzzer,3 pin: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a9/a95b550a19363061f6a47a472f39477072377f4ec7b32d164cfde0033483116d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-60mm-24v-r-no-buzzer-3-pin-b0dd58b885). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - XV6\_C6\_1\_LENS\_3DCAD\_front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - XV6\_C6\_1\_LENS\_3DCAD.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

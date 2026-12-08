@@ -31,7 +31,7 @@ UL 2D FORMULA A2 terminal cover drawing
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,7 +46,7 @@ A terminal provides an identified point for joining wires to equipment or to oth
 
 Use D 2201 9000-010.DWG.dwg to insert the supplied editable drawing into your layout.
 
-Use D 2201 9000-010.DWG.dwg to insert the supplied editable drawing into your layout. Use D 2201 9000-010.PDF.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use D 2201 9000-010.DWG.dwg to insert the supplied editable drawing into your layout. Use D 2201 9000-010.DWG.dxf to insert the supplied editable drawing into your layout. Use D 2201 9000-010.PDF.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -56,7 +56,7 @@ Use D 2201 9000-010.DWG.dwg to insert the supplied editable drawing into your la
 
 ### Which original files are supplied for UL A2 Terminal Covers?
 
-2 inspected originals for ABB UL A2 Terminal Covers: D 2201 9000-010.DWG.dwg (DWG); D 2201 9000-010.PDF.pdf (PDF). The manufacturer describes this configuration as UL 2D FORMULA A2 terminal cover drawing.
+3 inspected originals for ABB UL A2 Terminal Covers: D 2201 9000-010.DWG.dwg (DWG); D 2201 9000-010.DWG.dxf (DXF); D 2201 9000-010.PDF.pdf (PDF). The manufacturer describes this configuration as UL 2D FORMULA A2 terminal cover drawing.
 
 ### Where did these ABB files come from?
 
@@ -66,11 +66,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use D 2201 9000-010.DWG.dwg to insert the supplied editable drawing into your layout. Use D 2201 9000-010.PDF.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use D 2201 9000-010.DWG.dwg to insert the supplied editable drawing into your layout. Use D 2201 9000-010.DWG.dxf to insert the supplied editable drawing into your layout. Use D 2201 9000-010.PDF.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![ABB UL A2 Terminal Covers: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-ul-a2-terminal-covers-14cde44001/abb-fdf2452bd33b3b5b3d77?asset=f5651ee131436731a8eb3772ca417dd8775178fdfd84f556eb7d8cca827f583e)
+![ABB UL A2 Terminal Covers: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3c/3c30c5a3b7fc0992dc4d9dec9d3bdb8c6723140570c5c25e96f04f236814f2f3.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ul-a2-terminal-covers-14cde44001). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 - D 2201 9000-010.DWG.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - D 2201 9000-010.DWG.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - D 2201 9000-010.PDF.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

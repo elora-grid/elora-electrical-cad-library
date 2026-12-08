@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A power supply turns incoming electrical power into the voltage and form needed by connected equipment.
 
-In a switchgear control panel, an AC-to-DC power supply can provide DC power for relays, controller modules and indication circuits.
+Use eaton-eu5c\_swd\_pf2\_1-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-eu5c\_swd\_pf2\_1-3d-model.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-eu5c\_swd\_pf2\_1-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-eu5c\_swd\_pf2\_1-3d-model.stp. Use eaton-eu5c\_swd\_pf2\_1-drawing.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-eu5c\_swd\_pf2\_1-drawing.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 116380 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for EU5C-SWD-PF2-1 — SWD power supply for SWD modules and contactors?
+
+2 inspected originals for Eaton EU5C-SWD-PF2-1 — SWD power supply for SWD modules and contactors: eaton-eu5c\_swd\_pf2\_1-3d-model.stp (STEP); eaton-eu5c\_swd\_pf2\_1-drawing.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 116380. The files above belong to Eaton's EU5C-SWD-PF2-1 — SWD power supply for SWD modules and contactors resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-eu5c\_swd\_pf2\_1-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-eu5c\_swd\_pf2\_1-3d-model.stp. Use eaton-eu5c\_swd\_pf2\_1-drawing.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-eu5c\_swd\_pf2\_1-drawing.dwg.
 
 ## Preview
 
-![Eaton EU5C-SWD-PF2-1 — SWD power supply for SWD modules and contactors: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-116380/native-9b18fd8c66ed3b4e3baca05c-dwg?asset=9b18fd8c66ed3b4e3baca05c1a34fcf2d2865ecf88a6a6606442b57b67c8dc81)
+![Eaton EU5C-SWD-PF2-1 — SWD power supply for SWD modules and contactors: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3d/3dea1ee46a45cc2700783cddd6c16337d60be1e1029ecbbc7cb48190007a8a62.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-116380). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-eu5c\_swd\_pf2\_1-3d-model.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-eu5c\_swd\_pf2\_1-drawing.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

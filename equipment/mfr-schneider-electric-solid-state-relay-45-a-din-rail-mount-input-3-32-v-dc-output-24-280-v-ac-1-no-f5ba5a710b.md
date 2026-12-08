@@ -31,7 +31,7 @@ Use the manufacturer configuration named Solid state relay, 45 A, DIN rail mount
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use ssm1a145bd-3d.stp (revision 1.0) to place the original solid geometry in you
 
 ## Preview
 
-![Schneider Electric Solid state relay, 45 A, DIN rail mount, input 3…32 V DC, output 24…280 V AC, 1 NO: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-solid-state-relay-45-a-din-rail-mount-input-3-32-v-dc-output-24-280-v-ac-1-no-f5ba5a710b/se-40c2c6d96a90cfa34e46?asset=ca0030edf9ce8e103ab5ac9f79fa76c4f060784e5d8cc5cbe7c45720bd832413&view=thumb&v=a8ef916179e7dd57)
+![Schneider Electric Solid state relay, 45 A, DIN rail mount, input 3…32 V DC, output 24…280 V AC, 1 NO: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/67/6741c619d536d1544be4b15597c2f45e7979e87561541a7fe74c6c77276c2e2e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-solid-state-relay-45-a-din-rail-mount-input-3-32-v-dc-output-24-280-v-ac-1-no-f5ba5a710b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-solid-state-relay-45-a-din-rail-mount-input-3-32-v-dc-output-24-280-v-ac-1-no-f5ba5a710b)
 
 - ssm1a145bd-3d.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,41 +30,44 @@ The supplied configuration is “XT1-XT2-XT3-XT4 3P-4P Vertical Interlock”. Ke
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH000719R0120 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000719R0120&LanguageCode=de&LanguageCode=en&LanguageCode=es&LanguageCode=fr&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000719R0120&LanguageCode=de&LanguageCode=en&LanguageCode=es&LanguageCode=fr&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the XT1-XT2-XT3-XT4 3P-4P Vertical Interlock reference
+## What the equipment does
 
-ABB XT1-XT2-XT3-XT4 3P-4P Vertical Interlock: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH000719R0120.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH000719R0120.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH000719R0120.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-Use 1SDH000719R0120.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH000719R0120.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “XT1-XT2-XT3-XT4 3P-4P Vertical Interlock”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT1-XT2-XT3-XT4 3P-4P Vertical Interlock reference for?
+- Match ABB XT1-XT2-XT3-XT4 3P-4P Vertical Interlock and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH000719R0120.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “XT1-XT2-XT3-XT4 3P-4P Vertical Interlock”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XT1-XT2-XT3-XT4 3P-4P Vertical Interlock?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB XT1-XT2-XT3-XT4 3P-4P Vertical Interlock: 1SDH000719R0120.dxf (DXF).
 
-ABB reference 1SDH000719R0120. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000719R0120&LanguageCode=de&LanguageCode=en&LanguageCode=es&LanguageCode=fr&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH000719R0120&LanguageCode=de&LanguageCode=en&LanguageCode=es&LanguageCode=fr&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000719R0120&LanguageCode=de&LanguageCode=en&LanguageCode=es&LanguageCode=fr&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH000719R0120.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH000719R0120.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT1-XT2-XT3-XT4 3P-4P Vertical Interlock: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-xt1-xt2-xt3-xt4-3p-4p-vertical-interlock-fd4ca806eb/eefbc4e3d672f1e3b562?asset=eefbc4e3d672f1e3b562c7f6275df26503b8b246281b107cee236eabaea31dba)
+![ABB XT1-XT2-XT3-XT4 3P-4P Vertical Interlock: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/73/7321d6d2f9810efff51268f2cc7926143f53333b7d162929ad806ea7bc10bb00.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt1-xt2-xt3-xt4-3p-4p-vertical-interlock-fd4ca806eb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-xt1-xt2-xt3-xt4-3p-4p-vertical-interlock-fd4ca806eb)
 
 - 1SDH000719R0120.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

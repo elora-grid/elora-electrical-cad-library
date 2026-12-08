@@ -26,42 +26,35 @@ The verified native member is PLC Families/CLICK/C0-16ND3.dwg. Its identity was 
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An input module brings measurements or on/off signals from equipment into a controller so its program can respond.
 
-For example, in a pump panel collecting status from level and position switches, use the C0-16ND3 reference to coordinate field-input terminals, identification labels and module replacement. Show the neighbouring equipment and the connection route so the installer can understand the intended arrangement.
+click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-16ND3.dwg inside it to insert the supplied editable drawing into your layout.
 
-The verified native member is PLC Families/CLICK/C0-16ND3.dwg. Its identity was checked against the acquired manufacturer archive. Plan the controller and expansion devices together, with separate space for terminal wiring and programming access. The drawing is a mechanical coordination reference, not a circuit design or certification record. Associated drawing identities with matching non-text geometry or explicit voltage/view aliases are grouped here: C0-16NE3, C0-16TD1, C0-16TD2. Grouping does not establish electrical interchangeability.
+click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-16ND3.dwg inside it to insert the supplied editable drawing into your layout. click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-16NE3.dwg inside it to insert the supplied editable drawing into your layout. click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-16TD1.dwg inside it to insert the supplied editable drawing into your layout. click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-16TD2.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that the project schedule calls for C0-16ND3 or an explicitly documented associated drawing identity.
-- Plan the controller and expansion devices together, with separate space for terminal wiring and programming access.
-- Check the units and drawing revision before measuring or inserting geometry into a project.
-- Map the shown hardware to the intended station position, terminal approach and control drawing; reserve access to ports and removable terminals.
-- Verify ratings, compatible accessories and installation clearances using the manufacturer documentation for the exact device.
+- Match AutomationDirect C0-16ND3 digital input module and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the C0-16ND3 reference verify?
+### Which original files are supplied for C0-16ND3 digital input module?
 
-It verifies the acquired native drawing identity and its place in the official CLICK PLC and I/O hardware source collection. The source member and checksums identify the reviewed file; they do not establish the selected device rating or current revision.
+4 inspected originals for AutomationDirect C0-16ND3 digital input module: click.zip (ZIP); click.zip (ZIP); click.zip (ZIP); click.zip (ZIP).
 
-### How should I use the original file?
+### Where did these AutomationDirect files come from?
 
-Download the unchanged manufacturer archive from the official route and locate PLC Families/CLICK/C0-16ND3.dwg. Check the drawing units and revision before using its geometry in the project.
-
-### Can grouped drawing identities replace one another electrically?
-
-No. Mechanical drawing grouping only avoids separate pages for matching geometry, views or voltage aliases. Confirm exact electrical function, connection arrangement and manufacturer compatibility separately.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The verified native member is PLC Families/CLICK/C0-16ND3.dwg. Its identity was checked against the acquired manufacturer archive. Plan the controller and expansion devices together, with separate space for terminal wiring and programming access. The drawing is a mechanical coordination reference, not a circuit design or certification record. Associated drawing identities with matching non-text geometry or explicit voltage/view aliases are grouped here: C0-16NE3, C0-16TD1, C0-16TD2. Grouping does not establish electrical interchangeability.
+click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-16ND3.dwg inside it to insert the supplied editable drawing into your layout. click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-16NE3.dwg inside it to insert the supplied editable drawing into your layout. click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-16TD1.dwg inside it to insert the supplied editable drawing into your layout. click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-16TD2.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -82,40 +75,6 @@ The verified native member is PLC Families/CLICK/C0-16ND3.dwg. Its identity was 
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### PLC Families/CLICK/C0-16ND3.dwg
-
-- Format: DWG
-- Original bytes: 334124
-- Original SHA-256: 9b452e7b7f92ac3a045583827eeca15983395ba6c59d86244c132684c61ea0c9
-- Containing archive SHA-256: 71f1c0a03d3b29f0dd574829cadceb608666611411f54ce8f9b16694f7017ce1
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/click.zip)
-
-### PLC Families/CLICK/C0-16NE3.dwg
-
-- Format: DWG
-- Original bytes: 334197
-- Original SHA-256: a066954dca93cdc9671b285eeb172c6a7c79e5af62e8262a2b08980d049dc2c8
-- Containing archive SHA-256: 71f1c0a03d3b29f0dd574829cadceb608666611411f54ce8f9b16694f7017ce1
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/click.zip)
-
-### PLC Families/CLICK/C0-16TD1.dwg
-
-- Format: DWG
-- Original bytes: 334091
-- Original SHA-256: f0ece473224d256007ab2dcc0d4c5bb0400940e7d865af063a39cc1913d34ab0
-- Containing archive SHA-256: 71f1c0a03d3b29f0dd574829cadceb608666611411f54ce8f9b16694f7017ce1
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/click.zip)
-
-### PLC Families/CLICK/C0-16TD2.dwg
-
-- Format: DWG
-- Original bytes: 334096
-- Original SHA-256: 27348c970f58057823f48eb2070f3d8c3c86c6855639a0b9a89d527093a3a1c4
-- Containing archive SHA-256: 71f1c0a03d3b29f0dd574829cadceb608666611411f54ce8f9b16694f7017ce1
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/click.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-c0-16nd3-61a39cd9de40)
@@ -124,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 - click.zip: public (official\_source); delivered format ZIP, contained formats DWG.
 - click.zip: public (official\_source); delivered format ZIP, contained formats DWG.
 - click.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -34,7 +34,7 @@ This reference covers the connection or accessory named in “E1.2/E1.3 IV W TER
 - Available previews: 2 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,40 +46,39 @@ This reference covers the connection or accessory named in “E1.2/E1.3 IV W TER
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0076&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001336R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER\_UL.stp: 261.6 × 91 × 110 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0076&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the E1.2/E1.3 IV W TERMINALS FcCuAl UPPER reference
+## What the equipment does
 
-ABB E1.2/E1.3 IV W TERMINALS FcCuAl UPPER: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001252R0076.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001252R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER.stp revision A for the supplied solid assembly in your 3D layout. Match the E1.2/E1.3 IV W TERMINALS FcCuAl UPPER configuration named by ABB.
+Use 1SDH001252R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001252R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER.stp revision A for the supplied solid assembly in your 3D layout. Use 1SDH001336R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER\_UL.stp revision A for the supplied solid assembly in your 3D layout. Match the E1.2/E1.3 IV W TERMINALS FcCuAl UPPER - UL configuration named by ABB.
+Use 1SDH001252R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001336R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER\_UL.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001336R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER\_UL.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- This reference covers the connection or accessory named in “E1.2/E1.3 IV W TERMINALS FcCuAl UPPER”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E1.2/E1.3 IV W TERMINALS FcCuAl UPPER”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001252R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER.stp has approximate model bounds of 261.6 × 91 × 110 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- This reference covers the connection or accessory named in “E1.2/E1.3 IV W TERMINALS FcCuAl UPPER - UL”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E1.2/E1.3 IV W TERMINALS FcCuAl UPPER - UL”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 1SDH001336R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER\_UL.stp has approximate model bounds of 261.6 × 91 × 110 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- This page groups 2 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E1.2/E1.3 IV W TERMINALS FcCuAl UPPER reference for?
+- Match ABB E1.2/E1.3 IV W TERMINALS FcCuAl UPPER and the exact source filename shown above.
+- Model envelope: 1SDH001252R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER.stp: 261.6 × 91 × 110 mm (approximate X × Y × Z bounds of the tessellated source model)
+- Model envelope: 1SDH001336R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER\_UL.stp: 261.6 × 91 × 110 mm (approximate X × Y × Z bounds of the tessellated source model)
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001252R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER.stp — A; 1SDH001252R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER.dxf — A; 1SDH001336R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER\_UL.stp — A; 1SDH001336R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER\_UL.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “E1.2/E1.3 IV W TERMINALS FcCuAl UPPER”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for E1.2/E1.3 IV W TERMINALS FcCuAl UPPER?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for ABB E1.2/E1.3 IV W TERMINALS FcCuAl UPPER: 1SDH001252R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER.stp (STEP); 1SDH001252R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER.dxf (DXF); 1SDH001336R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER\_UL.stp (STEP); 1SDH001336R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER\_UL.dxf (DXF).
 
-ABB reference 1SDH001252R0076. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0076&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0076&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0076&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001252R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER.stp revision A for the supplied solid assembly in your 3D layout. Use 1SDH001336R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER\_UL.stp revision A for the supplied solid assembly in your 3D layout. Match the E1.2/E1.3 IV W TERMINALS FcCuAl UPPER - UL configuration named by ABB.
+Use 1SDH001252R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001336R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER\_UL.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001336R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER\_UL.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E1.2/E1.3 IV W TERMINALS FcCuAl UPPER: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e1-2-e1-3-iv-w-terminals-fccual-upper-b3e7e190e7/4515c32286911d134797?asset=4515c32286911d134797ab471d05576d868a9fc1411e757afe14c1814b59aeb7&view=thumb&v=564d24572e38f659)
+![ABB E1.2/E1.3 IV W TERMINALS FcCuAl UPPER: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2f/2f59b967d1def1e9b5c31e96f4c8ac1bcbca8a555548304da8a2a346d445310e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e1-2-e1-3-iv-w-terminals-fccual-upper-b3e7e190e7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -99,7 +98,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SDH001252R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - 1SDH001336R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER\_UL.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001336R0076\_1PA\_001\_00\_E1.2\_IV\_W\_TERMINALS\_FcCuAl\_UPPER\_UL.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

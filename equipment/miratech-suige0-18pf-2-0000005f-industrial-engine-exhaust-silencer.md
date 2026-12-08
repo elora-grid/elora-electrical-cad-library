@@ -27,29 +27,39 @@ Choose the exact drawing configuration and revision; related files are not inter
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An exhaust silencer reduces the noise carried by an engine's exhaust gas.
 
-In a microgrid generator installation, it forms part of the exhaust route between the engine and the discharge point.
+Use SUIGE0-18PF-2-0000005F\_SD\_1.DWG to insert the supplied editable drawing into your layout.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use SUIGE0-18PF-2-0000005F\_SD\_1.DWG to insert the supplied editable drawing into your layout. Use SUIGE0-18PF-2-0000005F\_SD\_1.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match MIRATECH SUIGE0-18PF-2-0000005F and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SUIGE0-18PF-2-0000005F Industrial engine exhaust silencer?
+
+2 inspected originals for MIRATECH SUIGE0-18PF-2-0000005F Industrial engine exhaust silencer: SUIGE0-18PF-2-0000005F\_SD\_1.DWG (DWG); SUIGE0-18PF-2-0000005F\_SD\_1.dxf (DXF).
+
+### Where did these MIRATECH files come from?
+
+MIRATECH supplied the original files through https://miratechcorp.com/document/suige0-18pf-2-0000005f\_sd\_1-dwg/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [MIRATECH official source](https://miratechcorp.com/document/suige0-18pf-2-0000005f_sd_1-dwg/)
 
 ## Choosing a file
 
-Start with SUIGE0-18PF-2-0000005F. The files above belong to MIRATECH's SUIGE0-18PF-2-0000005F Industrial engine exhaust silencer resource; match any model or option suffix in the filename to your selected unit.
-Available here: DWG, DXF. The individual filenames above distinguish the supplied variants.
+Use SUIGE0-18PF-2-0000005F\_SD\_1.DWG to insert the supplied editable drawing into your layout. Use SUIGE0-18PF-2-0000005F\_SD\_1.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![MIRATECH SUIGE0-18PF-2-0000005F Industrial engine exhaust silencer: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/miratech-suige0-18pf-2-0000005f-industrial-engine-exhaust-silencer/miratech-suige0-18pf-2-0000005f-sd-1-dwg?asset=080548bd55dcef9a412cc28d01567e269ab64ddb61d30ac2324458c28ca0fa75&view=thumb&v=d824b5f76a2b5f3d)
+![MIRATECH SUIGE0-18PF-2-0000005F Industrial engine exhaust silencer: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/97/974d63f56af46676aeb2e5b55514ed2acad93faa81a8a7f2600726943e822b97.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/miratech-suige0-18pf-2-0000005f-industrial-engine-exhaust-silencer). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -67,7 +77,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SUIGE0-18PF-2-0000005F\_SD\_1.DWG: public (public\_original); delivered format DWG, contained formats DWG.
 - SUIGE0-18PF-2-0000005F\_SD\_1.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

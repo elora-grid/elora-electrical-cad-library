@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use c\_mo116344--\_e.dwg to insert the supplied editable drawing into your layou
 
 ## Preview
 
-![Schrack ACB, size1, 4pole,1600A,66kA,fixed , conn. Front double bore: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eplan-oem-699231/native-159ed330fb4443d6b7e45000-dwg?asset=159ed330fb4443d6b7e450007a360fb18b536460b154fcabce41ccd33cb439a4)
+![Schrack ACB, size1, 4pole,1600A,66kA,fixed , conn. Front double bore: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5b/5be64bb1d24b5352a2d6b26a5e2ba7206564c731d3c3b333455dbec72f6a2b3c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eplan-oem-699231). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/eplan-oem-699231)
 
 - c\_mo116344--\_e.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

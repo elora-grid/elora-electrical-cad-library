@@ -31,7 +31,7 @@ The supplied configuration is “OTV800EK”. Keep those frame, mounting and acc
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “OTV800EK”. Keep those frame, mounting and acc
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTV800EK.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: OTV800EK.stp: 155 × 160 × 176 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTV800EK.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OTV800EK reference
+## What the equipment does
 
-ABB OTV800EK: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OTV800EK.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OTV800EK.stp revision A for the supplied solid assembly in your 3D layout. Match the OTV800EK configuration named by ABB.
+Use OTV800EK.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OTV800EK.stp revision A for the supplied solid assembly in your 3D layout.
+Use OTV800EK.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OTV800EK”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- OTV800EK.stp has approximate model bounds of 155 × 160 × 176 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OTV800EK reference for?
+- Match ABB OTV800EK and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OTV800EK.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OTV800EK”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OTV800EK?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OTV800EK: OTV800EK.stp (STEP).
 
-ABB reference OTV800EK.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OTV800EK.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OTV800EK.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OTV800EK.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OTV800EK.stp revision A for the supplied solid assembly in your 3D layout.
+Use OTV800EK.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OTV800EK: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-otv800ek-1db70e5e39/7401956a91c6028b4055?asset=7401956a91c6028b40550258027bc0143a614880f309a121cbd959adde21918c&view=thumb&v=9c3e8ed6a7456eb4)
+![ABB OTV800EK: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/72/72cd3284a9767a9fc0813d0b67000815ae1ada8123c9068bc43b9d392e7dddcf.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-otv800ek-1db70e5e39). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-otv800ek-1db70e5e39)
 
 - OTV800EK.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

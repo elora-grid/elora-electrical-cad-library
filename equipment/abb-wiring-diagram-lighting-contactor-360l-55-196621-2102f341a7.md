@@ -30,41 +30,44 @@ This is an electrical connection reference. Use a separate equipment outline for
 - Available previews: 1 drawing previews
 - Recorded revisions: K
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SQC911089D0201 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911089D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=K))
 - Document revision: K ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911089D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=K))
 
-## Using the Wiring diagram, Lighting Contactor 360L (55-196621) reference
+## What the equipment does
 
-ABB Wiring diagram, Lighting Contactor 360L (55-196621): electrical connection diagram for control-panel wiring and component arrangement. Use this sheet for circuit connections rather than a physical GA footprint.
+A luminaire is a complete light fitting. Emergency versions provide the lighting behaviour specified for a loss of normal supply.
 
-Use 1SQC911089D0201.pdf revision K to read the original manufacturer sheet and its annotations.
+Use 1SQC911089D0201.pdf (revision K) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SQC911089D0201.pdf revision K to read the original manufacturer sheet and its annotations.
+Use 1SQC911089D0201.pdf (revision K) to read the original sheet, including its annotations and any marked dimensions.
 
-- This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
-- Keep the named starter size and control configuration with this reference. A connection diagram identifies circuit connections; it does not supply a panel cutout or a physical mounting footprint.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Wiring diagram, Lighting Contactor 360L (55-196621) reference for?
+- Match ABB Wiring diagram, Lighting Contactor 360L (55-196621) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SQC911089D0201.pdf — K. Use Documentation & sources to check for a newer issue.
 
-Use this electrical connection diagram for control-panel wiring and component arrangement. This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
+### Which original files are supplied for Wiring diagram, Lighting Contactor 360L (55-196621)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Wiring diagram, Lighting Contactor 360L (55-196621): 1SQC911089D0201.pdf (PDF).
 
-ABB reference 1SQC911089D0201. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911089D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=K)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SQC911089D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=K. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC911089D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=K)
 
 ## Choosing a file
 
-Use 1SQC911089D0201.pdf revision K to read the original manufacturer sheet and its annotations.
+Use 1SQC911089D0201.pdf (revision K) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Wiring diagram, Lighting Contactor 360L (55-196621): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-wiring-diagram-lighting-contactor-360l-55-196621-2102f341a7/7a4038ac970dbc938418?asset=c0052afc37a2a39aed2c0ad21fa626cda84ca434279ea734a2327dba06ba2855)
+![ABB Wiring diagram, Lighting Contactor 360L (55-196621): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/39/390ead3c2e859d232ffa58e5311e2df95db4fd1bf3daa3c5a46dda28eeb5b6ae.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-wiring-diagram-lighting-contactor-360l-55-196621-2102f341a7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-wiring-diagram-lighting-contactor-360l-55-196621-2102f341a7)
 
 - 1SQC911089D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -29,7 +29,7 @@ Use the manufacturer configuration named DPA 60 UL Oneline.
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 94-9100-00068595.pdf (revision A) to read the original sheet, including its 
 
 ## Preview
 
-![ABB DPA 60 UL Oneline: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-dpa-60-ul-oneline-30aabc01de/abb-3809c9ec4269fec33ea0?asset=1c3a9898c9b50858bbee6e6a87f41ea82e984d9154a4717f91a644824a4fb2e4)
+![ABB DPA 60 UL Oneline: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5b/5b455133cdd725f8f5535b3e0d2a903a22a305dcc53a54c008ae3d0c7b669e20.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-dpa-60-ul-oneline-30aabc01de). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-dpa-60-ul-oneline-30aabc01de)
 
 - 94-9100-00068595.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

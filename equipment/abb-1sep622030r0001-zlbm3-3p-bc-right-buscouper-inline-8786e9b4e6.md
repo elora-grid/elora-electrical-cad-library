@@ -31,7 +31,7 @@ Manufacturer reference 9AKK106930A2160 identifies this busbar-system reference.
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,34 +39,37 @@ Manufacturer reference 9AKK106930A2160 identifies this busbar-system reference.
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A2160&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: ZLBM3\_BC.stp: 114.5 × 185.9 × 662 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A2160&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the 1SEP622030R0001\_ZLBM3-3P-BC-Right, BusCouper, Inline reference
+## What the equipment does
 
-ABB 1SEP622030R0001\_ZLBM3-3P-BC-Right, BusCouper, Inline: busbar-system reference for distribution-bar arrangement and support interfaces. Manufacturer reference 9AKK106930A2160.
+A busbar is a common electrical connection that distributes power to several circuits. Its supports and enclosure keep the conductors in their intended positions.
 
-Use ZLBM3\_BC.stp revision A for the supplied solid assembly in your 3D layout. Match the 1SEP622030R0001\_ZLBM3-3P-BC-Right, BusCouper, Inline configuration named by ABB.
+Use ZLBM3\_BC.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use ZLBM3\_BC.stp revision A for the supplied solid assembly in your 3D layout.
+Use ZLBM3\_BC.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- Match the bar system and named support or connector. Its shape alone does not establish current capacity, temperature rise or short-circuit withstand of the assembled system.
-- ZLBM3\_BC.stp has approximate model bounds of 114.5 × 185.9 × 662 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 1SEP622030R0001\_ZLBM3-3P-BC-Right, BusCouper, Inline reference for?
+- Match ABB 1SEP622030R0001\_ZLBM3-3P-BC-Right, BusCouper, Inline and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: ZLBM3\_BC.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this busbar-system reference for distribution-bar arrangement and support interfaces. Match the bar system and named support or connector. Its shape alone does not establish current capacity, temperature rise or short-circuit withstand of the assembled system.
+### Which original files are supplied for 1SEP622030R0001\_ZLBM3-3P-BC-Right, BusCouper, Inline?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 1SEP622030R0001\_ZLBM3-3P-BC-Right, BusCouper, Inline: ZLBM3\_BC.stp (STEP).
 
-ABB reference 9AKK106930A2160. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A2160&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A2160&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK106930A2160&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use ZLBM3\_BC.stp revision A for the supplied solid assembly in your 3D layout.
+Use ZLBM3\_BC.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB 1SEP622030R0001\_ZLBM3-3P-BC-Right, BusCouper, Inline: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-1sep622030r0001-zlbm3-3p-bc-right-buscouper-inline-8786e9b4e6/bf06ad7fd23138a89cfe?asset=bf06ad7fd23138a89cfe4dcdc93b600dda81cdc9d4e0970d03d8211b2be74c9d&view=thumb&v=76237f03cdc48c55)
+![ABB 1SEP622030R0001\_ZLBM3-3P-BC-Right, BusCouper, Inline: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/29/29b8f3654904261ae656731c3dbe8f63f7e655ad103709245f2b0df2d2b9079a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-1sep622030r0001-zlbm3-3p-bc-right-buscouper-inline-8786e9b4e6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-1sep622030r0001-zlbm3-3p-bc-right-buscouper-inline-8786e9b4e6)
 
 - ZLBM3\_BC.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

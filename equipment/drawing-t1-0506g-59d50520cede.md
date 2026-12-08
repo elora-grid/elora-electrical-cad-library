@@ -26,42 +26,35 @@ The acquired source archive contains Enclosures and Wiring/Wire Duct/T1 Series/T
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A cable support carries and organises cables along a route. Trays, ladders, baskets and wiring ducts suit different cable sizes and locations.
 
-When placing T1-0506G in an electrical equipment layout, import the original file into the project model and establish the installation orientation before positioning adjacent equipment. Keep its mounting interface accessible and verify how the part is installed and removed from the surrounding assembly. Compare the selected item with its complete manufacturer assembly before issuing a fabrication layout.
+wireduct.zip is the original AutomationDirect archive. Open Enclosures and Wiring/Wire Duct/T1 Series/T1-0506G.dwg inside it to insert the supplied editable drawing into your layout.
 
-The acquired source archive contains Enclosures and Wiring/Wire Duct/T1 Series/T1-0506G.dwg, a 100,384-byte DWG native file. Its file signature and SHA-256 were checked against the held original. Native non-text geometry was also compared to identify repeated mechanical outlines. The mechanical file does not establish the electrical rating or suitability of the complete assembly. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+wireduct.zip is the original AutomationDirect archive. Open Enclosures and Wiring/Wire Duct/T1 Series/T1-0506G.dwg inside it to insert the supplied editable drawing into your layout. wireduct.zip is the original AutomationDirect archive. Open Enclosures and Wiring/Wire Duct/T1 Series/T1-0506G-1.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that T1-0506G is the intended drawing identity for the selected wiring route component.
-- Check native drawing units and import scale before taking any dimensions.
-- Keep its mounting interface accessible and verify how the part is installed and removed from the surrounding assembly.
-- Check the complete assembly and its current installation instructions, including any omitted hardware.
-- Retain the manufacturer drawing revision and the source archive identity with the project record.
+- Match AutomationDirect T1-0506G wiring route component drawing and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the T1-0506G file identify?
+### Which original files are supplied for T1-0506G wiring route component drawing?
 
-It identifies the named wiring route component drawing in the official Wire Duct archive. Its native member path and checksum are recorded below; this is stronger evidence than a search result or an inferred catalogue number.
+2 inspected originals for AutomationDirect T1-0506G wiring route component drawing: wireduct.zip (ZIP); wireduct.zip (ZIP).
 
-### Does this drawing include the complete installation?
+### Where did these AutomationDirect files come from?
 
-The mechanical file does not establish the electrical rating or suitability of the complete assembly. Coordinate adjacent components, wiring and required working space separately.
-
-### Which file should I use?
-
-Download the official original archive and select the recorded native member. Follow publisher access terms; this page does not replace the current manufacturer drawing or grant redistribution rights.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The acquired source archive contains Enclosures and Wiring/Wire Duct/T1 Series/T1-0506G.dwg, a 100,384-byte DWG native file. Its file signature and SHA-256 were checked against the held original. Native non-text geometry was also compared to identify repeated mechanical outlines. The mechanical file does not establish the electrical rating or suitability of the complete assembly. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+wireduct.zip is the original AutomationDirect archive. Open Enclosures and Wiring/Wire Duct/T1 Series/T1-0506G.dwg inside it to insert the supplied editable drawing into your layout. wireduct.zip is the original AutomationDirect archive. Open Enclosures and Wiring/Wire Duct/T1 Series/T1-0506G-1.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -79,31 +72,13 @@ The acquired source archive contains Enclosures and Wiring/Wire Duct/T1 Series/T
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Enclosures and Wiring/Wire Duct/T1 Series/T1-0506G.dwg
-
-- Format: DWG
-- Original bytes: 100384
-- Original SHA-256: 40cf310172ea75a74de39b2340633861149ed945fe098c7f1736bba08b457191
-- Containing archive SHA-256: b8c7cf9f74ad957337812fc4939962a8e2a3b5cba7eddce13ea1c0b6c9c9eab3
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/wireduct.zip)
-
-### Enclosures and Wiring/Wire Duct/T1 Series/T1-0506G-1.dwg
-
-- Format: DWG
-- Original bytes: 5597416
-- Original SHA-256: c681d3f8f13a9cef8c0cf226d64c39f28290c5f0fb8b943097297b02aa6d2d0b
-- Containing archive SHA-256: b8c7cf9f74ad957337812fc4939962a8e2a3b5cba7eddce13ea1c0b6c9c9eab3
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/wireduct.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-t1-0506g-59d50520cede)
 
 - wireduct.zip: public (official\_source); delivered format ZIP, contained formats DWG.
 - wireduct.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

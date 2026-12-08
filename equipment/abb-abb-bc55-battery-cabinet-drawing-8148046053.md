@@ -30,40 +30,44 @@ Manufacturer reference 9AKK108471A9209 identifies this enclosure or mounting-har
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK108471A9209 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A9209&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A9209&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the ABB BC55 Battery Cabinet Drawing reference
+## What the equipment does
 
-ABB ABB BC55 Battery Cabinet Drawing: enclosure or mounting-hardware reference for panel construction and mounting. Manufacturer reference 9AKK108471A9209.
+A battery cabinet, rack or container supports and houses battery equipment. The battery cells store energy; the housing provides the selected physical arrangement and access.
 
-Use 9AKK108471A9209.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 9AKK108471A9209.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 9AKK108471A9209.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 9AKK108471A9209.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check whether dimensions describe the outer enclosure, mounting plate or cutout. These are separate interfaces and should not be substituted for one another.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the ABB BC55 Battery Cabinet Drawing reference for?
+- Match ABB ABB BC55 Battery Cabinet Drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK108471A9209.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this enclosure or mounting-hardware reference for panel construction and mounting. Check whether dimensions describe the outer enclosure, mounting plate or cutout. These are separate interfaces and should not be substituted for one another.
+### Which original files are supplied for ABB BC55 Battery Cabinet Drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB ABB BC55 Battery Cabinet Drawing: 9AKK108471A9209.pdf (PDF).
 
-ABB reference 9AKK108471A9209. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A9209&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A9209&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A9209&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK108471A9209.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 9AKK108471A9209.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB ABB BC55 Battery Cabinet Drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-abb-bc55-battery-cabinet-drawing-8148046053/a0dc2cb6edc53f9b53c0?asset=bc3a012962b6f3312643d59b0e33373101a6ba1b6dbfb4aa2eee2bfcfc03ac8a)
+![ABB ABB BC55 Battery Cabinet Drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/99/9924fe44c4cc62752a942c0bff691f23789dcab4e642e71ec4014e2b823e00f3.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-abb-bc55-battery-cabinet-drawing-8148046053). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-abb-bc55-battery-cabinet-drawing-8148046053)
 
 - 9AKK108471A9209.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

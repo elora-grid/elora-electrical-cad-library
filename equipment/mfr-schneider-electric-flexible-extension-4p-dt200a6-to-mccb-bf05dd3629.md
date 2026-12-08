@@ -32,7 +32,7 @@ Use the manufacturer configuration named Flexible extension 4P DT200A6 to MCCB.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use LAD91154111\_2D-front.dxf (revision 1.0) to insert the supplied editable dra
 
 ## Preview
 
-![Schneider Electric Flexible extension 4P DT200A6 to MCCB: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-flexible-extension-4p-dt200a6-to-mccb-bf05dd3629/se-110305ef18c28bad48a1?asset=200a930cb74d4e513097f1bee2d6adb4d554e7e80a0623c9c0bf43d45aa3a167&view=thumb&v=f182d6a2d9cd32f0)
+![Schneider Electric Flexible extension 4P DT200A6 to MCCB: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/68/6850b7960785f0d071acf5af3b5e88abe0176a6c20103dfd2508c2318438970a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-flexible-extension-4p-dt200a6-to-mccb-bf05dd3629). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LAD91154111\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - LAD91154111\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

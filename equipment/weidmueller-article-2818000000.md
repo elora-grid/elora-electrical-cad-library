@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+2818000000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2818000000\_back.DXF, 2818000000\_bottom.DXF, 2818000000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to A3T 1.5 PE — Ground terminal block / PE terminal, 1.5 mm², 500 V, Number of connections: 6, Number of levels: 3, Green/yellow, orange before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2818000000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2818000000\_back.DXF, 2818000000\_bottom.DXF, 2818000000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to A3T 1.5 PE — Ground terminal block / PE terminal, 1.5 mm², 500 V, Number of connections: 6, Number of levels: 3, Green/yellow, orange before placing it. Use 2818000000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2818000000.stp. 2818000000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2818000000\_back.DWG, 2818000000\_bottom.DWG, 2818000000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to A3T 1.5 PE — Ground terminal block / PE terminal, 1.5 mm², 500 V, Number of connections: 6, Number of levels: 3, Green/yellow, orange before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2818000000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for A3T 1.5 PE — Ground terminal block / PE terminal, 1.5 mm², 500 V, Number of connections: 6, Number of levels: 3, Green/yellow, orange?
+
+3 inspected originals for Weidmüller A3T 1.5 PE — Ground terminal block / PE terminal, 1.5 mm², 500 V, Number of connections: 6, Number of levels: 3, Green/yellow, orange: 2818000000\_DXF.zip (ZIP); 2818000000.stp (STEP); 2818000000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/a3t-1-5-pe/p/2818000000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/a3t-1-5-pe/p/2818000000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2818000000. The files above belong to Weidmüller's A3T 1.5 PE — Ground terminal block / PE terminal, 1.5 mm², 500 V, Number of connections: 6, Number of levels: 3, Green/yellow, orange resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2818000000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2818000000\_back.DXF, 2818000000\_bottom.DXF, 2818000000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to A3T 1.5 PE — Ground terminal block / PE terminal, 1.5 mm², 500 V, Number of connections: 6, Number of levels: 3, Green/yellow, orange before placing it. Use 2818000000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2818000000.stp. 2818000000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2818000000\_back.DWG, 2818000000\_bottom.DWG, 2818000000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to A3T 1.5 PE — Ground terminal block / PE terminal, 1.5 mm², 500 V, Number of connections: 6, Number of levels: 3, Green/yellow, orange before placing it.
 
 ## Preview
 
-![Weidmüller A3T 1.5 PE — Ground terminal block / PE terminal, 1.5 mm², 500 V, Number of connections: 6, Number of levels: 3, Green/yellow, orange: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2818000000/native-d1f98480e4bc018cf7dca5c6-zip?asset=16d156f1bb7e8e3a4a37d3a19803f0265d77b148cea7d4760dda073ae56f79d7)
+![Weidmüller A3T 1.5 PE — Ground terminal block / PE terminal, 1.5 mm², 500 V, Number of connections: 6, Number of levels: 3, Green/yellow, orange: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a1/a19466b3994b6d69194280ee10acecb2361d1b4a37c62f729a7b49027190279a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2818000000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2818000000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2818000000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2818000000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

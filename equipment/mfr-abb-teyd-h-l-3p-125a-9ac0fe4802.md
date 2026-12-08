@@ -33,7 +33,7 @@ TEYD/H/L 3-pole 125A breaker CAD model
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -77,7 +77,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB TEYD-H-L 3P 125A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-teyd-h-l-3p-125a-9ac0fe4802/abb-23b01571fa2479666e09?asset=6ce0749be998a39903ea30227181f21b1c2d8ca00fc77e7e429745fa840bc599&view=thumb&v=0cc3e6b13b7bb9bf)
+![ABB TEYD-H-L 3P 125A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f4/f44ea4fb1cce36655385bc52e81bc25d30e1b35144f63e90bf9c780e319dd52c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-teyd-h-l-3p-125a-9ac0fe4802). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-teyd-h-l-3p-125a-9ac0fe4802)
 
 - 1SQC173165D0201.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

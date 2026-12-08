@@ -31,7 +31,7 @@ The unit note on 9AKK108471A5601.pdf, page 1, states inches. Use that unit setti
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,34 +39,37 @@ The unit note on 9AKK108471A5601.pdf, page 1, states inches. Use that unit setti
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5601&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Drawing units (9AKK108471A5601.pdf, page 1): inches ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5601&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the 9T03C0005 Drawing reference
+## What the equipment does
 
-ABB 9T03C0005 Drawing: substation-equipment reference for substation equipment arrangement. Manufacturer reference 9AKK108471A5601.
+A source, load or station reference represents a part of the overall power system. It shows where power comes from, where it goes or which installation a connection belongs to.
 
-Use 9AKK108471A5601.pdf revision B to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 9AKK108471A5601.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 9AKK108471A5601.pdf revision B to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 9AKK108471A5601.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- The unit note on 9AKK108471A5601.pdf, page 1, states inches. Use that unit setting when inserting or scaling the source.
-- Check the named apparatus and its fixing interfaces. A component outline does not establish project-specific electrical clearances or the complete substation arrangement.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 9T03C0005 Drawing reference for?
+- Match ABB 9T03C0005 Drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK108471A5601.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this substation-equipment reference for substation equipment arrangement. The unit note on 9AKK108471A5601.pdf, page 1, states inches. Use that unit setting when inserting or scaling the source.
+### Which original files are supplied for 9T03C0005 Drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 9T03C0005 Drawing: 9AKK108471A5601.pdf (PDF).
 
-ABB reference 9AKK108471A5601. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5601&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5601&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5601&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 9AKK108471A5601.pdf revision B to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 9AKK108471A5601.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 9T03C0005 Drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-9t03c0005-drawing-be3538aed4/fde1d92e51fc36af79ad?asset=88e7669eee42a4092c2c99e30f1563b0e0f19b1342c2bfbe5b3fa10734102694)
+![ABB 9T03C0005 Drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c6/c6763362baa992f507d45ca392e274377b4d201983f50042158ac5b87ee978b3.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-9t03c0005-drawing-be3538aed4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-9t03c0005-drawing-be3538aed4)
 
 - 9AKK108471A5601.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

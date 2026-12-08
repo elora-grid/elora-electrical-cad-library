@@ -32,7 +32,7 @@ OT600U12C, OT600U12CP, transfer switch, transfer switches
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use OT600U12C.IGS.igs (revision A) to place the original solid geometry in your 
 
 ## Preview
 
-![ABB OT600U12C: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-ot600u12c-a824d01fb0/abb-c857b52ce50cd56ff81e?asset=1d5774051e827a4dd75225e53841d45f835c568ac656b5517275e93373233ba5&view=thumb&v=9f9baefea850e170)
+![ABB OT600U12C: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9a/9aac9811d52a9bed36f06a1e7130cbda87069e1ca2de9af53bd23444a00eaa40.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot600u12c-a824d01fb0). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-ot600u12c-a824d01fb0)
 
 - OT600U12C.IGS.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

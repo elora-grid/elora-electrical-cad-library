@@ -30,41 +30,44 @@ The supplied configuration is “OTDC250...400U20S”. Keep those frame, mountin
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: OTDC400U20S.IGS ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTDC400U20S.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTDC400U20S.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OTDC250...400U20S reference
+## What the equipment does
 
-ABB OTDC250...400U20S: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OTDC400U20S.IGS.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-OTDC400U20S.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OTDC400U20S.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-OTDC400U20S.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OTDC400U20S.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OTDC250...400U20S”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OTDC250...400U20S reference for?
+- Match ABB OTDC250...400U20S and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OTDC400U20S.igs — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OTDC250...400U20S”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OTDC250...400U20S?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OTDC250...400U20S: OTDC400U20S.igs (IGS).
 
-ABB reference OTDC400U20S.IGS. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OTDC400U20S.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OTDC400U20S.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OTDC400U20S.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-OTDC400U20S.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OTDC400U20S.igs (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OTDC250...400U20S: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-otdc250-400u20s-igs-file-b083bd668b/47326251cd1191bad9cc?asset=47326251cd1191bad9ccb3b9abaec6c287c4b9205034d12e3eef3ee6290d16f5&view=thumb&v=764126511a1a806a)
+![ABB OTDC250...400U20S: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3e/3e5b47cc43cfeb1182ae80b12dbb2ecf6c95abc16afc162a843a8fe2fa714f4b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-otdc250-400u20s-igs-file-b083bd668b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-otdc250-400u20s-igs-file-b083bd668b)
 
 - OTDC400U20S.igs: public (public\_original); delivered format IGS, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

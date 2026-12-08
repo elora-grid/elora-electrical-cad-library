@@ -30,37 +30,40 @@ The supplied configuration is “M3BP112 2-12 (B-gen) MB 2,MC 2,MB 4,MB 6,M 8,MB
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: D
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 3GZF500011-62 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500011-62&LanguageCode=en&DocumentPartId=M3BP&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500011-62&LanguageCode=en&DocumentPartId=M3BP&Action=Launch&DocumentRevisionId=D))
 
-## Using the M3BP112 2-12 (B-gen) MB 2,MC 2,MB 4,MB 6,M 8,MB 8;(K-gen) MG 2,MG 4,MH 6,MC 8;(L-gen) ME 2,ME 4,MJ 6,MF 8;(M-gen) MB 2,MB 4,MB 6;IMB35/IM2001;IMV35/IM2031;TOP NA reference
+## What the equipment does
 
-ABB M3BP112 2-12 (B-gen) MB 2,MC 2,MB 4,MB 6,M 8,MB 8;(K-gen) MG 2,MG 4,MH 6,MC 8;(L-gen) ME 2,ME 4,MJ 6,MF 8;(M-gen) MB 2,MB 4,MB 6;IMB35/IM2001;IMV35/IM2031;TOP NA: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 3GZF500011-62.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 3GZF500011-62.pdf revision D to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 3GZF500011-62.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 3GZF500011-62.pdf revision D to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 3GZF500011-62.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “M3BP112 2-12 (B-gen) MB 2,MC 2,MB 4,MB 6,M 8,MB 8;(K-gen) MG 2,MG 4,MH 6,MC 8;(L-gen) ME 2,ME 4,MJ 6,MF 8;(M-gen) MB 2,MB 4,MB 6;IMB35/IM2001;IMV35/IM2031;TOP NA”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the M3BP112 2-12 (B-gen) MB 2,MC 2,MB 4,MB 6,M 8,MB 8;(K-gen) MG 2,MG 4,MH 6,MC 8;(L-gen) ME 2,ME 4,MJ 6,MF 8;(M-gen) MB 2,MB 4,MB 6;IMB35/IM2001;IMV35/IM2031;TOP NA reference for?
+- Match ABB M3BP112 2-12 (B-gen) MB 2,MC 2,MB 4,MB 6,M 8,MB 8;(K-gen) MG 2,MG 4,MH 6,MC 8;(L-gen) ME 2,ME 4,MJ 6,MF 8;(M-gen) MB 2,MB 4,MB 6;IMB35/IM2001;IMV35/IM2031;TOP NA and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 3GZF500011-62.pdf — D. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “M3BP112 2-12 (B-gen) MB 2,MC 2,MB 4,MB 6,M 8,MB 8;(K-gen) MG 2,MG 4,MH 6,MC 8;(L-gen) ME 2,ME 4,MJ 6,MF 8;(M-gen) MB 2,MB 4,MB 6;IMB35/IM2001;IMV35/IM2031;TOP NA”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for M3BP112 2-12 (B-gen) MB 2,MC 2,MB 4,MB 6,M 8,MB 8;(K-gen) MG 2,MG 4,MH 6,MC 8;(L-gen) ME 2,ME 4,MJ 6,MF 8;(M-gen) MB 2,MB 4,MB 6;IMB35/IM2001;IMV35/IM2031;TOP NA?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB M3BP112 2-12 (B-gen) MB 2,MC 2,MB 4,MB 6,M 8,MB 8;(K-gen) MG 2,MG 4,MH 6,MC 8;(L-gen) ME 2,ME 4,MJ 6,MF 8;(M-gen) MB 2,MB 4,MB 6;IMB35/IM2001;IMV35/IM2031;TOP NA: 3GZF500011-62.pdf (PDF).
 
-ABB reference 3GZF500011-62. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500011-62&LanguageCode=en&DocumentPartId=M3BP&Action=Launch&DocumentRevisionId=D)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=3GZF500011-62&LanguageCode=en&DocumentPartId=M3BP&Action=Launch&DocumentRevisionId=D. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500011-62&LanguageCode=en&DocumentPartId=M3BP&Action=Launch&DocumentRevisionId=D)
 
 ## Choosing a file
 
-Use 3GZF500011-62.pdf revision D to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 3GZF500011-62.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -75,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-m3bp112-2-12-b-gen-mb-2-mc-2-mb-4-mb-6-m-8-mb-8-k-gen-mg-2-mg-4-mh-6-mc-8-l-gen-me-2-me-4-m-65052b2282)
 
 - 3GZF500011-62.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

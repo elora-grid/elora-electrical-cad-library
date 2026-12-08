@@ -32,7 +32,7 @@ Use the manufacturer configuration named Main & Emergency stop switch-disconnect
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use MCADPD0005318\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Main & Emergency stop switch-disconnector Mini-VARIO VCCDN12 or Mini-VARIO VCCDN20, 3 poles, 12A to 20A, 60x60: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-main-emergency-stop-switch-disconnector-mini-vario-vccdn12-or-mini-vario-vccdn20-3-pol-a308b7278c/se-0319a557ccfae9e8c9d3?asset=041be90b3c95f1aa4309e0fd9a33536ab563fdf885c901b47eb4ab90d405e9db&view=thumb&v=fc43d7df6b72f6f4)
+![Schneider Electric Main & Emergency stop switch-disconnector Mini-VARIO VCCDN12 or Mini-VARIO VCCDN20, 3 poles, 12A to 20A, 60x60: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/66/66299b09ab834db4b14a15851a6b86df74e026ca5e48e698793691541aa092bc.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-main-emergency-stop-switch-disconnector-mini-vario-vccdn12-or-mini-vario-vccdn20-3-pol-a308b7278c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0005318\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0005318\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

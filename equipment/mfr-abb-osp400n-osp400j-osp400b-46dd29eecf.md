@@ -32,7 +32,7 @@ stp-file, OSP400, OSP400N, OSP400J, OSP400B, 1SCA151737R1001, 1SCA022770R3140, 1
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: C
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use OSP400\_.STP.stp (revision C) to place the original solid geometry in your 3
 
 ## Preview
 
-![ABB OSP400N, OSP400J, OSP400B: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-osp400n-osp400j-osp400b-46dd29eecf/abb-c6e2449fcdbd4cfc71bd?asset=a63b62c538a8c559aa6b92240ba07aa31632d9d247c23f896d2b33b7a43f6130&view=thumb&v=e6cb2ffe3b35f59b)
+![ABB OSP400N, OSP400J, OSP400B: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/df/df0e6889cb4f306b052b2cf1ed253a2da1a7e014e70163c159790201f452aaef.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-osp400n-osp400j-osp400b-46dd29eecf). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-osp400n-osp400j-osp400b-46dd29eecf)
 
 - OSP400\_.STP.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

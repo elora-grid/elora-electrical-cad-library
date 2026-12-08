@@ -26,42 +26,35 @@ The acquired source archive contains Other PLC Products/Konnect-It/KN-MA-2.dwg, 
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-For example, in a field-terminal row where circuit identifiers must remain readable, use the KN-MA-2 reference to coordinate holder attachment, label visibility and adjacent terminal access. Show the neighbouring equipment and the connection route so the installer can understand the intended arrangement.
+konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-MA-2.dwg inside it to insert the supplied editable drawing into your layout.
 
-The acquired source archive contains Other PLC Products/Konnect-It/KN-MA-2.dwg, a 146,772-byte DWG native file. Its file signature and SHA-256 were checked against the held original. Native non-text geometry was also compared to identify repeated mechanical outlines. The label holder does not carry out the terminal connection or establish conductor ratings. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-MA-2.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that KN-MA-2 is the intended drawing identity for the selected terminal label holder.
-- Check native drawing units and import scale before taking any dimensions.
-- Keep the label visible and accessible after wiring and check its attachment against the actual supporting part.
-- Check the complete assembly and its current installation instructions, including any omitted hardware.
-- Retain the manufacturer drawing revision and the source archive identity with the project record.
+- Match AutomationDirect KN-MA-2 terminal label holder and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the KN-MA-2 file identify?
+### Which original files are supplied for KN-MA-2 terminal label holder?
 
-It identifies the named terminal label holder drawing in the official Konnect-It DIN-Rail Terminal Blocks archive. Its native member path and checksum are recorded below; this is stronger evidence than a search result or an inferred catalogue number.
+1 inspected original for AutomationDirect KN-MA-2 terminal label holder: konnect.zip (ZIP).
 
-### Does this drawing include the complete installation?
+### Where did these AutomationDirect files come from?
 
-The label holder does not carry out the terminal connection or establish conductor ratings. Coordinate adjacent components, wiring and required working space separately.
-
-### Which file should I use?
-
-Download the official original archive and select the recorded native member. Follow publisher access terms; this page does not replace the current manufacturer drawing or grant redistribution rights.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The acquired source archive contains Other PLC Products/Konnect-It/KN-MA-2.dwg, a 146,772-byte DWG native file. Its file signature and SHA-256 were checked against the held original. Native non-text geometry was also compared to identify repeated mechanical outlines. The label holder does not carry out the terminal connection or establish conductor ratings. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-MA-2.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -79,22 +72,12 @@ The acquired source archive contains Other PLC Products/Konnect-It/KN-MA-2.dwg, 
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Other PLC Products/Konnect-It/KN-MA-2.dwg
-
-- Format: DWG
-- Original bytes: 146772
-- Original SHA-256: bdfebac57b95b8469ead6f175a210bc1c575e891eb5349ffc2d4fe906f616e25
-- Containing archive SHA-256: 5d4b2ce688541e422ba6f79b2def8dd7d6603e987a719b415641264c0275dc11
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-kn-ma-2-372e5480225a)
 
 - konnect.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

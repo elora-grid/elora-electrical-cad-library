@@ -29,40 +29,39 @@ Original DXF drawing for (T)AL/AL9 to (T)AL/AL16 contactors, (T)NL..E contactor 
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An auxiliary contact reports a device's state or provides a related control connection. It is separate from the main power contacts.
 
-When coordinating (T)AL/AL9 to (T)AL/AL16 contactors, (T)NL..E contactor relays with CA5 4-pole auxiliary contact block in substations, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use FPTE307873.dxf (revision -) to insert the supplied editable drawing into your layout.
 
-Use FPTE307873.dxf for (T)AL/AL9 to (T)AL/AL16 contactors, (T)NL..E contactor relays with CA5 4-pole auxiliary contact block. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document FPTE307873.DXF revision - when checking a replacement.
+Use FPTE307873.dxf (revision -) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “(T)AL/AL9 to (T)AL/AL16 contactors, (T)NL..E contactor relays with CA5 4-pole auxiliary contact block”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document FPTE307873.DXF, revision -, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in FPTE307873.dxf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB (T)AL/AL9 to (T)AL/AL16 contactors, (T)NL..E contactor relays with CA5 4-pole auxiliary contact block and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: FPTE307873.dxf — -. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies (T)AL/AL9 to (T)AL/AL16 contactors, (T)NL..E contactor relays with CA5 4-pole auxiliary contact block?
+### Which original files are supplied for (T)AL/AL9 to (T)AL/AL16 contactors, (T)NL..E contactor relays with CA5 4-pole auxiliary contact block?
 
-The acquired file is FPTE307873.dxf, document FPTE307873.DXF, revision -. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB (T)AL/AL9 to (T)AL/AL16 contactors, (T)NL..E contactor relays with CA5 4-pole auxiliary contact block: FPTE307873.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for (T)AL/AL9 to (T)AL/AL16 contactors, (T)NL..E contactor relays with CA5 4-pole auxiliary contact block and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=FPTE307873.DXF&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307873.DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use FPTE307873.dxf for (T)AL/AL9 to (T)AL/AL16 contactors, (T)NL..E contactor relays with CA5 4-pole auxiliary contact block. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document FPTE307873.DXF revision - when checking a replacement.
+Use FPTE307873.dxf (revision -) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB (T)AL/AL9 to (T)AL/AL16 contactors, (T)NL..E contactor relays with CA5 4-pole auxiliary contact block: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-t-al-al9-to-t-al-al16-contactors-t-nl-e-contactor-relays-with-ca5-4-pole-auxiliary-co-26001044/original?asset=f76d9ce747c586b9074e0cf864947ee09b8059a31596feba622fa7877fab6bca)
+![ABB (T)AL/AL9 to (T)AL/AL16 contactors, (T)NL..E contactor relays with CA5 4-pole auxiliary contact block: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/65/651438c6eb7382a530660c5d023e669c23d4c2b985ee9c91fb6975c649094f1c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-t-al-al9-to-t-al-al16-contactors-t-nl-e-contactor-relays-with-ca5-4-pole-auxiliary-co-26001044). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-t-al-al9-to-t-al-al16-contactors-t-nl-e-contactor-relays-with-ca5-4-pole-auxiliary-co-26001044)
 
 - FPTE307873.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

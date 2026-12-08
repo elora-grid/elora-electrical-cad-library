@@ -29,41 +29,39 @@ Original PDF drawing for E4.3 WITHDRAWABLE TERMINALS HR-VR 2500A UL; ABB documen
 - Available previews: 1 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating E4.3 WITHDRAWABLE TERMINALS HR-VR 2500A UL in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 1SDH002310A1302\_PDF.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SDH002310A1302\_PDF.pdf for E4.3 WITHDRAWABLE TERMINALS HR-VR 2500A UL. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SDH002310A1302 revision C when checking a replacement.
+Use 1SDH002310A1302\_PDF.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “E4.3 WITHDRAWABLE TERMINALS HR-VR 2500A UL”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH002310A1302, revision C, to check the mounting and connection details before placing this item in the assembly.
-- This is the withdrawable arrangement named in the source. Coordinate the cradle and the space needed to withdraw the device; the model envelope does not include that movement.
-- Read the actual dimensions and notes in 1SDH002310A1302\_PDF.pdf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB E4.3 WITHDRAWABLE TERMINALS HR-VR 2500A UL and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH002310A1302\_PDF.pdf — C. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies E4.3 WITHDRAWABLE TERMINALS HR-VR 2500A UL?
+### Which original files are supplied for E4.3 WITHDRAWABLE TERMINALS HR-VR 2500A UL?
 
-The acquired file is 1SDH002310A1302\_PDF.pdf, document 1SDH002310A1302, revision C. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB E4.3 WITHDRAWABLE TERMINALS HR-VR 2500A UL: 1SDH002310A1302\_PDF.pdf (PDF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for E4.3 WITHDRAWABLE TERMINALS HR-VR 2500A UL and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1302&LanguageCode=en&DocumentPartId=PDF&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1302&LanguageCode=en&DocumentPartId=PDF&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 1SDH002310A1302\_PDF.pdf for E4.3 WITHDRAWABLE TERMINALS HR-VR 2500A UL. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SDH002310A1302 revision C when checking a replacement.
+Use 1SDH002310A1302\_PDF.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB E4.3 WITHDRAWABLE TERMINALS HR-VR 2500A UL: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-e4-3-withdrawable-terminals-hr-vr-2500a-ul-b82cb2b3/original?asset=9b3f9e4216b93eceb86dfa7ff5626431ad6daf611e1c9fe4dd4331fe36289003)
+![ABB E4.3 WITHDRAWABLE TERMINALS HR-VR 2500A UL: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d6/d65b4bb232ce23f3822d07502ec8ed3012d11dd6a682032d37878f46058ebb91.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e4-3-withdrawable-terminals-hr-vr-2500a-ul-b82cb2b3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-e4-3-withdrawable-terminals-hr-vr-2500a-ul-b82cb2b3)
 
 - 1SDH002310A1302\_PDF.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

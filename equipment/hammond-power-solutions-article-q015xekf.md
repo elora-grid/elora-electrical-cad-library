@@ -35,7 +35,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -52,23 +52,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A transformer transfers electrical energy between coils of wire, commonly to change an AC supply from one voltage to another.
 
-In a microgrid substation, a transformer can connect a lower-voltage generator or inverter system to a higher-voltage distribution network.
+Use HPS Type 3R Enclosure Dimensional Drawings, NQ7 to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use HPS Type 3R Enclosure Dimensional Drawings, NQ7 to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Hammond Power Solutions Q015XEKF and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for HPS Titan Q015XEKF?
+
+1 inspected original for Hammond Power Solutions HPS Titan Q015XEKF: HPS Type 3R Enclosure Dimensional Drawings, NQ7 (PDF).
+
+### Where did these Hammond Power Solutions files come from?
+
+Hammond Power Solutions supplied the original files through https://americas.hammondpowersolutions.com/products/low-voltage-distribution/encapsulated-transformer-for-harsh-environments-1ph-3ph-legacy. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Hammond Power Solutions official source](https://americas.hammondpowersolutions.com/products/low-voltage-distribution/encapsulated-transformer-for-harsh-environments-1ph-3ph-legacy)
 
 ## Choosing a file
 
-Start with Q015XEKF. The files above belong to Hammond Power Solutions's HPS Titan Q015XEKF resource; match any model or option suffix in the filename to your selected unit.
-Available here: PDF. The original filename is HPS Type 3R Enclosure Dimensional Drawings, NQ7.
+Use HPS Type 3R Enclosure Dimensional Drawings, NQ7 to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![Hammond Power Solutions HPS Titan Q015XEKF: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/hammond-power-solutions-article-q015xekf/native-c1ab7fdcf7ef0bc5b9ef2945-pdf?asset=c1ab7fdcf7ef0bc5b9ef294560a0e5edc3a24f8f579bb07ba76225bab9959cba-0eb236e50de35c59)
+![Hammond Power Solutions HPS Titan Q015XEKF: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8b/8b3fae5f0c559e7ce7864523400cfb8d6134aeb207fda411544466e6c58ca4e1.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-q015xekf). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/hammond-power-solutions-article-q015xekf)
 
 - HPS Type 3R Enclosure Dimensional Drawings, NQ7: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -29,7 +29,7 @@ Compare equipment envelope, bay arrangement, cable entry, installation clearance
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-16
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -41,32 +41,29 @@ Compare equipment envelope, bay arrangement, cable entry, installation clearance
 
 Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-For Ormazabal cpg.0 lite, use this source to coordinate the selected assembly with the switchroom floor plan. Choose the exact model before transferring dimensions into the project layout.
+Use BIM-Ormazabal-cpg.0\_lite\_v2024-.zip to open the manufacturer package and select its exact named drawing.
 
-Ormazabal cpg.0 lite BIM models: check overall lineup and bay arrangement; cable entry and termination positions; access and maintenance clearances. This page lists 1 original archive route(s). Check the recorded member names to select the matching equipment and revision.
+Use BIM-Ormazabal-cpg.0\_lite\_v2024-.zip to open the manufacturer package and select its exact named drawing. BIM-Ormazabal-cpg.0\_lite\_v2024-.zip is the original Ormazabal archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to Ormazabal cpg.0 lite BIM models before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Identify the exact Ormazabal family, model and revision.
-- Check overall lineup and bay arrangement against the selected original.
-- Check cable entry and termination positions against the selected original.
-- Check access and maintenance clearances against the selected original.
-- Confirm dimensional units, regional version and manufacturer installation requirements.
+- Match Ormazabal Ormazabal cpg.0 lite BIM models and the exact source filename shown above.
+- The source was checked on 2026-11-16. Use Documentation & sources to check for a newer issue.
 
-### What is verified on this page?
+### Which original files are supplied for Ormazabal cpg.0 lite BIM models?
 
-Ormazabal is the recorded source. This page lists 1 original archive route(s). Check the recorded member names to select the matching equipment and revision.
+2 inspected originals for Ormazabal Ormazabal cpg.0 lite BIM models: BIM-Ormazabal-cpg.0\_lite\_v2024-.zip (Revit family / PDF archive); BIM-Ormazabal-cpg.0\_lite\_v2024-.zip (ZIP).
 
-### Does this cover every manufacturer model?
+### Where did these Ormazabal files come from?
 
-No. This entry identifies a specific source collection, family or project route. It does not establish full SKU, configuration or regional coverage.
+Ormazabal supplied the original files through https://www.ormazabal.com/en-gb/bim/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Ormazabal official source](https://www.ormazabal.com/en-gb/bim/)
 
 ## Choosing a file
 
-Ormazabal cpg.0 lite BIM models: check overall lineup and bay arrangement; cable entry and termination positions; access and maintenance clearances. This page lists 1 original archive route(s). Check the recorded member names to select the matching equipment and revision.
+Use BIM-Ormazabal-cpg.0\_lite\_v2024-.zip to open the manufacturer package and select its exact named drawing. BIM-Ormazabal-cpg.0\_lite\_v2024-.zip is the original Ormazabal archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to Ormazabal cpg.0 lite BIM models before placing it.
 
 ## Equipment references and drawing guides
 
@@ -83,7 +80,7 @@ Related GA references provide equipment context; a related category does not est
 
 - BIM-Ormazabal-cpg.0\_lite\_v2024-.zip: public (official\_source); delivered format ZIP, contained formats PDF, RFA.
 - BIM-Ormazabal-cpg.0\_lite\_v2024-.zip: public (public\_original); delivered format ZIP, contained formats RFA.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

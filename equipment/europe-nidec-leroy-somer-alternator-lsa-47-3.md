@@ -27,25 +27,35 @@ Confirm exact catalogue number, dimensional units, accessories, clearances, volt
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A generator turns mechanical movement into electrical power. An engine-driven generating set combines the engine, alternator and supporting equipment.
 
-In a microgrid, a generator can supply loads when solar output and available battery energy are insufficient.
+Use LSA473-8-020.dxf to insert the supplied editable drawing into your layout.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use LSA473-8-020.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-019.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-018.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-017.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-016A.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-015B.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-014A.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-013A.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-012A.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-011B.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-010A.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-009A.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-008A.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-007B.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-006A.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-005A.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-004B.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-003B.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-002A.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-001A.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Nidec Leroy-Somer Leroy-Somer LSA 47.3 and the exact source filename shown above.
+- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for Leroy-Somer LSA 47.3?
+
+20 inspected originals for Nidec Leroy-Somer Leroy-Somer LSA 47.3: LSA473-8-020.dxf (DXF); LSA473-8-019.dxf (DXF); LSA473-8-018.dxf (DXF); LSA473-8-017.dxf (DXF); LSA473-8-016A.dxf (DXF); LSA473-8-015B.dxf (DXF); LSA473-8-014A.dxf (DXF); LSA473-8-013A.dxf (DXF); LSA473-8-012A.dxf (DXF); LSA473-8-011B.dxf (DXF); LSA473-8-010A.dxf (DXF); LSA473-8-009A.dxf (DXF); LSA473-8-008A.dxf (DXF); LSA473-8-007B.dxf (DXF); LSA473-8-006A.dxf (DXF); LSA473-8-005A.dxf (DXF); LSA473-8-004B.dxf (DXF); LSA473-8-003B.dxf (DXF); LSA473-8-002A.dxf (DXF); LSA473-8-001A.dxf (DXF).
+
+### Where did these Nidec Leroy-Somer files come from?
+
+Nidec Leroy-Somer supplied the original files through https://moen.nidec.com/fr-FR/power/Products/industrial/lsa/leroy-somer-alternator-lsa-47-3. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Nidec Leroy-Somer official source](https://moen.nidec.com/fr-FR/power/Products/industrial/lsa/leroy-somer-alternator-lsa-47-3)
 
 ## Choosing a file
 
-This is Nidec Leroy-Somer's Leroy-Somer LSA 47.3 collection. Select the model or accessory named in each file, rather than choosing solely by format.
-Available here: DXF. The individual filenames above distinguish the supplied variants.
+Use LSA473-8-020.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-019.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-018.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-017.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-016A.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-015B.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-014A.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-013A.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-012A.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-011B.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-010A.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-009A.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-008A.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-007B.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-006A.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-005A.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-004B.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-003B.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-002A.dxf to insert the supplied editable drawing into your layout. Use LSA473-8-001A.dxf to insert the supplied editable drawing into your layout.
 
 ## Equipment references and drawing guides
 
@@ -79,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 - LSA473-8-003B.dxf: public (official\_source); delivered format DXF, contained formats DXF.
 - LSA473-8-002A.dxf: public (official\_source); delivered format DXF, contained formats DXF.
 - LSA473-8-001A.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

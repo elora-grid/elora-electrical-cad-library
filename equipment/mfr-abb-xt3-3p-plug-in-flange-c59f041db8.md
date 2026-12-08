@@ -32,7 +32,7 @@ Use the manufacturer configuration named XT3 3p PLUG-IN FLANGE.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,7 +48,7 @@ A circuit breaker opens and closes a power circuit and can interrupt it when its
 
 Use 1SDH001295R0465.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001295R0465.stp (revision A) to place the original solid geometry in your 3D assembly.
+Use 1SDH001295R0465.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0465.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -57,11 +57,11 @@ Use 1SDH001295R0465.stp (revision A) to place the original solid geometry in you
 - Named pole configuration: 3p
 - The supplied model has approximate X × Y × Z bounds of 116 × 4.5 × 82 mm. These are source-model axes; mounting holes and installation clearances must come from the matching manufacturer sheet.
 - The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions.
-- The source was checked on 2026-11-11; recorded file revisions: 1SDH001295R0465.stp — A. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 1SDH001295R0465.stp — A; 1SDH001295R0465.dxf — A. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for XT3 3p PLUG-IN FLANGE?
 
-1 inspected original for ABB XT3 3p PLUG-IN FLANGE: 1SDH001295R0465.stp (STEP).
+2 inspected originals for ABB XT3 3p PLUG-IN FLANGE: 1SDH001295R0465.stp (STEP); 1SDH001295R0465.dxf (DXF).
 
 ### Where did these ABB files come from?
 
@@ -71,11 +71,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 1SDH001295R0465.stp (revision A) to place the original solid geometry in your 3D assembly.
+Use 1SDH001295R0465.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0465.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT3 3p PLUG-IN FLANGE: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-xt3-3p-plug-in-flange-c59f041db8/abb-3d94b0f4b6e3ac4a5775?asset=d24dce112aab6351f04c4ee5c89b98ecb7ae22a3e8f13b8344180b20f9573666&view=thumb&v=b85170157038c46c)
+![ABB XT3 3p PLUG-IN FLANGE: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/20/202b15b62fbba5cb40bec042b0283dc3842cdc0fe8190d81f376915c13c948fb.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-xt3-3p-plug-in-flange-c59f041db8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001295R0465.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001295R0465.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

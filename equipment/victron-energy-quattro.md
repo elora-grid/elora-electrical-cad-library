@@ -27,29 +27,39 @@ Choose the exact drawing configuration and revision; related files are not inter
 - Available previews: 5 interactive model variants
 - Recorded revisions: 00, 01x, 01, 02x
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An inverter-charger can turn battery electricity into AC power for loads and use an AC supply to recharge the battery.
 
-In a microgrid, it can supply AC loads from stored energy, then recharge the battery when the generator is running.
+Use DimensionDrawing-24V8kVA230V-48V8kVA230V-48V10kVA230V-48V5kVA120V-12V5kVA230V-12V5kVA120V-3D.STEP to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use DimensionDrawing-24V8kVA230V-48V8kVA230V-48V10kVA230V-48V5kVA120V-12V5kVA230V-12V5kVA120V-3D.STEP to place the original solid geometry in your 3D assembly. Use MultiPlus-Quattro-Inverter-12V-24V-48V-3000VA-(step).STEP to place the original solid geometry in your 3D assembly. Use MultiPlus-Quattro-Inverter-24V-48V-5000VA-(step).STEP to place the original solid geometry in your 3D assembly. Use Quattro-24V8kVA230V-48V8kVA230V-48V10kVA230V-48V5kVA120V-(step).STEP to place the original solid geometry in your 3D assembly. Use Quattro-48V-10000VA-120V-(stp).STEP to place the original solid geometry in your 3D assembly. Use Quattro-48V-15000VA-230V-277V-(stp).STEP to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Victron Energy Quattro and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for Quattro?
+
+6 inspected originals for Victron Energy Quattro: DimensionDrawing-24V8kVA230V-48V8kVA230V-48V10kVA230V-48V5kVA120V-12V5kVA230V-12V5kVA120V-3D.STEP (STEP); MultiPlus-Quattro-Inverter-12V-24V-48V-3000VA-(step).STEP (STEP); MultiPlus-Quattro-Inverter-24V-48V-5000VA-(step).STEP (STEP); Quattro-24V8kVA230V-48V8kVA230V-48V10kVA230V-48V5kVA120V-(step).STEP (STEP); Quattro-48V-10000VA-120V-(stp).STEP (STEP); Quattro-48V-15000VA-230V-277V-(stp).STEP (STEP).
+
+### Where did these Victron Energy files come from?
+
+Victron Energy supplied the original files through https://www.victronenergy.com/inverters-chargers/quattro. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Victron Energy official source](https://www.victronenergy.com/inverters-chargers/quattro)
 
 ## Choosing a file
 
-This is Victron Energy's Quattro collection. Select the model or accessory named in each file, rather than choosing solely by format.
-Available here: STEP. The individual filenames above distinguish the supplied variants.
+Use DimensionDrawing-24V8kVA230V-48V8kVA230V-48V10kVA230V-48V5kVA120V-12V5kVA230V-12V5kVA120V-3D.STEP to place the original solid geometry in your 3D assembly. Use MultiPlus-Quattro-Inverter-12V-24V-48V-3000VA-(step).STEP to place the original solid geometry in your 3D assembly. Use MultiPlus-Quattro-Inverter-24V-48V-5000VA-(step).STEP to place the original solid geometry in your 3D assembly. Use Quattro-24V8kVA230V-48V8kVA230V-48V10kVA230V-48V5kVA120V-(step).STEP to place the original solid geometry in your 3D assembly. Use Quattro-48V-10000VA-120V-(stp).STEP to place the original solid geometry in your 3D assembly. Use Quattro-48V-15000VA-230V-277V-(stp).STEP to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![Victron Energy Quattro: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/victron-energy-quattro/victron-energy-multiplus-quattro-inverter-24v-48v-5000va-step-step?asset=64bc58b0d992e43f59617d4f6da0352a83f15683d0f0fa8e6052a39c5be606b0&view=thumb&v=fdfa29b2616a02b7)
+![Victron Energy Quattro: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/44/44c8cf11647859cbad0e614cc6e1412a959fb4e9ffe29284bb16caf855293395.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/victron-energy-quattro). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -73,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 - Quattro-24V8kVA230V-48V8kVA230V-48V10kVA230V-48V5kVA120V-(step).STEP: public (public\_original); delivered format STEP, contained formats STEP.
 - Quattro-48V-10000VA-120V-(stp).STEP: public (public\_original); delivered format STEP, contained formats STEP.
 - Quattro-48V-15000VA-230V-277V-(stp).STEP: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

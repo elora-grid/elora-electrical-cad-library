@@ -31,7 +31,7 @@ The supplied configuration is “STP file for Cartridge\_OVR PV T2”. Keep thos
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “STP file for Cartridge\_OVR PV T2”. Keep thos
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A2020&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 9AKK108466A2020.stp: 17.8 × 48 × 56.7 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A2020&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the STP file for Cartridge\_OVR PV T2 reference
+## What the equipment does
 
-ABB STP file for Cartridge\_OVR PV T2: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 9AKK108466A2020.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 9AKK108466A2020.stp revision A for the supplied solid assembly in your 3D layout. Match the STP file for Cartridge\_OVR PV T2 configuration named by ABB.
+Use 9AKK108466A2020.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 9AKK108466A2020.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK108466A2020.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “STP file for Cartridge\_OVR PV T2”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 9AKK108466A2020.stp has approximate model bounds of 17.8 × 48 × 56.7 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the STP file for Cartridge\_OVR PV T2 reference for?
+- Match ABB STP file for Cartridge\_OVR PV T2 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK108466A2020.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “STP file for Cartridge\_OVR PV T2”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for STP file for Cartridge\_OVR PV T2?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB STP file for Cartridge\_OVR PV T2: 9AKK108466A2020.stp (STEP).
 
-ABB reference 9AKK108466A2020. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A2020&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A2020&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A2020&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK108466A2020.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK108466A2020.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB STP file for Cartridge\_OVR PV T2: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-stp-file-for-cartridge-ovr-pv-t2-6d0ba08b0d/b3e99f652e1888e234b6?asset=b3e99f652e1888e234b64bb7ab5926fc0fc3ea413b8a69504a39366030e88849&view=thumb&v=cd8f9cbe16c76a70)
+![ABB STP file for Cartridge\_OVR PV T2: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/39/3943c728c0a111ac4e76a3db5e73bc2952a8734b3a67cad3ecb60375ad46fc97.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-stp-file-for-cartridge-ovr-pv-t2-6d0ba08b0d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-stp-file-for-cartridge-ovr-pv-t2-6d0ba08b0d)
 
 - 9AKK108466A2020.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

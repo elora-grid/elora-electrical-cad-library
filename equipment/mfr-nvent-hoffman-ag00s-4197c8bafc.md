@@ -29,7 +29,7 @@ Use the manufacturer configuration named AG00S.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Use NVENT-AG00S-2D-CAD-Block.dxf to insert the supplied editable drawing into yo
 
 ## Preview
 
-![nVent HOFFMAN AG00S: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-hoffman-ag00s-4197c8bafc/nhp-178635?asset=44a6e9a5f0040af3118caf8cc2d7df7bf054a7a4b2c2c2064c77e8379da32aca&view=thumb&v=728f4f223d48d392)
+![nVent HOFFMAN AG00S: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/54/545e9020b99ef95664f1c4ad752d60e94bb44c42cc64c4b9e0bd2e1899ddaa61.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-ag00s-4197c8bafc). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nvent-hoffman-ag00s-4197c8bafc)
 
 - NVENT-AG00S-2D-CAD-Block.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

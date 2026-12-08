@@ -30,40 +30,44 @@ Manufacturer reference FPTE307872 identifies this motor-control reference.
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: FPTE307872 ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307872&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307872&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the Dimension Drawing for (T)AL/AL9(Z) to (T)AL/AL(Z)16 contactors, (T)NL..E and NL(Z)...E contactor relays reference
+## What the equipment does
 
-ABB Dimension Drawing for (T)AL/AL9(Z) to (T)AL/AL(Z)16 contactors, (T)NL..E and NL(Z)...E contactor relays: motor-control reference for control-panel wiring and component arrangement. Manufacturer reference FPTE307872.
+A contactor is an electrically operated switch. A small control signal operates its mechanism to switch a separate power circuit.
 
-Use FPTE307872.pdf revision - to read the original manufacturer sheet and its annotations.
+Use FPTE307872.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-Use FPTE307872.pdf revision - to read the original manufacturer sheet and its annotations.
+Use FPTE307872.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the named starter size and control configuration with this reference. A connection diagram identifies circuit connections; it does not supply a panel cutout or a physical mounting footprint.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Dimension Drawing for (T)AL/AL9(Z) to (T)AL/AL(Z)16 contactors, (T)NL..E and NL(Z)...E contactor relays reference for?
+- Match ABB Dimension Drawing for (T)AL/AL9(Z) to (T)AL/AL(Z)16 contactors, (T)NL..E and NL(Z)...E contactor relays and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: FPTE307872.pdf — -. Use Documentation & sources to check for a newer issue.
 
-Use this motor-control reference for control-panel wiring and component arrangement. Keep the named starter size and control configuration with this reference. A connection diagram identifies circuit connections; it does not supply a panel cutout or a physical mounting footprint.
+### Which original files are supplied for Dimension Drawing for (T)AL/AL9(Z) to (T)AL/AL(Z)16 contactors, (T)NL..E and NL(Z)...E contactor relays?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Dimension Drawing for (T)AL/AL9(Z) to (T)AL/AL(Z)16 contactors, (T)NL..E and NL(Z)...E contactor relays: FPTE307872.pdf (PDF).
 
-ABB reference FPTE307872. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307872&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=FPTE307872&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=FPTE307872&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use FPTE307872.pdf revision - to read the original manufacturer sheet and its annotations.
+Use FPTE307872.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Dimension Drawing for (T)AL/AL9(Z) to (T)AL/AL(Z)16 contactors, (T)NL..E and NL(Z)...E contactor relays: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-dimension-drawing-for-t-al-al9-z-to-t-al-al-z-16-contactors-t-nl-e-and-nl-z-e-contactor-rel-a19ab20edf/076e3528276fed0eb0bc?asset=efcaf4d28493a6033ac7d25891c017fa4686f4898db326586910bfaf1f1a3d56)
+![ABB Dimension Drawing for (T)AL/AL9(Z) to (T)AL/AL(Z)16 contactors, (T)NL..E and NL(Z)...E contactor relays: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b5/b53102e3613b73578e3b0c6d27f01c17bc17c712cf18cd748ecaded2aae4231f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-dimension-drawing-for-t-al-al9-z-to-t-al-al-z-16-contactors-t-nl-e-and-nl-z-e-contactor-rel-a19ab20edf). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-dimension-drawing-for-t-al-al9-z-to-t-al-al-z-16-contactors-t-nl-e-and-nl-z-e-contactor-rel-a19ab20edf)
 
 - FPTE307872.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

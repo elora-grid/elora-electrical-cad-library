@@ -4,6 +4,966 @@
   "page": 4,
   "entries": [
     {
+      "id": "eaton-article-185752",
+      "name": "DC1-345D8FB-A20CE1 — Variable frequency drive, 400 V AC, 3-phase, 5.8 A, 2.2 kW, IP20/NEMA 0, Radio interference suppression filter, Brake chopper, FS2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185752",
+      "recordPath": "equipment/eaton-article-185752.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185752.json"
+    },
+    {
+      "id": "eaton-article-185755",
+      "name": "DC1-349D5FB-A20CE1 — Variable frequency drive, 400 V AC, 3-phase, 9.5 A, 4 kW, IP20/NEMA 0, Radio interference suppression filter, Brake chopper, FS2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185755",
+      "recordPath": "equipment/eaton-article-185755.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185755.json"
+    },
+    {
+      "id": "eaton-article-185746",
+      "name": "DC1-344D1FN-A20CE1 — Variable frequency drive, 400 V AC, 3-phase, 4.1 A, 1.5 kW, IP20/NEMA 0, Radio interference suppression filter, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185746",
+      "recordPath": "equipment/eaton-article-185746.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185746.json"
+    },
+    {
+      "id": "eaton-article-185742",
+      "name": "DC1-34024NB-A20CE1 — Variable frequency drive, 400 V AC, 3-phase, 24 A, 11 kW, IP20/NEMA 0, Brake chopper, FS3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185742",
+      "recordPath": "equipment/eaton-article-185742.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185742.json"
+    },
+    {
+      "id": "eaton-article-185749",
+      "name": "DC1-344D1FB-A20CE1 — Variable frequency drive, 400 V AC, 3-phase, 4.1 A, 1.5 kW, IP20/NEMA 0, Radio interference suppression filter, Brake chopper, FS2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185749",
+      "recordPath": "equipment/eaton-article-185749.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185749.json"
+    },
+    {
+      "id": "eaton-article-185733",
+      "name": "DC1-349D5NB-A20CE1 — Variable frequency drive, 400 V AC, 3-phase, 9.5 A, 4 kW, IP20/NEMA 0, Brake chopper, FS2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185733",
+      "recordPath": "equipment/eaton-article-185733.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185733.json"
+    },
+    {
+      "id": "eaton-article-185721",
+      "name": "DC1-342D2NN-A20CE1 — Variable frequency drive, 400 V AC, 3-phase, 2.2 A, 0.75 kW, IP20/NEMA 0, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185721",
+      "recordPath": "equipment/eaton-article-185721.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185721.json"
+    },
+    {
+      "id": "eaton-article-185727",
+      "name": "DC1-344D1NB-A20CE1 — Variable frequency drive, 400 V AC, 3-phase, 4.1 A, 1.5 kW, IP20/NEMA 0, Brake chopper, FS2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185727",
+      "recordPath": "equipment/eaton-article-185727.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185727.json"
+    },
+    {
+      "id": "eaton-article-185739",
+      "name": "DC1-34018NB-A20CE1 — Variable frequency drive, 400 V AC, 3-phase, 18 A, 7.5 kW, IP20/NEMA 0, Brake chopper, FS3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185739",
+      "recordPath": "equipment/eaton-article-185739.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185739.json"
+    },
+    {
+      "id": "eaton-article-185736",
+      "name": "DC1-34014NB-A20CE1 — Variable frequency drive, 400 V AC, 3-phase, 14 A, 5.5 kW, IP20/NEMA 0, Brake chopper, FS3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185736",
+      "recordPath": "equipment/eaton-article-185736.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185736.json"
+    },
+    {
+      "id": "eaton-article-185743",
+      "name": "DC1-342D2FN-A20CE1 — Variable frequency drive, 400 V AC, 3-phase, 2.2 A, 0.75 kW, IP20/NEMA 0, Radio interference suppression filter, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185743",
+      "recordPath": "equipment/eaton-article-185743.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185743.json"
+    },
+    {
+      "id": "eaton-article-185724",
+      "name": "DC1-344D1NN-A20CE1 — Variable frequency drive, 400 V AC, 3-phase, 4.1 A, 1.5 kW, IP20/NEMA 0, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185724",
+      "recordPath": "equipment/eaton-article-185724.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185724.json"
+    },
+    {
+      "id": "eaton-article-185730",
+      "name": "DC1-345D8NB-A20CE1 — Variable frequency drive, 400 V AC, 3-phase, 5.8 A, 2.2 kW, IP20/NEMA 0, Brake chopper, FS2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185730",
+      "recordPath": "equipment/eaton-article-185730.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185730.json"
+    },
+    {
+      "id": "eaton-article-185797",
+      "name": "DC1-12011NB-A20CE1 — Variable frequency drive, 230 V AC, 1-phase, 10.5 A, 2.2 kW, IP20/NEMA 0, Brake chopper, FS2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185797",
+      "recordPath": "equipment/eaton-article-185797.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185797.json"
+    },
+    {
+      "id": "eaton-article-185842",
+      "name": "DC1-32018FB-A20CE1 — Variable frequency drive, 230 V AC, 3-phase, 18 A, 4 kW, IP20/NEMA 0, Radio interference suppression filter, Brake chopper, FS3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185842",
+      "recordPath": "equipment/eaton-article-185842.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185842.json"
+    },
+    {
+      "id": "eaton-article-185765",
+      "name": "DC1-1D2D3NN-A20CE1 — Variable frequency drive, 115 V AC, single-phase, 2.3 A, 0.37 kW, IP20/NEMA 0, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185765",
+      "recordPath": "equipment/eaton-article-185765.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185765.json"
+    },
+    {
+      "id": "eaton-article-185818",
+      "name": "DC1-322D3NN-A20CE1 — Variable frequency drive, 230 V AC, 3-phase, 2.3 A, 0.37 kW, IP20/NEMA 0, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185818",
+      "recordPath": "equipment/eaton-article-185818.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185818.json"
+    },
+    {
+      "id": "eaton-article-185778",
+      "name": "DC1-32030NB-A20CE1 — Variable frequency drive, 230 V AC, 3-phase, 30 A, 7.5 kW, IP20/NEMA 0, Brake chopper, FS4",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185778",
+      "recordPath": "equipment/eaton-article-185778.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185778.json"
+    },
+    {
+      "id": "eaton-article-185815",
+      "name": "DC1-12011FB-A20CE1 — Variable frequency drive, 230 V AC, 1-phase, 10.5 A, 2.2 kW, IP20/NEMA 0, Radio interference suppression filter, Brake chopper, FS2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185815",
+      "recordPath": "equipment/eaton-article-185815.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185815.json"
+    },
+    {
+      "id": "eaton-article-185812",
+      "name": "DC1-127D0FB-A20CE1 — Variable frequency drive, 230 V AC, 1-phase, 7 A, 1.5 kW, IP20/NEMA 0, Radio interference suppression filter, Brake chopper, FS2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185812",
+      "recordPath": "equipment/eaton-article-185812.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185812.json"
+    },
+    {
+      "id": "eaton-article-186076",
+      "name": "DC1-S1011NB-A20CE1 — Variable frequency drive, 115 V AC, single-phase, 10.5 A, 0.55 kW, IP20/NEMA 0, Brake chopper, FS2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-186076",
+      "recordPath": "equipment/eaton-article-186076.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-186076.json"
+    },
+    {
+      "id": "eaton-article-185803",
+      "name": "DC1-122D3FN-A20CE1 — Variable frequency drive, 230 V AC, 1-phase, 2.3 A, 0.37 kW, IP20/NEMA 0, Radio interference suppression filter, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185803",
+      "recordPath": "equipment/eaton-article-185803.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185803.json"
+    },
+    {
+      "id": "eaton-article-186082",
+      "name": "DC1-S27D0NN-A20CE1 — Variable frequency drive, 230 V AC, 1-phase, 7 A, 0.75 kW, IP20/NEMA 0, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-186082",
+      "recordPath": "equipment/eaton-article-186082.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-186082.json"
+    },
+    {
+      "id": "eaton-article-185761",
+      "name": "DC1-34018FB-A20CE1 — Variable frequency drive, 400 V AC, 3-phase, 18 A, 7.5 kW, IP20/NEMA 0, Radio interference suppression filter, Brake chopper, FS3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185761",
+      "recordPath": "equipment/eaton-article-185761.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185761.json"
+    },
+    {
+      "id": "eaton-article-186088",
+      "name": "DC1-S24D3FN-A20CE1 — Variable frequency drive, 230 V AC, 1-phase, 4.3 A, 0.37 kW, IP20/NEMA 0, Radio interference suppression filter, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-186088",
+      "recordPath": "equipment/eaton-article-186088.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-186088.json"
+    },
+    {
+      "id": "eaton-article-185775",
+      "name": "DC1-32030FB-A20CE1 — Variable frequency drive, 230 V AC, 3-phase, 30 A, 7.5 kW, IP20/NEMA 0, Radio interference suppression filter, Brake chopper, FS4",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185775",
+      "recordPath": "equipment/eaton-article-185775.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185775.json"
+    },
+    {
+      "id": "eaton-article-185794",
+      "name": "DC1-127D0NB-A20CE1 — Variable frequency drive, 230 V AC, 1-phase, 7 A, 1.5 kW, IP20/NEMA 0, Brake chopper, FS2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185794",
+      "recordPath": "equipment/eaton-article-185794.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185794.json"
+    },
+    {
+      "id": "eaton-article-185839",
+      "name": "DC1-32011FB-A20CE1 — Variable frequency drive, 230 V AC, 3-phase, 10.5 A, 2.2 kW, IP20/NEMA 0, Radio interference suppression filter, Brake chopper, FS2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185839",
+      "recordPath": "equipment/eaton-article-185839.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185839.json"
+    },
+    {
+      "id": "eaton-article-185833",
+      "name": "DC1-32018NB-A20CE1 — Variable frequency drive, 230 V AC, 3-phase, 18 A, 4 kW, IP20/NEMA 0, Brake chopper, FS3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185833",
+      "recordPath": "equipment/eaton-article-185833.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185833.json"
+    },
+    {
+      "id": "eaton-article-185780",
+      "name": "DC1-34030FB-A20CE1 — Variable frequency drive, 400 V AC, 3-phase, 30 A, 15 kW, IP20/NEMA 0, Brake chopper, braking transistor, FS4",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185780",
+      "recordPath": "equipment/eaton-article-185780.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185780.json"
+    },
+    {
+      "id": "eaton-article-186079",
+      "name": "DC1-S24D3NN-A20CE1 — Variable frequency drive, 230 V AC, 1-phase, 4.3 A, 0.37 kW, IP20/NEMA 0, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-186079",
+      "recordPath": "equipment/eaton-article-186079.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-186079.json"
+    },
+    {
+      "id": "eaton-article-185782",
+      "name": "DC1-34046FB-A20CE1 — Variable frequency drive, 400 V AC, 3-phase, 46 A, 22 kW, IP20/NEMA 0, Radio interference suppression filter, Brake chopper, FS4",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185782",
+      "recordPath": "equipment/eaton-article-185782.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185782.json"
+    },
+    {
+      "id": "eaton-article-185800",
+      "name": "DC1-12015NB-A20CE1 — Variable frequency drive, 230 V AC, 1-phase, 15.3 A, 4 kW, IP20/NEMA 0, Brake chopper, FS3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185800",
+      "recordPath": "equipment/eaton-article-185800.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185800.json"
+    },
+    {
+      "id": "eaton-article-185830",
+      "name": "DC1-32011NB-A20CE1 — Variable frequency drive, 230 V AC, 3-phase, 10.5 A, 2.2 kW, IP20/NEMA 0, Brake chopper, FS2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185830",
+      "recordPath": "equipment/eaton-article-185830.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185830.json"
+    },
+    {
+      "id": "eaton-article-185844",
+      "name": "DC1-34046NB-A20CE1 — Variable frequency drive, 400 V AC, 3-phase, 46 A, 22 kW, IP20/NEMA 0, Brake chopper, FS4",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185844",
+      "recordPath": "equipment/eaton-article-185844.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185844.json"
+    },
+    {
+      "id": "eaton-article-186091",
+      "name": "DC1-S27D0FN-A20CE1 — Variable frequency drive, 230 V AC, 1-phase, 7 A, 0.75 kW, IP20/NEMA 0, Radio interference suppression filter, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-186091",
+      "recordPath": "equipment/eaton-article-186091.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-186091.json"
+    },
+    {
+      "id": "eaton-article-185758",
+      "name": "DC1-34014FB-A20CE1 — Variable frequency drive, 400 V AC, 3-phase, 14 A, 5.5 kW, IP20/NEMA 0, Radio interference suppression filter, Brake chopper, FS3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185758",
+      "recordPath": "equipment/eaton-article-185758.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185758.json"
+    },
+    {
+      "id": "eaton-article-185836",
+      "name": "DC1-327D0FB-A20CE1 — Variable frequency drive, 230 V AC, 3-phase, 7 A, 1.5 kW, IP20/NEMA 0, Radio interference suppression filter, Brake chopper, FS2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185836",
+      "recordPath": "equipment/eaton-article-185836.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185836.json"
+    },
+    {
+      "id": "eaton-article-185776",
+      "name": "DC1-32046FB-A20CE1 — Variable frequency drive, 230 V AC, 3-phase, 46 A, 11 kW, IP20/NEMA 0, Radio interference suppression filter, Brake chopper, FS4",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185776",
+      "recordPath": "equipment/eaton-article-185776.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185776.json"
+    },
+    {
+      "id": "eaton-article-185788",
+      "name": "DC1-124D3NN-A20CE1 — Variable frequency drive, 230 V AC, 1-phase, 4.3 A, 0.75 kW, IP20/NEMA 0, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185788",
+      "recordPath": "equipment/eaton-article-185788.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185788.json"
+    },
+    {
+      "id": "eaton-article-185774",
+      "name": "DC1-32024FB-A20CE1 — Variable frequency drive, 230 V AC, 3-phase, 24 A, 5.5 kW, IP20/NEMA 0, Radio interference suppression filter, Brake chopper, FS3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185774",
+      "recordPath": "equipment/eaton-article-185774.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185774.json"
+    },
+    {
+      "id": "eaton-article-185809",
+      "name": "DC1-127D0FN-A20CE1 — Variable frequency drive, 230 V AC, 1-phase, 7 A, 1.5 kW, IP20/NEMA 0, Radio interference suppression filter, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185809",
+      "recordPath": "equipment/eaton-article-185809.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185809.json"
+    },
+    {
+      "id": "eaton-article-185821",
+      "name": "DC1-324D3NN-A20CE1 — Variable frequency drive, 230 V AC, 3-phase, 4.3 A, 0.75 kW, IP20/NEMA 0, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185821",
+      "recordPath": "equipment/eaton-article-185821.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185821.json"
+    },
+    {
+      "id": "eaton-article-185771",
+      "name": "DC1-1D5D8NB-A20CE1 — Variable frequency drive, 115 V AC, single-phase, 5.8 A, 1.1 kW, IP20/NEMA 0, Brake chopper, FS2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185771",
+      "recordPath": "equipment/eaton-article-185771.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185771.json"
+    },
+    {
+      "id": "eaton-article-185827",
+      "name": "DC1-327D0NB-A20CE1 — Variable frequency drive, 230 V AC, 3-phase, 7 A, 1.5 kW, IP20/NEMA 0, Brake chopper, FS2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185827",
+      "recordPath": "equipment/eaton-article-185827.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185827.json"
+    },
+    {
+      "id": "eaton-article-185779",
+      "name": "DC1-32046NB-A20CE1 — Variable frequency drive, 230 V AC, 3-phase, 46 A, 11 kW, IP20/NEMA 0, Brake chopper, FS4",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185779",
+      "recordPath": "equipment/eaton-article-185779.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185779.json"
+    },
+    {
+      "id": "eaton-article-185785",
+      "name": "DC1-122D3NN-A20CE1 — Variable frequency drive, 230 V AC, 1-phase, 2.3 A, 0.37 kW, IP20/NEMA 0, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185785",
+      "recordPath": "equipment/eaton-article-185785.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185785.json"
+    },
+    {
+      "id": "eaton-article-185764",
+      "name": "DC1-34024FB-A20CE1 — Variable frequency drive, 400 V AC, 3-phase, 24 A, 11 kW, IP20/NEMA 0, Radio interference suppression filter, Brake chopper, FS3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185764",
+      "recordPath": "equipment/eaton-article-185764.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185764.json"
+    },
+    {
+      "id": "eaton-article-185784",
+      "name": "DC1-34039NB-A20CE1 — Variable frequency drive, 400 V AC, 3-phase, 39 A, 18.5 kW, IP20/NEMA 0, Brake chopper, FS4",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185784",
+      "recordPath": "equipment/eaton-article-185784.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185784.json"
+    },
+    {
+      "id": "eaton-article-185806",
+      "name": "DC1-124D3FN-A20CE1 — Variable frequency drive, 230 V AC, 1-phase, 4.3 A, 0.75 kW, IP20/NEMA 0, Radio interference suppression filter, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185806",
+      "recordPath": "equipment/eaton-article-185806.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185806.json"
+    },
+    {
+      "id": "eaton-article-185824",
+      "name": "DC1-327D0NN-A20CE1 — Variable frequency drive, 230 V AC, 3-phase, 7 A, 1.5 kW, IP20/NEMA 0, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185824",
+      "recordPath": "equipment/eaton-article-185824.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185824.json"
+    },
+    {
+      "id": "eaton-article-185791",
+      "name": "DC1-127D0NN-A20CE1 — Variable frequency drive, 230 V AC, 1-phase, 7 A, 1.5 kW, IP20/NEMA 0, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185791",
+      "recordPath": "equipment/eaton-article-185791.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185791.json"
+    },
+    {
+      "id": "eaton-article-185783",
+      "name": "DC1-34030NB-A20CE1 — Variable frequency drive, 400 V AC, 3-phase, 30 A, 15 kW, IP20/NEMA 0, Brake chopper, FS4",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185783",
+      "recordPath": "equipment/eaton-article-185783.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185783.json"
+    },
+    {
+      "id": "eaton-article-185777",
+      "name": "DC1-32024NB-A20CE1 — Variable frequency drive, 230 V AC, 3-phase, 24 A, 5.5 kW, IP20/NEMA 0, Brake chopper, FS3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185777",
+      "recordPath": "equipment/eaton-article-185777.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185777.json"
+    },
+    {
+      "id": "eaton-article-185781",
+      "name": "DC1-34039FB-A20CE1 — Variable frequency drive, 400 V AC, 3-phase, 39 A, 18.5 kW, IP20/NEMA 0, Radio interference suppression filter, Brake chopper, FS4",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185781",
+      "recordPath": "equipment/eaton-article-185781.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185781.json"
+    },
+    {
+      "id": "eaton-article-185768",
+      "name": "DC1-1D4D3NN-A20CE1 — Variable frequency drive, 115 V AC, single-phase, 4.3 A, 0.75 kW, IP20/NEMA 0, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-185768",
+      "recordPath": "equipment/eaton-article-185768.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-185768.json"
+    },
+    {
+      "id": "eaton-article-186073",
+      "name": "DC1-S17D0NN-A20CE1 — Variable frequency drive, 115 V AC, single-phase, 7 A, 0.37 kW, IP20/NEMA 0, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-186073",
+      "recordPath": "equipment/eaton-article-186073.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-186073.json"
+    },
+    {
+      "id": "eaton-article-199416",
+      "name": "DC1-327D0FN-A6SOE1 — Variable frequency drive, 230 V AC, 3-phase, 7 A, 1.5 kW, IP66/NEMA 4X, Local controls, Additional PCB protection, UV resistant, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199416",
+      "recordPath": "equipment/eaton-article-199416.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199416.json"
+    },
+    {
+      "id": "eaton-article-199404",
+      "name": "DC1-127D0FN-A6SOE1 — Variable frequency drive, 230 V AC, 1-phase, 7 A, 1.5 kW, IP66/NEMA 4X, Local controls, Additional PCB protection, UV resistant, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199404",
+      "recordPath": "equipment/eaton-article-199404.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199404.json"
+    },
+    {
+      "id": "eaton-article-199388",
+      "name": "DC1-S24D3FN-A6SOE1 — Variable frequency drive, 230 V AC, 1-phase, 4.3 A, 0.37 kW, IP66/NEMA 4X, Local controls, Additional PCB protection, UV resistant, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199388",
+      "recordPath": "equipment/eaton-article-199388.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199388.json"
+    },
+    {
+      "id": "eaton-article-199397",
+      "name": "DC1-1D5D8NB-A66OE1 — Variable frequency drive, 115 V AC, 1-phase, 5.8 A, 1.1 kW, IP66/NEMA 4X, Brake chopper, Additional PCB protection, UV resistant, FS2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199397",
+      "recordPath": "equipment/eaton-article-199397.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199397.json"
+    },
+    {
+      "id": "eaton-article-199395",
+      "name": "DC1-1D4D3NN-A66OE1 — Variable frequency drive, 115 V AC, 1-phase, 4.3 A, 0.75 kW, IP66/NEMA 4X, 7-digital display assembly, Additional PCB protection, UV resistant, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199395",
+      "recordPath": "equipment/eaton-article-199395.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199395.json"
+    },
+    {
+      "id": "eaton-article-199414",
+      "name": "DC1-324D3FN-A6SOE1 — Variable frequency drive, 230 V AC, 3-phase, 4.3 A, 0.75 kW, IP66/NEMA 4X, Local controls, Additional PCB protection, UV resistant, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199414",
+      "recordPath": "equipment/eaton-article-199414.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199414.json"
+    },
+    {
+      "id": "eaton-article-199402",
+      "name": "DC1-124D3FN-A6SOE1 — Variable frequency drive, 230 V AC, 1-phase, 4.3 A, 0.75 kW, IP66/NEMA 4X, Local controls, Additional PCB protection, UV resistant, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199402",
+      "recordPath": "equipment/eaton-article-199402.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199402.json"
+    },
+    {
+      "id": "eaton-article-199425",
+      "name": "DC1-32030FB-A66OE1 — Variable frequency drive, 230 V AC, 3-phase, 30 A, 7.5 kW, IP66/NEMA 4X, Brake chopper, Additional PCB protection, UV resistant, FS4",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199425",
+      "recordPath": "equipment/eaton-article-199425.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199425.json"
+    },
+    {
+      "id": "eaton-article-199423",
+      "name": "DC1-32024FB-A66OE1 — Variable frequency drive, 230 V AC, 3-phase, 24 A, 5.5 kW, IP66/NEMA 4X, Brake chopper, Additional PCB protection, UV resistant, FS3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199423",
+      "recordPath": "equipment/eaton-article-199423.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199423.json"
+    },
+    {
+      "id": "eaton-article-199424",
+      "name": "DC1-32024FB-A6SOE1 — Variable frequency drive, 230 V AC, 3-phase, 24 A, 5.5 kW, IP66/NEMA 4X, Brake chopper, Local controls, Additional PCB protection, UV resistant, FS3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199424",
+      "recordPath": "equipment/eaton-article-199424.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199424.json"
+    },
+    {
+      "id": "eaton-article-199403",
+      "name": "DC1-127D0FN-A66OE1 — Variable frequency drive, 230 V AC, 1-phase, 7 A, 1.5 kW, IP66/NEMA 4X, 7-digital display assembly, Additional PCB protection, UV resistant, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199403",
+      "recordPath": "equipment/eaton-article-199403.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199403.json"
+    },
+    {
+      "id": "eaton-article-199396",
+      "name": "DC1-1D4D3NN-A6SOE1 — Variable frequency drive, 115 V AC, 1-phase, 4.3 A, 0.75 kW, IP66/NEMA 4X, Local controls, Additional PCB protection, UV resistant, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199396",
+      "recordPath": "equipment/eaton-article-199396.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199396.json"
+    },
+    {
+      "id": "eaton-article-199398",
+      "name": "DC1-1D5D8NB-A6SOE1 — Variable frequency drive, 115 V AC, 1-phase, 5.8 A, 1.1 kW, IP66/NEMA 4X, Brake chopper, Local controls, Additional PCB protection, UV resistant, FS2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199398",
+      "recordPath": "equipment/eaton-article-199398.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199398.json"
+    },
+    {
+      "id": "eaton-article-199407",
+      "name": "DC1-12011FB-A66OE1 — Variable frequency drive, 230 V AC, 1-phase, 10.5 A, 2.2 kW, IP66/NEMA 4X, Brake chopper, Additional PCB protection, UV resistant, FS2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199407",
+      "recordPath": "equipment/eaton-article-199407.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199407.json"
+    },
+    {
+      "id": "eaton-article-199390",
+      "name": "DC1-S27D0FN-A6SOE1 — Variable frequency drive, 230 V AC, 1-phase, 7 A, 0.75 kW, IP66/NEMA 4X, Local controls, Additional PCB protection, UV resistant, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199390",
+      "recordPath": "equipment/eaton-article-199390.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199390.json"
+    },
+    {
+      "id": "eaton-article-199406",
+      "name": "DC1-127D0FB-A6SOE1 — Variable frequency drive, 230 V AC, 1-phase, 7 A, 1.5 kW, IP66/NEMA 4X, Brake chopper, Local controls, Additional PCB protection, UV resistant, FS2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199406",
+      "recordPath": "equipment/eaton-article-199406.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199406.json"
+    },
+    {
+      "id": "eaton-article-199421",
+      "name": "DC1-32018FB-A66OE1 — Variable frequency drive, 230 V AC, 3-phase, 18 A, 4 kW, IP66/NEMA 4X, Brake chopper, Additional PCB protection, UV resistant, FS3",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199421",
+      "recordPath": "equipment/eaton-article-199421.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199421.json"
+    },
+    {
+      "id": "eaton-article-199431",
+      "name": "DC1-344D1FN-A66OE1 — Variable frequency drive, 400 V AC, 3-phase, 4.1 A, 1.5 kW, IP66/NEMA 4X, 7-digital display assembly, Additional PCB protection, UV resistant, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199431",
+      "recordPath": "equipment/eaton-article-199431.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199431.json"
+    },
+    {
+      "id": "eaton-article-199393",
+      "name": "DC1-1D2D3NN-A66OE1 — Variable frequency drive, 115 V AC, 1-phase, 2.3 A, 0.37 kW, IP66/NEMA 4X, 7-digital display assembly, Additional PCB protection, UV resistant, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199393",
+      "recordPath": "equipment/eaton-article-199393.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199393.json"
+    },
+    {
+      "id": "eaton-article-199399",
+      "name": "DC1-122D3FN-A66OE1 — Variable frequency drive, 230 V AC, 1-phase, 2.3 A, 0.37 kW, IP66/NEMA 4X, 7-digital display assembly, Additional PCB protection, UV resistant, FS1",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199399",
+      "recordPath": "equipment/eaton-article-199399.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199399.json"
+    },
+    {
+      "id": "eaton-article-199405",
+      "name": "DC1-127D0FB-A66OE1 — Variable frequency drive, 230 V AC, 1-phase, 7 A, 1.5 kW, IP66/NEMA 4X, Brake chopper, Additional PCB protection, UV resistant, FS2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199405",
+      "recordPath": "equipment/eaton-article-199405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199405.json"
+    },
+    {
+      "id": "eaton-article-199420",
+      "name": "DC1-32011FB-A6SOE1 — Variable frequency drive, 230 V AC, 3-phase, 10.5 A, 2.2 kW, IP66/NEMA 4X, Brake chopper, Local controls, Additional PCB protection, UV resistant, FS2",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199420",
+      "recordPath": "equipment/eaton-article-199420.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199420.json"
+    },
+    {
+      "id": "eaton-article-199428",
+      "name": "DC1-32046FB-A6SOE1 — Variable frequency drive, 230 V AC, 3-phase, 46 A, 11 kW, IP66/NEMA 4X, Brake chopper, Local controls, Additional PCB protection, UV resistant, FS4",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199428",
+      "recordPath": "equipment/eaton-article-199428.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199428.json"
+    },
+    {
       "id": "eaton-article-199427",
       "name": "DC1-32046FB-A66OE1 — Variable frequency drive, 230 V AC, 3-phase, 46 A, 11 kW, IP66/NEMA 4X, Brake chopper, Additional PCB protection, UV resistant, FS4",
       "manufacturer": "Eaton",
@@ -2036,966 +2996,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-bc7d64314cb8c9691f9e1104",
       "recordPath": "equipment/eaton-article-bc7d64314cb8c9691f9e1104.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-bc7d64314cb8c9691f9e1104.json"
-    },
-    {
-      "id": "eaton-article-e161f75a1c67133430b6ec39",
-      "name": "DG1-32114FN-C21C — Variable frequency drive, 240 V AC, 3-phase, 105.5 A, IP21, NEMA 1, FS5, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e161f75a1c67133430b6ec39",
-      "recordPath": "equipment/eaton-article-e161f75a1c67133430b6ec39.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-e161f75a1c67133430b6ec39.json"
-    },
-    {
-      "id": "eaton-article-98d588d3a17dbc5046e66c09",
-      "name": "DG1-34105FN-C21C — Variable frequency drive, 500 V AC, 3-phase, 97 A, IP21, NEMA 1, FS5, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-98d588d3a17dbc5046e66c09",
-      "recordPath": "equipment/eaton-article-98d588d3a17dbc5046e66c09.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-98d588d3a17dbc5046e66c09.json"
-    },
-    {
-      "id": "eaton-article-8c7113f9737aec5fd70aa542",
-      "name": "DG1-34038FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 35.2 A, NEMA 1, IP21, FS3, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-8c7113f9737aec5fd70aa542",
-      "recordPath": "equipment/eaton-article-8c7113f9737aec5fd70aa542.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-8c7113f9737aec5fd70aa542.json"
-    },
-    {
-      "id": "eaton-article-d7ed55451f0004f3e91e040c",
-      "name": "DG1-32211FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 195.2 A, IP54, NEMA 12, FS6, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d7ed55451f0004f3e91e040c",
-      "recordPath": "equipment/eaton-article-d7ed55451f0004f3e91e040c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-d7ed55451f0004f3e91e040c.json"
-    },
-    {
-      "id": "eaton-article-00ccea5f459fdb8ec95a12e9",
-      "name": "DG1-345D6FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 5.2 A, NEMA 1, IP21, FS1, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-00ccea5f459fdb8ec95a12e9",
-      "recordPath": "equipment/eaton-article-00ccea5f459fdb8ec95a12e9.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-00ccea5f459fdb8ec95a12e9.json"
-    },
-    {
-      "id": "eaton-article-4778f3c64a80cb897387eeee",
-      "name": "DG1-34061FN-C21C — Variable frequency drive, 500 V AC, 3-phase, 55.7 A, NEMA 1, IP21, FS4, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-4778f3c64a80cb897387eeee",
-      "recordPath": "equipment/eaton-article-4778f3c64a80cb897387eeee.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-4778f3c64a80cb897387eeee.json"
-    },
-    {
-      "id": "eaton-article-0ffa1b25ff8ae0f31f9c35aa",
-      "name": "DG1-32211FN-C21C — Variable frequency drive, 240 V AC, 3-phase, 195.2 A, IP21, NEMA 1, FS6, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-0ffa1b25ff8ae0f31f9c35aa",
-      "recordPath": "equipment/eaton-article-0ffa1b25ff8ae0f31f9c35aa.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-0ffa1b25ff8ae0f31f9c35aa.json"
-    },
-    {
-      "id": "eaton-article-bf90f68255803f0171bbd728",
-      "name": "DG1-342D2EB-C20C — Variable frequency drive, 500 V AC, 3-phase, 2.7 A, NEMA Other, IP20, FS0, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-bf90f68255803f0171bbd728",
-      "recordPath": "equipment/eaton-article-bf90f68255803f0171bbd728.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-bf90f68255803f0171bbd728.json"
-    },
-    {
-      "id": "eaton-article-41427a72a3a85dc16dd44c47",
-      "name": "DG1-34170FN-C21C — Variable frequency drive, 500 V AC, 3-phase, 157 A, IP21, NEMA 1, FS5, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-41427a72a3a85dc16dd44c47",
-      "recordPath": "equipment/eaton-article-41427a72a3a85dc16dd44c47.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-41427a72a3a85dc16dd44c47.json"
-    },
-    {
-      "id": "eaton-article-ed83b306f282ab4b0210892b",
-      "name": "DG1-34105FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 97 A, NEMA 1, IP21, FS5, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-ed83b306f282ab4b0210892b",
-      "recordPath": "equipment/eaton-article-ed83b306f282ab4b0210892b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-ed83b306f282ab4b0210892b.json"
-    },
-    {
-      "id": "eaton-article-10fcef2ca120e592665d53f5",
-      "name": "DG1-349D0FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 8.4 A, NEMA 12, IP54, FS1, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-10fcef2ca120e592665d53f5",
-      "recordPath": "equipment/eaton-article-10fcef2ca120e592665d53f5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-10fcef2ca120e592665d53f5.json"
-    },
-    {
-      "id": "eaton-article-3f376d100b7baea4e0ca6b19",
-      "name": "DG1-327D8FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 7.2 A, NEMA 12, IP54, FS1, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3f376d100b7baea4e0ca6b19",
-      "recordPath": "equipment/eaton-article-3f376d100b7baea4e0ca6b19.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-3f376d100b7baea4e0ca6b19.json"
-    },
-    {
-      "id": "eaton-article-8ec6a5525fa2e43fdca9cb00",
-      "name": "DG1-32075FN-C21C — Variable frequency drive, 240 V AC, 3-phase, 69.4 A, IP21, NEMA 1, FS4, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-8ec6a5525fa2e43fdca9cb00",
-      "recordPath": "equipment/eaton-article-8ec6a5525fa2e43fdca9cb00.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-8ec6a5525fa2e43fdca9cb00.json"
-    },
-    {
-      "id": "eaton-article-b5edd55a50a8cb0ca472698f",
-      "name": "DG1-32011FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 10.2 A, IP54, NEMA 12, FS1, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-b5edd55a50a8cb0ca472698f",
-      "recordPath": "equipment/eaton-article-b5edd55a50a8cb0ca472698f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-b5edd55a50a8cb0ca472698f.json"
-    },
-    {
-      "id": "eaton-article-9b5543269b21da4ee763d4d2",
-      "name": "DG1-32088FB-C21C — Variable frequency drive, 240 V AC, 3-phase, 81.4 A, IP21, NEMA 1, FS4, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-9b5543269b21da4ee763d4d2",
-      "recordPath": "equipment/eaton-article-9b5543269b21da4ee763d4d2.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-9b5543269b21da4ee763d4d2.json"
-    },
-    {
-      "id": "eaton-article-ee1dbc0867e7b4f84925d4ab",
-      "name": "DG1-32143FB-C21C — Variable frequency drive, 240 V AC, 3-phase, 132.2 A, NEMA 1, IP21, FS5, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-ee1dbc0867e7b4f84925d4ab",
-      "recordPath": "equipment/eaton-article-ee1dbc0867e7b4f84925d4ab.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-ee1dbc0867e7b4f84925d4ab.json"
-    },
-    {
-      "id": "eaton-article-517ee472ae17b81a538de84c",
-      "name": "DG1-34031FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 29 A, NEMA 12, IP54, FS3, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-517ee472ae17b81a538de84c",
-      "recordPath": "equipment/eaton-article-517ee472ae17b81a538de84c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-517ee472ae17b81a538de84c.json"
-    },
-    {
-      "id": "eaton-article-451efacba472125bfb718c1c",
-      "name": "DG1-32017FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 16.2 A, NEMA 12, IP54, FS2, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-451efacba472125bfb718c1c",
-      "recordPath": "equipment/eaton-article-451efacba472125bfb718c1c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-451efacba472125bfb718c1c.json"
-    },
-    {
-      "id": "eaton-article-a025b8cc443971eac9a86224",
-      "name": "DG1-34038FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 35.2 A, NEMA 12, IP54, FS3, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a025b8cc443971eac9a86224",
-      "recordPath": "equipment/eaton-article-a025b8cc443971eac9a86224.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a025b8cc443971eac9a86224.json"
-    },
-    {
-      "id": "eaton-article-df45bbdc1580932484e07a51",
-      "name": "DG1-34016FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 15 A, NEMA 1, IP21, FS2, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-df45bbdc1580932484e07a51",
-      "recordPath": "equipment/eaton-article-df45bbdc1580932484e07a51.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-df45bbdc1580932484e07a51.json"
-    },
-    {
-      "id": "eaton-article-a05275ae5eab5d0a0a5c0291",
-      "name": "DG1-32061FN-C21C — Variable frequency drive, 240 V AC, 3-phase, 56.4 A, IP21, NEMA 1, FS4, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a05275ae5eab5d0a0a5c0291",
-      "recordPath": "equipment/eaton-article-a05275ae5eab5d0a0a5c0291.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a05275ae5eab5d0a0a5c0291.json"
-    },
-    {
-      "id": "eaton-article-150ea6b99a0ddc2731448cc0",
-      "name": "DG1-327D8FB-C21C — Variable frequency drive, 240 V AC, 3-phase, 7.2 A, IP21, NEMA 1, FS1, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-150ea6b99a0ddc2731448cc0",
-      "recordPath": "equipment/eaton-article-150ea6b99a0ddc2731448cc0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-150ea6b99a0ddc2731448cc0.json"
-    },
-    {
-      "id": "eaton-article-8d8259c6b990f404b0d3dc95",
-      "name": "DG1-344D3FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 4 A, IP21, NEMA 1, FS1, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-8d8259c6b990f404b0d3dc95",
-      "recordPath": "equipment/eaton-article-8d8259c6b990f404b0d3dc95.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-8d8259c6b990f404b0d3dc95.json"
-    },
-    {
-      "id": "eaton-article-e845ff665d4427b8f2b330e6",
-      "name": "DG1-34087FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 79.4 A, NEMA 12, IP54, FS4, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e845ff665d4427b8f2b330e6",
-      "recordPath": "equipment/eaton-article-e845ff665d4427b8f2b330e6.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-e845ff665d4427b8f2b330e6.json"
-    },
-    {
-      "id": "eaton-article-5fee6c9532cffb6e45a3f3e6",
-      "name": "DG1-326D6FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 6.1 A, IP54, NEMA 12, FS1, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-5fee6c9532cffb6e45a3f3e6",
-      "recordPath": "equipment/eaton-article-5fee6c9532cffb6e45a3f3e6.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-5fee6c9532cffb6e45a3f3e6.json"
-    },
-    {
-      "id": "eaton-article-9ff326a6b5c2fb52053aaa2d",
-      "name": "DG1-32031FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 28.7 A, NEMA 12, IP54, FS3, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-9ff326a6b5c2fb52053aaa2d",
-      "recordPath": "equipment/eaton-article-9ff326a6b5c2fb52053aaa2d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-9ff326a6b5c2fb52053aaa2d.json"
-    },
-    {
-      "id": "eaton-article-3722d242f858b19e2f27910a",
-      "name": "DG1-32048FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 44.4 A, IP54, NEMA 12, FS3, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3722d242f858b19e2f27910a",
-      "recordPath": "equipment/eaton-article-3722d242f858b19e2f27910a.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-3722d242f858b19e2f27910a.json"
-    },
-    {
-      "id": "eaton-article-bb10c8ca04863dbc78e9f09f",
-      "name": "DG1-32088FN-C21C — Variable frequency drive, 240 V AC, 3-phase, 81.4 A, NEMA 1, IP21, FS4, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-bb10c8ca04863dbc78e9f09f",
-      "recordPath": "equipment/eaton-article-bb10c8ca04863dbc78e9f09f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-bb10c8ca04863dbc78e9f09f.json"
-    },
-    {
-      "id": "eaton-article-59061371a68bf94418667155",
-      "name": "DG1-345D6FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 5.2 A, IP54, NEMA 12, FS1, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-59061371a68bf94418667155",
-      "recordPath": "equipment/eaton-article-59061371a68bf94418667155.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-59061371a68bf94418667155.json"
-    },
-    {
-      "id": "eaton-article-32b94e9f5c13483f79908db1",
-      "name": "DG1-32061FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 54.4 A, IP54, NEMA 12, FS4, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-32b94e9f5c13483f79908db1",
-      "recordPath": "equipment/eaton-article-32b94e9f5c13483f79908db1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-32b94e9f5c13483f79908db1.json"
-    },
-    {
-      "id": "eaton-article-8925b2a4201bd9181b78fb8b",
-      "name": "DG1-32075FN-C54C — Variable frequency drive, 240 V AC, 3-phase, 69.4 A, IP54, NEMA 12, FS4, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-8925b2a4201bd9181b78fb8b",
-      "recordPath": "equipment/eaton-article-8925b2a4201bd9181b78fb8b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-8925b2a4201bd9181b78fb8b.json"
-    },
-    {
-      "id": "eaton-article-7b0735ca727bcd009ae961f0",
-      "name": "DG1-32170FN-C21C — Variable frequency drive, 240 V AC, 3-phase, 157.3 A, NEMA 1, IP21, FS5, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-7b0735ca727bcd009ae961f0",
-      "recordPath": "equipment/eaton-article-7b0735ca727bcd009ae961f0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-7b0735ca727bcd009ae961f0.json"
-    },
-    {
-      "id": "eaton-article-26b771014cd116267dca11fa",
-      "name": "DG1-32143FN-C21C — Variable frequency drive, 240 V AC, 3-phase, 132.2 A, IP21, NEMA 1, FS5, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-26b771014cd116267dca11fa",
-      "recordPath": "equipment/eaton-article-26b771014cd116267dca11fa.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-26b771014cd116267dca11fa.json"
-    },
-    {
-      "id": "eaton-article-8004a7548a1dc166ecbd9668",
-      "name": "DG1-343D3FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 3.1 A, IP54, NEMA 12, FS1, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-8004a7548a1dc166ecbd9668",
-      "recordPath": "equipment/eaton-article-8004a7548a1dc166ecbd9668.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-8004a7548a1dc166ecbd9668.json"
-    },
-    {
-      "id": "eaton-article-ac4d9e78ed7bbea1b5f454e2",
-      "name": "DG1-34061FN-C54C — Variable frequency drive, 500 V AC, 3-phase, 55.7 A, IP54, NEMA 12, FS4, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-ac4d9e78ed7bbea1b5f454e2",
-      "recordPath": "equipment/eaton-article-ac4d9e78ed7bbea1b5f454e2.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-ac4d9e78ed7bbea1b5f454e2.json"
-    },
-    {
-      "id": "eaton-article-3e99fd8adc6c5447e374d871",
-      "name": "DG1-342D2FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 2 A, IP54, NEMA 12, FS1, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3e99fd8adc6c5447e374d871",
-      "recordPath": "equipment/eaton-article-3e99fd8adc6c5447e374d871.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-3e99fd8adc6c5447e374d871.json"
-    },
-    {
-      "id": "eaton-article-a823a22155f598b2dbe3b2fc",
-      "name": "DG1-344D3FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 4 A, NEMA 12, IP54, FS1, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a823a22155f598b2dbe3b2fc",
-      "recordPath": "equipment/eaton-article-a823a22155f598b2dbe3b2fc.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a823a22155f598b2dbe3b2fc.json"
-    },
-    {
-      "id": "eaton-article-4091c78cec655e4256e88d05",
-      "name": "DG1-32088FN-C54C — Variable frequency drive, 240 V AC, 3-phase, 81.4 A, NEMA 12, IP54, FS4, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-4091c78cec655e4256e88d05",
-      "recordPath": "equipment/eaton-article-4091c78cec655e4256e88d05.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-4091c78cec655e4256e88d05.json"
-    },
-    {
-      "id": "eaton-article-4d101c0da2eace57e6d557c5",
-      "name": "DG1-32017FB-C21C — Variable frequency drive, 240 V AC, 3-phase, 16.2 A, NEMA 1, IP21, FS2, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-4d101c0da2eace57e6d557c5",
-      "recordPath": "equipment/eaton-article-4d101c0da2eace57e6d557c5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-4d101c0da2eace57e6d557c5.json"
-    },
-    {
-      "id": "eaton-article-7ed47414d2f7acf31a81151f",
-      "name": "DG1-32170FN-C54C — Variable frequency drive, 240 V AC, 3-phase, 157.3 A, NEMA 12, IP54, FS5, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-7ed47414d2f7acf31a81151f",
-      "recordPath": "equipment/eaton-article-7ed47414d2f7acf31a81151f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-7ed47414d2f7acf31a81151f.json"
-    },
-    {
-      "id": "eaton-article-7c871b7f5099f791d564972d",
-      "name": "DG1-34023FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 21.5 A, NEMA 1, IP21, FS2, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-7c871b7f5099f791d564972d",
-      "recordPath": "equipment/eaton-article-7c871b7f5099f791d564972d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-7c871b7f5099f791d564972d.json"
-    },
-    {
-      "id": "eaton-article-44d7fbb5034c7925383381d2",
-      "name": "DG1-32031FB-C21C — Variable frequency drive, 240 V AC, 3-phase, 28.7 A, IP21, NEMA 1, FS3, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-44d7fbb5034c7925383381d2",
-      "recordPath": "equipment/eaton-article-44d7fbb5034c7925383381d2.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-44d7fbb5034c7925383381d2.json"
-    },
-    {
-      "id": "eaton-article-2136d747bc5c0f5240b22d25",
-      "name": "DG1-32075FB-C21C — Variable frequency drive, 240 V AC, 3-phase, 69.4 A, NEMA 1, IP21, FS4, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-2136d747bc5c0f5240b22d25",
-      "recordPath": "equipment/eaton-article-2136d747bc5c0f5240b22d25.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-2136d747bc5c0f5240b22d25.json"
-    },
-    {
-      "id": "eaton-article-28c3ad1f9886632f0ac625ee",
-      "name": "DG1-32170FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 157.3 A, NEMA 12, IP54, FS5, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-28c3ad1f9886632f0ac625ee",
-      "recordPath": "equipment/eaton-article-28c3ad1f9886632f0ac625ee.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-28c3ad1f9886632f0ac625ee.json"
-    },
-    {
-      "id": "eaton-article-813437a25e41c5499142ce52",
-      "name": "DG1-34105FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 97 A, IP54, NEMA 12, FS5, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-813437a25e41c5499142ce52",
-      "recordPath": "equipment/eaton-article-813437a25e41c5499142ce52.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-813437a25e41c5499142ce52.json"
-    },
-    {
-      "id": "eaton-article-5cdf9a00e201a4ab1168067c",
-      "name": "DG1-34140FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 129 A, IP54, NEMA 12, FS5, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-5cdf9a00e201a4ab1168067c",
-      "recordPath": "equipment/eaton-article-5cdf9a00e201a4ab1168067c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-5cdf9a00e201a4ab1168067c.json"
-    },
-    {
-      "id": "eaton-article-4c22b8df09e3b2374fc46177",
-      "name": "DG1-34140FN-C54C — Variable frequency drive, 500 V AC, 3-phase, 129 A, NEMA 12, IP54, FS5, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-4c22b8df09e3b2374fc46177",
-      "recordPath": "equipment/eaton-article-4c22b8df09e3b2374fc46177.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-4c22b8df09e3b2374fc46177.json"
-    },
-    {
-      "id": "eaton-article-0ac6a36360243d77db364ae3",
-      "name": "DG1-32170FB-C21C — Variable frequency drive, 240 V AC, 3-phase, 157.3 A, NEMA 1, IP21, FS5, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-0ac6a36360243d77db364ae3",
-      "recordPath": "equipment/eaton-article-0ac6a36360243d77db364ae3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-0ac6a36360243d77db364ae3.json"
-    },
-    {
-      "id": "eaton-article-753d8b8605da10aa8d87cfd7",
-      "name": "DG1-32012FB-C21C — Variable frequency drive, 240 V AC, 3-phase, 10.2 A, IP21, NEMA 1, FS2, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-753d8b8605da10aa8d87cfd7",
-      "recordPath": "equipment/eaton-article-753d8b8605da10aa8d87cfd7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-753d8b8605da10aa8d87cfd7.json"
-    },
-    {
-      "id": "eaton-article-066af3525488bab079969be4",
-      "name": "DG1-32143FN-C54C — Variable frequency drive, 240 V AC, 3-phase, 132.2 A, IP54, NEMA 12, FS5, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-066af3525488bab079969be4",
-      "recordPath": "equipment/eaton-article-066af3525488bab079969be4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-066af3525488bab079969be4.json"
-    },
-    {
-      "id": "eaton-article-e5f9a94aac8f7dffca357d74",
-      "name": "DG1-345D6EB-C20C — Variable frequency drive, 500 V AC, 3-phase, 7.1 A, IP20, NEMA Other, FS0, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e5f9a94aac8f7dffca357d74",
-      "recordPath": "equipment/eaton-article-e5f9a94aac8f7dffca357d74.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-e5f9a94aac8f7dffca357d74.json"
-    },
-    {
-      "id": "eaton-article-222e546c6cff5b08e4b41014",
-      "name": "DG1-34170FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 157 A, NEMA 1, IP21, FS5, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-222e546c6cff5b08e4b41014",
-      "recordPath": "equipment/eaton-article-222e546c6cff5b08e4b41014.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-222e546c6cff5b08e4b41014.json"
-    },
-    {
-      "id": "eaton-article-9b44226db0b2feb18cf45b5d",
-      "name": "DG1-32248FN-C54C — Variable frequency drive, 240 V AC, 3-phase, 241.4 A, IP54, NEMA 12, FS6, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-9b44226db0b2feb18cf45b5d",
-      "recordPath": "equipment/eaton-article-9b44226db0b2feb18cf45b5d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-9b44226db0b2feb18cf45b5d.json"
-    },
-    {
-      "id": "eaton-article-9d725412d53ae3e1ec904864",
-      "name": "DG1-32248FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 241.4 A, IP54, NEMA 12, FS6, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-9d725412d53ae3e1ec904864",
-      "recordPath": "equipment/eaton-article-9d725412d53ae3e1ec904864.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-9d725412d53ae3e1ec904864.json"
-    },
-    {
-      "id": "eaton-article-7e3655eb3c7be32154c6e476",
-      "name": "DG1-34087FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 79.4 A, IP21, NEMA 1, FS4, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-7e3655eb3c7be32154c6e476",
-      "recordPath": "equipment/eaton-article-7e3655eb3c7be32154c6e476.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-7e3655eb3c7be32154c6e476.json"
-    },
-    {
-      "id": "eaton-article-266670b93d2feeba4debd16f",
-      "name": "DG1-343D3EB-C20C — Variable frequency drive, 500 V AC, 3-phase, 4.3 A, NEMA Other, IP20, FS0, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266670b93d2feeba4debd16f",
-      "recordPath": "equipment/eaton-article-266670b93d2feeba4debd16f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266670b93d2feeba4debd16f.json"
-    },
-    {
-      "id": "eaton-article-d1f273aa892fdfc5ea02f16c",
-      "name": "DG1-34012FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 11.2 A, NEMA 1, IP21, FS2, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d1f273aa892fdfc5ea02f16c",
-      "recordPath": "equipment/eaton-article-d1f273aa892fdfc5ea02f16c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-d1f273aa892fdfc5ea02f16c.json"
-    },
-    {
-      "id": "eaton-article-24115ad242df72143ae4286b",
-      "name": "DG1-34061FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 55.7 A, NEMA 12, IP54, FS4, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-24115ad242df72143ae4286b",
-      "recordPath": "equipment/eaton-article-24115ad242df72143ae4286b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-24115ad242df72143ae4286b.json"
-    },
-    {
-      "id": "eaton-article-a02edf54d6af58ee0173246b",
-      "name": "DG1-34061FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 55.7 A, NEMA 1, IP21, FS4, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a02edf54d6af58ee0173246b",
-      "recordPath": "equipment/eaton-article-a02edf54d6af58ee0173246b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a02edf54d6af58ee0173246b.json"
-    },
-    {
-      "id": "eaton-article-3b15a19baff7dbd3674d87a5",
-      "name": "DG1-347D6FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 7.1 A, IP21, NEMA 1, FS1, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3b15a19baff7dbd3674d87a5",
-      "recordPath": "equipment/eaton-article-3b15a19baff7dbd3674d87a5.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-3b15a19baff7dbd3674d87a5.json"
-    },
-    {
-      "id": "eaton-article-6c800a58328b8fe7d4993ffb",
-      "name": "DG1-34087FN-C21C — Variable frequency drive, 500 V AC, 3-phase, 79.4 A, NEMA 1, IP21, FS4, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6c800a58328b8fe7d4993ffb",
-      "recordPath": "equipment/eaton-article-6c800a58328b8fe7d4993ffb.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-6c800a58328b8fe7d4993ffb.json"
-    },
-    {
-      "id": "eaton-article-da0359d77d1b4bba5e279b41",
-      "name": "DG1-32012FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 10.2 A, NEMA 12, IP54, FS2, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-da0359d77d1b4bba5e279b41",
-      "recordPath": "equipment/eaton-article-da0359d77d1b4bba5e279b41.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-da0359d77d1b4bba5e279b41.json"
-    },
-    {
-      "id": "eaton-article-2880eddd3b7d0a6e941d3f59",
-      "name": "DG1-34140FN-C21C — Variable frequency drive, 500 V AC, 3-phase, 129 A, IP21, NEMA 1, FS5, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-2880eddd3b7d0a6e941d3f59",
-      "recordPath": "equipment/eaton-article-2880eddd3b7d0a6e941d3f59.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-2880eddd3b7d0a6e941d3f59.json"
-    },
-    {
-      "id": "eaton-article-97b7259defba920fade04690",
-      "name": "DG1-32061FB-C21C — Variable frequency drive, 240 V AC, 3-phase, 54.4 A, IP21, NEMA 1, FS4, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-97b7259defba920fade04690",
-      "recordPath": "equipment/eaton-article-97b7259defba920fade04690.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-97b7259defba920fade04690.json"
-    },
-    {
-      "id": "eaton-article-87f93192bc54feeb031b738f",
-      "name": "DG1-342D2FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 2 A, NEMA 1, IP21, FS1, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-87f93192bc54feeb031b738f",
-      "recordPath": "equipment/eaton-article-87f93192bc54feeb031b738f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-87f93192bc54feeb031b738f.json"
-    },
-    {
-      "id": "eaton-article-febbb40aca20d23e0e95e533",
-      "name": "DG1-32061FN-C54C — Variable frequency drive, 240 V AC, 3-phase, 54.4 A, NEMA 12, IP54, FS4, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-febbb40aca20d23e0e95e533",
-      "recordPath": "equipment/eaton-article-febbb40aca20d23e0e95e533.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-febbb40aca20d23e0e95e533.json"
-    },
-    {
-      "id": "eaton-article-449a2331b5f5e13a296147fd",
-      "name": "DG1-32114FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 105.5 A, NEMA 12, IP54, FS5, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-449a2331b5f5e13a296147fd",
-      "recordPath": "equipment/eaton-article-449a2331b5f5e13a296147fd.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-449a2331b5f5e13a296147fd.json"
-    },
-    {
-      "id": "eaton-article-7b35bb5d79181bcb9b5c8df0",
-      "name": "DG1-32075FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 69.4 A, IP54, NEMA 12, FS4, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-7b35bb5d79181bcb9b5c8df0",
-      "recordPath": "equipment/eaton-article-7b35bb5d79181bcb9b5c8df0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-7b35bb5d79181bcb9b5c8df0.json"
-    },
-    {
-      "id": "eaton-article-816e2416b91b4f3d5c35368c",
-      "name": "DG1-323D7FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 3.2 A, IP54, NEMA 12, FS1, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-816e2416b91b4f3d5c35368c",
-      "recordPath": "equipment/eaton-article-816e2416b91b4f3d5c35368c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-816e2416b91b4f3d5c35368c.json"
-    },
-    {
-      "id": "eaton-article-de633132628992e1b8d49f67",
-      "name": "DG1-32114FN-C54C — Variable frequency drive, 240 V AC, 3-phase, 105.5 A, IP54, NEMA 12, FS5, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-de633132628992e1b8d49f67",
-      "recordPath": "equipment/eaton-article-de633132628992e1b8d49f67.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-de633132628992e1b8d49f67.json"
-    },
-    {
-      "id": "eaton-article-a4cd02faafabc2c91540e70c",
-      "name": "DG1-32025FB-C21C — Variable frequency drive, 240 V AC, 3-phase, 23.1 A, IP21, NEMA 1, FS2, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a4cd02faafabc2c91540e70c",
-      "recordPath": "equipment/eaton-article-a4cd02faafabc2c91540e70c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a4cd02faafabc2c91540e70c.json"
-    },
-    {
-      "id": "eaton-article-18d46b382036bbd99cb35e68",
-      "name": "DG1-34087FN-C54C — Variable frequency drive, 500 V AC, 3-phase, 79.4 A, NEMA 12, IP54, FS4, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-18d46b382036bbd99cb35e68",
-      "recordPath": "equipment/eaton-article-18d46b382036bbd99cb35e68.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-18d46b382036bbd99cb35e68.json"
-    },
-    {
-      "id": "eaton-article-23a205d405aeb6234c9cd978",
-      "name": "DG1-34105FN-C54C — Variable frequency drive, 500 V AC, 3-phase, 97 A, IP54, NEMA 12, FS5, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-23a205d405aeb6234c9cd978",
-      "recordPath": "equipment/eaton-article-23a205d405aeb6234c9cd978.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-23a205d405aeb6234c9cd978.json"
-    },
-    {
-      "id": "eaton-article-0d3e0c2cbc40c62dee4bd1c3",
-      "name": "DG1-347D6FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 7.1 A, NEMA 12, IP54, FS1, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-0d3e0c2cbc40c62dee4bd1c3",
-      "recordPath": "equipment/eaton-article-0d3e0c2cbc40c62dee4bd1c3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-0d3e0c2cbc40c62dee4bd1c3.json"
-    },
-    {
-      "id": "eaton-article-b69099327ede21bacf5dd7f6",
-      "name": "DG1-34046FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 42.6 A, IP54, NEMA 12, FS3, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-b69099327ede21bacf5dd7f6",
-      "recordPath": "equipment/eaton-article-b69099327ede21bacf5dd7f6.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-b69099327ede21bacf5dd7f6.json"
-    },
-    {
-      "id": "eaton-article-4ac3fe07355d9a4485ca9a77",
-      "name": "DG1-34072FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 65.7 A, NEMA 12, IP54, FS4, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-4ac3fe07355d9a4485ca9a77",
-      "recordPath": "equipment/eaton-article-4ac3fe07355d9a4485ca9a77.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-4ac3fe07355d9a4485ca9a77.json"
-    },
-    {
-      "id": "eaton-article-0453c0df4bb9e66ea6963dc6",
-      "name": "DG1-34072FN-C54C — Variable frequency drive, 500 V AC, 3-phase, 65.7 A, NEMA 12, IP54, FS4, Radio interference",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-0453c0df4bb9e66ea6963dc6",
-      "recordPath": "equipment/eaton-article-0453c0df4bb9e66ea6963dc6.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-0453c0df4bb9e66ea6963dc6.json"
-    },
-    {
-      "id": "eaton-article-d3e788e461ecdec711f673df",
-      "name": "DG1-324D8FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 4.4 A, NEMA 12, IP54, FS1, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d3e788e461ecdec711f673df",
-      "recordPath": "equipment/eaton-article-d3e788e461ecdec711f673df.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-d3e788e461ecdec711f673df.json"
-    },
-    {
-      "id": "eaton-article-86fff869593c7fc66897035c",
-      "name": "DG1-326D6FB-C21C — Variable frequency drive, 240 V AC, 3-phase, 6.1 A, IP21, NEMA 1, FS1, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-86fff869593c7fc66897035c",
-      "recordPath": "equipment/eaton-article-86fff869593c7fc66897035c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-86fff869593c7fc66897035c.json"
-    },
-    {
-      "id": "eaton-article-25e003d0718b6401d5b0b697",
-      "name": "DG1-32088FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 81.4 A, IP54, NEMA 12, FS4, Radio interference, Brake chopper",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-25e003d0718b6401d5b0b697",
-      "recordPath": "equipment/eaton-article-25e003d0718b6401d5b0b697.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-25e003d0718b6401d5b0b697.json"
     }
   ]
 }

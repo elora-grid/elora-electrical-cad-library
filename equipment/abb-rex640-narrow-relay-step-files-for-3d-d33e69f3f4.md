@@ -30,36 +30,40 @@ Manufacturer reference 9AKK108470A5678 identifies this protection or metering re
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK108470A5678 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A5678&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A5678&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the REX640 Narrow relay step files for 3D reference
+## What the equipment does
 
-ABB REX640 Narrow relay step files for 3D: protection or metering reference for protection-panel and metering arrangement. Manufacturer reference 9AKK108470A5678.
+A relay uses an electrical input or measured condition to change its contacts or output. This lets one circuit pass a command or indication to another.
 
-9AKK108470A5678.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+9AKK108470A5678.zip (revision A) is the original ABB archive. Open REX640-Narrow/REX640-Narrow.STEP inside it to place the original solid geometry in your 3D assembly.
 
-9AKK108470A5678.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+9AKK108470A5678.zip (revision A) is the original ABB archive. Open REX640-Narrow/REX640-Narrow.STEP inside it to place the original solid geometry in your 3D assembly.
 
-- Check the exact case, terminal arrangement and mounting option. A device outline does not determine protection settings, CT ratios or the electrical design of the protected circuit.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the REX640 Narrow relay step files for 3D reference for?
+- Match ABB REX640 Narrow relay step files for 3D and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK108470A5678.zip — A. Use Documentation & sources to check for a newer issue.
 
-Use this protection or metering reference for protection-panel and metering arrangement. Check the exact case, terminal arrangement and mounting option. A device outline does not determine protection settings, CT ratios or the electrical design of the protected circuit.
+### Which original files are supplied for REX640 Narrow relay step files for 3D?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB REX640 Narrow relay step files for 3D: 9AKK108470A5678.zip (ZIP).
 
-ABB reference 9AKK108470A5678. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A5678&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A5678&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108470A5678&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-9AKK108470A5678.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+9AKK108470A5678.zip (revision A) is the original ABB archive. Open REX640-Narrow/REX640-Narrow.STEP inside it to place the original solid geometry in your 3D assembly.
 
 ## Equipment references and drawing guides
 
@@ -74,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-rex640-narrow-relay-step-files-for-3d-d33e69f3f4)
 
 - 9AKK108470A5678.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

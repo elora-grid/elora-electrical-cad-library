@@ -30,41 +30,44 @@ This is an electrical connection reference. Use a separate equipment outline for
 - Available previews: 1 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SQC912308D0201 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912308D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912308D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 
-## Using the Wiring Diagram, Combo\_Non-Combo\_ SZ 0-4FVNR (55-217579) reference
+## What the equipment does
 
-ABB Wiring Diagram, Combo\_Non-Combo\_ SZ 0-4FVNR (55-217579): electrical connection diagram for control-panel wiring and component arrangement. Use this sheet for circuit connections rather than a physical GA footprint.
+An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-Use 1SQC912308D0201.pdf revision E to read the original manufacturer sheet and its annotations.
+Use 1SQC912308D0201.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SQC912308D0201.pdf revision E to read the original manufacturer sheet and its annotations.
+Use 1SQC912308D0201.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions.
 
-- This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
-- Keep the named starter size and control configuration with this reference. A connection diagram identifies circuit connections; it does not supply a panel cutout or a physical mounting footprint.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Wiring Diagram, Combo\_Non-Combo\_ SZ 0-4FVNR (55-217579) reference for?
+- Match ABB Wiring Diagram, Combo\_Non-Combo\_ SZ 0-4FVNR (55-217579) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SQC912308D0201.pdf — E. Use Documentation & sources to check for a newer issue.
 
-Use this electrical connection diagram for control-panel wiring and component arrangement. This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
+### Which original files are supplied for Wiring Diagram, Combo\_Non-Combo\_ SZ 0-4FVNR (55-217579)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Wiring Diagram, Combo\_Non-Combo\_ SZ 0-4FVNR (55-217579): 1SQC912308D0201.pdf (PDF).
 
-ABB reference 1SQC912308D0201. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912308D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SQC912308D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912308D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use 1SQC912308D0201.pdf revision E to read the original manufacturer sheet and its annotations.
+Use 1SQC912308D0201.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Wiring Diagram, Combo\_Non-Combo\_ SZ 0-4FVNR (55-217579): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-wiring-diagram-combo-non-combo-sz-0-4fvnr-55-217579-pdf-b9eff5f1d8/277229b0c1231eac6761?asset=8217e760059695a6f30b66b978a69e207e2d1b836940c13905952e8e39c6637f)
+![ABB Wiring Diagram, Combo\_Non-Combo\_ SZ 0-4FVNR (55-217579): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/92/92976c4a2fff32dba1bbb70f3be42773a43fc6f0bb4cb86756f01b1bc9d65f1f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-wiring-diagram-combo-non-combo-sz-0-4fvnr-55-217579-pdf-b9eff5f1d8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-wiring-diagram-combo-non-combo-sz-0-4fvnr-55-217579-pdf-b9eff5f1d8)
 
 - 1SQC912308D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

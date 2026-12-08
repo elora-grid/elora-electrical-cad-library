@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Communication equipment carries measurements, status and commands between devices. The devices must support the same connection and communication method.
 
-In a microgrid, communication links let the controller receive battery status and send operating requests to an inverter.
+Use eaton-xv\_303\_15\_ce2\_a00\_1c-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-xv\_303\_15\_ce2\_a00\_1c-3d-model.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-xv\_303\_15\_ce2\_a00\_1c-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-xv\_303\_15\_ce2\_a00\_1c-3d-model.stp. Use xv\_303\_15\_ce2\_1c.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified xv\_303\_15\_ce2\_1c.stp. Use eaton-displays-mcad-drawings-xv-303-15-ce2-1c.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-displays-mcad-drawings-xv-303-15-ce2-1c.dwg. Use eaton-displays-mcad-drawings-xv-303-15-ce2-a00-1c.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-displays-mcad-drawings-xv-303-15-ce2-a00-1c.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 191076 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for XV-303-15-CE2-A00-1C — User interface with PLC as an SWD coordinator,24VDC,15.6-inch PCT widescreen display,1366x768,2xEthernet,1xRS232,1xRS485,1xCAN,1xSWD,1xProfibus,1xSD?
+
+4 inspected originals for Eaton XV-303-15-CE2-A00-1C — User interface with PLC as an SWD coordinator,24VDC,15.6-inch PCT widescreen display,1366x768,2xEthernet,1xRS232,1xRS485,1xCAN,1xSWD,1xProfibus,1xSD: eaton-xv\_303\_15\_ce2\_a00\_1c-3d-model.stp (STEP); xv\_303\_15\_ce2\_1c.stp (STEP); eaton-displays-mcad-drawings-xv-303-15-ce2-1c.dwg (DWG); eaton-displays-mcad-drawings-xv-303-15-ce2-a00-1c.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/f1275168-baa6-4864-9e60-b6ec2b331085/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/f1275168-baa6-4864-9e60-b6ec2b331085/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 191076. The files above belong to Eaton's XV-303-15-CE2-A00-1C — User interface with PLC as an SWD coordinator,24VDC,15.6-inch PCT widescreen display,1366x768,2xEthernet,1xRS232,1xRS485,1xCAN,1xSWD,1xProfibus,1xSD resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-xv\_303\_15\_ce2\_a00\_1c-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-xv\_303\_15\_ce2\_a00\_1c-3d-model.stp. Use xv\_303\_15\_ce2\_1c.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified xv\_303\_15\_ce2\_1c.stp. Use eaton-displays-mcad-drawings-xv-303-15-ce2-1c.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-displays-mcad-drawings-xv-303-15-ce2-1c.dwg. Use eaton-displays-mcad-drawings-xv-303-15-ce2-a00-1c.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-displays-mcad-drawings-xv-303-15-ce2-a00-1c.dwg.
 
 ## Preview
 
-![Eaton XV-303-15-CE2-A00-1C — User interface with PLC as an SWD coordinator,24VDC,15.6-inch PCT widescreen display,1366x768,2xEthernet,1xRS232,1xRS485,1xCAN,1xSWD,1xProfibus,1xSD: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-191076/native-4d523cea90256da400cdab59-dwg?asset=4d523cea90256da400cdab59d8feb1516c02f23136d5310e5942bf42cb4ac1a7)
+![Eaton XV-303-15-CE2-A00-1C — User interface with PLC as an SWD coordinator,24VDC,15.6-inch PCT widescreen display,1366x768,2xEthernet,1xRS232,1xRS485,1xCAN,1xSWD,1xProfibus,1xSD: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cc/cc2de6502fd5d2806a915466eda2a1e3ce447d9de93ab62f080584b72c8adaf0.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-191076). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -78,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 - xv\_303\_15\_ce2\_1c.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-displays-mcad-drawings-xv-303-15-ce2-1c.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - eaton-displays-mcad-drawings-xv-303-15-ce2-a00-1c.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

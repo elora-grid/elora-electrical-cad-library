@@ -30,42 +30,44 @@ The supplied configuration is “Oneline DPA 20-120 208V UL\_3-bkr MBP w Kirk Ke
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: P3421D12SU0TK00C ([source](https://search.abb.com/library/Download.aspx?DocumentID=P3421D12SU0TK00C&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=P3421D12SU0TK00C&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Oneline DPA 20-120 208V UL\_3-bkr MBP w Kirk Key + TMGF MCCB reference
+## What the equipment does
 
-ABB Oneline DPA 20-120 208V UL\_3-bkr MBP w Kirk Key + TMGF MCCB: electrical connection diagram for breaker compartment and mounting interfaces. Use this sheet for circuit connections rather than a physical GA footprint.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use P3421D12SU0TK00C.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use P3421D12SU0TK00C.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use P3421D12SU0TK00C.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use P3421D12SU0TK00C.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “Oneline DPA 20-120 208V UL\_3-bkr MBP w Kirk Key + TMGF MCCB”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Oneline DPA 20-120 208V UL\_3-bkr MBP w Kirk Key + TMGF MCCB reference for?
+- Match ABB Oneline DPA 20-120 208V UL\_3-bkr MBP w Kirk Key + TMGF MCCB and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: P3421D12SU0TK00C.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this electrical connection diagram for breaker compartment and mounting interfaces. The supplied configuration is “Oneline DPA 20-120 208V UL\_3-bkr MBP w Kirk Key + TMGF MCCB”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Oneline DPA 20-120 208V UL\_3-bkr MBP w Kirk Key + TMGF MCCB?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Oneline DPA 20-120 208V UL\_3-bkr MBP w Kirk Key + TMGF MCCB: P3421D12SU0TK00C.pdf (PDF).
 
-ABB reference P3421D12SU0TK00C. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=P3421D12SU0TK00C&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=P3421D12SU0TK00C&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=P3421D12SU0TK00C&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use P3421D12SU0TK00C.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use P3421D12SU0TK00C.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Oneline DPA 20-120 208V UL\_3-bkr MBP w Kirk Key + TMGF MCCB: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-oneline-dpa-20-120-208v-ul-3-bkr-mbp-w-kirk-key-tmgf-mccb-dwg-9ceccce3be/1d787cc9ba5c55a4a060?asset=2e6b3d3b83222493bbecb76a246592c52b86f8ff6c4a58e02094cd4ad6ad2213)
+![ABB Oneline DPA 20-120 208V UL\_3-bkr MBP w Kirk Key + TMGF MCCB: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/00/003a2e06034cef1829b4c67f513adb8c2cec67cd332aa447d76e489b327d9520.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-oneline-dpa-20-120-208v-ul-3-bkr-mbp-w-kirk-key-tmgf-mccb-dwg-9ceccce3be). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-oneline-dpa-20-120-208v-ul-3-bkr-mbp-w-kirk-key-tmgf-mccb-dwg-9ceccce3be)
 
 - P3421D12SU0TK00C.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

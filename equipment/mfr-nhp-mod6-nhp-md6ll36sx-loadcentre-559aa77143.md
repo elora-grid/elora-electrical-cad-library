@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use NHP-MD6LL36Sx-2D-CAD-Block.dwg to insert the supplied editable drawing into 
 
 ## Preview
 
-![NHP NHP MD6LL36Sx Loadcentre: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-nhp-mod6-nhp-md6ll36sx-loadcentre-559aa77143/native-ca0e49c64a4db47c3a93f542-dwg?asset=ca0e49c64a4db47c3a93f542c6c2c5500dd2040b38a5b68410fbeecdbf5db1da)
+![NHP NHP MD6LL36Sx Loadcentre: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/66/66d47f287e27a39cda1a7a114ad979bb48a94d4ef0fa6aa93ce792c8911b59b7.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nhp-mod6-nhp-md6ll36sx-loadcentre-559aa77143). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NHP-MD6LL36Sx-2D-CAD-Block.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - NHP-MD6LL36Sx-3D-CAD-Block.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+1658120000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1658120000\_back.DXF, 1658120000\_bottom.DXF, 1658120000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to HDC 16B SLU 2PG21G — Shell for rectangular connectors / Housing (industry plug-in connectors) Base housing, End-locking clamp, lower side, Size: 6, IP65 (in plugged condition) before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1658120000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1658120000\_back.DXF, 1658120000\_bottom.DXF, 1658120000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to HDC 16B SLU 2PG21G — Shell for rectangular connectors / Housing (industry plug-in connectors) Base housing, End-locking clamp, lower side, Size: 6, IP65 (in plugged condition) before placing it. 1658120000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1658120000\_back.DWG, 1658120000\_bottom.DWG, 1658120000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to HDC 16B SLU 2PG21G — Shell for rectangular connectors / Housing (industry plug-in connectors) Base housing, End-locking clamp, lower side, Size: 6, IP65 (in plugged condition) before placing it. Use 1658120000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1658120000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1658120000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for HDC 16B SLU 2PG21G — Shell for rectangular connectors / Housing (industry plug-in connectors) Base housing, End-locking clamp, lower side, Size: 6, IP65 (in plugged condition)?
+
+3 inspected originals for Weidmüller HDC 16B SLU 2PG21G — Shell for rectangular connectors / Housing (industry plug-in connectors) Base housing, End-locking clamp, lower side, Size: 6, IP65 (in plugged condition): 1658120000\_DXF.zip (ZIP); 1658120000\_DWG.zip (ZIP); 1658120000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/hdc-16b-slu-2pg21g/p/1658120000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/hdc-16b-slu-2pg21g/p/1658120000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1658120000. The files above belong to Weidmüller's HDC 16B SLU 2PG21G — Shell for rectangular connectors / Housing (industry plug-in connectors) Base housing, End-locking clamp, lower side, Size: 6, IP65 (in plugged condition) resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1658120000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1658120000\_back.DXF, 1658120000\_bottom.DXF, 1658120000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to HDC 16B SLU 2PG21G — Shell for rectangular connectors / Housing (industry plug-in connectors) Base housing, End-locking clamp, lower side, Size: 6, IP65 (in plugged condition) before placing it. 1658120000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1658120000\_back.DWG, 1658120000\_bottom.DWG, 1658120000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to HDC 16B SLU 2PG21G — Shell for rectangular connectors / Housing (industry plug-in connectors) Base housing, End-locking clamp, lower side, Size: 6, IP65 (in plugged condition) before placing it. Use 1658120000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1658120000.stp.
 
 ## Preview
 
-![Weidmüller HDC 16B SLU 2PG21G — Shell for rectangular connectors / Housing (industry plug-in connectors) Base housing, End-locking clamp, lower side, Size: 6, IP65 (in plugged condition): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1658120000/native-4573452630638cfde10aca90-zip?asset=8902d98acd718e6f0bcb5947c1249a6c3901ba6948545340e8839bf4f704e9bb)
+![Weidmüller HDC 16B SLU 2PG21G — Shell for rectangular connectors / Housing (industry plug-in connectors) Base housing, End-locking clamp, lower side, Size: 6, IP65 (in plugged condition): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8b/8b32427fa811d68dd11fb1802a493862ef8a6b81af6f0fd4f4a0146fc58cc12a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1658120000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1658120000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1658120000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1658120000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named TeSys GV2 - Enclosure for TeSys GV2ME.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0003995\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys GV2 - Enclosure for TeSys GV2ME: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-gv2-enclosure-for-tesys-gv2me-71fc9a8925/se-e24ea6597a3fb9b2a9b0?asset=b43b5a288c13afc1db6867a03a1476ffe0d7aac1307ecf915bab6ab4769bc56f&view=thumb&v=0e8552d0ae4644a7)
+![Schneider Electric TeSys GV2 - Enclosure for TeSys GV2ME: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a5/a5e5b197a194f76e521cc45c18e75f8532f9b79ef41e61e3a2bb9698c6ba5039.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-gv2-enclosure-for-tesys-gv2me-71fc9a8925). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0003995\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0003995\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

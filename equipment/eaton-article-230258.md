@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use hs\_dile\_c.stp to place the original solid geometry in your 3D assembly. Th
 
 ## Preview
 
-![Eaton 04DILE-C — Auxiliary contact module, 4 pole, 4 NC, Front fixing, Spring-loaded terminals, DILE(E)M…-C, DILER…-C: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-230258/native-f9f5b944e9549b4961b9fa34-dwg?asset=f9f5b944e9549b4961b9fa34f0a11fdb2d3fce20d13796fc5df2f564682b0944)
+![Eaton 04DILE-C — Auxiliary contact module, 4 pole, 4 NC, Front fixing, Spring-loaded terminals, DILE(E)M…-C, DILER…-C: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d1/d14bfcc5f3a0ffa3fef7a2ab482d8047e92917f5ec30703299baa8f4db406e14.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-230258). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - hs\_dile\_c.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-contact-blocks-mcad-drawings-hs-dile.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - eaton-contact-blocks-mcad-drawings-hs-dile-c.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

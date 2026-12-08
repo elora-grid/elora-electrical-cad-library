@@ -30,7 +30,7 @@ Original STEP 3D geometry for OXES250G1L; ABB document OXES250G1L.STP
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for OXES250G1L; ABB document OXES250G1L.STP
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating OXES250G1L in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 44.5 × 164.5 × 116.5 mm along its own X, Y and Z axes.
+Use OXES250G1L.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OXES250G1L.stp for OXES250G1L. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document OXES250G1L.STP revision A when checking a replacement.
+Use OXES250G1L.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “OXES250G1L”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document OXES250G1L.STP, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 44.5 × 164.5 × 116.5 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB OXES250G1L and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: OXES250G1L.stp — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies OXES250G1L?
+### Which original files are supplied for OXES250G1L?
 
-The acquired file is OXES250G1L.stp, document OXES250G1L.STP, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB OXES250G1L: OXES250G1L.stp (STEP).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 44.5 × 164.5 × 116.5 mm along its own X, Y and Z axes. Use the installation requirements for OXES250G1L and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OXES250G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OXES250G1L.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OXES250G1L.stp for OXES250G1L. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document OXES250G1L.STP revision A when checking a replacement.
+Use OXES250G1L.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OXES250G1L: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-oxes250g1l-2b63d85b/original?asset=73f8a67507ee32df35599b42fc914cac5feefd12b4a5950ca9b02c9dcbaf3848&view=thumb&v=059c69337ca9956d)
+![ABB OXES250G1L: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2d/2d8dde11dd01cff6ba2363c47d7b0de9d650d94c2a9d0312461183ca6d322291.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-oxes250g1l-2b63d85b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-oxes250g1l-2b63d85b)
 
 - OXES250G1L.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

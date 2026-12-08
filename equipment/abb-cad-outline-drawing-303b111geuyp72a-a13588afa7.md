@@ -34,7 +34,7 @@ Confirm the exact regional configuration against the selected manufacturer drawi
 - Available previews: 2 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -45,35 +45,37 @@ Confirm the exact regional configuration against the selected manufacturer drawi
 - Drawing units (303B111GEUYP72A.pdf, page 2): inches ([source](https://search.abb.com/library/Download.aspx?DocumentID=303B111GEUYP72A&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
 - Drawing views (303B111GEUYP72A.pdf, page 2): bottom view, front view, isometric view, side view ([source](https://search.abb.com/library/Download.aspx?DocumentID=303B111GEUYP72A&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
 
-## Using the CAD Outline Drawing 303B111GEUYP72A reference
+## What the equipment does
 
-ABB CAD Outline Drawing 303B111GEUYP72A: substation-equipment reference for substation equipment arrangement. Manufacturer reference 303B111GEUYP72A.
+A source, load or station reference represents a part of the overall power system. It shows where power comes from, where it goes or which installation a connection belongs to.
 
-Use 303B111GEUYP72A.pdf revision C to read the original manufacturer sheet and its annotations. Start with page 1, 2 for the dimension or mounting references identified in the document.
+Use 303B111GEUYP72A.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 303B111GEUYP72A.pdf revision C to read the original manufacturer sheet and its annotations. Start with page 1, 2 for the dimension or mounting references identified in the document.
+Use 303B111GEUYP72A.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-- 303B111GEUYP72A.pdf, page 1, includes bottom view, front view, isometric view, side view. Select the view matching your GA orientation.
-- The unit note on 303B111GEUYP72A.pdf, page 1, states inches. Use that unit setting when inserting or scaling the source.
-- Check the named apparatus and its fixing interfaces. A component outline does not establish project-specific electrical clearances or the complete substation arrangement.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the CAD Outline Drawing 303B111GEUYP72A reference for?
+- Match ABB CAD Outline Drawing 303B111GEUYP72A and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 303B111GEUYP72A.pdf — C. Use Documentation & sources to check for a newer issue.
 
-Use this substation-equipment reference for substation equipment arrangement. 303B111GEUYP72A.pdf, page 1, includes bottom view, front view, isometric view, side view. Select the view matching your GA orientation.
+### Which original files are supplied for CAD Outline Drawing 303B111GEUYP72A?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB CAD Outline Drawing 303B111GEUYP72A: 303B111GEUYP72A.pdf (PDF).
 
-ABB reference 303B111GEUYP72A. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=303B111GEUYP72A&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=303B111GEUYP72A&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=303B111GEUYP72A&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 303B111GEUYP72A.pdf revision C to read the original manufacturer sheet and its annotations. Start with page 1, 2 for the dimension or mounting references identified in the document.
+Use 303B111GEUYP72A.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB CAD Outline Drawing 303B111GEUYP72A: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-cad-outline-drawing-303b111geuyp72a-a13588afa7/bf957336f4a9e591d71b?asset=34169aacf32c76c00d57aef4e61cc1731789714410de76b78dfeddb623e4017f)
+![ABB CAD Outline Drawing 303B111GEUYP72A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b6/b6ad1f1d7adcedc833ecfcc1a6936d03308900f3629d053225e0289274adc408.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-cad-outline-drawing-303b111geuyp72a-a13588afa7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-cad-outline-drawing-303b111geuyp72a-a13588afa7)
 
 - 303B111GEUYP72A.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

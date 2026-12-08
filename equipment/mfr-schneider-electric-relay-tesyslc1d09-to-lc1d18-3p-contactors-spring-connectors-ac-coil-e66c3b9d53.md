@@ -32,7 +32,7 @@ Use the manufacturer configuration named Relay & TeSysLC1D09 to LC1D18 - 3P cont
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use MCADPP0003367\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Relay & TeSysLC1D09 to LC1D18 - 3P contactors- spring connectors - AC coil: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-relay-tesyslc1d09-to-lc1d18-3p-contactors-spring-connectors-ac-coil-e66c3b9d53/se-64541b21042b51401fd7?asset=26b11884202407102079ee24a0a957768def68fece8ef54820c9bbac5553d1da&view=thumb&v=2e372af74b7c0946)
+![Schneider Electric Relay & TeSysLC1D09 to LC1D18 - 3P contactors- spring connectors - AC coil: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d0/d077f0b2e23a6f90d921a628378bd2bb30aa315c101a96fb2f06ad902ac2adf8.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-relay-tesyslc1d09-to-lc1d18-3p-contactors-spring-connectors-ac-coil-e66c3b9d53). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPP0003367\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPP0003367\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

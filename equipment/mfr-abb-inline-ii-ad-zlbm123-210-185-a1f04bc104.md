@@ -31,7 +31,7 @@ Use the manufacturer configuration named InLine II AD-ZLBM123-210-185.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use 9AKK107991A5737.stp (revision A) to place the original solid geometry in you
 
 ## Preview
 
-![ABB InLine II AD-ZLBM123-210-185: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-inline-ii-ad-zlbm123-210-185-a1f04bc104/abb-815e37b9d5f93d281c2d?asset=7451bdfe4d802b47eb7a85c51e5e0d499f530a75e78abf3c18d273850eee3135&view=thumb&v=bb76e6f14b317b25)
+![ABB InLine II AD-ZLBM123-210-185: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bc/bca18848a3335d5b2a5ab7b134edbb2fd2bc0997beeaa5e30ade2605551be773.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-inline-ii-ad-zlbm123-210-185-a1f04bc104). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-inline-ii-ad-zlbm123-210-185-a1f04bc104)
 
 - 9AKK107991A5737.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

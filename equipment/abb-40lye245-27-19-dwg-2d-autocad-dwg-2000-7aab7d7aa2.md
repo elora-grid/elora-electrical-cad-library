@@ -35,7 +35,7 @@ The supplied configuration is “40LYE245\_27.19”. Keep those frame, mounting 
 - Available previews: 4 drawing previews; 1 interactive model variants
 - Recorded revisions: C
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -60,39 +60,37 @@ The supplied configuration is “40LYE245\_27.19”. Keep those frame, mounting 
 - Manufacturer reference: 40LYE245\_28.69; 40LYE245 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE245_28.69&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE245_28.69&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=C))
 
-## Using the 40LYE245\_27.19 reference
+## What the equipment does
 
-ABB 40LYE245\_27.19: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 40LYE245\_27.19; 40LYE245.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 40LYE245\_27.19.dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 40LYE245\_27.19.dwg (revision C) to insert the supplied editable drawing into your layout.
 
-Use 40LYE245\_27.19.dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 40LYE245.pdf revision C to read the original manufacturer sheet and its annotations. Use 40LYE245\_27.19.step revision C for the supplied solid assembly in your 3D layout. Use 40LYE245\_27.69.dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 40LYE245\_28.69.dxf revision C for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. 40LYE245\_27.19.sat is the manufacturer’s ACIS SAT solid file for “40LYE245\_27.19”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 40LYE245\_27.19.sldprt is the manufacturer’s SOLIDWORKS part file for “40LYE245\_27.19”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 40LYE245\_27.69.sldprt is the manufacturer’s SOLIDWORKS part file for “40LYE245\_27.69”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 40LYE245\_28.69.sldprt is the manufacturer’s SOLIDWORKS part file for “40LYE245\_28.69”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 40LYE245\_27.19.dwg (revision C) to insert the supplied editable drawing into your layout. Use 40LYE245.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. Use 40LYE245\_27.19.step (revision C) to place the original solid geometry in your 3D assembly. Use 40LYE245\_27.69.dwg (revision C) to insert the supplied editable drawing into your layout. Use 40LYE245\_28.69.dxf (revision C) to insert the supplied editable drawing into your layout. Use 40LYE245\_27.19.sat (revision C) to open the manufacturer package and select its exact named drawing. Use 40LYE245\_27.19.sldprt (revision C) to open the manufacturer package and select its exact named drawing. Use 40LYE245\_27.69.sldprt (revision C) to open the manufacturer package and select its exact named drawing. Use 40LYE245\_28.69.sldprt (revision C) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “40LYE245\_27.19”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 40LYE245.pdf, page 1, includes drive end detail. Select the view matching your GA orientation.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “40LYE245\_27.69”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The supplied configuration is “40LYE245\_28.69”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The supplied configuration is “40LYE245: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 9 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 40LYE245\_27.19 reference for?
+- Match ABB 40LYE245\_27.19 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 40LYE245\_27.19.dwg — C; 40LYE245.pdf — C; 40LYE245\_27.19.step — C; 40LYE245\_27.69.dwg — C; 40LYE245\_28.69.dxf — C; 40LYE245\_27.19.sat — C; 40LYE245\_27.19.sldprt — C; 40LYE245\_27.69.sldprt — C; 40LYE245\_28.69.sldprt — C. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “40LYE245\_27.19”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 40LYE245\_27.19?
 
-### Which manufacturer reference identifies this drawing?
+9 inspected originals for ABB 40LYE245\_27.19: 40LYE245\_27.19.dwg (DWG); 40LYE245.pdf (PDF); 40LYE245\_27.19.step (STEP); 40LYE245\_27.69.dwg (DWG); 40LYE245\_28.69.dxf (DXF); 40LYE245\_27.19.sat (SAT); 40LYE245\_27.19.sldprt (SLDPRT); 40LYE245\_27.69.sldprt (SLDPRT); 40LYE245\_28.69.sldprt (SLDPRT).
 
-ABB reference 40LYE245\_27.19; 40LYE245. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE245_27.19&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=40LYE245\_27.19&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE245_27.19&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 40LYE245\_27.19.dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 40LYE245.pdf revision C to read the original manufacturer sheet and its annotations. Use 40LYE245\_27.19.step revision C for the supplied solid assembly in your 3D layout. Use 40LYE245\_27.69.dwg revision C for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 40LYE245\_28.69.dxf revision C for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. 40LYE245\_27.19.sat is the manufacturer’s ACIS SAT solid file for “40LYE245\_27.19”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 40LYE245\_27.19.sldprt is the manufacturer’s SOLIDWORKS part file for “40LYE245\_27.19”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 40LYE245\_27.69.sldprt is the manufacturer’s SOLIDWORKS part file for “40LYE245\_27.69”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 40LYE245\_28.69.sldprt is the manufacturer’s SOLIDWORKS part file for “40LYE245\_28.69”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 40LYE245\_27.19.dwg (revision C) to insert the supplied editable drawing into your layout. Use 40LYE245.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. Use 40LYE245\_27.19.step (revision C) to place the original solid geometry in your 3D assembly. Use 40LYE245\_27.69.dwg (revision C) to insert the supplied editable drawing into your layout. Use 40LYE245\_28.69.dxf (revision C) to insert the supplied editable drawing into your layout. Use 40LYE245\_27.19.sat (revision C) to open the manufacturer package and select its exact named drawing. Use 40LYE245\_27.19.sldprt (revision C) to open the manufacturer package and select its exact named drawing. Use 40LYE245\_27.69.sldprt (revision C) to open the manufacturer package and select its exact named drawing. Use 40LYE245\_28.69.sldprt (revision C) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 40LYE245\_27.19: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-40lye245-27-19-dwg-2d-autocad-dwg-2000-7aab7d7aa2/c86fc8d01bc50a8681a6?asset=c86fc8d01bc50a8681a60f98283e35cfbb2d997bccc576798a220573c09e22fc&view=thumb&v=f1e825a5e2512cd0)
+![ABB 40LYE245\_27.19: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9e/9e652b3fc30c0552b8926105e5f1b761a17e2a343cc572d866a7552ba640ddba.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-40lye245-27-19-dwg-2d-autocad-dwg-2000-7aab7d7aa2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -117,7 +115,7 @@ Related GA references provide equipment context; a related category does not est
 - 40LYE245\_27.19.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 40LYE245\_27.69.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 40LYE245\_28.69.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

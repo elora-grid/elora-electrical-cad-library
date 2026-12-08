@@ -28,7 +28,7 @@ Use the manufacturer configuration named Plastic Terminal Box Base 1912B.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,7 +40,7 @@ A terminal provides an identified point for joining wires to equipment or to oth
 
 Use NHP-NLINE-Plastic-Terminal-Box-Base-1912B-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use NHP-NLINE-Plastic-Terminal-Box-Base-1912B-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use NHP-NLINE-Plastic-Terminal-Box-Base-1912B-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use NHP-NLINE-Plastic-Terminal-Box-Base-1912B-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -50,7 +50,7 @@ Use NHP-NLINE-Plastic-Terminal-Box-Base-1912B-DWG-2D-CAD-Block.dwg to insert the
 
 ### Which original files are supplied for NLINE Plastic Terminal Box Base 1912B?
 
-1 inspected original for NHP NLINE Plastic Terminal Box Base 1912B: NHP-NLINE-Plastic-Terminal-Box-Base-1912B-DWG-2D-CAD-Block.dwg (DWG).
+2 inspected originals for NHP NLINE Plastic Terminal Box Base 1912B: NHP-NLINE-Plastic-Terminal-Box-Base-1912B-DWG-2D-CAD-Block.dwg (DWG); NHP-NLINE-Plastic-Terminal-Box-Base-1912B-DWG-2D-CAD-Block.dxf (DXF).
 
 ### Where did these NHP files come from?
 
@@ -60,11 +60,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use NHP-NLINE-Plastic-Terminal-Box-Base-1912B-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use NHP-NLINE-Plastic-Terminal-Box-Base-1912B-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use NHP-NLINE-Plastic-Terminal-Box-Base-1912B-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![NHP NLINE Plastic Terminal Box Base 1912B: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nhp-nline-plastic-terminal-box-base-1912b-950b25193b/nhp-198157?asset=aa64a1b69350cfceed24b29cf21819b68a44ce975d7b29a3823a78c1df1a8431&view=thumb&v=4ad5ab979ecdbf3a)
+![NHP NLINE Plastic Terminal Box Base 1912B: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4e/4e57f5a192fb49b84867d56e9a078860c2d6d0f17fa1bf5dde1373450ca63168.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nhp-nline-plastic-terminal-box-base-1912b-950b25193b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NHP-NLINE-Plastic-Terminal-Box-Base-1912B-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - NHP-NLINE-Plastic-Terminal-Box-Base-1912B-DWG-2D-CAD-Block.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

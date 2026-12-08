@@ -29,7 +29,7 @@ Use the manufacturer configuration named ECHD10.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Use NVENT-ECHD10-2D-CAD-Block.dxf to insert the supplied editable drawing into y
 
 ## Preview
 
-![nVent HOFFMAN ECHD10: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-hoffman-echd10-01e8041e4d/nhp-178854?asset=1e80f248a4243876d668c3d36ce7def7201adeeb28473d34f40024014cc59c0c&view=thumb&v=0390574463dc2ee8)
+![nVent HOFFMAN ECHD10: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a2/a2f09be83555317a473f151791d9e295993feaec46ca4dd98ecf0f788c087f19.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-echd10-01e8041e4d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nvent-hoffman-echd10-01e8041e4d)
 
 - NVENT-ECHD10-2D-CAD-Block.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

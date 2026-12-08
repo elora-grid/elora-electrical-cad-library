@@ -31,7 +31,7 @@ Use the manufacturer configuration named M105SC23P Electronic Motor Starter.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Use Allen-Bradley-M105SC23P-Electronic-Motor-Starter-3D-CAD-Block.stp to place t
 
 ## Preview
 
-![Allen-Bradley M105SC23P Electronic Motor Starter: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-m105sc23p-electronic-motor-starter-a66868c049/nhp-181420?asset=bb6b02b1883a29c13ff79ff265b404573c65726502e63af05a29bb6552b64ae7&view=thumb&v=92d63dad22c3d779)
+![Allen-Bradley M105SC23P Electronic Motor Starter: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/36/36011304eedb57ec7bc90f6b393b1ed7eda6a1dcc2094054c1b3686003bca0b1.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-m105sc23p-electronic-motor-starter-a66868c049). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-m105sc23p-electronic-motor-starter-a66868c049)
 
 - Allen-Bradley-M105SC23P-Electronic-Motor-Starter-3D-CAD-Block.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

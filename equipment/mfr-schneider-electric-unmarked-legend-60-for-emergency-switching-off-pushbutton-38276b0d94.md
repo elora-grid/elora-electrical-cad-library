@@ -31,7 +31,7 @@ Use the manufacturer configuration named unmarked legend Ø60 for emergency swit
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use zby9101-3d\_2D-front.DXF (revision 1.0) to insert the supplied editable draw
 
 ## Preview
 
-![Schneider Electric unmarked legend Ø60 for emergency switching off pushbutton: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-unmarked-legend-60-for-emergency-switching-off-pushbutton-38276b0d94/se-0e17c41b5e9c614bf69f?asset=68c6e38ea1480938bdc7c19feb23ce90c82352db4b86345961609a09c6116aab&view=thumb&v=58dee7e31b12e00f)
+![Schneider Electric unmarked legend Ø60 for emergency switching off pushbutton: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fc/fc345f83b83749a535f2ce2ed9fd5b1bad237372df102db1b71684898b70a852.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-unmarked-legend-60-for-emergency-switching-off-pushbutton-38276b0d94). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - zby9101-3d\_2D-front.DXF: public (public\_original); delivered format DXF, contained formats DXF.
 - zby9101-3d.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

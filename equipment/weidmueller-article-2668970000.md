@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A conductor mark tells the reader something about the physical or electrical connection, such as a paired cable arrangement or an overhead route.
 
-On a substation communication drawing, a twisted-pair mark identifies a pair of conductors that must be treated as the specified cable pair.
+2668970000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2668970000\_back.DXF, 2668970000\_bottom.DXF, 2668970000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to APP ITB 2.5 BB BL — Terminal (not overhead line, accessories) / Partition plate (terminal) 102.9 mm x 50.21 mm, blue before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2668970000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2668970000\_back.DXF, 2668970000\_bottom.DXF, 2668970000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to APP ITB 2.5 BB BL — Terminal (not overhead line, accessories) / Partition plate (terminal) 102.9 mm x 50.21 mm, blue before placing it. 2668970000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2668970000\_back.DWG, 2668970000\_bottom.DWG, 2668970000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to APP ITB 2.5 BB BL — Terminal (not overhead line, accessories) / Partition plate (terminal) 102.9 mm x 50.21 mm, blue before placing it. Use 2668970000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2668970000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2668970000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for APP ITB 2.5 BB BL — Terminal (not overhead line, accessories) / Partition plate (terminal) 102.9 mm x 50.21 mm, blue?
+
+3 inspected originals for Weidmüller APP ITB 2.5 BB BL — Terminal (not overhead line, accessories) / Partition plate (terminal) 102.9 mm x 50.21 mm, blue: 2668970000\_DXF.zip (ZIP); 2668970000\_DWG.zip (ZIP); 2668970000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/app-itb-2-5-bb-bl/p/2668970000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/app-itb-2-5-bb-bl/p/2668970000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2668970000. The files above belong to Weidmüller's APP ITB 2.5 BB BL — Terminal (not overhead line, accessories) / Partition plate (terminal) 102.9 mm x 50.21 mm, blue resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2668970000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2668970000\_back.DXF, 2668970000\_bottom.DXF, 2668970000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to APP ITB 2.5 BB BL — Terminal (not overhead line, accessories) / Partition plate (terminal) 102.9 mm x 50.21 mm, blue before placing it. 2668970000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2668970000\_back.DWG, 2668970000\_bottom.DWG, 2668970000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to APP ITB 2.5 BB BL — Terminal (not overhead line, accessories) / Partition plate (terminal) 102.9 mm x 50.21 mm, blue before placing it. Use 2668970000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2668970000.stp.
 
 ## Preview
 
-![Weidmüller APP ITB 2.5 BB BL — Terminal (not overhead line, accessories) / Partition plate (terminal) 102.9 mm x 50.21 mm, blue: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2668970000/native-3e0f4aa1bedd177c63e8b1d4-zip?asset=f9e8a40a7c5e156d4033d20c3342c7ea27b663f62f2c9b7d8309d9b6a2ec87ef)
+![Weidmüller APP ITB 2.5 BB BL — Terminal (not overhead line, accessories) / Partition plate (terminal) 102.9 mm x 50.21 mm, blue: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fb/fb2c6b1afcc261ca460a11f774b3894f856e90ded7abfa4af7ce050290e0cf11.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2668970000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2668970000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2668970000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2668970000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

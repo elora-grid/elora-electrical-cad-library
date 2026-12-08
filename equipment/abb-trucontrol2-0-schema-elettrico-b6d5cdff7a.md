@@ -30,41 +30,44 @@ The supplied configuration is “TruCONTROL2.0 Schema elettrico”. Keep those f
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDM000101A1001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDM000101A1001&LanguageCode=it&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDM000101A1001&LanguageCode=it&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A))
 
-## Using the TruCONTROL2.0 Schema elettrico reference
+## What the equipment does
 
-ABB TruCONTROL2.0 Schema elettrico: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 1SDM000101A1001.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 1SDM000101A1001\_it\_DWG\_A\_TruCONTROL2.0\_Circuit\_diagram.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDM000101A1001\_it\_DWG\_A\_TruCONTROL2.0\_Circuit\_diagram.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use 1SDM000101A1001\_it\_DWG\_A\_TruCONTROL2.0\_Circuit\_diagram.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDM000101A1001\_it\_DWG\_A\_TruCONTROL2.0\_Circuit\_diagram.dwg (revision A) to insert the supplied editable drawing into your layout. Use 1SDM000101A1001\_it\_DWG\_A\_TruCONTROL2.0\_Circuit\_diagram.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “TruCONTROL2.0 Schema elettrico”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the TruCONTROL2.0 Schema elettrico reference for?
+- Match ABB TruCONTROL2.0 Schema elettrico and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDM000101A1001\_it\_DWG\_A\_TruCONTROL2.0\_Circuit\_diagram.dwg — A; 1SDM000101A1001\_it\_DWG\_A\_TruCONTROL2.0\_Circuit\_diagram.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “TruCONTROL2.0 Schema elettrico”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for TruCONTROL2.0 Schema elettrico?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB TruCONTROL2.0 Schema elettrico: 1SDM000101A1001\_it\_DWG\_A\_TruCONTROL2.0\_Circuit\_diagram.dwg (DWG); 1SDM000101A1001\_it\_DWG\_A\_TruCONTROL2.0\_Circuit\_diagram.dxf (DXF).
 
-ABB reference 1SDM000101A1001. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDM000101A1001&LanguageCode=it&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDM000101A1001&LanguageCode=it&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDM000101A1001&LanguageCode=it&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDM000101A1001\_it\_DWG\_A\_TruCONTROL2.0\_Circuit\_diagram.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDM000101A1001\_it\_DWG\_A\_TruCONTROL2.0\_Circuit\_diagram.dwg (revision A) to insert the supplied editable drawing into your layout. Use 1SDM000101A1001\_it\_DWG\_A\_TruCONTROL2.0\_Circuit\_diagram.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB TruCONTROL2.0 Schema elettrico: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-trucontrol2-0-schema-elettrico-b6d5cdff7a/bf4cef923eb8dc93b8b2?asset=bf4cef923eb8dc93b8b2ac5888b7209ad51aeefaeec449a095f2dda389b95ea2)
+![ABB TruCONTROL2.0 Schema elettrico: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/83/83f2f23ef9a6e2f000ae9b98e3e11410716b9c3dbbf01b5be145309213566e3e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-trucontrol2-0-schema-elettrico-b6d5cdff7a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDM000101A1001\_it\_DWG\_A\_TruCONTROL2.0\_Circuit\_diagram.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 1SDM000101A1001\_it\_DWG\_A\_TruCONTROL2.0\_Circuit\_diagram.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

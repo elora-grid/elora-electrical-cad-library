@@ -31,7 +31,7 @@ OS1250B01P, OS1250D01P, OS1250DA01P, dxf-file, 1SCC318376F0201.dxf
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -69,7 +69,7 @@ Use 1SCC318376F0201.dxf (revision A) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB OS1250 01P: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os1250-01p-f4bb3bee69/abb-2c3f1d00171b699af272?asset=e9edd6a80a598105c69f0b7ba74789a906a8bc00c699a9efc87798dc4e50f0e6&view=thumb&v=3d3af38c698c467d)
+![ABB OS1250 01P: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/35/3512b3b64373ef45ae9c4cc015893c53b4cd4eebf4eef4105c241b9e6415e24f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os1250-01p-f4bb3bee69). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-os1250-01p-f4bb3bee69)
 
 - 1SCC318376F0201.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

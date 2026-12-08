@@ -32,7 +32,7 @@ CAD model
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB NEXT NEUT 250A XT4 MAIN BOT AL - NL02I0GXT4BAL: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-next-neut-250a-xt4-main-bot-al-nl02i0gxt4bal-5b43fb1329/abb-6413c20e9a7b4edd0e9b?asset=540e46524439a44e6a68f745d6df5047ebb6cfebd6cc41d2c2140173cd07836c&view=thumb&v=57d68086f5e51b58)
+![ABB NEXT NEUT 250A XT4 MAIN BOT AL - NL02I0GXT4BAL: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/01/01f0e019a3b3892d22f76d60cacf8147a93961a6cad89de78306ba077d64f09f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-neut-250a-xt4-main-bot-al-nl02i0gxt4bal-5b43fb1329). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-next-neut-250a-xt4-main-bot-al-nl02i0gxt4bal-5b43fb1329)
 
 - 1SQC900556D0201.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

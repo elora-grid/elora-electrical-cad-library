@@ -31,7 +31,7 @@ Use the manufacturer configuration named Warning Label for10-35mm² spring termi
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPE0010376\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Warning Label for10-35mm² spring terminal: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-warning-label-for10-35mm-spring-terminal-497aec0eab/se-6bfe2344dad9190daffe?asset=24c7e0c572b9b336a5c9f1b6fa9bf2f3bd21b3df3a42df55cf83a6e94e424976&view=thumb&v=5b0c3365dbceb759)
+![Schneider Electric Warning Label for10-35mm² spring terminal: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/01/01f5235f3c1fa6d1377cf0ec44f55ca55ae5bd97431bce7b531ed729dfd8c498.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-warning-label-for10-35mm-spring-terminal-497aec0eab). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0010376\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0010376\_3D-simplified.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

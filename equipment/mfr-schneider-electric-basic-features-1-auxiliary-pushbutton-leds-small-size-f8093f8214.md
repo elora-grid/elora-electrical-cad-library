@@ -31,7 +31,7 @@ Use the manufacturer configuration named Basic features - 1 auxiliary pushbutton
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0002348\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Basic features - 1 auxiliary pushbutton LEDs small size: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-basic-features-1-auxiliary-pushbutton-leds-small-size-f8093f8214/se-03a5afaf7a385ce8bc4b?asset=63c431e92d9854ec564e8184d1760c83ceb55ca4be253cd45e82546fddac5b0f&view=thumb&v=17895fcfe64385d4)
+![Schneider Electric Basic features - 1 auxiliary pushbutton LEDs small size: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/82/82e3bd5ef3210f6c6ec05b6c1dfefd7428b209102d7afa86c5fa56635464b9a8.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-basic-features-1-auxiliary-pushbutton-leds-small-size-f8093f8214). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002348\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - MCADID0002348\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

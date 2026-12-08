@@ -31,7 +31,7 @@ Use the manufacturer configuration named 1492 AAT1.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Allen-Bradley-1492-AAT1-STP-3D-CAD-Block.zip is the original NHP Electrical Engi
 
 ## Preview
 
-![Allen-Bradley 1492 AAT1: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-1492-aat1-5dbbc2c410/nhp-197531?asset=7bfdec863b5de880d253dc4e32eb2acaf70fe68fce123b45258c1192c52e1619&view=thumb&v=5417858d6393374f)
+![Allen-Bradley 1492 AAT1: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7f/7f2ca5599c9dd30f33b6ce4a5106d90c08651c5bafc7ff9d9d163237db1c2b26.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1492-aat1-5dbbc2c410). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-1492-aat1-5dbbc2c410)
 
 - Allen-Bradley-1492-AAT1-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

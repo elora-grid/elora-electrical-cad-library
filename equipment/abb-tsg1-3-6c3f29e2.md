@@ -30,7 +30,7 @@ Original STEP 3D geometry for TSG1-3; ABB document TSG1-3\_SR.STP
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for TSG1-3; ABB document TSG1-3\_SR.STP
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating TSG1-3 in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 32.8 × 42.5 × 19.8 mm along its own X, Y and Z axes.
+Use TSG1\_3\_SR.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use TSG1\_3\_SR.stp for TSG1-3. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document TSG1-3\_SR.STP revision A when checking a replacement.
+Use TSG1\_3\_SR.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “TSG1-3”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document TSG1-3\_SR.STP, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 32.8 × 42.5 × 19.8 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB TSG1-3 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: TSG1\_3\_SR.stp — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies TSG1-3?
+### Which original files are supplied for TSG1-3?
 
-The acquired file is TSG1\_3\_SR.stp, document TSG1-3\_SR.STP, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB TSG1-3: TSG1\_3\_SR.stp (STEP).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 32.8 × 42.5 × 19.8 mm along its own X, Y and Z axes. Use the installation requirements for TSG1-3 and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=TSG1-3\_SR.STP&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=TSG1-3_SR.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use TSG1\_3\_SR.stp for TSG1-3. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document TSG1-3\_SR.STP revision A when checking a replacement.
+Use TSG1\_3\_SR.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB TSG1-3: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-tsg1-3-6c3f29e2/original?asset=73a13f70b359cd72e3fee1f4f15d24c5d7492fcdf1cc6da798de1cf2e7129a43&view=thumb&v=443d9ad88d3f1ffc)
+![ABB TSG1-3: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8f/8ffb4d1134fc57b8f5d734906ea618e00e02daef83a9fbf7f31218e472ca0fbc.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-tsg1-3-6c3f29e2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-tsg1-3-6c3f29e2)
 
 - TSG1\_3\_SR.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

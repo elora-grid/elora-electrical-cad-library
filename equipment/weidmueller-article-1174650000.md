@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A diode mainly conducts current in one direction. Special diode types use additional behaviours for voltage limiting, sensing or other electronic functions.
 
-Inside a switchgear DC control circuit, a diode can provide the selected path for coil current when a relay is switched off.
+1174650000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1174650000\_back.DWG, 1174650000\_bottom.DWG, 1174650000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to RIM 5 6/230VDC — Relay and socket (accessories) / Protective suppressor circuit (relay) D-SERIES, 6...230 V DC, Free-wheeling diode, Status indicator: No before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1174650000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1174650000\_back.DWG, 1174650000\_bottom.DWG, 1174650000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to RIM 5 6/230VDC — Relay and socket (accessories) / Protective suppressor circuit (relay) D-SERIES, 6...230 V DC, Free-wheeling diode, Status indicator: No before placing it. 1174650000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1174650000\_back.DXF, 1174650000\_bottom.DXF, 1174650000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to RIM 5 6/230VDC — Relay and socket (accessories) / Protective suppressor circuit (relay) D-SERIES, 6...230 V DC, Free-wheeling diode, Status indicator: No before placing it. Use 1174670000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1174670000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1174650000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for RIM 5 6/230VDC — Relay and socket (accessories) / Protective suppressor circuit (relay) D-SERIES, 6...230 V DC, Free-wheeling diode, Status indicator: No?
+
+3 inspected originals for Weidmüller RIM 5 6/230VDC — Relay and socket (accessories) / Protective suppressor circuit (relay) D-SERIES, 6...230 V DC, Free-wheeling diode, Status indicator: No: 1174650000\_DWG.zip (ZIP); 1174650000\_DXF.zip (ZIP); 1174670000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/rim-5-6230vdc/p/1174650000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/rim-5-6230vdc/p/1174650000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1174650000. The files above belong to Weidmüller's RIM 5 6/230VDC — Relay and socket (accessories) / Protective suppressor circuit (relay) D-SERIES, 6...230 V DC, Free-wheeling diode, Status indicator: No resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1174650000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1174650000\_back.DWG, 1174650000\_bottom.DWG, 1174650000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to RIM 5 6/230VDC — Relay and socket (accessories) / Protective suppressor circuit (relay) D-SERIES, 6...230 V DC, Free-wheeling diode, Status indicator: No before placing it. 1174650000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1174650000\_back.DXF, 1174650000\_bottom.DXF, 1174650000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to RIM 5 6/230VDC — Relay and socket (accessories) / Protective suppressor circuit (relay) D-SERIES, 6...230 V DC, Free-wheeling diode, Status indicator: No before placing it. Use 1174670000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1174670000.stp.
 
 ## Preview
 
-![Weidmüller RIM 5 6/230VDC — Relay and socket (accessories) / Protective suppressor circuit (relay) D-SERIES, 6...230 V DC, Free-wheeling diode, Status indicator: No: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1174650000/native-f619a350e5bda6d3bf13bade-zip?asset=cd10b6e28dd7cbec548c6b8ef4779f6ad23fe771e570e0d2d3017a9935fc9ba0)
+![Weidmüller RIM 5 6/230VDC — Relay and socket (accessories) / Protective suppressor circuit (relay) D-SERIES, 6...230 V DC, Free-wheeling diode, Status indicator: No: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/55/5501411ae724bbe4f48ad419c831d0078c3c08fef52648bd3e745a3f1da3235e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1174650000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1174650000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1174650000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1174670000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

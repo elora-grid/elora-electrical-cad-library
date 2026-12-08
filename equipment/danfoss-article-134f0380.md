@@ -40,7 +40,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -62,19 +62,29 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A variable-speed drive changes the electrical supply to a motor so its speed can be controlled.
 
-In a switchroom, a ventilation fan drive can increase airflow as the room's cooling demand rises.
+Use D1H IP21/IP54 Installation Drawing 177R0374, Sheet 1 to insert the supplied editable drawing into your layout.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use D1H IP21/IP54 Installation Drawing 177R0374, Sheet 1 to insert the supplied editable drawing into your layout. Use D1H Installation Drawing 177R0374, Sheet 2 to insert the supplied editable drawing into your layout. Use D1H Installation Drawing 177R0374, Sheet 3 to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Danfoss 134F0380 and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for 134F0380 — VLT® HVAC Drive FC- 102, (N110) 110 KW / 150 HP, Three phase, 380 - 480 VAC, (E54) IP54 / Type 12, D1H?
+
+3 inspected originals for Danfoss 134F0380 — VLT® HVAC Drive FC- 102, (N110) 110 KW / 150 HP, Three phase, 380 - 480 VAC, (E54) IP54 / Type 12, D1H: D1H IP21/IP54 Installation Drawing 177R0374, Sheet 1 (DXF); D1H Installation Drawing 177R0374, Sheet 2 (DXF); D1H Installation Drawing 177R0374, Sheet 3 (DXF).
+
+### Where did these Danfoss files come from?
+
+Danfoss supplied the original files through https://store.danfoss.com/lt/lt/Drives/Low-Voltage-Drives/VLT%C2%AE-HVAC-Drive-FC-102/FC-102N110T4E54H2XGCXXXSXXXXAXBXCXXXXDX/p/134F0380. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Danfoss official source](https://store.danfoss.com/lt/lt/Drives/Low-Voltage-Drives/VLT%C2%AE-HVAC-Drive-FC-102/FC-102N110T4E54H2XGCXXXSXXXXAXBXCXXXXDX/p/134F0380)
 
 ## Choosing a file
 
-Start with 134F0380. The files above belong to Danfoss's 134F0380 — VLT® HVAC Drive FC- 102, (N110) 110 KW / 150 HP, Three phase, 380 - 480 VAC, (E54) IP54 / Type 12, D1H resource; match any model or option suffix in the filename to your selected unit.
-Available here: DXF. The individual filenames above distinguish the supplied variants.
+Use D1H IP21/IP54 Installation Drawing 177R0374, Sheet 1 to insert the supplied editable drawing into your layout. Use D1H Installation Drawing 177R0374, Sheet 2 to insert the supplied editable drawing into your layout. Use D1H Installation Drawing 177R0374, Sheet 3 to insert the supplied editable drawing into your layout.
 
 ## Equipment references and drawing guides
 
@@ -91,7 +101,7 @@ Related GA references provide equipment context; a related category does not est
 - D1H IP21/IP54 Installation Drawing 177R0374, Sheet 1: public (public\_original); delivered format DXF, contained formats DXF.
 - D1H Installation Drawing 177R0374, Sheet 2: public (public\_original); delivered format DXF, contained formats DXF.
 - D1H Installation Drawing 177R0374, Sheet 3: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

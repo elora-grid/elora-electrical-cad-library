@@ -29,7 +29,7 @@ Use the manufacturer configuration named STARTER CR306R&S(55-532480S1).
 - Available previews: 1 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 1SQC913509D0201.pdf (revision C) to read the original sheet, including its a
 
 ## Preview
 
-![ABB STARTER CR306R&S(55-532480S1): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-starter-cr306r-s-55-532480s1-b3a6ea28c4/abb-9b8977c187594e643681?asset=6c07c24130009a2df317f7f826966e9970f5037471eca6f157d0b237f4657266)
+![ABB STARTER CR306R&S(55-532480S1): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/46/463b0055874a21699bee6345dcab08ed701d9810afe257851122a489b08e9e28.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-starter-cr306r-s-55-532480s1-b3a6ea28c4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-starter-cr306r-s-55-532480s1-b3a6ea28c4)
 
 - 1SQC913509D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

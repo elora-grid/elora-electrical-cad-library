@@ -1,0 +1,139 @@
+# Eaton — M22-D-S — Eaton Moeller® series M22 pushbutton
+
+Eaton M22-D-S — Eaton Moeller® series M22 pushbutton. RMQ-Titan flat momentary pushbutton with a blank black actuator and titanium bezel. Manufacturer datasheet, equipment manual and CAD files for flush pushbutton actuator selection and layout, identified by part number M22-D-S.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-d-s) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-d-s.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/eaton-article-m22-d-s.json) · [Official manufacturer source](https://www.eaton.com/gb/en-gb/skuPage.216590.html)
+
+- Category: Automation & controls
+- Entry type: product
+- Part number: M22-D-S
+- Formats: DWG, PDF, STEP
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-11-30
+
+Manufacturer files for the listed part number. Open the original files in compatible software. Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: M22-D-S — Eaton Moeller® series M22 pushbutton
+- Manufacturer: Eaton
+- Resource type: Product
+- Part number: M22-D-S
+- Manufacturer reference: M22-D-S
+- Model code: M22-D-S
+- Catalog number: 216590
+- Product dimensions: 30 × 30 × 30 mm
+- Product weight: 0.009 kg
+- Available files: DWG / PDF / STEP
+- Listed file formats: DWG, PDF, STEP
+- Listed files: 2
+- Available previews: 1 drawing previews; 1 interactive model variants
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-11-30
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: M22-D-S ([source](https://www.eaton.com/gb/en-gb/skuPage.216590.html))
+- Model code: M22-D-S ([source](https://www.eaton.com/gb/en-gb/skuPage.216590.html))
+- Catalog number: 216590 ([source](https://www.eaton.com/gb/en-gb/skuPage.216590.html))
+- Product dimensions: 30 × 30 × 30 mm ([source](https://www.eaton.com/gb/en-gb/skuPage.216590.html))
+- Product weight: 0.009 kg ([source](https://www.eaton.com/gb/en-gb/skuPage.216590.html))
+- Available files: DWG / PDF / STEP ([source](https://www.eaton.com/gb/en-gb/skuPage.216590.html))
+
+## What the equipment does
+
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
+
+Use DA-CS-drucktaste\_flach to place the original solid geometry in your 3D assembly.
+
+Use DA-CS-drucktaste\_flach to place the original solid geometry in your 3D assembly. Use Flat pushbutton drawing to insert the supplied editable drawing into your layout.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton M22-D-S and the exact source filename shown above.
+- The source was checked on 2026-11-30. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for M22-D-S — Eaton Moeller® series M22 pushbutton?
+
+2 inspected originals for Eaton M22-D-S — Eaton Moeller® series M22 pushbutton: DA-CS-drucktaste\_flach (STEP); Flat pushbutton drawing (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://www.eaton.com/gb/en-gb/skuPage.216590.html. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [Eaton official source](https://www.eaton.com/gb/en-gb/skuPage.216590.html)
+
+## Choosing a file
+
+Use DA-CS-drucktaste\_flach to place the original solid geometry in your 3D assembly. Use Flat pushbutton drawing to insert the supplied editable drawing into your layout.
+
+## Preview
+
+![Eaton M22-D-S — Eaton Moeller® series M22 pushbutton: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/eaton-article-m22-d-s/native-d078a31c85acc3506f45f65d-step?asset=d078a31c85acc3506f45f65d6bc294ea8e32da96c181108e81a8e52aa88be411&view=thumb&v=9843b903eb5525a6)
+
+[View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/eaton-article-m22-d-s). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
+
+## Equipment references and drawing guides
+
+- [PLC CPU module](https://eloragrid.ai/objects/ga-plc-cpu-module)
+- [HMI touchscreen](https://eloragrid.ai/objects/ga-hmi-touchscreen)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/eaton-article-m22-d-s)
+
+- DA-CS-drucktaste\_flach: public (public\_original); delivered format STEP, contained formats STEP.
+- Flat pushbutton drawing: public (public\_original); delivered format DWG, contained formats DWG.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+### DA-CS-drucktaste\_flach
+
+- Format: STEP
+- Purpose: Manufacturer native CAD file
+- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/step/drucktaste_flach.stp)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22-d-s/native-d078a31c85acc3506f45f65d-step)
+- Redistribution: unknown
+- Original SHA-256: d078a31c85acc3506f45f65d6bc294ea8e32da96c181108e81a8e52aa88be411
+- Original bytes: 120020
+- Revision: Not recorded
+- Retrieved: 2026-11-30T09:32:49.187Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-12-01T19:56:45.794Z
+- Hosting attribution: Eaton
+- [Hosting evidence](https://www.eaton.com/gb/en-gb/skuPage.216590.html)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/step/drucktaste_flach.stp)
+- [Rights evidence](https://www.eaton.com/gb/en-gb/skuPage.216590.html)
+- Delivery: original; STEP; 120020 bytes
+- Delivery SHA-256: d078a31c85acc3506f45f65d6bc294ea8e32da96c181108e81a8e52aa88be411
+
+### Flat pushbutton drawing
+
+- Format: DWG
+- Purpose: Manufacturer native CAD file
+- [Official source](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg06/eaton-pushbuttons-mcad-drawings-drucktaste-flach.dwg)
+- [Download from Elora](https://eloragrid.ai/tools/cad-library/download/eaton-article-m22-d-s/native-909b4ff545ca9df3ffde0f8e-dwg)
+- Redistribution: unknown
+- Original SHA-256: 909b4ff545ca9df3ffde0f8eb97c3a1ca24891b2753e966c9df371ad6bb7c618
+- Original bytes: 504723
+- Revision: Not recorded
+- Retrieved: 2026-11-30T09:32:49.354Z
+- Hosting basis: no-explicit-prohibition; reviewed 2026-12-01T19:56:45.794Z
+- Hosting attribution: Eaton
+- [Hosting evidence](https://www.eaton.com/gb/en-gb/skuPage.216590.html)
+- Rights review: Original retained unchanged and hosted under the owner hosting policy of 19 November 2026. Rights were not reviewed; copyright remains with the publisher and no licence is asserted.
+- [Rights evidence](https://www.eaton.com/content/dam/eaton/cad/mcad/dwg/dwg06/eaton-pushbuttons-mcad-drawings-drucktaste-flach.dwg)
+- [Rights evidence](https://www.eaton.com/gb/en-gb/skuPage.216590.html)
+- Delivery: original; DWG; 504723 bytes
+- Delivery SHA-256: 909b4ff545ca9df3ffde0f8eb97c3a1ca24891b2753e966c9df371ad6bb7c618
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

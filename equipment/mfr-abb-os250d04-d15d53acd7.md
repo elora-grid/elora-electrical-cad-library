@@ -34,7 +34,7 @@ OS250D04, OS250D04P, dxf-file
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -77,7 +77,7 @@ Use 1SCC311545F0001.dxf to insert the supplied editable drawing into your layout
 
 ## Preview
 
-![ABB OS250D04: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os250d04-d15d53acd7/abb-266c6dda2dc7f841b1bf?asset=0071c7cf2bba4d52a95230363cd874178f1363bf28c3b669abbf6445b8dec9f0&view=thumb&v=af7bc45742f9568f)
+![ABB OS250D04: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a1/a11aee3afe70edc402d032d02d4e84e6a893a219464937f34bc45a4f29ab66c6.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os250d04-d15d53acd7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -96,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SCC311545F0001.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - OS250D04.IGS.igs: public (public\_original); delivered format IGES, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

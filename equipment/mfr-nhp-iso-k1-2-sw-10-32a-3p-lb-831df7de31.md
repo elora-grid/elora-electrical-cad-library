@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use NHP-ISO-K1-2-SW-10-32A-3P-LB-2D-CAD-Block.dwg to insert the supplied editabl
 
 ## Preview
 
-![NHP K1 2 SW 10 32A 3P LB: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-nhp-iso-k1-2-sw-10-32a-3p-lb-831df7de31/native-5a25f733b6b3e24c13e74c9a-dwg?asset=5a25f733b6b3e24c13e74c9a917180cb669739a69f897e7f0b1c187c096c1b8a)
+![NHP K1 2 SW 10 32A 3P LB: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/57/575685c511bd3b86caaf31cd67dae6067e25c236923ee0a43b99f35c61dfa7ee.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nhp-iso-k1-2-sw-10-32a-3p-lb-831df7de31). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NHP-ISO-K1-2-SW-10-32A-3P-LB-2D-CAD-Block.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - NHP-ISO-K1-2-SW-10-32A-3P-LB-3D-CAD-Block.step: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

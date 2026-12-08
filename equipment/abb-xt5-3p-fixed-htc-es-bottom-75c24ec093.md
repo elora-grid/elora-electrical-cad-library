@@ -31,7 +31,7 @@ The supplied configuration is “XT5 3p Fixed HTC ES bottom”. Keep those frame
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “XT5 3p Fixed HTC ES bottom”. Keep those frame
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1957&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH002065A1957.stp: 86.8 × 107.9 × 163 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1957&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the XT5 3p Fixed HTC ES bottom reference
+## What the equipment does
 
-ABB XT5 3p Fixed HTC ES bottom: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH002065A1957.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH002065A1957.stp revision A for the supplied solid assembly in your 3D layout. Match the XT5 3p Fixed HTC ES bottom configuration named by ABB.
+Use 1SDH002065A1957.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH002065A1957.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A1957.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1957.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH002011A1001\_deenesfritzh\_H\_Installation instructions XT5 IEC.pdf to read the original sheet, including its annotations and any marked dimensions. Use Tmax XT\_IEC\_TECHNICAL CHARACTERISTICS\_2020\_1SDC210099D0205.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “XT5 3p Fixed HTC ES bottom”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH002065A1957.stp has approximate model bounds of 86.8 × 107.9 × 163 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT5 3p Fixed HTC ES bottom reference for?
+- Match ABB XT5 3p Fixed HTC ES bottom and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH002065A1957.stp — A; 1SDH002065A1957.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “XT5 3p Fixed HTC ES bottom”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XT5 3p Fixed HTC ES bottom?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for ABB XT5 3p Fixed HTC ES bottom: 1SDH002065A1957.stp (STEP); 1SDH002065A1957.dxf (DXF); 1SDH002011A1001\_deenesfritzh\_H\_Installation instructions XT5 IEC.pdf (PDF); Tmax XT\_IEC\_TECHNICAL CHARACTERISTICS\_2020\_1SDC210099D0205.pdf (PDF).
 
-ABB reference 1SDH002065A1957. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1957&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1957&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1957&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH002065A1957.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A1957.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1957.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH002011A1001\_deenesfritzh\_H\_Installation instructions XT5 IEC.pdf to read the original sheet, including its annotations and any marked dimensions. Use Tmax XT\_IEC\_TECHNICAL CHARACTERISTICS\_2020\_1SDC210099D0205.pdf to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB XT5 3p Fixed HTC ES bottom: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt5-3p-fixed-htc-es-bottom-75c24ec093/aab1b47b55dc622ba904?asset=aab1b47b55dc622ba904b1b6aa2ce7cc24c86874985dbf00a4071dc32ffdabe7&view=thumb&v=361988d01de86f72)
+![ABB XT5 3p Fixed HTC ES bottom: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/44/441b7069c7d69df14bca4bc1fa0b878cb5933a943807950b40119949f247043e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt5-3p-fixed-htc-es-bottom-75c24ec093). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SDH002065A1957.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - 1SDH002011A1001\_deenesfritzh\_H\_Installation instructions XT5 IEC.pdf: public (public\_original); delivered format PDF, contained formats PDF.
 - Tmax XT\_IEC\_TECHNICAL CHARACTERISTICS\_2020\_1SDC210099D0205.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,40 +30,44 @@ Manufacturer reference UD/2103687 identifies this auxiliary-power reference.
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: UD/2103687 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2103687&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2103687&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the User drawing - 2103687 - 24 VDC Charger Voltage Adapter to XSeries Board (rev. AB) reference
+## What the equipment does
 
-ABB User drawing - 2103687 - 24 VDC Charger Voltage Adapter to XSeries Board (rev. AB): auxiliary-power reference for auxiliary supply or transfer-system arrangement. Manufacturer reference UD/2103687.
+A power supply turns incoming electrical power into the voltage and form needed by connected equipment.
 
-Use UD/2103687.pdf revision B to read the original manufacturer sheet and its annotations.
+Use UD/2103687.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use UD/2103687.pdf revision B to read the original manufacturer sheet and its annotations.
+Use UD/2103687.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- Distinguish the equipment outline from its electrical single-line or connection diagram. A one-line diagram does not provide cabinet dimensions, access space or cable bending clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the User drawing - 2103687 - 24 VDC Charger Voltage Adapter to XSeries Board (rev. AB) reference for?
+- Match ABB User drawing - 2103687 - 24 VDC Charger Voltage Adapter to XSeries Board (rev. AB) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: UD/2103687.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this auxiliary-power reference for auxiliary supply or transfer-system arrangement. Distinguish the equipment outline from its electrical single-line or connection diagram. A one-line diagram does not provide cabinet dimensions, access space or cable bending clearances.
+### Which original files are supplied for User drawing - 2103687 - 24 VDC Charger Voltage Adapter to XSeries Board (rev. AB)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB User drawing - 2103687 - 24 VDC Charger Voltage Adapter to XSeries Board (rev. AB): UD/2103687.pdf (PDF).
 
-ABB reference UD/2103687. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2103687&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2103687&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2103687&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use UD/2103687.pdf revision B to read the original manufacturer sheet and its annotations.
+Use UD/2103687.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB User drawing - 2103687 - 24 VDC Charger Voltage Adapter to XSeries Board (rev. AB): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-user-drawing-2103687-24-vdc-charger-voltage-adapter-to-xseries-board-rev-ab-fd18d416d2/b2698e625789a6fd5a25?asset=02e9e701c7cfd25702a2cf424ef43baa958b09974d44ae3a3f80c26f083d77ca)
+![ABB User drawing - 2103687 - 24 VDC Charger Voltage Adapter to XSeries Board (rev. AB): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9f/9fd76509ba8ee41afaad013794583150ce475044d0bae495c7078b7f4e0e38e3.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2103687-24-vdc-charger-voltage-adapter-to-xseries-board-rev-ab-fd18d416d2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-user-drawing-2103687-24-vdc-charger-voltage-adapter-to-xseries-board-rev-ab-fd18d416d2)
 
 - UD/2103687.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Original STEP 3D geometry for OZXT95; ABB document OZXT95.STP
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for OZXT95; ABB document OZXT95.STP
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating OZXT95 in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 23.4 × 67.9 × 51.0 mm along its own X, Y and Z axes.
+Use OZXT95.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OZXT95.stp for OZXT95. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document OZXT95.STP revision A when checking a replacement.
+Use OZXT95.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “OZXT95”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document OZXT95.STP, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 23.4 × 67.9 × 51.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB OZXT95 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: OZXT95.stp — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies OZXT95?
+### Which original files are supplied for OZXT95?
 
-The acquired file is OZXT95.stp, document OZXT95.STP, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB OZXT95: OZXT95.stp (STEP).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 23.4 × 67.9 × 51.0 mm along its own X, Y and Z axes. Use the installation requirements for OZXT95 and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OZXT95.STP&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OZXT95.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OZXT95.stp for OZXT95. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document OZXT95.STP revision A when checking a replacement.
+Use OZXT95.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OZXT95: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ozxt95-ea2679f5/original?asset=a9e54fd4586e57a2602ee41a58f0e339bdaf1fad4827c048697222d6d29430ed&view=thumb&v=c738097919beb052)
+![ABB OZXT95: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c2/c2dd9bc7b5e31649a6a2ddbef9b9fc8a2dd99fa1e46d0cc5f1515b7bbb4f42e6.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ozxt95-ea2679f5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ozxt95-ea2679f5)
 
 - OZXT95.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

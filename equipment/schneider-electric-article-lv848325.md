@@ -33,7 +33,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-25
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,23 +48,35 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-In a substation, the feeder breaker opens when the protection system detects a fault on the outgoing circuit.
+Use SB112189 3D Simplified to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use SB112189 3D Simplified to place the original solid geometry in your 3D assembly. Use SB112189 2D Drawing to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Schneider Electric LV848325 and the exact source filename shown above.
+- Poles: 3P
+- Mounting mode: Drawout
+- The source was checked on 2026-11-25. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for LV848325 — switch disconnector Masterpact MTZ2 40 HA, 4000 A, 3 poles, drawout?
+
+2 inspected originals for Schneider Electric LV848325 — switch disconnector Masterpact MTZ2 40 HA, 4000 A, 3 poles, drawout: SB112189 3D Simplified (STEP); SB112189 2D Drawing (DWG).
+
+### Where did these Schneider Electric files come from?
+
+Schneider Electric supplied the original files through https://www.se.com/hk/en/product/LV848325/switch-disconnector-masterpact-mtz2-40-ha-4000-a-3-poles-drawout/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Schneider Electric official source](https://www.se.com/hk/en/product/LV848325/switch-disconnector-masterpact-mtz2-40-ha-4000-a-3-poles-drawout/)
 
 ## Choosing a file
 
-Start with LV848325. The files above belong to Schneider Electric's LV848325 — switch disconnector Masterpact MTZ2 40 HA, 4000 A, 3 poles, drawout resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use SB112189 3D Simplified to place the original solid geometry in your 3D assembly. Use SB112189 2D Drawing to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![Schneider Electric LV848325 — switch disconnector Masterpact MTZ2 40 HA, 4000 A, 3 poles, drawout: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/schneider-electric-article-lv848325/native-5db3df84ab647b3b72cf90e3-step?asset=5db3df84ab647b3b72cf90e3826f270a25c6cfdc0ace904207ed7b2c3ce22d8c&view=thumb&v=75944d543ddea106)
+![Schneider Electric LV848325 — switch disconnector Masterpact MTZ2 40 HA, 4000 A, 3 poles, drawout: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7a/7a7424adf28b255d54f1ab94fb587d388731580022f10211c204e06f7f895417.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848325). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SB112189 3D Simplified: public (public\_original); delivered format STEP, contained formats STEP.
 - SB112189 2D Drawing: public (public\_original); delivered format DWG, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

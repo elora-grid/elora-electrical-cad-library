@@ -30,40 +30,44 @@ Manufacturer reference CD/2017275 identifies this instrumentation or control-con
 - Available previews: 1 drawing previews
 - Recorded revisions: AN
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: CD/2017275 ([source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F2017275&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AN))
 - Document revision: AN ([source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F2017275&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AN))
 
-## Using the (CSA) Control Drawing, 2017275-CD, XSeries XRCs (6490,6790,6890) , C/US reference
+## What the equipment does
 
-ABB (CSA) Control Drawing, 2017275-CD, XSeries XRCs (6490,6790,6890) , C/US: instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference CD/2017275.
+Automation equipment gathers information, follows control rules and passes commands between the equipment and the people operating it.
 
-Use CD/2017275.pdf revision AN to read the original manufacturer sheet and its annotations. Start with page 2 for the dimension or mounting references identified in the document.
+Use CD/2017275.pdf (revision AN) to read the original sheet, including its annotations and any marked dimensions.
 
-Use CD/2017275.pdf revision AN to read the original manufacturer sheet and its annotations. Start with page 2 for the dimension or mounting references identified in the document.
+Use CD/2017275.pdf (revision AN) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the (CSA) Control Drawing, 2017275-CD, XSeries XRCs (6490,6790,6890) , C/US reference for?
+- Match ABB (CSA) Control Drawing, 2017275-CD, XSeries XRCs (6490,6790,6890) , C/US and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: CD/2017275.pdf — AN. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+### Which original files are supplied for (CSA) Control Drawing, 2017275-CD, XSeries XRCs (6490,6790,6890) , C/US?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB (CSA) Control Drawing, 2017275-CD, XSeries XRCs (6490,6790,6890) , C/US: CD/2017275.pdf (PDF).
 
-ABB reference CD/2017275. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F2017275&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AN)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=CD%2F2017275&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AN. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F2017275&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AN)
 
 ## Choosing a file
 
-Use CD/2017275.pdf revision AN to read the original manufacturer sheet and its annotations. Start with page 2 for the dimension or mounting references identified in the document.
+Use CD/2017275.pdf (revision AN) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB (CSA) Control Drawing, 2017275-CD, XSeries XRCs (6490,6790,6890) , C/US: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-csa-control-drawing-2017275-cd-xseries-xrcs-6490-6790-6890-c-us-03b92daa62/03023bf46466a499c918?asset=5ad419f2a8942e3ad27e8762d8559c1eb93ee687856da9d09d75eb183e181aae)
+![ABB (CSA) Control Drawing, 2017275-CD, XSeries XRCs (6490,6790,6890) , C/US: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0f/0f256466b3310976ef308224fcc4954174e0dd06dd570e2f95170e56cab37b05.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-csa-control-drawing-2017275-cd-xseries-xrcs-6490-6790-6890-c-us-03b92daa62). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-csa-control-drawing-2017275-cd-xseries-xrcs-6490-6790-6890-c-us-03b92daa62)
 
 - CD/2017275.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

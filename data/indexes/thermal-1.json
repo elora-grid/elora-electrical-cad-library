@@ -4,6 +4,307 @@
   "page": 1,
   "entries": [
     {
+      "id": "audit-pfan-dtfs",
+      "name": "DTFS 6041 cooling geometry, cut-out and EPLAN data",
+      "manufacturer": "Pfannenberg",
+      "formats": [
+        "STEP",
+        "DXF",
+        "EPLAN"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/audit-pfan-dtfs",
+      "recordPath": "equipment/audit-pfan-dtfs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/audit-pfan-dtfs.json"
+    },
+    {
+      "id": "stego-cad",
+      "name": "STEGO enclosure thermal CAD library",
+      "manufacturer": "STEGO",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/stego-cad",
+      "recordPath": "equipment/stego-cad.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/stego-cad.json"
+    },
+    {
+      "id": "market-alfa-electric-engineering-sources",
+      "name": "Alfa electric thermal management catalogue and drawing sources",
+      "manufacturer": "Alfa electric",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-alfa-electric-engineering-sources",
+      "recordPath": "equipment/market-alfa-electric-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-alfa-electric-engineering-sources.json"
+    },
+    {
+      "id": "market-orion-fans-engineering-sources",
+      "name": "Orion Fans thermal management catalogue and drawing sources",
+      "manufacturer": "Orion Fans",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-orion-fans-engineering-sources",
+      "recordPath": "equipment/market-orion-fans-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-orion-fans-engineering-sources.json"
+    },
+    {
+      "id": "market-sunon-engineering-sources",
+      "name": "SUNON thermal management catalogue and drawing sources",
+      "manufacturer": "SUNON",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-sunon-engineering-sources",
+      "recordPath": "equipment/market-sunon-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-sunon-engineering-sources.json"
+    },
+    {
+      "id": "market-stulz-engineering-sources",
+      "name": "STULZ thermal management catalogue and drawing sources",
+      "manufacturer": "STULZ",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-stulz-engineering-sources",
+      "recordPath": "equipment/market-stulz-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-stulz-engineering-sources.json"
+    },
+    {
+      "id": "market-bard-manufacturing-engineering-sources",
+      "name": "Bard Manufacturing thermal management catalogue and drawing sources",
+      "manufacturer": "Bard Manufacturing",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-bard-manufacturing-engineering-sources",
+      "recordPath": "equipment/market-bard-manufacturing-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-bard-manufacturing-engineering-sources.json"
+    },
+    {
+      "id": "market-belimo-engineering-sources",
+      "name": "BELIMO thermal management catalogue and drawing sources",
+      "manufacturer": "BELIMO",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-belimo-engineering-sources",
+      "recordPath": "equipment/market-belimo-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-belimo-engineering-sources.json"
+    },
+    {
+      "id": "market-comair-rotron-engineering-sources",
+      "name": "Comair Rotron thermal management catalogue and drawing sources",
+      "manufacturer": "Comair Rotron",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-comair-rotron-engineering-sources",
+      "recordPath": "equipment/market-comair-rotron-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-comair-rotron-engineering-sources.json"
+    },
+    {
+      "id": "market-elektror-airsystems-gmbh-engineering-sources",
+      "name": "Elektror airsystems gmbh thermal management catalogue and drawing sources",
+      "manufacturer": "Elektror airsystems gmbh",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-elektror-airsystems-gmbh-engineering-sources",
+      "recordPath": "equipment/market-elektror-airsystems-gmbh-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-elektror-airsystems-gmbh-engineering-sources.json"
+    },
+    {
+      "id": "market-fulltech-electric-co-ltd-engineering-sources",
+      "name": "Fulltech Electric Co., Ltd thermal management catalogue and drawing sources",
+      "manufacturer": "Fulltech Electric Co., Ltd",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-fulltech-electric-co-ltd-engineering-sources",
+      "recordPath": "equipment/market-fulltech-electric-co-ltd-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-fulltech-electric-co-ltd-engineering-sources.json"
+    },
+    {
+      "id": "market-helios-engineering-sources",
+      "name": "Helios thermal management catalogue and drawing sources",
+      "manufacturer": "Helios",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-helios-engineering-sources",
+      "recordPath": "equipment/market-helios-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-helios-engineering-sources.json"
+    },
+    {
+      "id": "market-kingright-engineering-sources",
+      "name": "KINGRIGHT thermal management catalogue and drawing sources",
+      "manufacturer": "KINGRIGHT",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-kingright-engineering-sources",
+      "recordPath": "equipment/market-kingright-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-kingright-engineering-sources.json"
+    },
+    {
+      "id": "market-magnovent-engineering-sources",
+      "name": "MAGNOVENT thermal management catalogue and drawing sources",
+      "manufacturer": "MAGNOVENT",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-magnovent-engineering-sources",
+      "recordPath": "equipment/market-magnovent-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-magnovent-engineering-sources.json"
+    },
+    {
+      "id": "market-oriental-motor-engineering-sources",
+      "name": "Oriental Motor thermal management catalogue and drawing sources",
+      "manufacturer": "Oriental Motor",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-oriental-motor-engineering-sources",
+      "recordPath": "equipment/market-oriental-motor-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-oriental-motor-engineering-sources.json"
+    },
+    {
+      "id": "market-pelonis-technologies-engineering-sources",
+      "name": "Pelonis Technologies thermal management catalogue and drawing sources",
+      "manufacturer": "Pelonis Technologies",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-pelonis-technologies-engineering-sources",
+      "recordPath": "equipment/market-pelonis-technologies-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-pelonis-technologies-engineering-sources.json"
+    },
+    {
+      "id": "market-seat-ventilation-engineering-sources",
+      "name": "SEAT VENTILATION thermal management catalogue and drawing sources",
+      "manufacturer": "SEAT VENTILATION",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-seat-ventilation-engineering-sources",
+      "recordPath": "equipment/market-seat-ventilation-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-seat-ventilation-engineering-sources.json"
+    },
+    {
+      "id": "market-snowfan-engineering-sources",
+      "name": "SNOWFAN thermal management catalogue and drawing sources",
+      "manufacturer": "SNOWFAN",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-snowfan-engineering-sources",
+      "recordPath": "equipment/market-snowfan-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-snowfan-engineering-sources.json"
+    },
+    {
+      "id": "mfr-cosmotec-air-conditioners-0ed3e7f3f8",
+      "name": "Air Conditioners",
+      "manufacturer": "Cosmotec",
+      "formats": [
+        "DWG",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-cosmotec-air-conditioners-0ed3e7f3f8",
+      "recordPath": "equipment/mfr-cosmotec-air-conditioners-0ed3e7f3f8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-cosmotec-air-conditioners-0ed3e7f3f8.json"
+    },
+    {
+      "id": "audit-pfan-native",
+      "name": "Pfannenberg native EPLAN, Zuken and WSCAD resources",
+      "manufacturer": "Pfannenberg",
+      "formats": [
+        "EPLAN",
+        "Zuken E3",
+        "WSCAD"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/audit-pfan-native",
+      "recordPath": "equipment/audit-pfan-native.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/audit-pfan-native.json"
+    },
+    {
+      "id": "mfr-stego-heaters-b021a6281c",
+      "name": "Heaters",
+      "manufacturer": "STEGO",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stego-heaters-b021a6281c",
+      "recordPath": "equipment/mfr-stego-heaters-b021a6281c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stego-heaters-b021a6281c.json"
+    },
+    {
+      "id": "market-stulz-cyberair-and-cyberrow-bim",
+      "name": "STULZ CyberAir and CyberRow BIM",
+      "manufacturer": "STULZ",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-stulz-cyberair-and-cyberrow-bim",
+      "recordPath": "equipment/market-stulz-cyberair-and-cyberrow-bim.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-stulz-cyberair-and-cyberrow-bim.json"
+    },
+    {
+      "id": "market-bard-manufacturing-wall-mounted-hvac-bim-and-step",
+      "name": "Bard Manufacturing Wall-mounted HVAC BIM and STEP",
+      "manufacturer": "Bard Manufacturing",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-bard-manufacturing-wall-mounted-hvac-bim-and-step",
+      "recordPath": "equipment/market-bard-manufacturing-wall-mounted-hvac-bim-and-step.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-bard-manufacturing-wall-mounted-hvac-bim-and-step.json"
+    },
+    {
+      "id": "mfr-cosmotec-filters-fans-8a18faa8e4",
+      "name": "Filters Fans",
+      "manufacturer": "Cosmotec",
+      "formats": [
+        "DWG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-cosmotec-filters-fans-8a18faa8e4",
+      "recordPath": "equipment/mfr-cosmotec-filters-fans-8a18faa8e4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-cosmotec-filters-fans-8a18faa8e4.json"
+    },
+    {
+      "id": "mfr-stego-regulating-devices-e7a2b7627b",
+      "name": "Regulating Devices",
+      "manufacturer": "STEGO",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stego-regulating-devices-e7a2b7627b",
+      "recordPath": "equipment/mfr-stego-regulating-devices-e7a2b7627b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stego-regulating-devices-e7a2b7627b.json"
+    },
+    {
+      "id": "mfr-cosmotec-heat-exchangers-5829b55f5e",
+      "name": "Heat Exchangers",
+      "manufacturer": "Cosmotec",
+      "formats": [
+        "DWG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-cosmotec-heat-exchangers-5829b55f5e",
+      "recordPath": "equipment/mfr-cosmotec-heat-exchangers-5829b55f5e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-cosmotec-heat-exchangers-5829b55f5e.json"
+    },
+    {
+      "id": "drawing-30487-6021-6031-a6d0a0150eb7",
+      "name": "Pfannenberg DTFS 6021 / 6031 STEP geometry",
+      "manufacturer": "Pfannenberg",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-30487-6021-6031-a6d0a0150eb7",
+      "recordPath": "equipment/drawing-30487-6021-6031-a6d0a0150eb7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-30487-6021-6031-a6d0a0150eb7.json"
+    },
+    {
+      "id": "drawing-30487-6041-7b6e21b39618",
+      "name": "Pfannenberg DTFS 6041 STEP geometry",
+      "manufacturer": "Pfannenberg",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-30487-6041-7b6e21b39618",
+      "recordPath": "equipment/drawing-30487-6041-7b6e21b39618.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-30487-6041-7b6e21b39618.json"
+    },
+    {
+      "id": "audit-climasys-grille",
+      "name": "NSYCAG223LPF grille CAD and mounting source",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/audit-climasys-grille",
+      "recordPath": "equipment/audit-climasys-grille.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/audit-climasys-grille.json"
+    },
+    {
+      "id": "mfr-schneider-electric-1-fan-per-power-module-altivar-process-modular-110-to-800-kw-150-to-1100-hp-b5ab4e80ae",
+      "name": "1 fan per power module - Altivar Process Modular - 110 to 800 kW/150 to 1100 Hp",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-1-fan-per-power-module-altivar-process-modular-110-to-800-kw-150-to-1100-hp-b5ab4e80ae",
+      "recordPath": "equipment/mfr-schneider-electric-1-fan-per-power-module-altivar-process-modular-110-to-800-kw-150-to-1100-hp-b5ab4e80ae.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-1-fan-per-power-module-altivar-process-modular-110-to-800-kw-150-to-1100-hp-b5ab4e80ae.json"
+    },
+    {
       "id": "ad-enclosurefans",
       "name": "Enclosure Fans CAD package",
       "manufacturer": "AutomationDirect",
@@ -37,19 +338,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ad-enclosurethermmgmt.json"
     },
     {
-      "id": "audit-pfan-dtfs",
-      "name": "DTFS 6041 cooling geometry, cut-out and EPLAN data",
-      "manufacturer": "Pfannenberg",
-      "formats": [
-        "STEP",
-        "DXF",
-        "EPLAN"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/audit-pfan-dtfs",
-      "recordPath": "equipment/audit-pfan-dtfs.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/audit-pfan-dtfs.json"
-    },
-    {
       "id": "ad-stratusac",
       "name": "Industrial Air Conditioners CAD package",
       "manufacturer": "AutomationDirect",
@@ -62,71 +350,48 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ad-stratusac.json"
     },
     {
-      "id": "audit-pfan-native",
-      "name": "Pfannenberg native EPLAN, Zuken and WSCAD resources",
-      "manufacturer": "Pfannenberg",
+      "id": "victron-energy-article-ass000001000",
+      "name": "ASS000001000 — Temperature sensor Quattro, MultiPlus and GX Device",
+      "manufacturer": "Victron Energy",
       "formats": [
-        "EPLAN",
-        "Zuken E3",
-        "WSCAD"
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/audit-pfan-native",
-      "recordPath": "equipment/audit-pfan-native.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/audit-pfan-native.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-ass000001000",
+      "recordPath": "equipment/victron-energy-article-ass000001000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-ass000001000.json"
     },
     {
-      "id": "audit-climasys-grille",
-      "name": "NSYCAG223LPF grille CAD and mounting source",
-      "manufacturer": "Schneider Electric",
+      "id": "danfoss-article-141f4232",
+      "name": "141F4232 — Vacon100 MM4 Auxiliary Frame Heater",
+      "manufacturer": "Danfoss",
       "formats": [
-        "ZIP"
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/audit-climasys-grille",
-      "recordPath": "equipment/audit-climasys-grille.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/audit-climasys-grille.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-141f4232",
+      "recordPath": "equipment/danfoss-article-141f4232.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-141f4232.json"
     },
     {
-      "id": "stego-cad",
-      "name": "STEGO enclosure thermal CAD library",
-      "manufacturer": "STEGO",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/stego-cad",
-      "recordPath": "equipment/stego-cad.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/stego-cad.json"
+      "id": "danfoss-article-141f4233",
+      "name": "141F4233 — Vacon100 MM5 Auxiliary Frame Heater",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-141f4233",
+      "recordPath": "equipment/danfoss-article-141f4233.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-141f4233.json"
     },
     {
-      "id": "drawing-30487-6021-6031-a6d0a0150eb7",
-      "name": "Pfannenberg DTFS 6021 / 6031 STEP geometry",
-      "manufacturer": "Pfannenberg",
+      "id": "danfoss-article-141f4234",
+      "name": "141F4234 — Vacon100 MM6 Auxiliary Frame Heater",
+      "manufacturer": "Danfoss",
       "formats": [
-        "STEP"
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-30487-6021-6031-a6d0a0150eb7",
-      "recordPath": "equipment/drawing-30487-6021-6031-a6d0a0150eb7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-30487-6021-6031-a6d0a0150eb7.json"
-    },
-    {
-      "id": "drawing-30487-6041-7b6e21b39618",
-      "name": "Pfannenberg DTFS 6041 STEP geometry",
-      "manufacturer": "Pfannenberg",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/drawing-30487-6041-7b6e21b39618",
-      "recordPath": "equipment/drawing-30487-6041-7b6e21b39618.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/drawing-30487-6041-7b6e21b39618.json"
-    },
-    {
-      "id": "mfr-schneider-electric-1-fan-per-power-module-altivar-process-modular-110-to-800-kw-150-to-1100-hp-b5ab4e80ae",
-      "name": "1 fan per power module - Altivar Process Modular - 110 to 800 kW/150 to 1100 Hp",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-1-fan-per-power-module-altivar-process-modular-110-to-800-kw-150-to-1100-hp-b5ab4e80ae",
-      "recordPath": "equipment/mfr-schneider-electric-1-fan-per-power-module-altivar-process-modular-110-to-800-kw-150-to-1100-hp-b5ab4e80ae.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-1-fan-per-power-module-altivar-process-modular-110-to-800-kw-150-to-1100-hp-b5ab4e80ae.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-141f4234",
+      "recordPath": "equipment/danfoss-article-141f4234.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-141f4234.json"
     },
     {
       "id": "mfr-schneider-electric-altistart-22-soft-start-stop-unit-fan-ccc396d392",
@@ -307,6 +572,30 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-spacelogic-tc900-protocol-series-file-tc907-ffdca96d3c.json"
     },
     {
+      "id": "mfr-schneider-electric-thermostat-nc-heat-ext-r-c1b5ae9abb",
+      "name": "Thermostat (NC Heat.) Ext R",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-thermostat-nc-heat-ext-r-c1b5ae9abb",
+      "recordPath": "equipment/mfr-schneider-electric-thermostat-nc-heat-ext-r-c1b5ae9abb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-thermostat-nc-heat-ext-r-c1b5ae9abb.json"
+    },
+    {
+      "id": "mfr-schneider-electric-thermostat-no-vent-ext-r-432953acdf",
+      "name": "Thermostat (NO Vent.) Ext R",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-thermostat-no-vent-ext-r-432953acdf",
+      "recordPath": "equipment/mfr-schneider-electric-thermostat-no-vent-ext-r-432953acdf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-thermostat-no-vent-ext-r-432953acdf.json"
+    },
+    {
       "id": "mfr-abb-svg-room-thermostat-turn-button-109x-u-101-136d5f9477",
       "name": "(.SVG) Room Thermostat Turn Button 109x U-101",
       "manufacturer": "ABB",
@@ -382,251 +671,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-user-2103231-105db3b163",
       "recordPath": "equipment/mfr-abb-user-2103231-105db3b163.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-user-2103231-105db3b163.json"
-    },
-    {
-      "id": "market-alfa-electric-engineering-sources",
-      "name": "Alfa electric thermal management catalogue and drawing sources",
-      "manufacturer": "Alfa electric",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-alfa-electric-engineering-sources",
-      "recordPath": "equipment/market-alfa-electric-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-alfa-electric-engineering-sources.json"
-    },
-    {
-      "id": "market-orion-fans-engineering-sources",
-      "name": "Orion Fans thermal management catalogue and drawing sources",
-      "manufacturer": "Orion Fans",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-orion-fans-engineering-sources",
-      "recordPath": "equipment/market-orion-fans-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-orion-fans-engineering-sources.json"
-    },
-    {
-      "id": "market-sunon-engineering-sources",
-      "name": "SUNON thermal management catalogue and drawing sources",
-      "manufacturer": "SUNON",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-sunon-engineering-sources",
-      "recordPath": "equipment/market-sunon-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-sunon-engineering-sources.json"
-    },
-    {
-      "id": "market-stulz-engineering-sources",
-      "name": "STULZ thermal management catalogue and drawing sources",
-      "manufacturer": "STULZ",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-stulz-engineering-sources",
-      "recordPath": "equipment/market-stulz-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-stulz-engineering-sources.json"
-    },
-    {
-      "id": "market-bard-manufacturing-engineering-sources",
-      "name": "Bard Manufacturing thermal management catalogue and drawing sources",
-      "manufacturer": "Bard Manufacturing",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-bard-manufacturing-engineering-sources",
-      "recordPath": "equipment/market-bard-manufacturing-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-bard-manufacturing-engineering-sources.json"
-    },
-    {
-      "id": "market-stulz-cyberair-and-cyberrow-bim",
-      "name": "STULZ CyberAir and CyberRow BIM",
-      "manufacturer": "STULZ",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-stulz-cyberair-and-cyberrow-bim",
-      "recordPath": "equipment/market-stulz-cyberair-and-cyberrow-bim.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-stulz-cyberair-and-cyberrow-bim.json"
-    },
-    {
-      "id": "market-bard-manufacturing-wall-mounted-hvac-bim-and-step",
-      "name": "Bard Manufacturing Wall-mounted HVAC BIM and STEP",
-      "manufacturer": "Bard Manufacturing",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-bard-manufacturing-wall-mounted-hvac-bim-and-step",
-      "recordPath": "equipment/market-bard-manufacturing-wall-mounted-hvac-bim-and-step.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-bard-manufacturing-wall-mounted-hvac-bim-and-step.json"
-    },
-    {
-      "id": "market-belimo-engineering-sources",
-      "name": "BELIMO thermal management catalogue and drawing sources",
-      "manufacturer": "BELIMO",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-belimo-engineering-sources",
-      "recordPath": "equipment/market-belimo-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-belimo-engineering-sources.json"
-    },
-    {
-      "id": "market-comair-rotron-engineering-sources",
-      "name": "Comair Rotron thermal management catalogue and drawing sources",
-      "manufacturer": "Comair Rotron",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-comair-rotron-engineering-sources",
-      "recordPath": "equipment/market-comair-rotron-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-comair-rotron-engineering-sources.json"
-    },
-    {
-      "id": "market-elektror-airsystems-gmbh-engineering-sources",
-      "name": "Elektror airsystems gmbh thermal management catalogue and drawing sources",
-      "manufacturer": "Elektror airsystems gmbh",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-elektror-airsystems-gmbh-engineering-sources",
-      "recordPath": "equipment/market-elektror-airsystems-gmbh-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-elektror-airsystems-gmbh-engineering-sources.json"
-    },
-    {
-      "id": "market-fulltech-electric-co-ltd-engineering-sources",
-      "name": "Fulltech Electric Co., Ltd thermal management catalogue and drawing sources",
-      "manufacturer": "Fulltech Electric Co., Ltd",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-fulltech-electric-co-ltd-engineering-sources",
-      "recordPath": "equipment/market-fulltech-electric-co-ltd-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-fulltech-electric-co-ltd-engineering-sources.json"
-    },
-    {
-      "id": "market-helios-engineering-sources",
-      "name": "Helios thermal management catalogue and drawing sources",
-      "manufacturer": "Helios",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-helios-engineering-sources",
-      "recordPath": "equipment/market-helios-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-helios-engineering-sources.json"
-    },
-    {
-      "id": "market-kingright-engineering-sources",
-      "name": "KINGRIGHT thermal management catalogue and drawing sources",
-      "manufacturer": "KINGRIGHT",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-kingright-engineering-sources",
-      "recordPath": "equipment/market-kingright-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-kingright-engineering-sources.json"
-    },
-    {
-      "id": "market-magnovent-engineering-sources",
-      "name": "MAGNOVENT thermal management catalogue and drawing sources",
-      "manufacturer": "MAGNOVENT",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-magnovent-engineering-sources",
-      "recordPath": "equipment/market-magnovent-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-magnovent-engineering-sources.json"
-    },
-    {
-      "id": "market-oriental-motor-engineering-sources",
-      "name": "Oriental Motor thermal management catalogue and drawing sources",
-      "manufacturer": "Oriental Motor",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-oriental-motor-engineering-sources",
-      "recordPath": "equipment/market-oriental-motor-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-oriental-motor-engineering-sources.json"
-    },
-    {
-      "id": "market-pelonis-technologies-engineering-sources",
-      "name": "Pelonis Technologies thermal management catalogue and drawing sources",
-      "manufacturer": "Pelonis Technologies",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-pelonis-technologies-engineering-sources",
-      "recordPath": "equipment/market-pelonis-technologies-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-pelonis-technologies-engineering-sources.json"
-    },
-    {
-      "id": "market-seat-ventilation-engineering-sources",
-      "name": "SEAT VENTILATION thermal management catalogue and drawing sources",
-      "manufacturer": "SEAT VENTILATION",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-seat-ventilation-engineering-sources",
-      "recordPath": "equipment/market-seat-ventilation-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-seat-ventilation-engineering-sources.json"
-    },
-    {
-      "id": "market-snowfan-engineering-sources",
-      "name": "SNOWFAN thermal management catalogue and drawing sources",
-      "manufacturer": "SNOWFAN",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-snowfan-engineering-sources",
-      "recordPath": "equipment/market-snowfan-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-snowfan-engineering-sources.json"
-    },
-    {
-      "id": "mfr-cosmotec-air-conditioners-0ed3e7f3f8",
-      "name": "Air Conditioners",
-      "manufacturer": "Cosmotec",
-      "formats": [
-        "DWG",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-cosmotec-air-conditioners-0ed3e7f3f8",
-      "recordPath": "equipment/mfr-cosmotec-air-conditioners-0ed3e7f3f8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-cosmotec-air-conditioners-0ed3e7f3f8.json"
-    },
-    {
-      "id": "mfr-stego-heaters-b021a6281c",
-      "name": "Heaters",
-      "manufacturer": "STEGO",
-      "formats": [
-        "DWG",
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stego-heaters-b021a6281c",
-      "recordPath": "equipment/mfr-stego-heaters-b021a6281c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stego-heaters-b021a6281c.json"
-    },
-    {
-      "id": "mfr-cosmotec-filters-fans-8a18faa8e4",
-      "name": "Filters Fans",
-      "manufacturer": "Cosmotec",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-cosmotec-filters-fans-8a18faa8e4",
-      "recordPath": "equipment/mfr-cosmotec-filters-fans-8a18faa8e4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-cosmotec-filters-fans-8a18faa8e4.json"
-    },
-    {
-      "id": "mfr-stego-regulating-devices-e7a2b7627b",
-      "name": "Regulating Devices",
-      "manufacturer": "STEGO",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stego-regulating-devices-e7a2b7627b",
-      "recordPath": "equipment/mfr-stego-regulating-devices-e7a2b7627b.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stego-regulating-devices-e7a2b7627b.json"
-    },
-    {
-      "id": "mfr-cosmotec-heat-exchangers-5829b55f5e",
-      "name": "Heat Exchangers",
-      "manufacturer": "Cosmotec",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-cosmotec-heat-exchangers-5829b55f5e",
-      "recordPath": "equipment/mfr-cosmotec-heat-exchangers-5829b55f5e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-cosmotec-heat-exchangers-5829b55f5e.json"
-    },
-    {
-      "id": "mfr-schneider-electric-thermostat-nc-heat-ext-r-c1b5ae9abb",
-      "name": "Thermostat (NC Heat.) Ext R",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-thermostat-nc-heat-ext-r-c1b5ae9abb",
-      "recordPath": "equipment/mfr-schneider-electric-thermostat-nc-heat-ext-r-c1b5ae9abb.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-thermostat-nc-heat-ext-r-c1b5ae9abb.json"
-    },
-    {
-      "id": "mfr-schneider-electric-thermostat-no-vent-ext-r-432953acdf",
-      "name": "Thermostat (NO Vent.) Ext R",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-thermostat-no-vent-ext-r-432953acdf",
-      "recordPath": "equipment/mfr-schneider-electric-thermostat-no-vent-ext-r-432953acdf.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-thermostat-no-vent-ext-r-432953acdf.json"
     },
     {
       "id": "eaton-article-198584",
@@ -1587,50 +1631,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199055",
       "recordPath": "equipment/eaton-article-199055.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199055.json"
-    },
-    {
-      "id": "victron-energy-article-ass000001000",
-      "name": "ASS000001000 — Temperature sensor Quattro, MultiPlus and GX Device",
-      "manufacturer": "Victron Energy",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-ass000001000",
-      "recordPath": "equipment/victron-energy-article-ass000001000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-ass000001000.json"
-    },
-    {
-      "id": "danfoss-article-141f4232",
-      "name": "141F4232 — Vacon100 MM4 Auxiliary Frame Heater",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-141f4232",
-      "recordPath": "equipment/danfoss-article-141f4232.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-141f4232.json"
-    },
-    {
-      "id": "danfoss-article-141f4233",
-      "name": "141F4233 — Vacon100 MM5 Auxiliary Frame Heater",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-141f4233",
-      "recordPath": "equipment/danfoss-article-141f4233.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-141f4233.json"
-    },
-    {
-      "id": "danfoss-article-141f4234",
-      "name": "141F4234 — Vacon100 MM6 Auxiliary Frame Heater",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-141f4234",
-      "recordPath": "equipment/danfoss-article-141f4234.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-141f4234.json"
     }
   ]
 }

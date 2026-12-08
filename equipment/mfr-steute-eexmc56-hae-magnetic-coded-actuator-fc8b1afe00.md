@@ -31,7 +31,7 @@ Use the manufacturer configuration named EEXMC56 HAE Magnetic Coded Actuator.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Steute-EEXMC56-HAE-Magnetic-Coded-Actuator-STEP-3D-CAD-Block.zip is the original
 
 ## Preview
 
-![Steute EEXMC56 HAE Magnetic Coded Actuator: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-eexmc56-hae-magnetic-coded-actuator-fc8b1afe00/nhp-185819?asset=686f900bbf39f6c8b29711700ac7581d7b1c0e125b095079c77503d1822fa388&view=thumb&v=d23c6bd2c5a54863)
+![Steute EEXMC56 HAE Magnetic Coded Actuator: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f4/f49fd959210c8356656e9b36623973b79b546cf557b6d02e8be9597ae2d0742a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-eexmc56-hae-magnetic-coded-actuator-fc8b1afe00). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-eexmc56-hae-magnetic-coded-actuator-fc8b1afe00)
 
 - Steute-EEXMC56-HAE-Magnetic-Coded-Actuator-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

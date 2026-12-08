@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+Use 1944350000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1944350000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 1944350000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1944350000.stp. 1944350000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1944350000\_back.DXF, 1944350000\_bottom.DXF, 1944350000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to BLZP 5.08HC/04/180F SN BK BX — PCB connector (conductor connection) / PCB connector (wire connection) 320 V, 23 A, Pitch in mm: 5.08, 4 mm², Number of poles: 4, Clamping yoke connection, Box before placing it. 1944350000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1944350000\_back.DWG, 1944350000\_bottom.DWG, 1944350000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to BLZP 5.08HC/04/180F SN BK BX — PCB connector (conductor connection) / PCB connector (wire connection) 320 V, 23 A, Pitch in mm: 5.08, 4 mm², Number of poles: 4, Clamping yoke connection, Box before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1944350000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for BLZP 5.08HC/04/180F SN BK BX — PCB connector (conductor connection) / PCB connector (wire connection) 320 V, 23 A, Pitch in mm: 5.08, 4 mm², Number of poles: 4, Clamping yoke connection, Box?
+
+3 inspected originals for Weidmüller BLZP 5.08HC/04/180F SN BK BX — PCB connector (conductor connection) / PCB connector (wire connection) 320 V, 23 A, Pitch in mm: 5.08, 4 mm², Number of poles: 4, Clamping yoke connection, Box: 1944350000.stp (STEP); 1944350000\_DXF.zip (ZIP); 1944350000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/blzp-5-08hc04180f-sn-bk-bx/p/1944350000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/blzp-5-08hc04180f-sn-bk-bx/p/1944350000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1944350000. The files above belong to Weidmüller's BLZP 5.08HC/04/180F SN BK BX — PCB connector (conductor connection) / PCB connector (wire connection) 320 V, 23 A, Pitch in mm: 5.08, 4 mm², Number of poles: 4, Clamping yoke connection, Box resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 1944350000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1944350000.stp. 1944350000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1944350000\_back.DXF, 1944350000\_bottom.DXF, 1944350000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to BLZP 5.08HC/04/180F SN BK BX — PCB connector (conductor connection) / PCB connector (wire connection) 320 V, 23 A, Pitch in mm: 5.08, 4 mm², Number of poles: 4, Clamping yoke connection, Box before placing it. 1944350000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1944350000\_back.DWG, 1944350000\_bottom.DWG, 1944350000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to BLZP 5.08HC/04/180F SN BK BX — PCB connector (conductor connection) / PCB connector (wire connection) 320 V, 23 A, Pitch in mm: 5.08, 4 mm², Number of poles: 4, Clamping yoke connection, Box before placing it.
 
 ## Preview
 
-![Weidmüller BLZP 5.08HC/04/180F SN BK BX — PCB connector (conductor connection) / PCB connector (wire connection) 320 V, 23 A, Pitch in mm: 5.08, 4 mm², Number of poles: 4, Clamping yoke connection, Box: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1944350000/native-fa22b5e952f893b4b1c800f6-zip?asset=661fc775bff249c0d9712a4a297e849475e1d312c5566bac2538b81de94218c0)
+![Weidmüller BLZP 5.08HC/04/180F SN BK BX — PCB connector (conductor connection) / PCB connector (wire connection) 320 V, 23 A, Pitch in mm: 5.08, 4 mm², Number of poles: 4, Clamping yoke connection, Box: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4a/4af533137001f4e7326440428966e1bd130656724a4606843074bb80f7c74b84.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1944350000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1944350000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1944350000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1944350000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

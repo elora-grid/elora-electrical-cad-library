@@ -32,7 +32,7 @@ Use the manufacturer configuration named Multi9 N40N 3P-N 6A-40A Miniature Circu
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use MCADFD0002515\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Multi9 N40N 3P-N 6A-40A Miniature Circuit Breaker: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-multi9-n40n-3p-n-6a-40a-miniature-circuit-breaker-c541446d99/se-4e260bd376f5f03de4c2?asset=2aa3fd0f213096a808bf0821b8cbdf705a9fdc88f9cad9b168139aa363537223&view=thumb&v=4e5ec45f17068e52)
+![Schneider Electric Multi9 N40N 3P-N 6A-40A Miniature Circuit Breaker: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/56/56429fd03f39ff73a9eb7152619d75148af8f288164aaddbe2cf6c4f1f242433.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-multi9-n40n-3p-n-6a-40a-miniature-circuit-breaker-c541446d99). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADFD0002515\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADFD0002515\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

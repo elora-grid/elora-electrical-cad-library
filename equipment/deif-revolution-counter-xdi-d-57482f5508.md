@@ -31,36 +31,40 @@ Manufacturer reference dnv-rai-b-medb00003an-uk.pdf; xdi-144-2d-cad-drawings.zip
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: dnv-rai-b-medb00003an-uk.pdf; xdi-144-2d-cad-drawings.zip; xdi-144-2d-pdfs.zip; xdi-144-3d-pdfs.zip ([source](https://www.deif.com/documentation/revolution-counter-xdi-d/))
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
 
-## Using the Revolution Counter (XDi-D) reference
+## What the equipment does
 
-DEIF Revolution Counter (XDi-D): instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference dnv-rai-b-medb00003an-uk.pdf; xdi-144-2d-cad-drawings.zip; xdi-144-2d-pdfs.zip.
+A counter adds up events, operating time or another measured total. The label identifies what is being counted.
 
-Use dnv-rai-b-medb00003an-uk.pdf to read the original manufacturer sheet and its annotations.
+Use dnv-rai-b-medb00003an-uk.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-Use dnv-rai-b-medb00003an-uk.pdf to read the original manufacturer sheet and its annotations. xdi-144-2d-cad-drawings.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. xdi-144-2d-pdfs.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. xdi-144-3d-pdfs.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+Use dnv-rai-b-medb00003an-uk.pdf to read the original sheet, including its annotations and any marked dimensions. xdi-144-2d-cad-drawings.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to Revolution Counter (XDi-D) before placing it. xdi-144-2d-pdfs.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to Revolution Counter (XDi-D) before placing it. xdi-144-3d-pdfs.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to Revolution Counter (XDi-D) before placing it.
 
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Revolution Counter (XDi-D) reference for?
+- Match DEIF Revolution Counter (XDi-D) and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+### Which original files are supplied for Revolution Counter (XDi-D)?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for DEIF Revolution Counter (XDi-D): dnv-rai-b-medb00003an-uk.pdf (PDF); xdi-144-2d-cad-drawings.zip (ZIP); xdi-144-2d-pdfs.zip (ZIP); xdi-144-3d-pdfs.zip (ZIP).
 
-DEIF reference dnv-rai-b-medb00003an-uk.pdf; xdi-144-2d-cad-drawings.zip; xdi-144-2d-pdfs.zip. The file list retains the original source and recorded revision.
+### Where did these DEIF files come from?
 
-- [DEIF source](https://www.deif.com/documentation/revolution-counter-xdi-d/)
+DEIF supplied the original files through https://www.deif.com/documentation/revolution-counter-xdi-d/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [DEIF official source](https://www.deif.com/documentation/revolution-counter-xdi-d/)
 
 ## Choosing a file
 
-Use dnv-rai-b-medb00003an-uk.pdf to read the original manufacturer sheet and its annotations. xdi-144-2d-cad-drawings.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. xdi-144-2d-pdfs.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. xdi-144-3d-pdfs.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+Use dnv-rai-b-medb00003an-uk.pdf to read the original sheet, including its annotations and any marked dimensions. xdi-144-2d-cad-drawings.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to Revolution Counter (XDi-D) before placing it. xdi-144-2d-pdfs.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to Revolution Counter (XDi-D) before placing it. xdi-144-3d-pdfs.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to Revolution Counter (XDi-D) before placing it.
 
 ## Equipment references and drawing guides
 
@@ -78,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 - xdi-144-2d-cad-drawings.zip: public (official\_source); delivered format ZIP, contained formats not recorded.
 - xdi-144-2d-pdfs.zip: public (official\_source); delivered format ZIP, contained formats not recorded.
 - xdi-144-3d-pdfs.zip: public (official\_source); delivered format ZIP, contained formats not recorded.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

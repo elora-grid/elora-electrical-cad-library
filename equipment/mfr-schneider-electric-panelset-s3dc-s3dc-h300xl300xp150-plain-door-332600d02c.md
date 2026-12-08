@@ -31,7 +31,7 @@ Use the manufacturer configuration named PanelSeT S3DC - S3DC H300xL300xP150 pla
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: V0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYS3DC3315\_2D-front.dxf (revision V0) to insert the supplied editable draw
 
 ## Preview
 
-![Schneider Electric PanelSeT S3DC - S3DC H300xL300xP150 plain door: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-s3dc-s3dc-h300xl300xp150-plain-door-332600d02c/se-ade6e9ba2138a101ce99?asset=1fee928b2fad5154a65015c4d10fa19cf2a023527c812c8a3f4a159c3c42d3a8&view=thumb&v=d47f170d7b3d16aa)
+![Schneider Electric PanelSeT S3DC - S3DC H300xL300xP150 plain door: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/58/58ee6c969ca5f510d761a02771ded162f55336a5cd95bda089a3e384e1455889.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-s3dc-s3dc-h300xl300xp150-plain-door-332600d02c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYS3DC3315\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYS3DC3315\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

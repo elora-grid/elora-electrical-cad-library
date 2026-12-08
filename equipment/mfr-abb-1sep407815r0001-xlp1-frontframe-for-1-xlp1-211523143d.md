@@ -31,7 +31,7 @@ Use the manufacturer configuration named 1SEP407815R0001 XLP1 Frontframe for 1 X
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use 9AKK107992A0693.stp (revision A) to place the original solid geometry in you
 
 ## Preview
 
-![ABB 1SEP407815R0001 XLP1 Frontframe for 1 XLP1: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-1sep407815r0001-xlp1-frontframe-for-1-xlp1-211523143d/abb-2295c140b27939668005?asset=f3509f1686bb1d1017c431f310a6957573dbe7a34599ac97e3a5f858e6423be8&view=thumb&v=852e038b1cffb5b2)
+![ABB 1SEP407815R0001 XLP1 Frontframe for 1 XLP1: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/75/7552fa4678aaf8cd1caa5ddb193c1a762f27a510facd16e6548c2ee9031ad500.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-1sep407815r0001-xlp1-frontframe-for-1-xlp1-211523143d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-1sep407815r0001-xlp1-frontframe-for-1-xlp1-211523143d)
 
 - 9AKK107992A0693.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

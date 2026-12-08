@@ -30,41 +30,44 @@ The supplied configuration is “Dimensional Motor M2VAB 112M B3T Sem flange”.
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK108473A0920 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108473A0920&LanguageCode=pt&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108473A0920&LanguageCode=pt&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Dimensional Motor M2VAB 112M B3T Sem flange reference
+## What the equipment does
 
-ABB Dimensional Motor M2VAB 112M B3T Sem flange: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 9AKK108473A0920.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 9AKK108473A0920.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 9AKK108473A0920.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 9AKK108473A0920.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 9AKK108473A0920.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “Dimensional Motor M2VAB 112M B3T Sem flange”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Dimensional Motor M2VAB 112M B3T Sem flange reference for?
+- Match ABB Dimensional Motor M2VAB 112M B3T Sem flange and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK108473A0920.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “Dimensional Motor M2VAB 112M B3T Sem flange”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Dimensional Motor M2VAB 112M B3T Sem flange?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Dimensional Motor M2VAB 112M B3T Sem flange: 9AKK108473A0920.pdf (PDF).
 
-ABB reference 9AKK108473A0920. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108473A0920&LanguageCode=pt&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108473A0920&LanguageCode=pt&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108473A0920&LanguageCode=pt&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK108473A0920.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 9AKK108473A0920.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Dimensional Motor M2VAB 112M B3T Sem flange: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-dimensional-motor-m2vab-112m-b3t-sem-flange-698cdffabe/4c9522e0a17307b802ea?asset=c8b6730aa8ae7518d19227d9cb3e5b6caf5c883905bfa642f5635f9812493155)
+![ABB Dimensional Motor M2VAB 112M B3T Sem flange: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f6/f695f008535ee5a6cb4c6f08ec82e95f7a5e818abd6fc531a36653bf1fe0bf2e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-dimensional-motor-m2vab-112m-b3t-sem-flange-698cdffabe). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-dimensional-motor-m2vab-112m-b3t-sem-flange-698cdffabe)
 
 - 9AKK108473A0920.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

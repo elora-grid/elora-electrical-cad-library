@@ -31,7 +31,7 @@ The supplied configuration is “XT2 4p FIXED RC”. Keep those frame, mounting 
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “XT2 4p FIXED RC”. Keep those frame, mounting 
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0274&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001295R0274\_1PA\_001\_00\_XT2\_4P\_FIXED\_DIFFERENZIALE.stp: 120 × 90.5 × 91 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0274&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the XT2 4p FIXED RC reference
+## What the equipment does
 
-ABB XT2 4p FIXED RC: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001295R0274.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001295R0274\_1PA\_001\_00\_XT2\_4P\_FIXED\_DIFFERENZIALE.stp revision A for the supplied solid assembly in your 3D layout. Match the XT2 4p FIXED RC configuration named by ABB.
+Use 1SDH001295R0274\_1PA\_001\_00\_XT2\_4P\_FIXED\_DIFFERENZIALE.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001295R0274\_1PA\_001\_00\_XT2\_4P\_FIXED\_DIFFERENZIALE.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH001295R0274\_1PA\_001\_00\_XT2\_4P\_FIXED\_DIFFERENZIALE.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0274\_1PA\_001\_00\_XT2\_4P\_FIXED\_DIFFERENZIALE.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “XT2 4p FIXED RC”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001295R0274\_1PA\_001\_00\_XT2\_4P\_FIXED\_DIFFERENZIALE.stp has approximate model bounds of 120 × 90.5 × 91 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT2 4p FIXED RC reference for?
+- Match ABB XT2 4p FIXED RC and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001295R0274\_1PA\_001\_00\_XT2\_4P\_FIXED\_DIFFERENZIALE.stp — A; 1SDH001295R0274\_1PA\_001\_00\_XT2\_4P\_FIXED\_DIFFERENZIALE.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “XT2 4p FIXED RC”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XT2 4p FIXED RC?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB XT2 4p FIXED RC: 1SDH001295R0274\_1PA\_001\_00\_XT2\_4P\_FIXED\_DIFFERENZIALE.stp (STEP); 1SDH001295R0274\_1PA\_001\_00\_XT2\_4P\_FIXED\_DIFFERENZIALE.dxf (DXF).
 
-ABB reference 1SDH001295R0274. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0274&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0274&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0274&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001295R0274\_1PA\_001\_00\_XT2\_4P\_FIXED\_DIFFERENZIALE.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH001295R0274\_1PA\_001\_00\_XT2\_4P\_FIXED\_DIFFERENZIALE.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0274\_1PA\_001\_00\_XT2\_4P\_FIXED\_DIFFERENZIALE.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT2 4p FIXED RC: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt2-4p-fixed-rc-4fbba2c8e6/37deab5be41a5273306e?asset=37deab5be41a5273306ebb5594b23ffe35e71684210de7f7246e31f3eaf7b0b1&view=thumb&v=3a4659562cb14807)
+![ABB XT2 4p FIXED RC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6e/6ea89981b0bf0903170edfb02873c911127aee215859d57e68dc8ff8e1e2c0e1.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt2-4p-fixed-rc-4fbba2c8e6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001295R0274\_1PA\_001\_00\_XT2\_4P\_FIXED\_DIFFERENZIALE.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001295R0274\_1PA\_001\_00\_XT2\_4P\_FIXED\_DIFFERENZIALE.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

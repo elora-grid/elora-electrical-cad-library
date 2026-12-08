@@ -33,7 +33,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-25
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,19 +48,31 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-In a substation, the feeder breaker opens when the protection system detects a fault on the outgoing circuit.
+Use MasterPact MTZ2 08–40 3P drawout front view, MCADPD0005132 to insert the supplied editable drawing into your layout.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use MasterPact MTZ2 08–40 3P drawout front view, MCADPD0005132 to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Schneider Electric LV848245 and the exact source filename shown above.
+- Poles: 3P
+- Mounting: Drawout
+- The source was checked on 2026-11-25. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for LV848245 — Circuit breaker frame, MasterPact MTZ2 10H1 drawout for MicroLogic X, 1000A, 66kA/415VAC (Icu), 3P?
+
+1 inspected original for Schneider Electric LV848245 — Circuit breaker frame, MasterPact MTZ2 10H1 drawout for MicroLogic X, 1000A, 66kA/415VAC (Icu), 3P: MasterPact MTZ2 08–40 3P drawout front view, MCADPD0005132 (DWG).
+
+### Where did these Schneider Electric files come from?
+
+Schneider Electric supplied the original files through https://www.se.com/us/en/product/LV848245/circuit-breaker-frame-masterpact-mtz2-10h1-drawout-for-micrologic-x-1000a-66ka-415vac-icu-3p/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Schneider Electric official source](https://www.se.com/us/en/product/LV848245/circuit-breaker-frame-masterpact-mtz2-10h1-drawout-for-micrologic-x-1000a-66ka-415vac-icu-3p/)
 
 ## Choosing a file
 
-Start with LV848245. The files above belong to Schneider Electric's LV848245 — Circuit breaker frame, MasterPact MTZ2 10H1 drawout for MicroLogic X, 1000A, 66kA/415VAC (Icu), 3P resource; match any model or option suffix in the filename to your selected unit.
-Available here: DWG. The original filename is MasterPact MTZ2 08–40 3P drawout front view, MCADPD0005132.
+Use MasterPact MTZ2 08–40 3P drawout front view, MCADPD0005132 to insert the supplied editable drawing into your layout.
 
 ## Equipment references and drawing guides
 
@@ -75,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/schneider-electric-article-lv848245)
 
 - MasterPact MTZ2 08–40 3P drawout front view, MCADPD0005132: public (public\_original); delivered format DWG, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

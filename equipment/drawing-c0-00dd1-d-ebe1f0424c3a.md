@@ -27,32 +27,35 @@ Use C0-00DD1-D.dwg for the physical controller reference. Its DC/sinking-output 
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A programmable controller reads equipment signals, follows its program and sends commands to other devices. Input and output modules connect it to the equipment.
 
-A machine-panel layout can locate the controller, power supply and related I/O while leaving the actual field wiring to the matching electrical documentation.
+click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-00DD1-D.dwg inside it to insert the supplied editable drawing into your layout.
 
-Use C0-00DD1-D.dwg for the physical controller reference. Its DC/sinking-output arrangement differs from the AC-input, relay-output C0-00AR-D variant. Confirm the complete code, power arrangement and field-device interfaces rather than choosing by a similar outline alone.
+click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-00DD1-D.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the complete DD1-D reference.
-- Check adjacent module, supply and wiring space.
-- Use the DC-input and sinking-output connection instructions.
+- Match AutomationDirect C0-00DD1-D and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### Can sinking outputs be wired like relay contacts?
+### Which original files are supplied for CLICK C0-00DD1-D controller DWG?
 
-No general equivalence should be assumed. They have different electrical behaviour and connection requirements, which must follow the selected controller and field-device documentation.
+1 inspected original for AutomationDirect CLICK C0-00DD1-D controller DWG: click.zip (ZIP).
+
+### Where did these AutomationDirect files come from?
+
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-Use C0-00DD1-D.dwg for the physical controller reference. Its DC/sinking-output arrangement differs from the AC-input, relay-output C0-00AR-D variant. Confirm the complete code, power arrangement and field-device interfaces rather than choosing by a similar outline alone.
+click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-00DD1-D.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -74,7 +77,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-c0-00dd1-d-ebe1f0424c3a)
 
 - click.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

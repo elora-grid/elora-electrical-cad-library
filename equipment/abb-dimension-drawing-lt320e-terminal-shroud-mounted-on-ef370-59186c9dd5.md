@@ -30,40 +30,44 @@ Manufacturer reference 1SAX600405F0001 identifies this connection-hardware refer
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SAX600405F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SAX600405F0001&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SAX600405F0001&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Dimension Drawing -LT320E Terminal shroud mounted on EF370 reference
+## What the equipment does
 
-ABB Dimension Drawing -LT320E Terminal shroud mounted on EF370: connection-hardware reference for terminal and conductor routing. Manufacturer reference 1SAX600405F0001.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-Use 1SAX600405F0001.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SAX600405F0001.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SAX600405F0001.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SAX600405F0001.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Dimension Drawing -LT320E Terminal shroud mounted on EF370 reference for?
+- Match ABB Dimension Drawing -LT320E Terminal shroud mounted on EF370 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SAX600405F0001.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this connection-hardware reference for terminal and conductor routing. Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+### Which original files are supplied for Dimension Drawing -LT320E Terminal shroud mounted on EF370?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Dimension Drawing -LT320E Terminal shroud mounted on EF370: 1SAX600405F0001.pdf (PDF).
 
-ABB reference 1SAX600405F0001. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SAX600405F0001&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SAX600405F0001&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SAX600405F0001&LanguageCode=de&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SAX600405F0001.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SAX600405F0001.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Dimension Drawing -LT320E Terminal shroud mounted on EF370: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-dimension-drawing-lt320e-terminal-shroud-mounted-on-ef370-59186c9dd5/ddc51b20ddad2d69774e?asset=6b0ae8f4e5f29e8b07b2c5a0c26d73eff16653f93b07c57412f34c9f12e0d64a)
+![ABB Dimension Drawing -LT320E Terminal shroud mounted on EF370: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/28/2897c97b2bdad7307728cb70c03f8df15a7cfbeeb95888ff4b3bfa3339b0f295.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-dimension-drawing-lt320e-terminal-shroud-mounted-on-ef370-59186c9dd5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-dimension-drawing-lt320e-terminal-shroud-mounted-on-ef370-59186c9dd5)
 
 - 1SAX600405F0001.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

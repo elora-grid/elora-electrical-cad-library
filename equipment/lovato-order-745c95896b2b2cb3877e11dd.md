@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_PRCZ\_005.dxf to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![LOVATO Electric 31CE106 — Adapter for screw fixing of DRPT relay on mounting plate: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-745c95896b2b2cb3877e11dd/native-f2f79dc23afcdffb9983b3b8-dxf?asset=f2f79dc23afcdffb9983b3b85f886e87687d9123e23194a6fde2b5739549db7b)
+![LOVATO Electric 31CE106 — Adapter for screw fixing of DRPT relay on mounting plate: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3c/3c05eb4da06e32fec325f54354fb9cd880aa8e40a2b1eedb0976d7996628faf6.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-745c95896b2b2cb3877e11dd). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 2D\_PRCZ\_005.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2D\_PRZT\_013.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

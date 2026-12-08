@@ -32,7 +32,7 @@ OTM63-125\_Compact ATS - 3D drawing, 2&3 poles
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use OTM63-125\_2P\_3P\_COMPACTATS.stp (revision B) to place the original solid g
 
 ## Preview
 
-![ABB OTM63-125 Compact ATS: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-otm63-125-compact-ats-c4a6004598/abb-0e406e79c0c5ddea289b?asset=d7216eff55b3f7ebe93a8e532a763944561634a53f0e68dc380083a459f477c9&view=thumb&v=b883ca976f948e25)
+![ABB OTM63-125 Compact ATS: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/01/017e93ba062a73823e9b6f9caf83a4e1fe25a3d8ceb7a8ff26dcf50c0b9679f5.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otm63-125-compact-ats-c4a6004598). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-otm63-125-compact-ats-c4a6004598)
 
 - OTM63-125\_2P\_3P\_COMPACTATS.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

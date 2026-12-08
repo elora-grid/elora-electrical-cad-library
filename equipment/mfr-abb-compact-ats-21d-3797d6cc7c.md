@@ -29,7 +29,7 @@ Use the manufacturer configuration named Compact ATS 21D.
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,17 +42,17 @@ A circuit breaker opens and closes a power circuit and can interrupt it when its
 
 Use 9AKK107045A5976.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use 9AKK107045A5976.dwg (revision A) to insert the supplied editable drawing into your layout.
+Use 9AKK107045A5976.dwg (revision A) to insert the supplied editable drawing into your layout. Use 9AKK107045A5976.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
 - Match ABB Compact ATS 21D and the exact source filename shown above.
-- The source was checked on 2026-11-11; recorded file revisions: 9AKK107045A5976.dwg — A. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 9AKK107045A5976.dwg — A; 9AKK107045A5976.dxf — A. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for Compact ATS 21D?
 
-1 inspected original for ABB Compact ATS 21D: 9AKK107045A5976.dwg (DWG).
+2 inspected originals for ABB Compact ATS 21D: 9AKK107045A5976.dwg (DWG); 9AKK107045A5976.dxf (DXF).
 
 ### Where did these ABB files come from?
 
@@ -62,11 +62,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 9AKK107045A5976.dwg (revision A) to insert the supplied editable drawing into your layout.
+Use 9AKK107045A5976.dwg (revision A) to insert the supplied editable drawing into your layout. Use 9AKK107045A5976.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB Compact ATS 21D: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-compact-ats-21d-3797d6cc7c/abb-846ff8dc9d877b0588ff?asset=65518c6f64736c4904f8024581eb3b8368d790b40afc9305c66e40e5ed88037d)
+![ABB Compact ATS 21D: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7c/7c7afeec393e15d723a2fe6ce2bb229183f05227a186de0c17cdae9eb471cc4c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-compact-ats-21d-3797d6cc7c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 9AKK107045A5976.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 9AKK107045A5976.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -39,7 +39,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -60,23 +60,34 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+STEP CAD data 1169 is the original MENNEKES archive. Open 1169.stp inside it to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+STEP CAD data 1169 is the original MENNEKES archive. Open 1169.stp inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match MENNEKES 1169 and the exact source filename shown above.
+- Poles: 4 p
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for Anbausteckdose mit TwinCONTACT 1169?
+
+1 inspected original for MENNEKES Anbausteckdose mit TwinCONTACT 1169: STEP CAD data 1169 (ZIP).
+
+### Where did these MENNEKES files come from?
+
+MENNEKES supplied the original files through https://www.mennekes.de/industry/produkt-details/1169/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [MENNEKES official source](https://www.mennekes.de/industry/produkt-details/1169/)
 
 ## Choosing a file
 
-Start with 1169. The files above belong to MENNEKES's Anbausteckdose mit TwinCONTACT 1169 resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP. The original filename is STEP CAD data 1169.
+STEP CAD data 1169 is the original MENNEKES archive. Open 1169.stp inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![MENNEKES Anbausteckdose mit TwinCONTACT 1169: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mennekes-article-1169/native-09320d2bc60dff292e3ab200-zip?asset=bafc56956ec31abfe1f377553ddcb142f42f7f5031873dc8be62a847482d58fb&view=thumb&v=348e0ed3899db4b6)
+![MENNEKES Anbausteckdose mit TwinCONTACT 1169: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/02/023999e62bfb79c24478380edd7345528bc12ba4c46a32dabc65b2e0feba0a81.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/mennekes-article-1169). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +104,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mennekes-article-1169)
 
 - STEP CAD data 1169: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

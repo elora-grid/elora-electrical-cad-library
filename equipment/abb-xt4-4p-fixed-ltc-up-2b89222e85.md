@@ -31,7 +31,7 @@ The supplied configuration is “XT4 4p FIXED LTC UP”. Keep those frame, mount
 - Available previews: 1 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “XT4 4p FIXED LTC UP”. Keep those frame, mount
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0688&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Model envelope: 1SDH001295R0688.stp: 140 × 84.6 × 18.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0688&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the XT4 4p FIXED LTC UP reference
+## What the equipment does
 
-ABB XT4 4p FIXED LTC UP: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001295R0688.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001295R0688.stp revision B for the supplied solid assembly in your 3D layout. Match the XT4 4p FIXED LTC UP configuration named by ABB.
+Use 1SDH001295R0688.stp (revision B) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001295R0688.stp revision B for the supplied solid assembly in your 3D layout.
+Use 1SDH001295R0688.stp (revision B) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0688.dxf (revision B) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “XT4 4p FIXED LTC UP”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001295R0688.stp has approximate model bounds of 140 × 84.6 × 18.5 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT4 4p FIXED LTC UP reference for?
+- Match ABB XT4 4p FIXED LTC UP and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001295R0688.stp — B; 1SDH001295R0688.dxf — B. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “XT4 4p FIXED LTC UP”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XT4 4p FIXED LTC UP?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB XT4 4p FIXED LTC UP: 1SDH001295R0688.stp (STEP); 1SDH001295R0688.dxf (DXF).
 
-ABB reference 1SDH001295R0688. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0688&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0688&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0688&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 1SDH001295R0688.stp revision B for the supplied solid assembly in your 3D layout.
+Use 1SDH001295R0688.stp (revision B) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0688.dxf (revision B) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT4 4p FIXED LTC UP: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt4-4p-fixed-ltc-up-2b89222e85/157c3e482ef2edc6c18c?asset=157c3e482ef2edc6c18ca90c6aa3b581f44e167b0b5605608439058a5d21887d&view=thumb&v=9e839a96d09fc5f9)
+![ABB XT4 4p FIXED LTC UP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/70/706947197b9c38c48e70c77fc33dafdf589dcd363eca9db172213aedc3bf655b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt4-4p-fixed-ltc-up-2b89222e85). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001295R0688.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001295R0688.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

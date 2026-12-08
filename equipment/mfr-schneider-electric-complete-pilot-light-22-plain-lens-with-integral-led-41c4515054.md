@@ -32,7 +32,7 @@ Use the manufacturer configuration named complete pilot light Ø22 plain lens wi
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use MCADID0002128\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric complete pilot light Ø22 plain lens with integral LED: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-complete-pilot-light-22-plain-lens-with-integral-led-41c4515054/se-6e496b5be3b4afed3a40?asset=4f4b5c66ac6f1e3bda1c9611f4b8a9059201bc992a332201f52f4b8aaddc526a&view=thumb&v=784beb66ccba4163)
+![Schneider Electric complete pilot light Ø22 plain lens with integral LED: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4c/4c21c1aa1a4000040c322528ec21c320561e8f5ced545f167b6e9dfa78305ab6.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-complete-pilot-light-22-plain-lens-with-integral-led-41c4515054). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002128\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0002127\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_ROZI\_067C.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![LOVATO Electric GEX67NB — Door coupling handle, padlockable, IP65, black: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-16843789fbf703b1e3af6834/native-6dd7fa6e8cea5113175e9805-dxf?asset=6dd7fa6e8cea5113175e98058887999859cc0cf04426642a5a15746450bea4d1)
+![LOVATO Electric GEX67NB — Door coupling handle, padlockable, IP65, black: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8e/8ec2e607ecb8b8538a3701a9d0ef048865be3da35d0aa5d1dc6344c8b35df32e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-16843789fbf703b1e3af6834). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/lovato-order-16843789fbf703b1e3af6834)
 
 - 2D\_ROZI\_067C.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

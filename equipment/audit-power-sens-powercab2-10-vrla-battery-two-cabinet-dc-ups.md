@@ -27,25 +27,35 @@ Use exact hardware/configuration/revision. Regional voltage alone does not estab
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A UPS uses stored energy or another designed supply arrangement to keep selected loads powered when the normal supply is interrupted.
 
-In a substation, a UPS can keep communication and monitoring equipment running through an interruption of their normal supply.
+Use 3DCAD-PC2-FH-VRLA.step to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 3DCAD-PC2-FH-VRLA.step to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match SENS PowerCab2 FH VRLA and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for PowerCab2 10-VRLA-battery two-cabinet DC UPS?
+
+1 inspected original for SENS PowerCab2 10-VRLA-battery two-cabinet DC UPS: 3DCAD-PC2-FH-VRLA.step (STEP).
+
+### Where did these SENS files come from?
+
+SENS supplied the original files through https://www.sens-usa.com/product/powercab2-dc-ups-system. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [SENS official source](https://www.sens-usa.com/product/powercab2-dc-ups-system)
 
 ## Choosing a file
 
-Start with PowerCab2 FH VRLA. The files above belong to SENS's PowerCab2 10-VRLA-battery two-cabinet DC UPS resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP. The original filename is 3DCAD-PC2-FH-VRLA.step.
+Use 3DCAD-PC2-FH-VRLA.step to place the original solid geometry in your 3D assembly.
 
 ## Equipment references and drawing guides
 
@@ -61,7 +71,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/audit-power-sens-powercab2-10-vrla-battery-two-cabinet-dc-ups)
 
 - 3DCAD-PC2-FH-VRLA.step: public (official\_source); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

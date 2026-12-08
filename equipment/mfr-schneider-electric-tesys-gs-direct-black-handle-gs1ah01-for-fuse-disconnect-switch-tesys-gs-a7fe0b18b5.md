@@ -31,7 +31,7 @@ Use the manufacturer configuration named TeSys GS - Direct black handle GS1AH01 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0003796\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys GS - Direct black handle GS1AH01 for fuse disconnect switch TeSys GS: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-gs-direct-black-handle-gs1ah01-for-fuse-disconnect-switch-tesys-gs-a7fe0b18b5/se-98e3b14eb0a53a1d599c?asset=c9b5b6646d70458cd2dcbee1d4775c58a2b2fb8627ced82217ba75bfca0f326c&view=thumb&v=477e2246a15cb2e0)
+![Schneider Electric TeSys GS - Direct black handle GS1AH01 for fuse disconnect switch TeSys GS: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cd/cd9fe22b226db340dfeb8fd00b4ce9d60d58f431f5e9edec88f3559e90758e21.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-gs-direct-black-handle-gs1ah01-for-fuse-disconnect-switch-tesys-gs-a7fe0b18b5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0003796\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0003796\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

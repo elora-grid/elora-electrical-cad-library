@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2d\_GE0200.dwg to insert the supplied editable drawing into your layout. The
 
 ## Preview
 
-![LOVATO Electric GE0200 — Three pole switch disconnector, to complete with extension shaft and handle, 200A (Ith/AC21A): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-bd3fb4673eb328d6a41847be/native-6ade07a75743ed5059da45d2-dxf?asset=6ade07a75743ed5059da45d2620f5ad8353d0dd0acd34462b8b6fc462bb2c189)
+![LOVATO Electric GE0200 — Three pole switch disconnector, to complete with extension shaft and handle, 200A (Ith/AC21A): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8d/8d55d990bd39984a8582fcadd78199e2924c7eb62cc88868ee5d6038d793d41a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-bd3fb4673eb328d6a41847be). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 - 2d\_GE0200.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 3d\_GE0200.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2D\_ROZI\_026.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

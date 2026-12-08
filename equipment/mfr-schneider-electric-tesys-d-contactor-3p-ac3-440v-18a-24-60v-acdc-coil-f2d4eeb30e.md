@@ -33,7 +33,7 @@ Use the manufacturer configuration named TeSys D contactor-3P-AC3 440V 18A 24-60
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -77,7 +77,7 @@ Use MCADPD0004413\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys D contactor-3P-AC3 440V 18A 24-60V ACDC coil: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-d-contactor-3p-ac3-440v-18a-24-60v-acdc-coil-f2d4eeb30e/se-3e23cde8e668eff324bb?asset=bec1dacdef4199e47d075e8db2dff1f366a66f0ca47920a377e3934ed2cc5d29&view=thumb&v=bb87310636a99e85)
+![Schneider Electric TeSys D contactor-3P-AC3 440V 18A 24-60V ACDC coil: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/58/581dcd391d40316e02fc993362f453e069c8b710258b97c5d0e2514471e1bbbc.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-d-contactor-3p-ac3-440v-18a-24-60v-acdc-coil-f2d4eeb30e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0004413\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0004413\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

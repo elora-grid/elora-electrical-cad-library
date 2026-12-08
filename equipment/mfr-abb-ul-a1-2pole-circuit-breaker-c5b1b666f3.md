@@ -34,7 +34,7 @@ UL 2D FORMULA A1 2pole drawing
 - Available previews: 3 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -52,7 +52,7 @@ A circuit breaker opens and closes a power circuit and can interrupt it when its
 
 Use D 2201 9000-03.DWG.dwg to insert the supplied editable drawing into your layout.
 
-Use D 2201 9000-03.DWG.dwg to insert the supplied editable drawing into your layout. Use UL\_A1\_2POLE\_F.IGS.igs to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified UL\_A1\_2POLE\_F.IGS.igs. Use D 2201 9000-03.PDF.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use D 2201 9000-03.DWG.dwg to insert the supplied editable drawing into your layout. Use D 2201 9000-03.DWG.dxf to insert the supplied editable drawing into your layout. Use UL\_A1\_2POLE\_F.IGS.igs to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified UL\_A1\_2POLE\_F.IGS.igs. Use D 2201 9000-03.PDF.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -64,7 +64,7 @@ Use D 2201 9000-03.DWG.dwg to insert the supplied editable drawing into your lay
 
 ### Which original files are supplied for UL A1 2Pole Circuit Breaker?
 
-3 inspected originals for ABB UL A1 2Pole Circuit Breaker: D 2201 9000-03.DWG.dwg (DWG); UL\_A1\_2POLE\_F.IGS.igs (IGES); D 2201 9000-03.PDF.pdf (PDF). The manufacturer describes this configuration as UL 2D FORMULA A1 2pole drawing.
+4 inspected originals for ABB UL A1 2Pole Circuit Breaker: D 2201 9000-03.DWG.dwg (DWG); D 2201 9000-03.DWG.dxf (DXF); UL\_A1\_2POLE\_F.IGS.igs (IGES); D 2201 9000-03.PDF.pdf (PDF). The manufacturer describes this configuration as UL 2D FORMULA A1 2pole drawing.
 
 ### Where did these ABB files come from?
 
@@ -74,11 +74,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use D 2201 9000-03.DWG.dwg to insert the supplied editable drawing into your layout. Use UL\_A1\_2POLE\_F.IGS.igs to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified UL\_A1\_2POLE\_F.IGS.igs. Use D 2201 9000-03.PDF.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use D 2201 9000-03.DWG.dwg to insert the supplied editable drawing into your layout. Use D 2201 9000-03.DWG.dxf to insert the supplied editable drawing into your layout. Use UL\_A1\_2POLE\_F.IGS.igs to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified UL\_A1\_2POLE\_F.IGS.igs. Use D 2201 9000-03.PDF.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![ABB UL A1 2Pole Circuit Breaker: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-ul-a1-2pole-circuit-breaker-c5b1b666f3/abb-657c57618cb5e65d3bed?asset=1fd5f7ea124fa8b1b872e81b56e038aeeafb3ac6d4a5a1e59a1cc69bd0b8f222&view=thumb&v=ac5e6d5197617791)
+![ABB UL A1 2Pole Circuit Breaker: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b0/b058d83034e45c17d59ff801b7ec0ce3a44f38baf3f4982a7fd2bbf244c9a8b9.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ul-a1-2pole-circuit-breaker-c5b1b666f3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -98,7 +98,7 @@ Related GA references provide equipment context; a related category does not est
 - D 2201 9000-03.DWG.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - UL\_A1\_2POLE\_F.IGS.igs: public (public\_original); delivered format ZIP, contained formats IGES.
 - D 2201 9000-03.PDF.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

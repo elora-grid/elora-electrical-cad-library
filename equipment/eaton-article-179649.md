@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-In a substation marshalling cabinet, the enclosure houses terminals and interfaces between switchyard cables and control-building wiring.
+Use eaton-programmable-displays-mcad-3d-models-xv-303-70-b00-a00-xc.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-programmable-displays-mcad-3d-models-xv-303-70-b00-a00-xc.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-programmable-displays-mcad-3d-models-xv-303-70-b00-a00-xc.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-programmable-displays-mcad-3d-models-xv-303-70-b00-a00-xc.stp. Use 179649.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 179649.stp. Use eaton-displays-mcad-drawings-xv-303-70-b00-a00-1c.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-displays-mcad-drawings-xv-303-70-b00-a00-1c.dwg. Use eaton-displays-mcad-drawings-xv-303-70-b00-a00-xc.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-displays-mcad-drawings-xv-303-70-b00-a00-xc.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 179649 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for XV-303-70-B00-A00-1C — Control panel with PLC, 24 V DC, 7 Inches PCT-Display, 1024x600 pixels, 1xEthernet, 1xRS232, 1xRS485, 1xCAN, 1xSD card slot?
+
+4 inspected originals for Eaton XV-303-70-B00-A00-1C — Control panel with PLC, 24 V DC, 7 Inches PCT-Display, 1024x600 pixels, 1xEthernet, 1xRS232, 1xRS485, 1xCAN, 1xSD card slot: eaton-programmable-displays-mcad-3d-models-xv-303-70-b00-a00-xc.stp (STEP); 179649.stp (STEP); eaton-displays-mcad-drawings-xv-303-70-b00-a00-1c.dwg (DWG); eaton-displays-mcad-drawings-xv-303-70-b00-a00-xc.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/f1275168-baa6-4864-9e60-b6ec2b331085/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/f1275168-baa6-4864-9e60-b6ec2b331085/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 179649. The files above belong to Eaton's XV-303-70-B00-A00-1C — Control panel with PLC, 24 V DC, 7 Inches PCT-Display, 1024x600 pixels, 1xEthernet, 1xRS232, 1xRS485, 1xCAN, 1xSD card slot resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-programmable-displays-mcad-3d-models-xv-303-70-b00-a00-xc.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-programmable-displays-mcad-3d-models-xv-303-70-b00-a00-xc.stp. Use 179649.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 179649.stp. Use eaton-displays-mcad-drawings-xv-303-70-b00-a00-1c.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-displays-mcad-drawings-xv-303-70-b00-a00-1c.dwg. Use eaton-displays-mcad-drawings-xv-303-70-b00-a00-xc.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-displays-mcad-drawings-xv-303-70-b00-a00-xc.dwg.
 
 ## Preview
 
-![Eaton XV-303-70-B00-A00-1C — Control panel with PLC, 24 V DC, 7 Inches PCT-Display, 1024x600 pixels, 1xEthernet, 1xRS232, 1xRS485, 1xCAN, 1xSD card slot: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-179649/native-649f68aa2aec555387f872ec-dwg?asset=649f68aa2aec555387f872ec8f7da1c6d7bdc5925ab420698a55b1914ae3e712)
+![Eaton XV-303-70-B00-A00-1C — Control panel with PLC, 24 V DC, 7 Inches PCT-Display, 1024x600 pixels, 1xEthernet, 1xRS232, 1xRS485, 1xCAN, 1xSD card slot: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f7/f74621f42f51e493b8225fd1a4041565be71737c1055c92c785baea98564faac.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-179649). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -78,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 - 179649.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-displays-mcad-drawings-xv-303-70-b00-a00-1c.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - eaton-displays-mcad-drawings-xv-303-70-b00-a00-xc.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

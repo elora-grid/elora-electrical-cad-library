@@ -31,7 +31,7 @@ Use the manufacturer configuration named 1769OF4CIK.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Use Allen-Bradley-1769OF4CIK-3D-CAD-Block.stp to place the original solid geomet
 
 ## Preview
 
-![Allen-Bradley 1769OF4CIK: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-1769of4cik-5b7e43b9ed/nhp-178142?asset=5da761573b7dfd75c9d50b4278097cc20b9c9c6943eca14ca0d8aaba504f6351&view=thumb&v=42a1f5c2f4e480af)
+![Allen-Bradley 1769OF4CIK: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6b/6bddfdba5ba0674b956ecbe829c4da1aa968d0c0b260e901b59030e880d16691.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1769of4cik-5b7e43b9ed). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-1769of4cik-5b7e43b9ed)
 
 - Allen-Bradley-1769OF4CIK-3D-CAD-Block.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

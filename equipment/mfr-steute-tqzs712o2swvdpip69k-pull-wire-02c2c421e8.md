@@ -31,7 +31,7 @@ Use the manufacturer configuration named TQZS712O2SWVDPIP69K Pull Wire.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Steute-TQZS712O2SWVDPIP69K-Pull-Wire-STEP-3D-CAD-Block.zip is the original NHP E
 
 ## Preview
 
-![Steute TQZS712O2SWVDPIP69K Pull Wire: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-tqzs712o2swvdpip69k-pull-wire-02c2c421e8/nhp-186089?asset=308e6f162e99b0f503b97e729d1e58bf0ea4e06b4611363a3cd44b0988cd2390&view=thumb&v=7937b73d89e735b7)
+![Steute TQZS712O2SWVDPIP69K Pull Wire: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f9/f9cf6fad1b8a925521da4c54a4f35ebf198f78a49daa06bde3519c303ad636f2.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-tqzs712o2swvdpip69k-pull-wire-02c2c421e8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-tqzs712o2swvdpip69k-pull-wire-02c2c421e8)
 
 - Steute-TQZS712O2SWVDPIP69K-Pull-Wire-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

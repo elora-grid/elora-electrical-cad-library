@@ -32,7 +32,7 @@ Use the manufacturer configuration named Connector 1P for flat bars size 5 mm - 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use MCADPE0011831\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Connector 1P for flat bars size 5 mm - max 400 A - 16 to 70 mm2: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-connector-1p-for-flat-bars-size-5-mm-max-400-a-16-to-70-mm2-a398766b54/se-2225588e230515fcf871?asset=02f4f4f4e6423d9d8d4d4c5344f74485ec15635791629af6e1c1b389fe63fe88&view=thumb&v=4b2a7c06a6ead262)
+![Schneider Electric Connector 1P for flat bars size 5 mm - max 400 A - 16 to 70 mm2: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c4/c412030d329d7182b2eaccfc4db630a32a21c485de2d0cb818cee099309f4e3d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-connector-1p-for-flat-bars-size-5-mm-max-400-a-16-to-70-mm2-a398766b54). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0011831\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0011831\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

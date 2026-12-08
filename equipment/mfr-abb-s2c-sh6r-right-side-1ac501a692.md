@@ -32,7 +32,7 @@ CAD Data MCB Acc. S2C-S/H6R IGES
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use 2CDX405000C0039.stp to place the original solid geometry in your 3D assembly
 
 ## Preview
 
-![ABB S2C-SH6R right side: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-s2c-sh6r-right-side-1ac501a692/abb-494ceff75b1104416f5e?asset=fe89df143f6b923eaf46680840717e53c4f6437d6000e4c4da46a66567a22717&view=thumb&v=6cf060198d10fa0f)
+![ABB S2C-SH6R right side: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b8/b85193c3f9335317eee803b9b1994d26b7b579502dbdb5ff1cce47b07b613b5f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-s2c-sh6r-right-side-1ac501a692). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-s2c-sh6r-right-side-1ac501a692)
 
 - 2CDX405000C0039.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

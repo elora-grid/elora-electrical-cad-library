@@ -30,42 +30,44 @@ This reference covers the connection or accessory named in “XT5 IV plug-in ver
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 2TFH001041A1001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001041A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001041A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the XT5 IV plug-in version 400A extended front terminals EF with residual current release (RC) reference
+## What the equipment does
 
-ABB XT5 IV plug-in version 400A extended front terminals EF with residual current release (RC): breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 2TFH001041A1001.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-Use 2tfh001041a1001\_XT5\_IV\_plug\_in\_version\_400A\_extended\_front\_terminals\_EF\_with\_residual\_current\_release\_\_RC\_.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 2tfh001041a1001\_XT5\_IV\_plug\_in\_version\_400A\_extended\_front\_terminals\_EF\_with\_residual\_current\_release\_\_RC\_.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-Use 2tfh001041a1001\_XT5\_IV\_plug\_in\_version\_400A\_extended\_front\_terminals\_EF\_with\_residual\_current\_release\_\_RC\_.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 2tfh001041a1001\_XT5\_IV\_plug\_in\_version\_400A\_extended\_front\_terminals\_EF\_with\_residual\_current\_release\_\_RC\_.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- This reference covers the connection or accessory named in “XT5 IV plug-in version 400A extended front terminals EF with residual current release (RC)”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “XT5 IV plug-in version 400A extended front terminals EF with residual current release (RC)”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT5 IV plug-in version 400A extended front terminals EF with residual current release (RC) reference for?
+- Match ABB XT5 IV plug-in version 400A extended front terminals EF with residual current release (RC) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 2tfh001041a1001\_XT5\_IV\_plug\_in\_version\_400A\_extended\_front\_terminals\_EF\_with\_residual\_current\_release\_\_RC\_.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “XT5 IV plug-in version 400A extended front terminals EF with residual current release (RC)”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for XT5 IV plug-in version 400A extended front terminals EF with residual current release (RC)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB XT5 IV plug-in version 400A extended front terminals EF with residual current release (RC): 2tfh001041a1001\_XT5\_IV\_plug\_in\_version\_400A\_extended\_front\_terminals\_EF\_with\_residual\_current\_release\_\_RC\_.dxf (DXF).
 
-ABB reference 2TFH001041A1001. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001041A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=2TFH001041A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=2TFH001041A1001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 2tfh001041a1001\_XT5\_IV\_plug\_in\_version\_400A\_extended\_front\_terminals\_EF\_with\_residual\_current\_release\_\_RC\_.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 2tfh001041a1001\_XT5\_IV\_plug\_in\_version\_400A\_extended\_front\_terminals\_EF\_with\_residual\_current\_release\_\_RC\_.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT5 IV plug-in version 400A extended front terminals EF with residual current release (RC): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-xt5-iv-plug-in-version-400a-extended-front-terminals-ef-with-residual-current-release-rc-8a4be6a999/6f6767c6a628b2eb14be?asset=6f6767c6a628b2eb14beb33a37ddcd2add7f408c20dd876df85f9314b49f906d)
+![ABB XT5 IV plug-in version 400A extended front terminals EF with residual current release (RC): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8e/8eb136d74dadcf4c70c402c79dabbab0abf3203d921773f91f3647911bb5bf77.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt5-iv-plug-in-version-400a-extended-front-terminals-ef-with-residual-current-release-rc-8a4be6a999). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-xt5-iv-plug-in-version-400a-extended-front-terminals-ef-with-residual-current-release-rc-8a4be6a999)
 
 - 2tfh001041a1001\_XT5\_IV\_plug\_in\_version\_400A\_extended\_front\_terminals\_EF\_with\_residual\_current\_release\_\_RC\_.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

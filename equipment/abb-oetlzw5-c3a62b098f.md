@@ -31,7 +31,7 @@ The supplied configuration is “OETLZW5”. Keep those frame, mounting and acce
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “OETLZW5”. Keep those frame, mounting and acce
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OETLZW5.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: oetlzw5.stp: 41.4 × 60 × 27 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OETLZW5.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OETLZW5 reference
+## What the equipment does
 
-ABB OETLZW5: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OETLZW5.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use oetlzw5.stp revision A for the supplied solid assembly in your 3D layout. Match the OETLZW5 configuration named by ABB.
+Use oetlzw5.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use oetlzw5.stp revision A for the supplied solid assembly in your 3D layout.
+Use oetlzw5.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OETLZW5”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- oetlzw5.stp has approximate model bounds of 41.4 × 60 × 27 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OETLZW5 reference for?
+- Match ABB OETLZW5 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: oetlzw5.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OETLZW5”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OETLZW5?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OETLZW5: oetlzw5.stp (STEP).
 
-ABB reference OETLZW5.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OETLZW5.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OETLZW5.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OETLZW5.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use oetlzw5.stp revision A for the supplied solid assembly in your 3D layout.
+Use oetlzw5.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OETLZW5: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-oetlzw5-c3a62b098f/79177e4839849e292bed?asset=79177e4839849e292bede2e93c209535670399899cdc3e2c337839915a12b4f4&view=thumb&v=56c1fd1a17e4f854)
+![ABB OETLZW5: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/db/db913d9421f2f3613c1880c98f8c14f9aa1221117d6e4176a9fba28e7d596e06.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-oetlzw5-c3a62b098f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-oetlzw5-c3a62b098f)
 
 - oetlzw5.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

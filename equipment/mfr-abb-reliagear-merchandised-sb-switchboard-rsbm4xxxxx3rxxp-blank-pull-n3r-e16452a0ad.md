@@ -29,7 +29,7 @@ Use the manufacturer configuration named ReliaGear Merchandised SB Switchboard -
 - Available previews: 2 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 9AKK108471A0119.pdf (revision A) to read the original sheet, including its a
 
 ## Preview
 
-![ABB ReliaGear Merchandised SB Switchboard - RSBM4XXXXX3RXXP Blank pull N3R: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm4xxxxx3rxxp-blank-pull-n3r-e16452a0ad/abb-672052be98cb1537f6c0?asset=a7385d443aafa7d1e990bc6d3f16ff931bb3163dd56fb4c34923f858afafb3c2)
+![ABB ReliaGear Merchandised SB Switchboard - RSBM4XXXXX3RXXP Blank pull N3R: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/04/04f7d968b858294e152a944fa0bcd39e3c4ad93d4353a1571dabe4d0063bc692.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm4xxxxx3rxxp-blank-pull-n3r-e16452a0ad). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-reliagear-merchandised-sb-switchboard-rsbm4xxxxx3rxxp-blank-pull-n3r-e16452a0ad)
 
 - 9AKK108471A0119.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

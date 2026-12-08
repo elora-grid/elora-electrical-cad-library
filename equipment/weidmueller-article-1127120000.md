@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An electrical isolator passes information or energy between circuits without a direct conducting connection across its isolation barrier.
 
-Inside a substation relay, an isolation interface can pass a measurement or command between separate electronic circuits.
+Use 1127120000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1127120000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 1127120000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1127120000.stp. 1127120000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1127120000\_back.DWG, 1127120000\_bottom.DWG, 1127120000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TOZ 230VAC RC 48VDC0,1A — Optocoupler (relay) / Solid-state relay, 230 V AC ±10 %, Rectifier, RC element 3... 48 V DC, 100 mA, Tension-clamp connection before placing it. 1127120000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1127120000\_back.DXF, 1127120000\_bottom.DXF, 1127120000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TOZ 230VAC RC 48VDC0,1A — Optocoupler (relay) / Solid-state relay, 230 V AC ±10 %, Rectifier, RC element 3... 48 V DC, 100 mA, Tension-clamp connection before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1127120000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for TOZ 230VAC RC 48VDC0,1A — Optocoupler (relay) / Solid-state relay, 230 V AC ±10 %, Rectifier, RC element 3... 48 V DC, 100 mA, Tension-clamp connection?
+
+3 inspected originals for Weidmüller TOZ 230VAC RC 48VDC0,1A — Optocoupler (relay) / Solid-state relay, 230 V AC ±10 %, Rectifier, RC element 3... 48 V DC, 100 mA, Tension-clamp connection: 1127120000.stp (STEP); 1127120000\_DWG.zip (ZIP); 1127120000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/toz-230vac-rc-48vdc01a/p/1127120000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/toz-230vac-rc-48vdc01a/p/1127120000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1127120000. The files above belong to Weidmüller's TOZ 230VAC RC 48VDC0,1A — Optocoupler (relay) / Solid-state relay, 230 V AC ±10 %, Rectifier, RC element 3... 48 V DC, 100 mA, Tension-clamp connection resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 1127120000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1127120000.stp. 1127120000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1127120000\_back.DWG, 1127120000\_bottom.DWG, 1127120000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TOZ 230VAC RC 48VDC0,1A — Optocoupler (relay) / Solid-state relay, 230 V AC ±10 %, Rectifier, RC element 3... 48 V DC, 100 mA, Tension-clamp connection before placing it. 1127120000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1127120000\_back.DXF, 1127120000\_bottom.DXF, 1127120000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TOZ 230VAC RC 48VDC0,1A — Optocoupler (relay) / Solid-state relay, 230 V AC ±10 %, Rectifier, RC element 3... 48 V DC, 100 mA, Tension-clamp connection before placing it.
 
 ## Preview
 
-![Weidmüller TOZ 230VAC RC 48VDC0,1A — Optocoupler (relay) / Solid-state relay, 230 V AC ±10 %, Rectifier, RC element 3... 48 V DC, 100 mA, Tension-clamp connection: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1127120000/native-198d148671bbcb72f021e8cf-zip?asset=098ed6edf9139da9d10a1190aafe19d2d1332d6e04f83fc28e91ebff7697ac2c)
+![Weidmüller TOZ 230VAC RC 48VDC0,1A — Optocoupler (relay) / Solid-state relay, 230 V AC ±10 %, Rectifier, RC element 3... 48 V DC, 100 mA, Tension-clamp connection: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a4/a4c1ee618b35c05d400038bae761bfc674774a7ffd246028981a5aaa788fac55.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1127120000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1127120000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1127120000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1127120000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

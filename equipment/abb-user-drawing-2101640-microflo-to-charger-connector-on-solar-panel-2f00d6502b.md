@@ -30,40 +30,44 @@ Manufacturer reference UD/2101640 identifies this solar-equipment reference.
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: UD/2101640 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2101640&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2101640&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the User drawing - 2101640 - MicroFLO to Charger Connector on Solar Panel reference
+## What the equipment does
 
-ABB User drawing - 2101640 - MicroFLO to Charger Connector on Solar Panel: solar-equipment reference for inverter or solar-equipment arrangement. Manufacturer reference UD/2101640.
+A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-Use UD/2101640.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2101640.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use UD/2101640.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2101640.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the named inverter configuration, mounting position and connection side. Do not treat the unit outline as the complete PV installation or its cable-routing requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the User drawing - 2101640 - MicroFLO to Charger Connector on Solar Panel reference for?
+- Match ABB User drawing - 2101640 - MicroFLO to Charger Connector on Solar Panel and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: UD/2101640.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this solar-equipment reference for inverter or solar-equipment arrangement. Check the named inverter configuration, mounting position and connection side. Do not treat the unit outline as the complete PV installation or its cable-routing requirements.
+### Which original files are supplied for User drawing - 2101640 - MicroFLO to Charger Connector on Solar Panel?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB User drawing - 2101640 - MicroFLO to Charger Connector on Solar Panel: UD/2101640.pdf (PDF).
 
-ABB reference UD/2101640. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2101640&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2101640&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2101640&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use UD/2101640.pdf revision A to read the original manufacturer sheet and its annotations.
+Use UD/2101640.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB User drawing - 2101640 - MicroFLO to Charger Connector on Solar Panel: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-user-drawing-2101640-microflo-to-charger-connector-on-solar-panel-2f00d6502b/fb3f8992a018400009b6?asset=86e9cff4d60f06ebfbe74a7e2e229305f1ac574fcebeb7f029a888dedb334cda)
+![ABB User drawing - 2101640 - MicroFLO to Charger Connector on Solar Panel: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3c/3c3147059d457b85eb73d07ec8ca13ae7187234a6b4bc167549b7d79a190e8e7.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2101640-microflo-to-charger-connector-on-solar-panel-2f00d6502b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-user-drawing-2101640-microflo-to-charger-connector-on-solar-panel-2f00d6502b)
 
 - UD/2101640.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

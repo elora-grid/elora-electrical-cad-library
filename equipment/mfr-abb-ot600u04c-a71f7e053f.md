@@ -33,7 +33,7 @@ OT600U04C, OT600U04CP, dxf-file, transfer switch, transfer switches
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use 1SCC301375F0001.dxf to insert the supplied editable drawing into your layout
 
 ## Preview
 
-![ABB OT600U04C: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-ot600u04c-a71f7e053f/abb-c22e920a610979f99413?asset=97e054e71429d04ef3205fcbe731b1732d6f3f078b13b0081b5cbf5a1ee11332&view=thumb&v=413e7234708bcc3c)
+![ABB OT600U04C: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/74/7486d9037c47108927c372d85077d27f54eb4ef7f7428df6ade29589b5602c0b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot600u04c-a71f7e053f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SCC301375F0001.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - OT600U04\_C.STP.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

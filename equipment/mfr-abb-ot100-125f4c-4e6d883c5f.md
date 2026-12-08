@@ -34,7 +34,7 @@ OT100F4C, OT125F4C, dxf-file, 1SCC301479F0001, transfer switch, transfer switche
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -77,7 +77,7 @@ Use 1SCC301479F0001.dxf to insert the supplied editable drawing into your layout
 
 ## Preview
 
-![ABB OT100-125F4C: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-ot100-125f4c-4e6d883c5f/abb-e0e57a75aa39852e2087?asset=90ffffd54c28df0fe09e868b54d71ac786ffaf92a768e73b7424d1e14b516b94&view=thumb&v=9342ffd3410cb524)
+![ABB OT100-125F4C: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/db/db6a0cb64f4d29ec15d134f988b41cfde5ef985304c04f2fd97c1efbda173eb9.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot100-125f4c-4e6d883c5f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -96,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SCC301479F0001.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - OT100-125F4C.STP.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -39,7 +39,7 @@ Use the table carrying drawing number 4D10 0 M on PDF page 7. The download is th
 - Available previews: 1 catalogue page previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -57,36 +57,33 @@ Use the table carrying drawing number 4D10 0 M on PDF page 7. The download is th
 
 A station-post insulator supports an energised conductor while separating it electrically from its grounded support. Its end fittings, height and mechanical strength determine how it can be mounted.
 
-When positioning 4D10 0 M on a substation support, use PDF page 7 to compare its mounting interfaces with the structure and conductor connection. The listed Height is 355 mm.
+Use PPC\_MV-insulators-catalog\_A4-LQ-v2.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 7.
 
-Download PPC\_MV-insulators-catalog\_A4-LQ-v2.pdf and open PDF page 7. Find the table carrying drawing number 4D10 0 M; other tables and model rows or columns describe different insulators. This source is a catalogue PDF. A native DWG or STEP file is not included; use Request CAD for an editable model.
+Use PPC\_MV-insulators-catalog\_A4-LQ-v2.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 7.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- For 4D10 0 M, the source records Height: 355 mm. Match that value to the conductor-support arrangement.
-- Compare the table carrying drawing number 4D10 0 M on PDF page 7 with the exact fixing or stud arrangement shown in the catalogue; use the dimensions for this exact reference.
-- The source also lists Top PCD: 76 mm. Check the project requirement against the manufacturer’s specified units and conditions.
-- BCD or PCD is the diameter of the circle through the fixing-hole centres. Compare both top and bottom fixing patterns with the supporting structure and conductor fitting.
-- BIL or impulse withstand describes a short impulse test value. It is not the continuous operating-voltage rating.
+- Match PPC Insulators 4D10 0 M MV porcelain post insulator and the exact source filename shown above.
+- The source was checked on 2026-11-03. Use Documentation & sources to check for a newer issue.
 
-### Where is the 4D10 0 M information in this download?
+### Which original files are supplied for 4D10 0 M MV porcelain post insulator?
 
-Open PDF page 7 of PPC\_MV-insulators-catalog\_A4-LQ-v2.pdf and find the table carrying drawing number 4D10 0 M. The page preview preserves the manufacturer table; the download contains the complete catalogue.
+1 inspected original for PPC Insulators 4D10 0 M MV porcelain post insulator: PPC\_MV-insulators-catalog\_A4-LQ-v2.pdf (PDF).
 
-### Is an editable CAD model included for 4D10 0 M?
+### Where did these PPC Insulators files come from?
 
-This entry provides the manufacturer PDF reference and its model-specific values. A DWG, DXF or STEP model is not attached; request the exact model and preferred format here.
+PPC Insulators supplied the original files through https://ppcinsulators.com/download-area/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [PPC Insulators official source](https://ppcinsulators.com/wp-content/uploads/2017/06/PPC_MV-insulators-catalog_A4-LQ-v2.pdf#page=7)
 
 ## Choosing a file
 
-Download PPC\_MV-insulators-catalog\_A4-LQ-v2.pdf and open PDF page 7. Find the table carrying drawing number 4D10 0 M; other tables and model rows or columns describe different insulators. This source is a catalogue PDF. A native DWG or STEP file is not included; use Request CAD for an editable model.
+Use PPC\_MV-insulators-catalog\_A4-LQ-v2.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 7.
 
 ## Preview
 
-![PPC Insulators 4D10 0 M MV porcelain post insulator: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/ppc-insulators-4d10-0-m/catalogue?asset=808c40c89d67db8304bb50535f8b8d159b9b33d6db09640ef59fb64bda9c4787)
+![PPC Insulators 4D10 0 M MV porcelain post insulator: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bb/bbfae4f725d0a2a4131a0319c999d8b6c753b45400373af9ff9db7095814b3d9.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/ppc-insulators-4d10-0-m). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -104,7 +101,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/ppc-insulators-4d10-0-m)
 
 - PPC\_MV-insulators-catalog\_A4-LQ-v2.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

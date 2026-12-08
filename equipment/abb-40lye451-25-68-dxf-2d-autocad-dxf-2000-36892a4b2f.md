@@ -33,7 +33,7 @@ The supplied configuration is “40LYE451\_25.68”. Keep those frame, mounting 
 - Available previews: 2 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,37 +44,37 @@ The supplied configuration is “40LYE451\_25.68”. Keep those frame, mounting 
 - Manufacturer reference: 40LYE451 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE451&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE451&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the 40LYE451\_25.68 reference
+## What the equipment does
 
-ABB 40LYE451\_25.68: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 40LYE451\_25.68; 40LYE451.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 40LYE451\_25.68.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 40LYE451\_25.68.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-Use 40LYE451\_25.68.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 40LYE451.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 40LYE451\_25.68.dxf (revision A) to insert the supplied editable drawing into your layout. Use 40LYE451.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “40LYE451\_25.68”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 40LYE451.pdf, page 1, includes drive end detail. Select the view matching your GA orientation.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “40LYE451: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 2 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 40LYE451\_25.68 reference for?
+- Match ABB 40LYE451\_25.68 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 40LYE451\_25.68.dxf — A; 40LYE451.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “40LYE451\_25.68”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 40LYE451\_25.68?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB 40LYE451\_25.68: 40LYE451\_25.68.dxf (DXF); 40LYE451.pdf (PDF).
 
-ABB reference 40LYE451\_25.68; 40LYE451. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE451_25.68&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=40LYE451\_25.68&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYE451_25.68&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 40LYE451\_25.68.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 40LYE451.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 40LYE451\_25.68.dxf (revision A) to insert the supplied editable drawing into your layout. Use 40LYE451.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 40LYE451\_25.68: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-40lye451-25-68-dxf-2d-autocad-dxf-2000-36892a4b2f/11d5af3466ebba4326d7?asset=39729d3cbae54c6aaf903770622714a968b12507aef36161761dcf71537fe94f)
+![ABB 40LYE451\_25.68: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bd/bd5ed9bd0f5fb53c40c9258cbd584b4d8976586e0271908f1db98591cf745f41.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-40lye451-25-68-dxf-2d-autocad-dxf-2000-36892a4b2f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 40LYE451\_25.68.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - 40LYE451.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

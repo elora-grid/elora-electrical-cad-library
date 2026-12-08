@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2d\_11B6301000400440.dwg to insert the supplied editable drawing into your l
 
 ## Preview
 
-![LOVATO Electric 11B6301000400440 — Four-pole contactor, 11B630 1000 4 00 440, 1000A AC1, coil AC/DC: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-bb3f0b8f1a20be6bd667308c/native-cc3b3921dd8d3588745803eb-dxf?asset=cc3b3921dd8d3588745803eb93362810a83f2baa3bafc496dc2f95b1a2384003)
+![LOVATO Electric 11B6301000400440 — Four-pole contactor, 11B630 1000 4 00 440, 1000A AC1, coil AC/DC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8a/8affd34adf233f3933ae32ffd00457eb1a3242c22c5e3096fa26ed649c7d2f32.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-bb3f0b8f1a20be6bd667308c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 - 2d\_11B6301000400440.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 3d\_11B6301000400440.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2D\_STY\_064.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

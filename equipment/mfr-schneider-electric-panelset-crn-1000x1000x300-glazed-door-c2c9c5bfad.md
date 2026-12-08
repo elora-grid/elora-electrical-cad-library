@@ -32,7 +32,7 @@ Use the manufacturer configuration named PanelSeT CRN - 1000x1000x300 glazed doo
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use NSYCRN1010300T\_2D-front.dxf (revision 1.0) to insert the supplied editable 
 
 ## Preview
 
-![Schneider Electric PanelSeT CRN - 1000x1000x300 glazed door: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-crn-1000x1000x300-glazed-door-c2c9c5bfad/se-14389baf8e586aedb349?asset=cc7060c355fbfa6810c94cdbe5e63d719fc78fab8c91b0337b09d0d7fe06742e&view=thumb&v=3f4dd9458d2c4c1c)
+![Schneider Electric PanelSeT CRN - 1000x1000x300 glazed door: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2e/2e7753fca66af7a1e8ae9fa6df0dca16b84317403b205a5f62deb48114ce7f72.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-crn-1000x1000x300-glazed-door-c2c9c5bfad). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYCRN1010300T\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYCRN1010300T\_3D-Simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

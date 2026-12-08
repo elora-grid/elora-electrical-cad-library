@@ -32,7 +32,7 @@ Use the manufacturer configuration named EEXAZM4152O2SRFE HAE Solenoid Lock.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Steute-EEXAZM4152O2SRFE-HAE-Solenoid-Lock-STEP-3D-CAD-Block.zip is the original 
 
 ## Preview
 
-![Steute EEXAZM4152O2SRFE HAE Solenoid Lock: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-eexazm4152o2srfe-hae-solenoid-lock-443b8f4ca3/nhp-185789?asset=a81814e203f749c0760ee626fcc997f8a620a3b28fedf120cad9f24734f88e0e&view=thumb&v=f0b34f25d312d153)
+![Steute EEXAZM4152O2SRFE HAE Solenoid Lock: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b8/b835d0601a1d7c047d39b0882051a43d4200269a067a135122dc9a330ac87eec.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-eexazm4152o2srfe-hae-solenoid-lock-443b8f4ca3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-eexazm4152o2srfe-hae-solenoid-lock-443b8f4ca3)
 
 - Steute-EEXAZM4152O2SRFE-HAE-Solenoid-Lock-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

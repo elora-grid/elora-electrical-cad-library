@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Overload protection responds when a motor is carrying excessive current for too long or heating beyond its configured limit. It can request that the motor is stopped.
 
-In a switchroom ventilation starter, it can stop a fan motor that is overloaded rather than allowing it to keep overheating.
+Use zb150\_kk.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified zb150\_kk.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use zb150\_kk.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified zb150\_kk.stp. Use zb150\_kk.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified zb150\_kk.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 278468 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for ZB150-50/KK — Overload relay, ZB150, Ir= 35 - 50 A, 1 N/O, 1 N/C, Separate mounting, IP00?
+
+2 inspected originals for Eaton ZB150-50/KK — Overload relay, ZB150, Ir= 35 - 50 A, 1 N/O, 1 N/C, Separate mounting, IP00: zb150\_kk.stp (STEP); zb150\_kk.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/f91be197-258b-400f-a597-047a41e57a96/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/f91be197-258b-400f-a597-047a41e57a96/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 278468. The files above belong to Eaton's ZB150-50/KK — Overload relay, ZB150, Ir= 35 - 50 A, 1 N/O, 1 N/C, Separate mounting, IP00 resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use zb150\_kk.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified zb150\_kk.stp. Use zb150\_kk.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified zb150\_kk.dwg.
 
 ## Preview
 
-![Eaton ZB150-50/KK — Overload relay, ZB150, Ir= 35 - 50 A, 1 N/O, 1 N/C, Separate mounting, IP00: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-278468/native-a35f6b08f110a81db70f20e3-dwg?asset=a35f6b08f110a81db70f20e3aaf245b10c6ffb71373d51adc813af6229384eaa)
+![Eaton ZB150-50/KK — Overload relay, ZB150, Ir= 35 - 50 A, 1 N/O, 1 N/C, Separate mounting, IP00: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/56/5603aa78c726e8150bfbe0df10e5c9f29eb463d7c1d6dacedca49ed9c49a05fc.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278468). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - zb150\_kk.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - zb150\_kk.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

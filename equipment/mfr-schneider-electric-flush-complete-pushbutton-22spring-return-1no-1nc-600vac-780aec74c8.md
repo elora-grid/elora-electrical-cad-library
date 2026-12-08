@@ -31,7 +31,7 @@ Use the manufacturer configuration named flush complete pushbutton Ø22Spring re
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0005464\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric flush complete pushbutton Ø22Spring return 1NO+1NC 600VAC: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-flush-complete-pushbutton-22spring-return-1no-1nc-600vac-780aec74c8/se-07e1cf1d3c9cb80609cf?asset=6780a47178024f5e1cbb08183c0675d99a1249f42bef19f6d59b709747ae4376&view=thumb&v=a6a6655c128d5e17)
+![Schneider Electric flush complete pushbutton Ø22Spring return 1NO+1NC 600VAC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/81/81f9fa508fdabe76cbe109eb2728540398bcc907b465ae9b36d5e1ac96e094ec.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-flush-complete-pushbutton-22spring-return-1no-1nc-600vac-780aec74c8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0005464\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0005464\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

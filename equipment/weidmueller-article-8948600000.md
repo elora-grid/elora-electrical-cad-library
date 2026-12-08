@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A surge protective device limits brief voltage spikes by providing a path for surge current under its designed conditions.
 
-At a substation cable interface, it can help limit a transient voltage reaching connected equipment.
+8948600000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 8948600000\_back.DXF, 8948600000\_bottom.DXF, 8948600000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to MCZ OVP HF 24V 0,3A — MSR technology / Surge arrester MCR technology, MCZ SERIES, Analogue signal, Data signal, AC/DC, Rated voltage (AC): 24 V, Rated voltage (DC): 24 V before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+8948600000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 8948600000\_back.DXF, 8948600000\_bottom.DXF, 8948600000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to MCZ OVP HF 24V 0,3A — MSR technology / Surge arrester MCR technology, MCZ SERIES, Analogue signal, Data signal, AC/DC, Rated voltage (AC): 24 V, Rated voltage (DC): 24 V before placing it. Use 8449150000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 8449150000.stp. 8948600000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 8948600000\_back.DWG, 8948600000\_bottom.DWG, 8948600000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to MCZ OVP HF 24V 0,3A — MSR technology / Surge arrester MCR technology, MCZ SERIES, Analogue signal, Data signal, AC/DC, Rated voltage (AC): 24 V, Rated voltage (DC): 24 V before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 8948600000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for MCZ OVP HF 24V 0,3A — MSR technology / Surge arrester MCR technology, MCZ SERIES, Analogue signal, Data signal, AC/DC, Rated voltage (AC): 24 V, Rated voltage (DC): 24 V?
+
+3 inspected originals for Weidmüller MCZ OVP HF 24V 0,3A — MSR technology / Surge arrester MCR technology, MCZ SERIES, Analogue signal, Data signal, AC/DC, Rated voltage (AC): 24 V, Rated voltage (DC): 24 V: 8948600000\_DXF.zip (ZIP); 8449150000.stp (STEP); 8948600000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/mcz-ovp-hf-24v-03a/p/8948600000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/mcz-ovp-hf-24v-03a/p/8948600000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 8948600000. The files above belong to Weidmüller's MCZ OVP HF 24V 0,3A — MSR technology / Surge arrester MCR technology, MCZ SERIES, Analogue signal, Data signal, AC/DC, Rated voltage (AC): 24 V, Rated voltage (DC): 24 V resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+8948600000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 8948600000\_back.DXF, 8948600000\_bottom.DXF, 8948600000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to MCZ OVP HF 24V 0,3A — MSR technology / Surge arrester MCR technology, MCZ SERIES, Analogue signal, Data signal, AC/DC, Rated voltage (AC): 24 V, Rated voltage (DC): 24 V before placing it. Use 8449150000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 8449150000.stp. 8948600000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 8948600000\_back.DWG, 8948600000\_bottom.DWG, 8948600000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to MCZ OVP HF 24V 0,3A — MSR technology / Surge arrester MCR technology, MCZ SERIES, Analogue signal, Data signal, AC/DC, Rated voltage (AC): 24 V, Rated voltage (DC): 24 V before placing it.
 
 ## Preview
 
-![Weidmüller MCZ OVP HF 24V 0,3A — MSR technology / Surge arrester MCR technology, MCZ SERIES, Analogue signal, Data signal, AC/DC, Rated voltage (AC): 24 V, Rated voltage (DC): 24 V: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-8948600000/native-6a84edc0f07e5c3d0877ff5b-zip?asset=3dc5fad7aa8c4d43d104f3fa2575d6834965320801ee764186a188a9148ffb1c)
+![Weidmüller MCZ OVP HF 24V 0,3A — MSR technology / Surge arrester MCR technology, MCZ SERIES, Analogue signal, Data signal, AC/DC, Rated voltage (AC): 24 V, Rated voltage (DC): 24 V: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ec/ec80b14838f9ab883b87d480ab5093ac61de1b4f0bfd9f2deef9e29255e9dde2.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-8948600000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 8948600000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 8449150000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 8948600000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

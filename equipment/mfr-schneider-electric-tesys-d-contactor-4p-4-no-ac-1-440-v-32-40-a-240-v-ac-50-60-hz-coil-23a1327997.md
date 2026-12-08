@@ -33,7 +33,7 @@ Use the manufacturer configuration named TeSys D contactor - 4P(4 NO) - AC-1 - \
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -77,7 +77,7 @@ Use MCADPP0003736\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys D contactor - 4P(4 NO) - AC-1 - \<= 440 V 32 - 40 A - 240 V AC 50/60 Hz coil: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-d-contactor-4p-4-no-ac-1-440-v-32-40-a-240-v-ac-50-60-hz-coil-23a1327997/se-d06f3e55311cedb9b467?asset=e818ca5b076c5a39ffeb064d47e505a14bcdb850c03d193e986836747eae4ca1&view=thumb&v=e543a28e057954bc)
+![Schneider Electric TeSys D contactor - 4P(4 NO) - AC-1 - \<= 440 V 32 - 40 A - 240 V AC 50/60 Hz coil: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e2/e2e27ff1a57968c6991ec00b5ccde5614969ae0015da43133e0ed53c803919c6.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-d-contactor-4p-4-no-ac-1-440-v-32-40-a-240-v-ac-50-60-hz-coil-23a1327997). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPP0003736\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPP0003736\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

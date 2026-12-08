@@ -33,7 +33,7 @@ The supplied configuration is “36LYT346\_21.87”. Keep those frame, mounting 
 - Available previews: 2 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,37 +46,37 @@ The supplied configuration is “36LYT346\_21.87”. Keep those frame, mounting 
 - Manufacturer reference: 36LYT346\_21.87; 36LYT346 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT346_21.87&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT346_21.87&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=B))
 
-## Using the 36LYT346\_21.87 reference
+## What the equipment does
 
-ABB 36LYT346\_21.87: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 36LYT346\_21.87; 36LYT346.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 36LYT346\_21.87.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 36LYT346\_21.87.dxf (revision B) to insert the supplied editable drawing into your layout.
 
-Use 36LYT346\_21.87.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 36LYT346.pdf revision B to read the original manufacturer sheet and its annotations. 36LYT346\_21.87.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 36LYT346\_21.87.dxf (revision B) to insert the supplied editable drawing into your layout. Use 36LYT346.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions. Use 36LYT346\_21.87.sldprt (revision B) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “36LYT346\_21.87”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: HOR D112S-M TEFC B ODE MOUNT DRV INT SH GND ECS.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “36LYT346: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 3 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 36LYT346\_21.87 reference for?
+- Match ABB 36LYT346\_21.87 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 36LYT346\_21.87.dxf — B; 36LYT346.pdf — B; 36LYT346\_21.87.sldprt — B. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “36LYT346\_21.87”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 36LYT346\_21.87?
 
-### Which manufacturer reference identifies this drawing?
+3 inspected originals for ABB 36LYT346\_21.87: 36LYT346\_21.87.dxf (DXF); 36LYT346.pdf (PDF); 36LYT346\_21.87.sldprt (SLDPRT).
 
-ABB reference 36LYT346\_21.87; 36LYT346. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT346_21.87&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=36LYT346\_21.87&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT346_21.87&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 36LYT346\_21.87.dxf revision B for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 36LYT346.pdf revision B to read the original manufacturer sheet and its annotations. 36LYT346\_21.87.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 36LYT346\_21.87.dxf (revision B) to insert the supplied editable drawing into your layout. Use 36LYT346.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions. Use 36LYT346\_21.87.sldprt (revision B) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 36LYT346\_21.87: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-36lyt346-21-87-dxf-2d-autocad-dxf-2000-bbcbe500d4/74f11af30c0d04974dac?asset=abf91d46f48a89b2cf03ad9d3326d3b17cbb9f2f467e377dd76d42ea171499c5)
+![ABB 36LYT346\_21.87: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6c/6cf7b1943d1bc91ef88e6923d6464155eb7d4f68ad6c23d9826c6c3df0e77171.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-36lyt346-21-87-dxf-2d-autocad-dxf-2000-bbcbe500d4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 - 36LYT346\_21.87.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - 36LYT346.pdf: public (public\_original); delivered format PDF, contained formats PDF.
 - 36LYT346\_21.87.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

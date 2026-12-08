@@ -31,7 +31,7 @@ Use the manufacturer configuration named 140G-M BP3.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Allen-Bradley-140G-M-BP3-STEP-3D-CAD-Block.zip is the original NHP Electrical En
 
 ## Preview
 
-![Allen-Bradley 140G-M BP3: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-140g-m-bp3-b444ee87ec/nhp-194756?asset=dcee17d8b069bba2e6a0fed973e14678461e1b8dc5605f8f0d0d86dd71e71623&view=thumb&v=31eed761e5df42d2)
+![Allen-Bradley 140G-M BP3: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f0/f00016bc7f0fa35d42ff8ad219b423d1555b642a447f810f62978a475299a15c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-140g-m-bp3-b444ee87ec). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-140g-m-bp3-b444ee87ec)
 
 - Allen-Bradley-140G-M-BP3-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

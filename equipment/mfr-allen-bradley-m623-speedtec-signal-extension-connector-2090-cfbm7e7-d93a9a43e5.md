@@ -31,7 +31,7 @@ Use the manufacturer configuration named M623 SpeedTec Signal Extension Connecto
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Allen-Bradley-M623-SpeedTec-Signal-Extension-Connector-2090-CFBM7E7-STP-3D-CAD-B
 
 ## Preview
 
-![Allen-Bradley M623 SpeedTec Signal Extension Connector 2090 CFBM7E7: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-m623-speedtec-signal-extension-connector-2090-cfbm7e7-d93a9a43e5/nhp-204359?asset=bd867b6ba88e52102a74664a1b42dcc2e651b401abcc95e6cccd790ead4dbfa2&view=thumb&v=0e94e83cf93ece56)
+![Allen-Bradley M623 SpeedTec Signal Extension Connector 2090 CFBM7E7: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/69/6969a70365b316e89fcd328e298cfd0baad345fa33b9f13b9d722c1cdb7730ce.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-m623-speedtec-signal-extension-connector-2090-cfbm7e7-d93a9a43e5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-m623-speedtec-signal-extension-connector-2090-cfbm7e7-d93a9a43e5)
 
 - Allen-Bradley-M623-SpeedTec-Signal-Extension-Connector-2090-CFBM7E7-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named Legend, plastic, yellow, Ø90, for emer
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use zby8130-3d\_2D-front.DXF (revision 1.0) to insert the supplied editable draw
 
 ## Preview
 
-![Schneider Electric Legend, plastic, yellow, Ø90, for emergency stop, marked ARRET D'URGENCE with logo ISO13850: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-legend-plastic-yellow-90-for-emergency-stop-marked-arret-d-urgence-with-logo-iso13850-52d25964b4/se-eb825057324070190975?asset=bb21ff5a18f840f8e9c38a6d1618a1566b681d6e48ded3c279b270c7c13c4d33&view=thumb&v=23c8f8be512be216)
+![Schneider Electric Legend, plastic, yellow, Ø90, for emergency stop, marked ARRET D'URGENCE with logo ISO13850: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b9/b990054bebb80d88d1c7ee209e34997c5f2830834f59a1aa507e4f43e95ec145.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-legend-plastic-yellow-90-for-emergency-stop-marked-arret-d-urgence-with-logo-iso13850-52d25964b4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - zby8130-3d\_2D-front.DXF: public (public\_original); delivered format ZIP, contained formats DXF.
 - zby8130-3d.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

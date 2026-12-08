@@ -26,42 +26,35 @@ The verified native member is 800000-CS-SKR-A103.DWG. Its identity was checked a
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An interlock prevents a specified action unless the required conditions are satisfied. Its mechanical or electrical arrangement determines what it supervises.
 
-For example, in an electrical enclosure where access follows a documented interlock sequence, use the 800000-CS-SKR-A103 reference to coordinate operating face, fixing points and controlled mechanism. Show the neighbouring equipment and the connection route so the installer can understand the intended arrangement.
+trappedkey.zip is the original AutomationDirect archive. Open 800000-CS-SKR-A103.DWG inside it to insert the supplied editable drawing into your layout.
 
-The verified native member is 800000-CS-SKR-A103.DWG. Its identity was checked against the acquired manufacturer archive. Align the interlock hardware with the intended door or mechanical interface and keep key insertion and withdrawal clear. The drawing is a mechanical coordination reference, not a circuit design or certification record. Associated drawing identities with matching non-text geometry or explicit voltage/view aliases are grouped here: 800000-CS-SKR-A105. Grouping does not establish electrical interchangeability.
+trappedkey.zip is the original AutomationDirect archive. Open 800000-CS-SKR-A103.DWG inside it to insert the supplied editable drawing into your layout. trappedkey.zip is the original AutomationDirect archive. Open 800000-CS-SKR-A105.DWG inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that the project schedule calls for 800000-CS-SKR-A103 or an explicitly documented associated drawing identity.
-- Align the interlock hardware with the intended door or mechanical interface and keep key insertion and withdrawal clear.
-- Check the units and drawing revision before measuring or inserting geometry into a project.
-- Coordinate the mounting and connection faces with adjacent equipment, enclosure access and the cable route.
-- Verify ratings, compatible accessories and installation clearances using the manufacturer documentation for the exact device.
+- Match AutomationDirect 800000-CS-SKR-A103 interlock component and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the 800000-CS-SKR-A103 reference verify?
+### Which original files are supplied for 800000-CS-SKR-A103 interlock component?
 
-It verifies the acquired native drawing identity and its place in the official trapped-key interlock hardware source collection. The source member and checksums identify the reviewed file; they do not establish the selected device rating or current revision.
+2 inspected originals for AutomationDirect 800000-CS-SKR-A103 interlock component: trappedkey.zip (ZIP); trappedkey.zip (ZIP).
 
-### How should I use the original file?
+### Where did these AutomationDirect files come from?
 
-Download the unchanged manufacturer archive from the official route and locate 800000-CS-SKR-A103.DWG. Check the drawing units and revision before using its geometry in the project.
-
-### Can grouped drawing identities replace one another electrically?
-
-No. Mechanical drawing grouping only avoids separate pages for matching geometry, views or voltage aliases. Confirm exact electrical function, connection arrangement and manufacturer compatibility separately.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The verified native member is 800000-CS-SKR-A103.DWG. Its identity was checked against the acquired manufacturer archive. Align the interlock hardware with the intended door or mechanical interface and keep key insertion and withdrawal clear. The drawing is a mechanical coordination reference, not a circuit design or certification record. Associated drawing identities with matching non-text geometry or explicit voltage/view aliases are grouped here: 800000-CS-SKR-A105. Grouping does not establish electrical interchangeability.
+trappedkey.zip is the original AutomationDirect archive. Open 800000-CS-SKR-A103.DWG inside it to insert the supplied editable drawing into your layout. trappedkey.zip is the original AutomationDirect archive. Open 800000-CS-SKR-A105.DWG inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -79,31 +72,13 @@ The verified native member is 800000-CS-SKR-A103.DWG. Its identity was checked a
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### 800000-CS-SKR-A103.DWG
-
-- Format: DWG
-- Original bytes: 345740
-- Original SHA-256: aaabc6d7739e7996cef60f0e4a8f61af23271d69368a27969c288fd790d73d45
-- Containing archive SHA-256: 66df407897f42cd8023fa332b4437941f998d21b75c8dd453efd2117fdb03c93
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/trappedkey.zip)
-
-### 800000-CS-SKR-A105.DWG
-
-- Format: DWG
-- Original bytes: 345740
-- Original SHA-256: d553db8dcb1be602f70709d47bdf8db3629480a240b176512332a478da28ce26
-- Containing archive SHA-256: 66df407897f42cd8023fa332b4437941f998d21b75c8dd453efd2117fdb03c93
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/trappedkey.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-800000-cs-skr-a103-a25e4f527e0d)
 
 - trappedkey.zip: public (official\_source); delivered format ZIP, contained formats DWG.
 - trappedkey.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

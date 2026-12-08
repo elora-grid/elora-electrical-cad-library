@@ -33,7 +33,7 @@ OTM160E4CM, OTM160E4CM230C, OTM200E4CM, OTM200E4CM230C, OTM250E4CM, OTM250E4CM23
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use 1SCC303011F0001.dxf to insert the supplied editable drawing into your layout
 
 ## Preview
 
-![ABB OTM160-250E4CM: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-otm160-250e4cm-23fc75da66/abb-081cd498777f4c5443ad?asset=1b32cb7d7a201725c99d28a1493c21fbb44d24903165a96360fad2721feadaf8&view=thumb&v=7f30d3e1c87e862a)
+![ABB OTM160-250E4CM: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2d/2dd974498e736031b25026b9292fabccfa9fa14690566097e7291544270449f6.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otm160-250e4cm-23fc75da66). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SCC303011F0001.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - OTM160-250E4CM.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,41 +30,44 @@ The supplied configuration is “1SEB000466\_ZHBM2-T-1P-M12 Dimensional drawing�
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK107680A8023 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A8023&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A8023&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the 1SEB000466\_ZHBM2-T-1P-M12 Dimensional drawing reference
+## What the equipment does
 
-ABB 1SEB000466\_ZHBM2-T-1P-M12 Dimensional drawing: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 9AKK107680A8023.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use 9AKK107680A8023.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 9AKK107680A8023.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 9AKK107680A8023.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 9AKK107680A8023.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “1SEB000466\_ZHBM2-T-1P-M12 Dimensional drawing”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 1SEB000466\_ZHBM2-T-1P-M12 Dimensional drawing reference for?
+- Match ABB 1SEB000466\_ZHBM2-T-1P-M12 Dimensional drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK107680A8023.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “1SEB000466\_ZHBM2-T-1P-M12 Dimensional drawing”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 1SEB000466\_ZHBM2-T-1P-M12 Dimensional drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 1SEB000466\_ZHBM2-T-1P-M12 Dimensional drawing: 9AKK107680A8023.pdf (PDF).
 
-ABB reference 9AKK107680A8023. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A8023&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A8023&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107680A8023&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 9AKK107680A8023.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 9AKK107680A8023.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 1SEB000466\_ZHBM2-T-1P-M12 Dimensional drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-1seb000466-zhbm2-t-1p-m12-dimensional-drawing-073ae9ea72/61013d0307f9099306ca?asset=0e298bd159205b4d64496ea3eeaa97e4a13e9a0fc779a14f7214e7c751f315e6)
+![ABB 1SEB000466\_ZHBM2-T-1P-M12 Dimensional drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/92/9294b830abae06ff4c3c726ffc72ed3ae8b0978c951ade610663189b0e86a195.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-1seb000466-zhbm2-t-1p-m12-dimensional-drawing-073ae9ea72). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-1seb000466-zhbm2-t-1p-m12-dimensional-drawing-073ae9ea72)
 
 - 9AKK107680A8023.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

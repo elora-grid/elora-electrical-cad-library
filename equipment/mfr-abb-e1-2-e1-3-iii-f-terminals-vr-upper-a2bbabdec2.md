@@ -32,7 +32,7 @@ E1.2 3D Drawing Emax 2
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,7 +48,7 @@ A terminal provides an identified point for joining wires to equipment or to oth
 
 Use 1SDH001252R0018.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001252R0018.stp (revision A) to place the original solid geometry in your 3D assembly.
+Use 1SDH001252R0018.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0018.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -56,11 +56,11 @@ Use 1SDH001252R0018.stp (revision A) to place the original solid geometry in you
 - Match the recorded manufacturer configuration: E1.2 3D Drawing Emax 2
 - The supplied model has approximate X × Y × Z bounds of 210 × 160 × 57.8 mm. These are source-model axes; mounting holes and installation clearances must come from the matching manufacturer sheet.
 - The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions.
-- The source was checked on 2026-11-11; recorded file revisions: 1SDH001252R0018.stp — A. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 1SDH001252R0018.stp — A; 1SDH001252R0018.dxf — A. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for E1.2/E1.3 III F TERMINALS VR UPPER?
 
-1 inspected original for ABB E1.2/E1.3 III F TERMINALS VR UPPER: 1SDH001252R0018.stp (STEP). The manufacturer describes this configuration as E1.2 3D Drawing Emax 2.
+2 inspected originals for ABB E1.2/E1.3 III F TERMINALS VR UPPER: 1SDH001252R0018.stp (STEP); 1SDH001252R0018.dxf (DXF). The manufacturer describes this configuration as E1.2 3D Drawing Emax 2.
 
 ### Where did these ABB files come from?
 
@@ -70,11 +70,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 1SDH001252R0018.stp (revision A) to place the original solid geometry in your 3D assembly.
+Use 1SDH001252R0018.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0018.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E1.2/E1.3 III F TERMINALS VR UPPER: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-e1-2-e1-3-iii-f-terminals-vr-upper-a2bbabdec2/abb-0b9711061da857bf1e05?asset=4ce410e35e33cd3d556a3b1f9e6852e38a744e95579e8bf06b98df1d8f42f847&view=thumb&v=384ce5a7dc0ea3e2)
+![ABB E1.2/E1.3 III F TERMINALS VR UPPER: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2d/2d8735aa4e1370c6fca43baffbbd2ece4a545eef05d6f00f7f197b43817392a6.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-e1-2-e1-3-iii-f-terminals-vr-upper-a2bbabdec2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001252R0018.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001252R0018.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

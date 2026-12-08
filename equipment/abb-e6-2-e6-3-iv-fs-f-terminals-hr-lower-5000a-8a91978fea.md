@@ -34,7 +34,7 @@ This reference covers the connection or accessory named in “E6.2/E6.3 IV FS F 
 - Available previews: 2 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,40 +46,39 @@ This reference covers the connection or accessory named in “E6.2/E6.3 IV FS F 
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0258&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001252R0258\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_UPPER\_5000A.stp: 962 × 61 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0258&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the E6.2/E6.3 IV FS F TERMINALS HR LOWER 5000A reference
+## What the equipment does
 
-ABB E6.2/E6.3 IV FS F TERMINALS HR LOWER 5000A: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001252R0256.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001252R0256\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_LOWER\_5000A.stp revision A for the supplied solid assembly in your 3D layout. Match the E6.2/E6.3 IV FS F TERMINALS HR LOWER 5000A configuration named by ABB.
+Use 1SDH001252R0256\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_LOWER\_5000A.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001252R0256\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_LOWER\_5000A.stp revision A for the supplied solid assembly in your 3D layout. Use 1SDH001252R0258\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_UPPER\_5000A.stp revision A for the supplied solid assembly in your 3D layout. Match the E6.2/E6.3 IV FS F TERMINALS HR UPPER 5000A configuration named by ABB.
+Use 1SDH001252R0256\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_LOWER\_5000A.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0256\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_LOWER\_5000A.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001252R0258\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_UPPER\_5000A.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0258\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_UPPER\_5000A.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- This reference covers the connection or accessory named in “E6.2/E6.3 IV FS F TERMINALS HR LOWER 5000A”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E6.2/E6.3 IV FS F TERMINALS HR LOWER 5000A”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001252R0256\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_LOWER\_5000A.stp has approximate model bounds of 962 × 61 × 80 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- This reference covers the connection or accessory named in “E6.2/E6.3 IV FS F TERMINALS HR UPPER 5000A”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E6.2/E6.3 IV FS F TERMINALS HR UPPER 5000A”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 1SDH001252R0258\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_UPPER\_5000A.stp has approximate model bounds of 962 × 61 × 80 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- This page groups 2 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E6.2/E6.3 IV FS F TERMINALS HR LOWER 5000A reference for?
+- Match ABB E6.2/E6.3 IV FS F TERMINALS HR LOWER 5000A and the exact source filename shown above.
+- Model envelope: 1SDH001252R0256\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_LOWER\_5000A.stp: 962 × 61 × 80 mm (approximate X × Y × Z bounds of the tessellated source model)
+- Model envelope: 1SDH001252R0258\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_UPPER\_5000A.stp: 962 × 61 × 80 mm (approximate X × Y × Z bounds of the tessellated source model)
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001252R0256\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_LOWER\_5000A.stp — A; 1SDH001252R0256\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_LOWER\_5000A.dxf — A; 1SDH001252R0258\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_UPPER\_5000A.stp — A; 1SDH001252R0258\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_UPPER\_5000A.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “E6.2/E6.3 IV FS F TERMINALS HR LOWER 5000A”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for E6.2/E6.3 IV FS F TERMINALS HR LOWER 5000A?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for ABB E6.2/E6.3 IV FS F TERMINALS HR LOWER 5000A: 1SDH001252R0256\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_LOWER\_5000A.stp (STEP); 1SDH001252R0256\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_LOWER\_5000A.dxf (DXF); 1SDH001252R0258\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_UPPER\_5000A.stp (STEP); 1SDH001252R0258\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_UPPER\_5000A.dxf (DXF).
 
-ABB reference 1SDH001252R0256. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0256&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0256&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0256&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001252R0256\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_LOWER\_5000A.stp revision A for the supplied solid assembly in your 3D layout. Use 1SDH001252R0258\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_UPPER\_5000A.stp revision A for the supplied solid assembly in your 3D layout. Match the E6.2/E6.3 IV FS F TERMINALS HR UPPER 5000A configuration named by ABB.
+Use 1SDH001252R0256\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_LOWER\_5000A.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0256\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_LOWER\_5000A.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001252R0258\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_UPPER\_5000A.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0258\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_UPPER\_5000A.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E6.2/E6.3 IV FS F TERMINALS HR LOWER 5000A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e6-2-e6-3-iv-fs-f-terminals-hr-lower-5000a-8a91978fea/e85a2a9232c9c5152e1a?asset=e85a2a9232c9c5152e1a90846b292521e44ce99aabb5e1b0d21c7c6ec9806097&view=thumb&v=5a31950fa4bc0335)
+![ABB E6.2/E6.3 IV FS F TERMINALS HR LOWER 5000A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ff/ff24c1e386ad0e6d478e0ba8ae210d57fde6940b8accff7deab30323559fa18d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e6-2-e6-3-iv-fs-f-terminals-hr-lower-5000a-8a91978fea). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -99,7 +98,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SDH001252R0256\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_LOWER\_5000A.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - 1SDH001252R0258\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_UPPER\_5000A.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001252R0258\_1PA\_001\_01\_E6.2\_IV\_FS\_F\_TERMINALS\_HR\_UPPER\_5000A.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

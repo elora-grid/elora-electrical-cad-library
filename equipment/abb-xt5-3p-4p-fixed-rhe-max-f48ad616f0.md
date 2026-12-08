@@ -31,7 +31,7 @@ The supplied configuration is “XT5 3p 4p Fixed RHE max”. Keep those frame, m
 - Available previews: 1 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “XT5 3p 4p Fixed RHE max”. Keep those frame, m
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1400&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Model envelope: 1SDH002065A1400\_XT5\_3p\_4p\_Fixed\_RHE\_max.stp: 114.2 × 555.6 × 139.5 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1400&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the XT5 3p 4p Fixed RHE max reference
+## What the equipment does
 
-ABB XT5 3p 4p Fixed RHE max: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH002065A1400.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH002065A1400\_XT5\_3p\_4p\_Fixed\_RHE\_max.stp revision B for the supplied solid assembly in your 3D layout. Match the XT5 3p 4p Fixed RHE max configuration named by ABB.
+Use 1SDH002065A1400\_XT5\_3p\_4p\_Fixed\_RHE\_max.stp (revision B) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH002065A1400\_XT5\_3p\_4p\_Fixed\_RHE\_max.stp revision B for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A1400\_XT5\_3p\_4p\_Fixed\_RHE\_max.stp (revision B) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1400\_XT5\_3p\_4p\_Fixed\_RHE\_max.dxf (revision B) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “XT5 3p 4p Fixed RHE max”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH002065A1400\_XT5\_3p\_4p\_Fixed\_RHE\_max.stp has approximate model bounds of 114.2 × 555.6 × 139.5 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT5 3p 4p Fixed RHE max reference for?
+- Match ABB XT5 3p 4p Fixed RHE max and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH002065A1400\_XT5\_3p\_4p\_Fixed\_RHE\_max.stp — B; 1SDH002065A1400\_XT5\_3p\_4p\_Fixed\_RHE\_max.dxf — B. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “XT5 3p 4p Fixed RHE max”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XT5 3p 4p Fixed RHE max?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB XT5 3p 4p Fixed RHE max: 1SDH002065A1400\_XT5\_3p\_4p\_Fixed\_RHE\_max.stp (STEP); 1SDH002065A1400\_XT5\_3p\_4p\_Fixed\_RHE\_max.dxf (DXF).
 
-ABB reference 1SDH002065A1400. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1400&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1400&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1400&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 1SDH002065A1400\_XT5\_3p\_4p\_Fixed\_RHE\_max.stp revision B for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A1400\_XT5\_3p\_4p\_Fixed\_RHE\_max.stp (revision B) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1400\_XT5\_3p\_4p\_Fixed\_RHE\_max.dxf (revision B) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT5 3p 4p Fixed RHE max: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt5-3p-4p-fixed-rhe-max-f48ad616f0/250387d45a86a192c46b?asset=250387d45a86a192c46baf30710c6d235e89b27135631c0312684bd25c1cbf6a&view=thumb&v=f0c9549966840b64)
+![ABB XT5 3p 4p Fixed RHE max: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/14/143d9bdccaa36a8842275a91a4b647849539d994a72b0e8f2c80a5b07fdd48b6.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt5-3p-4p-fixed-rhe-max-f48ad616f0). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH002065A1400\_XT5\_3p\_4p\_Fixed\_RHE\_max.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH002065A1400\_XT5\_3p\_4p\_Fixed\_RHE\_max.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

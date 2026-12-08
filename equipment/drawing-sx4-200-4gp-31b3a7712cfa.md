@@ -26,42 +26,35 @@ The acquired source archive contains SX4\_200\_4GP.STEP, a 2,092,419-byte STEP n
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-For example, in an industrial junction enclosure beside a field cable route, use the SX4\_200\_4GP reference to coordinate lid or door access, mounting points and cable-entry faces. Show the neighbouring equipment and the connection route so the installer can understand the intended arrangement.
+SX4\_4GP.zip is the original Abtech archive. Open SX4\_200\_4GP.STEP inside it to place the original solid geometry in your 3D assembly.
 
-The acquired source archive contains SX4\_200\_4GP.STEP, a 2,092,419-byte STEP native file. Its file signature and SHA-256 were checked against the held original. The STEP file header was validated as an ISO 10303 exchange file. An enclosure component does not establish a finished assembly rating, environmental protection or accessory compatibility. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+SX4\_4GP.zip is the original Abtech archive. Open SX4\_200\_4GP.STEP inside it to place the original solid geometry in your 3D assembly. sx\_2d.zip is the original Abtech archive. Open s4-200.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that SX4\_200\_4GP is the intended drawing identity for the selected electrical enclosure.
-- Check native drawing units and import scale before taking any dimensions.
-- Check attachment, opening and service access against surrounding panels and the intended mounting surface.
-- Check the complete assembly and its current installation instructions, including any omitted hardware.
-- Retain the manufacturer drawing revision and the source archive identity with the project record.
+- Match Abtech SX4\_200\_4GP electrical enclosure component and the exact source filename shown above.
+- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
 
-### What does the SX4\_200\_4GP file identify?
+### Which original files are supplied for SX4\_200\_4GP electrical enclosure component?
 
-It identifies the named electrical enclosure drawing in the official SX enclosure archive. Its native member path and checksum are recorded below; this is stronger evidence than a search result or an inferred catalogue number.
+2 inspected originals for Abtech SX4\_200\_4GP electrical enclosure component: SX4\_4GP.zip (ZIP); sx\_2d.zip (ZIP).
 
-### Does this drawing include the complete installation?
+### Where did these Abtech files come from?
 
-An enclosure component does not establish a finished assembly rating, environmental protection or accessory compatibility. Coordinate adjacent components, wiring and required working space separately.
-
-### Which file should I use?
-
-Download the official original archive and select the recorded native member. Follow publisher access terms; this page does not replace the current manufacturer drawing or grant redistribution rights.
+Abtech supplied the original files through https://www.abtech-inc.com/resources/cad-2d-3d. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Abtech official source](https://www.abtech-inc.com/resources/cad-2d-3d)
 
 ## Choosing a file
 
-The acquired source archive contains SX4\_200\_4GP.STEP, a 2,092,419-byte STEP native file. Its file signature and SHA-256 were checked against the held original. The STEP file header was validated as an ISO 10303 exchange file. An enclosure component does not establish a finished assembly rating, environmental protection or accessory compatibility. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+SX4\_4GP.zip is the original Abtech archive. Open SX4\_200\_4GP.STEP inside it to place the original solid geometry in your 3D assembly. sx\_2d.zip is the original Abtech archive. Open s4-200.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -72,7 +65,7 @@ The acquired source archive contains SX4\_200\_4GP.STEP, a 2,092,419-byte STEP n
 
 ## Preview
 
-![Abtech SX4\_200\_4GP electrical enclosure component: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/drawing-sx4-200-4gp-31b3a7712cfa/reviewed-8ee1e558c77ab987b1b4?asset=4dc6e1b4a6f4306fb5014eef7cd95cdd0961769afc1f991ec61559edc5dee172&view=thumb&v=beb644a1642d578d)
+![Abtech SX4\_200\_4GP electrical enclosure component: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9f/9fa1264c63db5e77c87acbe38c70e4e24e6c5708f70c5f48d61d0809d6efa7aa.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/drawing-sx4-200-4gp-31b3a7712cfa). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,31 +80,13 @@ The acquired source archive contains SX4\_200\_4GP.STEP, a 2,092,419-byte STEP n
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### SX4\_200\_4GP.STEP
-
-- Format: STEP
-- Original bytes: 2092419
-- Original SHA-256: 4dc6e1b4a6f4306fb5014eef7cd95cdd0961769afc1f991ec61559edc5dee172
-- Containing archive SHA-256: 3ed0d16e7d8ad91e6f9b606704199ac6650bd8a199997a3e3c63774f9b48f01c
-- [Original publisher source](https://www.abtech-inc.com/downloads/221/SX4_4GP.zip)
-
-### s4-200.dwg
-
-- Format: DWG
-- Original bytes: 74530
-- Original SHA-256: de67b97afe916eaead3ef56381bc415db700249b39fdfac9a3da074e33349a17
-- Containing archive SHA-256: e5c11c36ce9406549a61322e499e81bb16c7f8db8336c695fe391edeafa334b7
-- [Original publisher source](https://www.abtech-inc.com/downloads/128/sx_2d.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-sx4-200-4gp-31b3a7712cfa)
 
 - SX4\_4GP.zip: public (public\_original); delivered format ZIP, contained formats STEP.
 - sx\_2d.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,41 +30,44 @@ This is an electrical connection reference. Use a separate equipment outline for
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SXF001062X2001D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SXF001062X2001D&LanguageCode=en&LanguageCode=zh&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SXF001062X2001D&LanguageCode=en&LanguageCode=zh&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Drawing (.PDF) \[EN\] ABB Ability™ EAM wiring diagram reference
+## What the equipment does
 
-ABB Drawing (.PDF) \[EN\] ABB Ability™ EAM wiring diagram: electrical connection diagram for control-panel wiring and component arrangement. Use this sheet for circuit connections rather than a physical GA footprint.
+An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-Use 1SXF001062X2001D.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SXF001062X2001D.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SXF001062X2001D.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SXF001062X2001D.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
-- Keep the named starter size and control configuration with this reference. A connection diagram identifies circuit connections; it does not supply a panel cutout or a physical mounting footprint.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing (.PDF) \[EN\] ABB Ability™ EAM wiring diagram reference for?
+- Match ABB Drawing (.PDF) \[EN\] ABB Ability™ EAM wiring diagram and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SXF001062X2001D.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this electrical connection diagram for control-panel wiring and component arrangement. This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
+### Which original files are supplied for Drawing (.PDF) \[EN\] ABB Ability™ EAM wiring diagram?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Drawing (.PDF) \[EN\] ABB Ability™ EAM wiring diagram: 1SXF001062X2001D.pdf (PDF).
 
-ABB reference 1SXF001062X2001D. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SXF001062X2001D&LanguageCode=en&LanguageCode=zh&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SXF001062X2001D&LanguageCode=en&LanguageCode=zh&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SXF001062X2001D&LanguageCode=en&LanguageCode=zh&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SXF001062X2001D.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SXF001062X2001D.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing (.PDF) \[EN\] ABB Ability™ EAM wiring diagram: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-drawing-pdf-en-abb-ability-eam-wiring-diagram-702f99e688/99a60006851ce7ff1692?asset=ceb10de31a00a41d6d67f435946e6867030dbbc4657aa3dc34f3c90e695fa131)
+![ABB Drawing (.PDF) \[EN\] ABB Ability™ EAM wiring diagram: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9d/9d454488423ffaaa72d8cffb79436c972b789c082d0379ce8318178ce18d9bf0.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-pdf-en-abb-ability-eam-wiring-diagram-702f99e688). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-drawing-pdf-en-abb-ability-eam-wiring-diagram-702f99e688)
 
 - 1SXF001062X2001D.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

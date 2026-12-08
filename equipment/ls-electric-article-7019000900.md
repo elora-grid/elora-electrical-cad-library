@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,7 +44,7 @@ Switchgear groups the devices that connect, disconnect and protect power circuit
 
 Use 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).stp.
 
-Use 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).stp.
+Use 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).stp. Use 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).3mf to open the manufacturer package and select its exact named drawing. Use 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).igs to place the original solid geometry in your 3D assembly. Use 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).stl to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -54,7 +54,7 @@ Use 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).stp to place the original solid geome
 
 ### Which original files are supplied for ACC-KIT-BLANK-L3-2X?
 
-1 inspected original for LS ELECTRIC ACC-KIT-BLANK-L3-2X: 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).stp (STEP).
+4 inspected originals for LS ELECTRIC ACC-KIT-BLANK-L3-2X: 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).stp (STEP); 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).3mf (3MF); 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).igs (IGES); 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).stl (STL).
 
 ### Where did these LS ELECTRIC files come from?
 
@@ -64,7 +64,7 @@ LS ELECTRIC supplied the original files through https://nahp.ls-electric.com/sup
 
 ## Choosing a file
 
-Use 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).stp.
+Use 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).stp. Use 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).3mf to open the manufacturer package and select its exact named drawing. Use 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).igs to place the original solid geometry in your 3D assembly. Use 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).stl to open the manufacturer package and select its exact named drawing.
 
 ## Equipment references and drawing guides
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 - 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).3mf: cad_account (exclusive\_conversion); delivered format 3MF, contained formats 3MF.
 - 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).igs: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
 - 7019000900\_ACC-KIT-BLANK-L3-2X (10EA).stl: cad_account (exclusive\_conversion); delivered format STL, contained formats STL.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

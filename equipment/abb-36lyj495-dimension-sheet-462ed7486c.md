@@ -32,7 +32,7 @@ The supplied configuration is “36LYJ495: Dimension Sheet”. Keep those frame,
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -41,36 +41,37 @@ The supplied configuration is “36LYJ495: Dimension Sheet”. Keep those frame,
 - Motor drawing designation: VERT 143-5TC TEFC 36M WASHDOWN DUTY (S/P 9) ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYJ495&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Drawing views (36LYJ495.pdf, page 1): drive end detail ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYJ495&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the 36LYJ495 motor dimension drawing reference
+## What the equipment does
 
-ABB 36LYJ495 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 36LYJ495.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 36LYJ495.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 36LYJ495.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 36LYJ495.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 36LYJ495.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “36LYJ495: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 36LYJ495.pdf, page 1, includes drive end detail. Select the view matching your GA orientation.
-- The manufacturer sheet identifies motor drawing designation: VERT 143-5TC TEFC 36M WASHDOWN DUTY (S/P 9).
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 36LYJ495 motor dimension drawing reference for?
+- Match ABB 36LYJ495 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 36LYJ495.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “36LYJ495: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 36LYJ495 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 36LYJ495 motor dimension drawing: 36LYJ495.pdf (PDF).
 
-ABB reference 36LYJ495. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=36LYJ495&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=36LYJ495&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYJ495&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 36LYJ495.pdf revision B to read the original manufacturer sheet and its annotations.
+Use 36LYJ495.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 36LYJ495 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-36lyj495-dimension-sheet-462ed7486c/466a533de0f13265d745?asset=d7912838ed7c26f4085025879590ed5839abbfee25b11a83d6e9bcd444a9cca2)
+![ABB 36LYJ495 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b8/b8f4d984e81d62642df0667186bba8cf142ff186b9c32b2b9076ba57d3e0c45b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-36lyj495-dimension-sheet-462ed7486c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-36lyj495-dimension-sheet-462ed7486c)
 
 - 36LYJ495.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

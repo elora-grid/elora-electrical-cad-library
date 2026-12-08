@@ -31,7 +31,7 @@ The supplied configuration is “07LYK484: Dimension Sheet”. Keep those frame,
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “07LYK484: Dimension Sheet”. Keep those frame,
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYK484&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Motor drawing designation: VERT 213-5TC XPFC M CL-I GP-C&D (DRILL RIG MOTOR) ([source](https://search.abb.com/library/Download.aspx?DocumentID=07LYK484&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the 07LYK484 motor dimension drawing reference
+## What the equipment does
 
-ABB 07LYK484 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 07LYK484.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 07LYK484.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 07LYK484.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 07LYK484.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 07LYK484.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “07LYK484: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: VERT 213-5TC XPFC M CL-I GP-C&D (DRILL RIG MOTOR).
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 07LYK484 motor dimension drawing reference for?
+- Match ABB 07LYK484 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 07LYK484.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “07LYK484: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 07LYK484 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 07LYK484 motor dimension drawing: 07LYK484.pdf (PDF).
 
-ABB reference 07LYK484. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=07LYK484&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=07LYK484&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=07LYK484&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 07LYK484.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 07LYK484.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 07LYK484 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-07lyk484-dimension-sheet-038076e7ed/9682e0728c8d28ac1618?asset=1d591c0a4a6fc835fae365f2e2c94ee5e97243a37f9aa43606cbfd7cacce1d21)
+![ABB 07LYK484 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/37/3743233ed89211ce2599ef93db2d282f447ab4d1a2e3a98ac9791676f1f189cb.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-07lyk484-dimension-sheet-038076e7ed). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-07lyk484-dimension-sheet-038076e7ed)
 
 - 07LYK484.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

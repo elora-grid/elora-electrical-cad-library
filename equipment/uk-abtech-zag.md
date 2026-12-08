@@ -26,29 +26,39 @@ Confirm exact catalogue number, dimensional units, accessories, clearances, volt
 - Available previews: 19 drawing previews; 15 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-In a substation marshalling cabinet, the enclosure houses terminals and interfaces between switchyard cables and control-building wiring.
+zag\_2d.zip is the original Abtech archive. Its 19 indexed drawing/model members include ZAG1.dwg, ZAG10.9.dwg, ZAG10.dwg. Open the unmodified archive for its complete contents. Match the member to ZAG enclosure CAD before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+zag\_2d.zip is the original Abtech archive. Its 19 indexed drawing/model members include ZAG1.dwg, ZAG10.9.dwg, ZAG10.dwg. Open the unmodified archive for its complete contents. Match the member to ZAG enclosure CAD before placing it. Zag 1.zip is the original Abtech archive. Open Zag 1.STEP inside it to place the original solid geometry in your 3D assembly. Zag 2.zip is the original Abtech archive. Open Zag 2.STEP inside it to place the original solid geometry in your 3D assembly. Zag 3.zip is the original Abtech archive. Open Zag 3.STEP inside it to place the original solid geometry in your 3D assembly. Zag 4.zip is the original Abtech archive. Open Zag 4.STEP inside it to place the original solid geometry in your 3D assembly. Zag 5.zip is the original Abtech archive. Open Zag 5.STEP inside it to place the original solid geometry in your 3D assembly. Zag 6.zip is the original Abtech archive. Open Zag 6.STEP inside it to place the original solid geometry in your 3D assembly. Zag 7.zip is the original Abtech archive. Open Zag 7.STEP inside it to place the original solid geometry in your 3D assembly. Zag 8.zip is the original Abtech archive. Open Zag 8.STEP inside it to place the original solid geometry in your 3D assembly. Zag 9.zip is the original Abtech archive. Open Zag 9.STEP inside it to place the original solid geometry in your 3D assembly. Zag 9-9.zip is the original Abtech archive. Open Zag 9-9.STEP inside it to place the original solid geometry in your 3D assembly. Zag 10-9.zip is the original Abtech archive. Open Zag 10-9.STEP inside it to place the original solid geometry in your 3D assembly. Zag 11.zip is the original Abtech archive. Open Zag 11.STEP inside it to place the original solid geometry in your 3D assembly. Zag 12.zip is the original Abtech archive. Open Zag 12.STEP inside it to place the original solid geometry in your 3D assembly. Zag 13.zip is the original Abtech archive. Open Zag 13.STEP inside it to place the original solid geometry in your 3D assembly. Zag 14.zip is the original Abtech archive. Open Zag 14.STEP inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Abtech ZAG enclosure CAD and the exact source filename shown above.
+- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for ZAG enclosure CAD?
+
+16 inspected originals for Abtech ZAG enclosure CAD: zag\_2d.zip (ZIP); Zag 1.zip (ZIP); Zag 2.zip (ZIP); Zag 3.zip (ZIP); Zag 4.zip (ZIP); Zag 5.zip (ZIP); Zag 6.zip (ZIP); Zag 7.zip (ZIP); Zag 8.zip (ZIP); Zag 9.zip (ZIP); Zag 9-9.zip (ZIP); Zag 10-9.zip (ZIP); Zag 11.zip (ZIP); Zag 12.zip (ZIP); Zag 13.zip (ZIP); Zag 14.zip (ZIP).
+
+### Where did these Abtech files come from?
+
+Abtech supplied the original files through https://www.abtech-inc.com/resources/cad-2d-3d. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Abtech official source](https://www.abtech-inc.com/resources/cad-2d-3d)
 
 ## Choosing a file
 
-This is Abtech's ZAG enclosure CAD collection. Select the model or accessory named in each file, rather than choosing solely by format.
-Available here: ZIP. The individual filenames above distinguish the supplied variants.
+zag\_2d.zip is the original Abtech archive. Its 19 indexed drawing/model members include ZAG1.dwg, ZAG10.9.dwg, ZAG10.dwg. Open the unmodified archive for its complete contents. Match the member to ZAG enclosure CAD before placing it. Zag 1.zip is the original Abtech archive. Open Zag 1.STEP inside it to place the original solid geometry in your 3D assembly. Zag 2.zip is the original Abtech archive. Open Zag 2.STEP inside it to place the original solid geometry in your 3D assembly. Zag 3.zip is the original Abtech archive. Open Zag 3.STEP inside it to place the original solid geometry in your 3D assembly. Zag 4.zip is the original Abtech archive. Open Zag 4.STEP inside it to place the original solid geometry in your 3D assembly. Zag 5.zip is the original Abtech archive. Open Zag 5.STEP inside it to place the original solid geometry in your 3D assembly. Zag 6.zip is the original Abtech archive. Open Zag 6.STEP inside it to place the original solid geometry in your 3D assembly. Zag 7.zip is the original Abtech archive. Open Zag 7.STEP inside it to place the original solid geometry in your 3D assembly. Zag 8.zip is the original Abtech archive. Open Zag 8.STEP inside it to place the original solid geometry in your 3D assembly. Zag 9.zip is the original Abtech archive. Open Zag 9.STEP inside it to place the original solid geometry in your 3D assembly. Zag 9-9.zip is the original Abtech archive. Open Zag 9-9.STEP inside it to place the original solid geometry in your 3D assembly. Zag 10-9.zip is the original Abtech archive. Open Zag 10-9.STEP inside it to place the original solid geometry in your 3D assembly. Zag 11.zip is the original Abtech archive. Open Zag 11.STEP inside it to place the original solid geometry in your 3D assembly. Zag 12.zip is the original Abtech archive. Open Zag 12.STEP inside it to place the original solid geometry in your 3D assembly. Zag 13.zip is the original Abtech archive. Open Zag 13.STEP inside it to place the original solid geometry in your 3D assembly. Zag 14.zip is the original Abtech archive. Open Zag 14.STEP inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![Abtech ZAG enclosure CAD: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/uk-abtech-zag/uk-abtech-zag-2b7d7d3f7ee8?asset=b3bd7ab3687988b36212e5f7fecae19ef4a81c713c7f2db3086c614aa1ca83cb-be375f5699352c7d&view=thumb&v=463ece1349662818)
+![Abtech ZAG enclosure CAD: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/95/954b056eb6130db16b6ba3ecda5a647dd16f3363f8fec07f043f81467b873e07.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/uk-abtech-zag). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 - Zag 12.zip: public (public\_original); delivered format ZIP, contained formats STEP.
 - Zag 13.zip: public (public\_original); delivered format ZIP, contained formats STEP.
 - Zag 14.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Original DWG drawing for AF26, AF30, AF38 3-pole contactors with EF19 electronic
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: -
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,30 +44,30 @@ Original DWG drawing for AF26, AF30, AF38 3-pole contactors with EF19 electronic
 
 A contactor is an electrically operated switch. A small control signal operates its mechanism to switch a separate power circuit.
 
-When coordinating AF26, AF30, AF38 3-pole contactors with EF19 electronic overload relay in substations, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 1SBB505038D3501.dwg (revision -) to insert the supplied editable drawing into your layout.
 
-This source-only entry identifies AF26, AF30, AF38 3-pole contactors with EF19 electronic overload relay, manufacturer document 1SBB505038D3501.DWG. Open the manufacturer link to inspect the drawing, or use Request CAD for the exact configuration and preferred file format.
+Use 1SBB505038D3501.dwg (revision -) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “AF26, AF30, AF38 3-pole contactors with EF19 electronic overload relay”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SBB505038D3501.DWG, revision -, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in 1SBB505038D3501.dwg; a 2D outline does not provide a complete 3D assembly.
+- Match ABB AF26, AF30, AF38 3-pole contactors with EF19 electronic overload relay and the exact source filename shown above.
+- Poles stated in drawing title: 3
+- The source was checked on 2026-11-03; recorded file revisions: 1SBB505038D3501.dwg — -. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies AF26, AF30, AF38 3-pole contactors with EF19 electronic overload relay?
+### Which original files are supplied for AF26, AF30, AF38 3-pole contactors with EF19 electronic overload relay?
 
-The acquired file is 1SBB505038D3501.dwg, document 1SBB505038D3501.DWG, revision -. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB AF26, AF30, AF38 3-pole contactors with EF19 electronic overload relay: 1SBB505038D3501.dwg (DWG).
 
-### How do I request the matching drawing?
+### Where did these ABB files come from?
 
-Request CAD keeps the selected AF26, AF30, AF38 3-pole contactors with EF19 electronic overload relay and manufacturer document 1SBB505038D3501.DWG. Enter your email and specify the format and configuration you need; our team can follow up with the manufacturer.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SBB505038D3501.DWG&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505038D3501.DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-This source-only entry identifies AF26, AF30, AF38 3-pole contactors with EF19 electronic overload relay, manufacturer document 1SBB505038D3501.DWG. Open the manufacturer link to inspect the drawing, or use Request CAD for the exact configuration and preferred file format.
+Use 1SBB505038D3501.dwg (revision -) to insert the supplied editable drawing into your layout.
 
 ## Equipment references and drawing guides
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-af26-af30-af38-3-pole-contactors-with-ef19-electronic-overload-relay-5c79d17b)
 
 - 1SBB505038D3501.dwg: public (official\_source); delivered format DWG, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

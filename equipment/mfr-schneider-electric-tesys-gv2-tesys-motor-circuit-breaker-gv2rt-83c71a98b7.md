@@ -32,7 +32,7 @@ Use the manufacturer configuration named TeSys GV2 - TeSys motor circuit breaker
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use MCADPD0004009\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys GV2 - TeSys motor circuit breaker GV2RT: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-gv2-tesys-motor-circuit-breaker-gv2rt-83c71a98b7/se-0645466202cea511ad32?asset=924a748765459c1fb523038ac01e00f30a21c91b8c0ae49f571315425585c88b&view=thumb&v=d047e46781bdb71e)
+![Schneider Electric TeSys GV2 - TeSys motor circuit breaker GV2RT: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/02/02f9a7526c082ac84f23f84bdbbf3ec7a3f1b92e95eeb2ef2964a7849f47b600.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-gv2-tesys-motor-circuit-breaker-gv2rt-83c71a98b7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0004009\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0004009\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

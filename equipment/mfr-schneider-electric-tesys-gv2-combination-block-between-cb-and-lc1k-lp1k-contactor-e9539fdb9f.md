@@ -31,7 +31,7 @@ Use the manufacturer configuration named TeSys GV2 - Combination block between c
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0003960\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys GV2 - Combination block between cb and LC1K LP1K contactor: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-gv2-combination-block-between-cb-and-lc1k-lp1k-contactor-e9539fdb9f/se-49332006332f677fce41?asset=a91a634cd4c6b65c08dd83ba96be668f90fdc09c5b662717daa77e3809153304&view=thumb&v=d675d058466b4028)
+![Schneider Electric TeSys GV2 - Combination block between cb and LC1K LP1K contactor: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3b/3bed09af6252e0e2850f9a38430de75927248c740eca6789a3236a197a594774.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-gv2-combination-block-between-cb-and-lc1k-lp1k-contactor-e9539fdb9f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0003960\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0003960\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

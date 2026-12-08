@@ -30,40 +30,44 @@ Manufacturer reference UD/2104141 identifies this communications-equipment refer
 - Available previews: 1 drawing previews
 - Recorded revisions: AA
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: UD/2104141 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104141&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AA))
 - Document revision: AA ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104141&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AA))
 
-## Using the User drawing - 2104141 - XRC-G4 Com1 to Airlink Raven XT Radio RS-232 (rev. AA) reference
+## What the equipment does
 
-ABB User drawing - 2104141 - XRC-G4 Com1 to Airlink Raven XT Radio RS-232 (rev. AA): communications-equipment reference for network-panel arrangement. Manufacturer reference UD/2104141.
+A communication interface helps devices exchange information. A gateway may translate between communication systems, while a transceiver sends and receives their signals.
 
-Use UD/2104141.pdf revision AA to read the original manufacturer sheet and its annotations.
+Use UD/2104141.pdf (revision AA) to read the original sheet, including its annotations and any marked dimensions.
 
-Use UD/2104141.pdf revision AA to read the original manufacturer sheet and its annotations.
+Use UD/2104141.pdf (revision AA) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the enclosure, mounting option and connector side. Device dimensions do not describe the project network topology or cable bending allowance.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the User drawing - 2104141 - XRC-G4 Com1 to Airlink Raven XT Radio RS-232 (rev. AA) reference for?
+- Match ABB User drawing - 2104141 - XRC-G4 Com1 to Airlink Raven XT Radio RS-232 (rev. AA) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: UD/2104141.pdf — AA. Use Documentation & sources to check for a newer issue.
 
-Use this communications-equipment reference for network-panel arrangement. Check the enclosure, mounting option and connector side. Device dimensions do not describe the project network topology or cable bending allowance.
+### Which original files are supplied for User drawing - 2104141 - XRC-G4 Com1 to Airlink Raven XT Radio RS-232 (rev. AA)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB User drawing - 2104141 - XRC-G4 Com1 to Airlink Raven XT Radio RS-232 (rev. AA): UD/2104141.pdf (PDF).
 
-ABB reference UD/2104141. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104141&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AA)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104141&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AA. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104141&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AA)
 
 ## Choosing a file
 
-Use UD/2104141.pdf revision AA to read the original manufacturer sheet and its annotations.
+Use UD/2104141.pdf (revision AA) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB User drawing - 2104141 - XRC-G4 Com1 to Airlink Raven XT Radio RS-232 (rev. AA): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-user-drawing-2104141-xrc-g4-com1-to-airlink-raven-xt-radio-rs-232-rev-aa-c69414909c/b6a797111ef57683afd8?asset=205c43adf9b5a25c63702a7c93239448bff2d1cc2fb07146a513d31d1d04e216)
+![ABB User drawing - 2104141 - XRC-G4 Com1 to Airlink Raven XT Radio RS-232 (rev. AA): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e1/e1bb7caf035926d864d9498f5b72d98dae7326d8eb217d2c5d7a142c3b2fe638.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2104141-xrc-g4-com1-to-airlink-raven-xt-radio-rs-232-rev-aa-c69414909c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-user-drawing-2104141-xrc-g4-com1-to-airlink-raven-xt-radio-rs-232-rev-aa-c69414909c)
 
 - UD/2104141.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

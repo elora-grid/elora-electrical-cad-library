@@ -31,7 +31,7 @@ The supplied configuration is “E4.2/E4.3 IV F TERM VR UL UPPER 3200A”. Keep 
 - Available previews: 1 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “E4.2/E4.3 IV F TERM VR UL UPPER 3200A”. Keep 
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0377&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Model envelope: 1SDH001252R0377\_1PA\_001\_00\_1SDH001252R0377\_1PA\_001\_00\_E4.2\_IV\_F\_TERM\_V\_UL\_UPPER\_3200A.stp: 502.7 × 235.4 × 120 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0377&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the E4.2/E4.3 IV F TERM VR UL UPPER 3200A reference
+## What the equipment does
 
-ABB E4.2/E4.3 IV F TERM VR UL UPPER 3200A: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001252R0377.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001252R0377\_1PA\_001\_00\_1SDH001252R0377\_1PA\_001\_00\_E4.2\_IV\_F\_TERM\_V\_UL\_UPPER\_3200A.stp revision - for the supplied solid assembly in your 3D layout. Match the E4.2/E4.3 IV F TERM VR UL UPPER 3200A configuration named by ABB.
+Use 1SDH001252R0377\_1PA\_001\_00\_1SDH001252R0377\_1PA\_001\_00\_E4.2\_IV\_F\_TERM\_V\_UL\_UPPER\_3200A.stp (revision -) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001252R0377\_1PA\_001\_00\_1SDH001252R0377\_1PA\_001\_00\_E4.2\_IV\_F\_TERM\_V\_UL\_UPPER\_3200A.stp revision - for the supplied solid assembly in your 3D layout.
+Use 1SDH001252R0377\_1PA\_001\_00\_1SDH001252R0377\_1PA\_001\_00\_E4.2\_IV\_F\_TERM\_V\_UL\_UPPER\_3200A.stp (revision -) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0377\_1PA\_001\_00\_1SDH001252R0377\_1PA\_001\_00\_E4.2\_IV\_F\_TERM\_V\_UL\_UPPER\_3200A.dxf (revision -) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “E4.2/E4.3 IV F TERM VR UL UPPER 3200A”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001252R0377\_1PA\_001\_00\_1SDH001252R0377\_1PA\_001\_00\_E4.2\_IV\_F\_TERM\_V\_UL\_UPPER\_3200A.stp has approximate model bounds of 502.7 × 235.4 × 120 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E4.2/E4.3 IV F TERM VR UL UPPER 3200A reference for?
+- Match ABB E4.2/E4.3 IV F TERM VR UL UPPER 3200A and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001252R0377\_1PA\_001\_00\_1SDH001252R0377\_1PA\_001\_00\_E4.2\_IV\_F\_TERM\_V\_UL\_UPPER\_3200A.stp — -; 1SDH001252R0377\_1PA\_001\_00\_1SDH001252R0377\_1PA\_001\_00\_E4.2\_IV\_F\_TERM\_V\_UL\_UPPER\_3200A.dxf — -. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “E4.2/E4.3 IV F TERM VR UL UPPER 3200A”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for E4.2/E4.3 IV F TERM VR UL UPPER 3200A?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB E4.2/E4.3 IV F TERM VR UL UPPER 3200A: 1SDH001252R0377\_1PA\_001\_00\_1SDH001252R0377\_1PA\_001\_00\_E4.2\_IV\_F\_TERM\_V\_UL\_UPPER\_3200A.stp (STEP); 1SDH001252R0377\_1PA\_001\_00\_1SDH001252R0377\_1PA\_001\_00\_E4.2\_IV\_F\_TERM\_V\_UL\_UPPER\_3200A.dxf (DXF).
 
-ABB reference 1SDH001252R0377. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0377&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0377&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0377&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use 1SDH001252R0377\_1PA\_001\_00\_1SDH001252R0377\_1PA\_001\_00\_E4.2\_IV\_F\_TERM\_V\_UL\_UPPER\_3200A.stp revision - for the supplied solid assembly in your 3D layout.
+Use 1SDH001252R0377\_1PA\_001\_00\_1SDH001252R0377\_1PA\_001\_00\_E4.2\_IV\_F\_TERM\_V\_UL\_UPPER\_3200A.stp (revision -) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0377\_1PA\_001\_00\_1SDH001252R0377\_1PA\_001\_00\_E4.2\_IV\_F\_TERM\_V\_UL\_UPPER\_3200A.dxf (revision -) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E4.2/E4.3 IV F TERM VR UL UPPER 3200A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e4-2-e4-3-iv-f-term-vr-ul-upper-3200a-1733fcc0da/883164334b6419706fd0?asset=883164334b6419706fd0c170161949d036eee4f6bb6a1bcca81daa37e7c77aca&view=thumb&v=b4cffea13ce01695)
+![ABB E4.2/E4.3 IV F TERM VR UL UPPER 3200A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/aa/aaea87c2a7a4cd22ca1c22712201f6c4442cb8bbef0b3881ec8531cb2ff00353.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e4-2-e4-3-iv-f-term-vr-ul-upper-3200a-1733fcc0da). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001252R0377\_1PA\_001\_00\_1SDH001252R0377\_1PA\_001\_00\_E4.2\_IV\_F\_TERM\_V\_UL\_UPPER\_3200A.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001252R0377\_1PA\_001\_00\_1SDH001252R0377\_1PA\_001\_00\_E4.2\_IV\_F\_TERM\_V\_UL\_UPPER\_3200A.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

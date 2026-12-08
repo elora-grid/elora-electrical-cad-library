@@ -30,7 +30,7 @@ Use the manufacturer configuration named Load Break Switch 10007816244.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -70,7 +70,7 @@ Allen-Bradley-Load-Break-Switch-10007816244-STP-3D-CAD-Block.zip is the original
 
 ## Preview
 
-![Allen-Bradley Load Break Switch 10007816244: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-load-break-switch-10007816244-bb306db2fd/nhp-198476?asset=d6bb6ae459ca44531bd3cc4b2909a25375d14105dbd943f21f8af762291e0557&view=thumb&v=f84a5bafcf70e447)
+![Allen-Bradley Load Break Switch 10007816244: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f9/f90281d3d9bd0544918432869421757cc9ed9eee8b053e09bf452d56625f6e01.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-load-break-switch-10007816244-bb306db2fd). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-load-break-switch-10007816244-bb306db2fd)
 
 - Allen-Bradley-Load-Break-Switch-10007816244-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

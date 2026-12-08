@@ -32,7 +32,7 @@ The supplied configuration is “05LYH015\_12.54”. Keep those frame, mounting 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: D
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,36 +48,37 @@ The supplied configuration is “05LYH015\_12.54”. Keep those frame, mounting 
 - Manufacturer reference: 05LYH015\_12.54; 05LYH015 ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=D))
 
-## Using the 05LYH015\_12.54 reference
+## What the equipment does
 
-ABB 05LYH015\_12.54: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 05LYH015\_12.54; 05LYH015.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 05LYH015\_12.54.dwg revision D for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 05LYH015\_12.54.dwg (revision D) to insert the supplied editable drawing into your layout.
 
-Use 05LYH015\_12.54.dwg revision D for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 05LYH015.pdf revision D to read the original manufacturer sheet and its annotations. Use 05LYH015\_12.54.step revision D for the supplied solid assembly in your 3D layout. 05LYH015\_12.54.sat is the manufacturer’s ACIS SAT solid file for “05LYH015\_12.54”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 05LYH015\_12.54.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 05LYH015\_12.54.dwg (revision D) to insert the supplied editable drawing into your layout. Use 05LYH015\_12.54.dxf (revision D) to insert the supplied editable drawing into your layout. Use 05LYH015.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions. Use 05LYH015\_12.54.step (revision D) to place the original solid geometry in your 3D assembly. Use 05LYH015\_12.54.sat (revision D) to open the manufacturer package and select its exact named drawing. Use 05LYH015\_12.54.sldprt (revision D) to open the manufacturer package and select its exact named drawing. Use 05LYH015\_12.54.dxf (revision D) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “05LYH015\_12.54”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “05LYH015: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 5 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 05LYH015\_12.54 reference for?
+- Match ABB 05LYH015\_12.54 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 05LYH015\_12.54.dwg — D; 05LYH015\_12.54.dxf — D; 05LYH015.pdf — D; 05LYH015\_12.54.step — D; 05LYH015\_12.54.sat — D; 05LYH015\_12.54.sldprt — D; 05LYH015\_12.54.dxf — D. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “05LYH015\_12.54”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 05LYH015\_12.54?
 
-### Which manufacturer reference identifies this drawing?
+7 inspected originals for ABB 05LYH015\_12.54: 05LYH015\_12.54.dwg (DWG); 05LYH015\_12.54.dxf (DXF); 05LYH015.pdf (PDF); 05LYH015\_12.54.step (STEP); 05LYH015\_12.54.sat (SAT); 05LYH015\_12.54.sldprt (SLDPRT); 05LYH015\_12.54.dxf (DXF).
 
-ABB reference 05LYH015\_12.54; 05LYH015. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=05LYH015\_12.54&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=05LYH015_12.54&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
 
 ## Choosing a file
 
-Use 05LYH015\_12.54.dwg revision D for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 05LYH015.pdf revision D to read the original manufacturer sheet and its annotations. Use 05LYH015\_12.54.step revision D for the supplied solid assembly in your 3D layout. 05LYH015\_12.54.sat is the manufacturer’s ACIS SAT solid file for “05LYH015\_12.54”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 05LYH015\_12.54.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 05LYH015\_12.54.dwg (revision D) to insert the supplied editable drawing into your layout. Use 05LYH015\_12.54.dxf (revision D) to insert the supplied editable drawing into your layout. Use 05LYH015.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions. Use 05LYH015\_12.54.step (revision D) to place the original solid geometry in your 3D assembly. Use 05LYH015\_12.54.sat (revision D) to open the manufacturer package and select its exact named drawing. Use 05LYH015\_12.54.sldprt (revision D) to open the manufacturer package and select its exact named drawing. Use 05LYH015\_12.54.dxf (revision D) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 05LYH015\_12.54: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221/cebdc83c64943e9c94ce?asset=cebdc83c64943e9c94ce23d2c81a3b52c24a6446a48888bf6cca86f1c00ec535&view=thumb&v=1480e6957e6a0904)
+![ABB 05LYH015\_12.54: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3b/3b6a3171b09d58b39d63fa5aba9d874c364fa4f69f5c03544440a8ce3974b418.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-05lyh015-12-54-dwg-2d-autocad-dwg-2000-ed1de6d221). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -100,7 +101,7 @@ Related GA references provide equipment context; a related category does not est
 - 05LYH015\_12.54.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 05LYH015\_12.54.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 05LYH015\_12.54.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

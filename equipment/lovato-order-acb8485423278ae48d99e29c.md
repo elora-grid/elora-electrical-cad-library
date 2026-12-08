@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2d\_11B180SL0048.dwg to insert the supplied editable drawing into your layou
 
 ## Preview
 
-![LOVATO Electric 11B180SL0048 — Three-pole contactor, 11B180 SL 00 48, 185A AC3, coil AC/DC, predisposed for mechanical latch: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-acb8485423278ae48d99e29c/native-6aeefa73ffee46fc62098017-dxf?asset=6aeefa73ffee46fc62098017f6cb10ee0e3fbd5f373cc758196c13bfaf0eb757)
+![LOVATO Electric 11B180SL0048 — Three-pole contactor, 11B180 SL 00 48, 185A AC3, coil AC/DC, predisposed for mechanical latch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ec/ec66313a138c5f8206750a90d3262d615bd3cf1f6ac4f680241a7a061e4d0356.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-acb8485423278ae48d99e29c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 - 2d\_11B180SL0048.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 3d\_11B180SL0048.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2D\_STY\_053.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -28,7 +28,7 @@ Use the manufacturer configuration named CA9 Terminal Extensions.
 - Available previews: 4 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -64,7 +64,7 @@ Sprecher-Schuh-CA9-Terminal-Extensions-2D-CAD-Block.zip is the original NHP Elec
 
 ## Preview
 
-![Sprecher + Schuh CA9 Terminal Extensions: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-sprecher-schuh-ca9-terminal-extensions-a4fb22ed31/nhp-190705?asset=dca53f9688cc6ab0dbd544bb7fc61f9df2fea8aaf1b8340a1e48019d80f83910)
+![Sprecher + Schuh CA9 Terminal Extensions: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6f/6f95a65e9d94b85a87c3f38300c918545e4458336b1f19b4981df34caba7bc83.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-sprecher-schuh-ca9-terminal-extensions-a4fb22ed31). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-sprecher-schuh-ca9-terminal-extensions-a4fb22ed31)
 
 - Sprecher-Schuh-CA9-Terminal-Extensions-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG, PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

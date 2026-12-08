@@ -32,7 +32,7 @@ Automatic Transfer Switches TruONE, OX\_500-800E\_2S3\_B\_, stp-file, 3D
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use OX\_500-800E\_2S3\_B\_.STP.stp (revision A) to place the original solid geom
 
 ## Preview
 
-![ABB OX 500-800E 2S3 B: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-ox-500-800e-2s3-b-37a4bc8b7c/abb-01a7af181297b288fcb6?asset=56e46cfa31ecd17ff6710c5dad9552336941b9f90779a3e94b13484e6306575a&view=thumb&v=4851aab62babe96d)
+![ABB OX 500-800E 2S3 B: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/67/67726edb214494f779f057e1f83412b3246e409c9f96bfbc1737c13516652226.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ox-500-800e-2s3-b-37a4bc8b7c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-ox-500-800e-2s3-b-37a4bc8b7c)
 
 - OX\_500-800E\_2S3\_B\_.STP.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

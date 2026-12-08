@@ -32,7 +32,7 @@ Use the manufacturer configuration named white flush/red projecting/black flush 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use MCADID0002713\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric white flush/red projecting/black flush triple-headed pushbutton Ø22 with marking: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-white-flush-red-projecting-black-flush-triple-headed-pushbutton-22-with-marking-5b5f4c6ab7/se-663872cf2c648640603f?asset=d61bf77df3a7697c06b9e2bf50a51890da3ee2a89895ed4411eb3ba903dace60&view=thumb&v=a54d3d1c842cee36)
+![Schneider Electric white flush/red projecting/black flush triple-headed pushbutton Ø22 with marking: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/90/90dc0b45347907c9818ddab8f46fac04bf6514f236796bdf362a1252b7e95dfa.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-white-flush-red-projecting-black-flush-triple-headed-pushbutton-22-with-marking-5b5f4c6ab7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002713\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0002357\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

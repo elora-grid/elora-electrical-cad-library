@@ -31,7 +31,7 @@ Use the manufacturer configuration named WARNING LABEL FOR 2,5MM² SCREW TERMINA
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPE0010373\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric WARNING LABEL FOR 2,5MM² SCREW TERMINAL: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-warning-label-for-2-5mm-screw-terminal-e9185d21e3/se-56c9197cd56b917b1981?asset=da0062bbe0b35ec4e00565e6c3487cdf52534d492e594d3d7c5ef8102c652331&view=thumb&v=12ad10d2df2ec7ad)
+![Schneider Electric WARNING LABEL FOR 2,5MM² SCREW TERMINAL: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6b/6bf20f1620fc8369180e2e1bc691d26fe5f22a7b4a7123d86feef204bd8d54a2.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-warning-label-for-2-5mm-screw-terminal-e9185d21e3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0010373\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0010373\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

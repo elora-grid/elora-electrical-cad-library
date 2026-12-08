@@ -30,7 +30,7 @@ Use the manufacturer configuration named Star-Delta Starter: A9/A9/A9 - A12/A12/
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use FPTE307951.DXF.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB Star-Delta Starter: A9/A9/A9 - A12/A12/A9 - A16/A16/A12 + VE5-1 + BEY16..-2 + TA25DU + TE5S: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-star-delta-starter-a9-a9-a9-a12-a12-a9-a16-a16-a12-ve5-1-bey16-2-ta25du-te5s-d64397d6ea/abb-d840c62607e69b078be3?asset=c170e3b5b3da1ebb031f011b0a0b93459ffd64c8515f5fba289228a82891fe8d)
+![ABB Star-Delta Starter: A9/A9/A9 - A12/A12/A9 - A16/A16/A12 + VE5-1 + BEY16..-2 + TA25DU + TE5S: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f0/f0b75aeac1f78c1f9288f6cf141c094d35afbbd6f379391246edd008d2aed64c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-star-delta-starter-a9-a9-a9-a12-a12-a9-a16-a16-a12-ve5-1-bey16-2-ta25du-te5s-d64397d6ea). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - FPTE307951.DXF.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - FPTE307951.PDF.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

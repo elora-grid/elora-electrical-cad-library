@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,19 +42,29 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-In a switchroom, a local pushbutton can send a start or stop request to a ventilation control circuit.
+Use drucktaste\_flach\_flatfront.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified drucktaste\_flach\_flatfront.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use drucktaste\_flach\_flatfront.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified drucktaste\_flach\_flatfront.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 188106 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for M30I-FD-S-X0 — Pushbutton, RMQ-Titan, flat, momentary, black, inscribed, Front ring stainless steel?
+
+1 inspected original for Eaton M30I-FD-S-X0 — Pushbutton, RMQ-Titan, flat, momentary, black, inscribed, Front ring stainless steel: drucktaste\_flach\_flatfront.stp (STEP).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/85d2f9d7-5007-4dc9-b05f-b824fc084bfc/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/85d2f9d7-5007-4dc9-b05f-b824fc084bfc/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 188106. The files above belong to Eaton's M30I-FD-S-X0 — Pushbutton, RMQ-Titan, flat, momentary, black, inscribed, Front ring stainless steel resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP. The original filename is drucktaste\_flach\_flatfront.stp.
+Use drucktaste\_flach\_flatfront.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified drucktaste\_flach\_flatfront.stp.
 
 ## Equipment references and drawing guides
 
@@ -69,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/eaton-article-188106)
 
 - drucktaste\_flach\_flatfront.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named projecting illuminated pushbutton head 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0002427\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric projecting illuminated pushbutton head Ø22 spring return for: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-projecting-illuminated-pushbutton-head-22-spring-return-for-9e31509132/se-0f5043bc0d0fa3c11837?asset=c42f0f3b1a3356c3a163126d75faf1a7eb940b6fbe68f7bf558adcadbb0cbaa3&view=thumb&v=6b0ad1fe8cf8d860)
+![Schneider Electric projecting illuminated pushbutton head Ø22 spring return for: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5e/5ed9e0d3abb918169aa40f273e4b348335b1cf1daeb8c597ae13702166a0e143.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-projecting-illuminated-pushbutton-head-22-spring-return-for-9e31509132). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002427\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0002427\_3D-simplified.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

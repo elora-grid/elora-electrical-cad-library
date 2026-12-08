@@ -31,7 +31,7 @@ Use the manufacturer configuration named TeSys DF, LS1/GK1 - 4th pole for TeSys 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0004215\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys DF, LS1/GK1 - 4th pole for TeSys GK fuse carrier: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-df-ls1-gk1-4th-pole-for-tesys-gk-fuse-carrier-3a277bdda3/se-e966847818ac068e743d?asset=d12e9c111868510d3ac7d04e2d46616d0851a8c23ca80510eb84678e49d03219&view=thumb&v=a67863309c6cc8d0)
+![Schneider Electric TeSys DF, LS1/GK1 - 4th pole for TeSys GK fuse carrier: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/45/453ff7f6227af4fd38c8b31638c65216f68499671ec3d9f7ccc9ad4975a09460.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-df-ls1-gk1-4th-pole-for-tesys-gk-fuse-carrier-3a277bdda3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0004215\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0004215\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

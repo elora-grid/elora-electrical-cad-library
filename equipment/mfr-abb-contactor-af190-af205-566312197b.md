@@ -30,7 +30,7 @@ Use the manufacturer configuration named Contactor, AF190, AF205.
 - Available previews: 2 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,7 +44,7 @@ A contactor is an electrically operated switch. A small control signal operates 
 
 Use 1SFB535001G1056.DWG.dwg to insert the supplied editable drawing into your layout.
 
-Use 1SFB535001G1056.DWG.dwg to insert the supplied editable drawing into your layout. Use 1SFB535001G1122.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use 1SFB535001G1056.DWG.dwg to insert the supplied editable drawing into your layout. Use 1SFB535001G1056.DWG.dxf to insert the supplied editable drawing into your layout. Use 1SFB535001G1122.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -54,7 +54,7 @@ Use 1SFB535001G1056.DWG.dwg to insert the supplied editable drawing into your la
 
 ### Which original files are supplied for Contactor, AF190, AF205?
 
-2 inspected originals for ABB Contactor, AF190, AF205: 1SFB535001G1056.DWG.dwg (DWG); 1SFB535001G1122.pdf (PDF).
+3 inspected originals for ABB Contactor, AF190, AF205: 1SFB535001G1056.DWG.dwg (DWG); 1SFB535001G1056.DWG.dxf (DXF); 1SFB535001G1122.pdf (PDF).
 
 ### Where did these ABB files come from?
 
@@ -64,11 +64,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 1SFB535001G1056.DWG.dwg to insert the supplied editable drawing into your layout. Use 1SFB535001G1122.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use 1SFB535001G1056.DWG.dwg to insert the supplied editable drawing into your layout. Use 1SFB535001G1056.DWG.dxf to insert the supplied editable drawing into your layout. Use 1SFB535001G1122.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![ABB Contactor, AF190, AF205: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-contactor-af190-af205-566312197b/abb-e15254773bdf185b1d61?asset=1bf85e6e5aebcf6ad86a5cb1ed405933e4b0a1ffed745f12d3eedbdace510fe4)
+![ABB Contactor, AF190, AF205: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e2/e2cc2be40291d7ea1c6f9c43633a94495b2787f666cc31c49959dcff0128f5bd.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-contactor-af190-af205-566312197b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SFB535001G1056.DWG.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 1SFB535001G1056.DWG.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - 1SFB535001G1122.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

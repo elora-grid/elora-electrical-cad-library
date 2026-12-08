@@ -29,7 +29,7 @@ Use the manufacturer configuration named SPD2004.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Use NVENT-SPD2004-2D-CAD-Block.dxf to insert the supplied editable drawing into 
 
 ## Preview
 
-![nVent HOFFMAN SPD2004: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-hoffman-spd2004-0c975ea290/nhp-179141?asset=2de9dbdf1acb981dd5ce06ec730aa415c309812cc996d79da283663c7d1b3c26&view=thumb&v=7692d2866fb8e0f5)
+![nVent HOFFMAN SPD2004: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/45/455ec67d2cb078b79012183d4627b771121f329e17084924198903e40ea532a8.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-spd2004-0c975ea290). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nvent-hoffman-spd2004-0c975ea290)
 
 - NVENT-SPD2004-2D-CAD-Block.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

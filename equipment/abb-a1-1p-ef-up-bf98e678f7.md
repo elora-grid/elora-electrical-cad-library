@@ -31,7 +31,7 @@ The supplied configuration is “A1 1p EF UP”. Keep those frame, mounting and 
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “A1 1p EF UP”. Keep those frame, mounting and 
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0003&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.stp: 15.5 × 5 × 35 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0003&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the A1 1p EF UP reference
+## What the equipment does
 
-ABB A1 1p EF UP: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001294R0003.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.stp revision A for the supplied solid assembly in your 3D layout. Match the A1 1p EF UP configuration named by ABB.
+Use 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.3mf (revision A) to open the manufacturer package and select its exact named drawing. Use 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.iges (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.stl (revision A) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “A1 1p EF UP”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.stp has approximate model bounds of 15.5 × 5 × 35 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the A1 1p EF UP reference for?
+- Match ABB A1 1p EF UP and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.stp — A; 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.dxf — A; 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.3mf — A; 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.iges — A; 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.stl — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “A1 1p EF UP”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for A1 1p EF UP?
 
-### Which manufacturer reference identifies this drawing?
+5 inspected originals for ABB A1 1p EF UP: 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.stp (STEP); 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.dxf (DXF); 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.3mf (3MF); 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.iges (IGES); 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.stl (STL).
 
-ABB reference 1SDH001294R0003. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0003&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0003&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001294R0003&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.3mf (revision A) to open the manufacturer package and select its exact named drawing. Use 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.iges (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.stl (revision A) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB A1 1p EF UP: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-a1-1p-ef-up-bf98e678f7/1496d0063c29d594d240?asset=1496d0063c29d594d240e65a6179f8381f653ffc1ca8678c77bf1ae0929cbee7&view=thumb&v=bdb7a143d3a20aae)
+![ABB A1 1p EF UP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3d/3dd66f89a398d08e4c2735d3fd743b69deda9284a441db14f747edc631f82e0f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-a1-1p-ef-up-bf98e678f7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.3mf: cad_account (exclusive\_conversion); delivered format 3MF, contained formats 3MF.
 - 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.iges: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
 - 1SDH001294R0003\_1PA\_001\_00\_A1\_1p\_EF\_sup.stl: cad_account (exclusive\_conversion); delivered format STL, contained formats STL.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

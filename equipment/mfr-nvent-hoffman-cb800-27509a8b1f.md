@@ -29,7 +29,7 @@ Use the manufacturer configuration named CB800.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Use NVENT-CB800-2D-CAD-Block.dxf to insert the supplied editable drawing into yo
 
 ## Preview
 
-![nVent HOFFMAN CB800: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-hoffman-cb800-27509a8b1f/nhp-178758?asset=47e8b356ba062f296bc4c956884a4c5d8f0857909b302020a17880a489c80e17&view=thumb&v=ea80ff19b9df6679)
+![nVent HOFFMAN CB800: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/32/328d3c88fad2fea37ffdbfc388b7ad285a24b0fd256c3ac6aad380902f90eccb.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-cb800-27509a8b1f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nvent-hoffman-cb800-27509a8b1f)
 
 - NVENT-CB800-2D-CAD-Block.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

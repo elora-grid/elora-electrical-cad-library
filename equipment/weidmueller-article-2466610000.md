@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A fused terminal combines a wire connection point with a fuse holder so a branch circuit can be connected and protected in one assembly.
 
-In a switchgear control panel, it can provide an identified fused supply connection to an auxiliary device.
+2466610000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2466610000\_back.DWG, 2466610000\_bottom.DWG, 2466610000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to AFS 2.5 CF 2C 12V BK — Fuse terminal block / Fuse terminal, with LED, PUSH IN, 2.5 mm², 12 V, 10 A, mini fuse, black before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2466610000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2466610000\_back.DWG, 2466610000\_bottom.DWG, 2466610000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to AFS 2.5 CF 2C 12V BK — Fuse terminal block / Fuse terminal, with LED, PUSH IN, 2.5 mm², 12 V, 10 A, mini fuse, black before placing it. 2466610000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2466610000\_back.DXF, 2466610000\_bottom.DXF, 2466610000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to AFS 2.5 CF 2C 12V BK — Fuse terminal block / Fuse terminal, with LED, PUSH IN, 2.5 mm², 12 V, 10 A, mini fuse, black before placing it. Use 2466610000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2466610000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2466610000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for AFS 2.5 CF 2C 12V BK — Fuse terminal block / Fuse terminal, with LED, PUSH IN, 2.5 mm², 12 V, 10 A, mini fuse, black?
+
+3 inspected originals for Weidmüller AFS 2.5 CF 2C 12V BK — Fuse terminal block / Fuse terminal, with LED, PUSH IN, 2.5 mm², 12 V, 10 A, mini fuse, black: 2466610000\_DWG.zip (ZIP); 2466610000\_DXF.zip (ZIP); 2466610000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/afs-2-5-cf-2c-12v-bk/p/2466610000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/afs-2-5-cf-2c-12v-bk/p/2466610000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2466610000. The files above belong to Weidmüller's AFS 2.5 CF 2C 12V BK — Fuse terminal block / Fuse terminal, with LED, PUSH IN, 2.5 mm², 12 V, 10 A, mini fuse, black resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2466610000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2466610000\_back.DWG, 2466610000\_bottom.DWG, 2466610000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to AFS 2.5 CF 2C 12V BK — Fuse terminal block / Fuse terminal, with LED, PUSH IN, 2.5 mm², 12 V, 10 A, mini fuse, black before placing it. 2466610000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2466610000\_back.DXF, 2466610000\_bottom.DXF, 2466610000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to AFS 2.5 CF 2C 12V BK — Fuse terminal block / Fuse terminal, with LED, PUSH IN, 2.5 mm², 12 V, 10 A, mini fuse, black before placing it. Use 2466610000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2466610000.stp.
 
 ## Preview
 
-![Weidmüller AFS 2.5 CF 2C 12V BK — Fuse terminal block / Fuse terminal, with LED, PUSH IN, 2.5 mm², 12 V, 10 A, mini fuse, black: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2466610000/native-a49a092dc83df10abff41e58-zip?asset=fb0f7fc70b196473188154220a11975bee107c66fcbbf42e8ca68b4e862fe841)
+![Weidmüller AFS 2.5 CF 2C 12V BK — Fuse terminal block / Fuse terminal, with LED, PUSH IN, 2.5 mm², 12 V, 10 A, mini fuse, black: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/dd/dd7aa9feb517d1e91e2902506cc1f9ebc4334d487fee9093341db8285cec8450.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2466610000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2466610000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2466610000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2466610000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

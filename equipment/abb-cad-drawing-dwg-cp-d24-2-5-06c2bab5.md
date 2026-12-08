@@ -29,40 +29,39 @@ Original DWG drawing for CAD-Drawing (.DWG) CP-D24/2.5; ABB document 9AKK108466A
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A power supply turns incoming electrical power into the voltage and form needed by connected equipment.
 
-When coordinating CAD-Drawing (.DWG) CP-D24/2.5 in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use CP\_D\_2425\_CAD\_XX\_V1\_0\_NGL\_9AKK108466A4474\_Rev\_A.dwg (revision B) to insert the supplied editable drawing into your layout.
 
-Use CP\_D\_2425\_CAD\_XX\_V1\_0\_NGL\_9AKK108466A4474\_Rev\_A.dwg for CAD-Drawing (.DWG) CP-D24/2.5. DWG is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 9AKK108466A4474 revision B when checking a replacement.
+Use CP\_D\_2425\_CAD\_XX\_V1\_0\_NGL\_9AKK108466A4474\_Rev\_A.dwg (revision B) to insert the supplied editable drawing into your layout. Use CP\_D\_2425\_CAD\_XX\_V1\_0\_NGL\_9AKK108466A4474\_Rev\_A.dxf (revision B) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “CAD-Drawing (.DWG) CP-D24/2.5”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 9AKK108466A4474, revision B, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in CP\_D\_2425\_CAD\_XX\_V1\_0\_NGL\_9AKK108466A4474\_Rev\_A.dwg; a 2D outline does not provide a complete 3D assembly.
+- Match ABB CAD-Drawing (.DWG) CP-D24/2.5 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: CP\_D\_2425\_CAD\_XX\_V1\_0\_NGL\_9AKK108466A4474\_Rev\_A.dwg — B; CP\_D\_2425\_CAD\_XX\_V1\_0\_NGL\_9AKK108466A4474\_Rev\_A.dxf — B. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies CAD-Drawing (.DWG) CP-D24/2.5?
+### Which original files are supplied for CAD-Drawing (.DWG) CP-D24/2.5?
 
-The acquired file is CP\_D\_2425\_CAD\_XX\_V1\_0\_NGL\_9AKK108466A4474\_Rev\_A.dwg, document 9AKK108466A4474, revision B. The manufacturer source and pinned original link appear below.
+2 inspected originals for ABB CAD-Drawing (.DWG) CP-D24/2.5: CP\_D\_2425\_CAD\_XX\_V1\_0\_NGL\_9AKK108466A4474\_Rev\_A.dwg (DWG); CP\_D\_2425\_CAD\_XX\_V1\_0\_NGL\_9AKK108466A4474\_Rev\_A.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for CAD-Drawing (.DWG) CP-D24/2.5 and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A4474&LanguageCode=da&LanguageCode=de&LanguageCode=en&LanguageCode=es&LanguageCode=fi&LanguageCode=fr&LanguageCode=it&LanguageCode=nl&LanguageCode=no&LanguageCode=pl&LanguageCode=pt&LanguageCode=ru&LanguageCode=sv&LanguageCode=zh&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A4474&LanguageCode=da&LanguageCode=de&LanguageCode=en&LanguageCode=es&LanguageCode=fi&LanguageCode=fr&LanguageCode=it&LanguageCode=nl&LanguageCode=no&LanguageCode=pl&LanguageCode=pt&LanguageCode=ru&LanguageCode=sv&LanguageCode=zh&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use CP\_D\_2425\_CAD\_XX\_V1\_0\_NGL\_9AKK108466A4474\_Rev\_A.dwg for CAD-Drawing (.DWG) CP-D24/2.5. DWG is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 9AKK108466A4474 revision B when checking a replacement.
+Use CP\_D\_2425\_CAD\_XX\_V1\_0\_NGL\_9AKK108466A4474\_Rev\_A.dwg (revision B) to insert the supplied editable drawing into your layout. Use CP\_D\_2425\_CAD\_XX\_V1\_0\_NGL\_9AKK108466A4474\_Rev\_A.dxf (revision B) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB CAD-Drawing (.DWG) CP-D24/2.5: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-cad-drawing-dwg-cp-d24-2-5-06c2bab5/original?asset=2c7deb8c153366249452bd23ac68123d92ce9495943505409cdfbd9025e05465)
+![ABB CAD-Drawing (.DWG) CP-D24/2.5: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d0/d0e63d54fb82a729fdef2d159bc2e4e64204bb99b6c48c9e62b6a00ab6d2e8ae.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-cad-drawing-dwg-cp-d24-2-5-06c2bab5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 
 - CP\_D\_2425\_CAD\_XX\_V1\_0\_NGL\_9AKK108466A4474\_Rev\_A.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - CP\_D\_2425\_CAD\_XX\_V1\_0\_NGL\_9AKK108466A4474\_Rev\_A.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

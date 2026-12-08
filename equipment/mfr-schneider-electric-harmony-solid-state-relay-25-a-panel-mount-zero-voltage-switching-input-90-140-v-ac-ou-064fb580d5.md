@@ -31,7 +31,7 @@ Use the manufacturer configuration named Harmony, Solid state relay, 25 A, panel
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use ssp3a225f7-3dCAD.stp (revision 1.0) to place the original solid geometry in 
 
 ## Preview
 
-![Schneider Electric Harmony, Solid state relay, 25 A, panel mount, zero voltage switching, input 90…140 V AC, output 48…530 V AC: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-harmony-solid-state-relay-25-a-panel-mount-zero-voltage-switching-input-90-140-v-ac-ou-064fb580d5/se-dd8f8d004b61253ee9bc?asset=7e981fc98bedebd9382a369438c5a58de126bc0455d37fe8cc877501b84cf2d5&view=thumb&v=20c3434f0aa850cc)
+![Schneider Electric Harmony, Solid state relay, 25 A, panel mount, zero voltage switching, input 90…140 V AC, output 48…530 V AC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0b/0b6a5fbaabbed733523c4a3078b7b76d7954d01a2756e0d15414f6cd8a5ee953.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-harmony-solid-state-relay-25-a-panel-mount-zero-voltage-switching-input-90-140-v-ac-ou-064fb580d5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-harmony-solid-state-relay-25-a-panel-mount-zero-voltage-switching-input-90-140-v-ac-ou-064fb580d5)
 
 - ssp3a225f7-3dCAD.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

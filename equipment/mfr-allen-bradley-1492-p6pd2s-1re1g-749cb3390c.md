@@ -31,7 +31,7 @@ Use the manufacturer configuration named 1492-P6PD2S 1RE1G.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Allen-Bradley-1492-P6PD2S-1RE1G-STP-3D-CAD-Block.zip is the original NHP Electri
 
 ## Preview
 
-![Allen-Bradley 1492-P6PD2S 1RE1G: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-1492-p6pd2s-1re1g-749cb3390c/nhp-194210?asset=df6bedcccb85a36b07232031156b10b0d98ad7c960fab67c4681ede77ec317f5&view=thumb&v=386d15f0bbbc506c)
+![Allen-Bradley 1492-P6PD2S 1RE1G: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/81/81638ca45889f02d370e43fa32147b2fe2727b82add6a06514e28526098a0439.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1492-p6pd2s-1re1g-749cb3390c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-1492-p6pd2s-1re1g-749cb3390c)
 
 - Allen-Bradley-1492-P6PD2S-1RE1G-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

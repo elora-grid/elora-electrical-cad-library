@@ -32,7 +32,7 @@ This reference covers the connection or accessory named in “T6, 3/4 Pole withd
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -43,36 +43,37 @@ This reference covers the connection or accessory named in “T6, 3/4 Pole withd
 - Manufacturer reference: D 2202 9000-031\_DXF; D 2202 9000-031\_PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-031_DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-031_DXF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the T6, 3/4 Pole withdrawable front terminals reference
+## What the equipment does
 
-ABB T6, 3/4 Pole withdrawable front terminals: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference D 2202 9000-031\_DWG; D 2202 9000-031\_PDF.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use D\_2202\_9000\_031.dwg revision - for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use D\_2202\_9000\_031.dwg (revision -) to insert the supplied editable drawing into your layout.
 
-Use D\_2202\_9000\_031.dwg revision - for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use D 2202 9000-031\_PDF.pdf revision - to read the original manufacturer sheet and its annotations. Use D\_2202\_9000\_031.dxf revision - for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use D\_2202\_9000\_031.dwg (revision -) to insert the supplied editable drawing into your layout. Use D 2202 9000-031\_PDF.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions. Use D\_2202\_9000\_031.dxf (revision -) to insert the supplied editable drawing into your layout.
 
-- This reference covers the connection or accessory named in “T6, 3/4 Pole withdrawable front terminals”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “T6, 3/4 Pole withdrawable front terminals”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- This page groups 3 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the T6, 3/4 Pole withdrawable front terminals reference for?
+- Match ABB T6, 3/4 Pole withdrawable front terminals and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: D\_2202\_9000\_031.dwg — -; D 2202 9000-031\_PDF.pdf — -; D\_2202\_9000\_031.dxf — -. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “T6, 3/4 Pole withdrawable front terminals”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for T6, 3/4 Pole withdrawable front terminals?
 
-### Which manufacturer reference identifies this drawing?
+3 inspected originals for ABB T6, 3/4 Pole withdrawable front terminals: D\_2202\_9000\_031.dwg (DWG); D 2202 9000-031\_PDF.pdf (PDF); D\_2202\_9000\_031.dxf (DXF).
 
-ABB reference D 2202 9000-031\_DWG; D 2202 9000-031\_PDF. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-031_DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-031\_DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=D%202202%209000-031_DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use D\_2202\_9000\_031.dwg revision - for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use D 2202 9000-031\_PDF.pdf revision - to read the original manufacturer sheet and its annotations. Use D\_2202\_9000\_031.dxf revision - for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use D\_2202\_9000\_031.dwg (revision -) to insert the supplied editable drawing into your layout. Use D 2202 9000-031\_PDF.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions. Use D\_2202\_9000\_031.dxf (revision -) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB T6, 3/4 Pole withdrawable front terminals: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-t6-3-4-pole-withdrawable-front-terminals-dwg-450a4aeabf/a845004b1be84b2b3b01?asset=a71bb1fc028cf7cbc327357b7b776e38b33ac8ce4a7964b7335f6a5174d16bd0)
+![ABB T6, 3/4 Pole withdrawable front terminals: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1c/1cea48bc97ff5c16a46b8e000489aa6d0ad6183d581cfb742d5020a1ee13edd5.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-t6-3-4-pole-withdrawable-front-terminals-dwg-450a4aeabf). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 - D\_2202\_9000\_031.dwg: public (official\_source); delivered format DWG, contained formats DWG.
 - D 2202 9000-031\_PDF.pdf: public (public\_original); delivered format PDF, contained formats PDF.
 - D\_2202\_9000\_031.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Use the manufacturer configuration named Modular 1-phase overvoltage control rel
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use RM22UA21MR-3d.stp (revision 1.0) to place the original solid geometry in you
 
 ## Preview
 
-![Schneider Electric Modular 1-phase overvoltage control relay, 8 A, 2 CO, 0.05…5 V AC/DC measurement, 24…240 V AC/DC: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-modular-1-phase-overvoltage-control-relay-8-a-2-co-0-05-5-v-ac-dc-measurement-24-240-v-7d4abcbf2e/se-9732e635fe6c22e2ebfb?asset=9cb7eb45d21144b901dcefc2471589a19dac3c0f5e468a47390fd39c9254b0a6&view=thumb&v=45a902182e72b92c)
+![Schneider Electric Modular 1-phase overvoltage control relay, 8 A, 2 CO, 0.05…5 V AC/DC measurement, 24…240 V AC/DC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/46/46099dfa32f2633587c84cc9a00608643aeffcbf72636041e369ba812ea100a5.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-modular-1-phase-overvoltage-control-relay-8-a-2-co-0-05-5-v-ac-dc-measurement-24-240-v-7d4abcbf2e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-modular-1-phase-overvoltage-control-relay-8-a-2-co-0-05-5-v-ac-dc-measurement-24-240-v-7d4abcbf2e)
 
 - RM22UA21MR-3d.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

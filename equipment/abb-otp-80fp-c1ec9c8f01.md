@@ -30,41 +30,44 @@ The supplied configuration is “OTP\_80FP”. Keep those frame, mounting and ac
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SCC340168F0201 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC340168F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC340168F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OTP\_80FP reference
+## What the equipment does
 
-ABB OTP\_80FP: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 1SCC340168F0201.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use 1SCC340168F0201.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SCC340168F0201.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use 1SCC340168F0201.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SCC340168F0201.dwg (revision A) to insert the supplied editable drawing into your layout. Use 1SCC340168F0201.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “OTP\_80FP”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OTP\_80FP reference for?
+- Match ABB OTP\_80FP and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SCC340168F0201.dwg — A; 1SCC340168F0201.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OTP\_80FP”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OTP\_80FP?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB OTP\_80FP: 1SCC340168F0201.dwg (DWG); 1SCC340168F0201.dxf (DXF).
 
-ABB reference 1SCC340168F0201. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC340168F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SCC340168F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC340168F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SCC340168F0201.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SCC340168F0201.dwg (revision A) to insert the supplied editable drawing into your layout. Use 1SCC340168F0201.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB OTP\_80FP: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-otp-80fp-c1ec9c8f01/ebf4b1ede3587e392004?asset=ebf4b1ede3587e392004160ede544d890be497fe730a560d24b68b8e0f4f00de)
+![ABB OTP\_80FP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8f/8fe992c2e30aa8084acbb0d5318f94fef8b61469efb312c0805ac961ae183ad9.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-otp-80fp-c1ec9c8f01). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SCC340168F0201.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 1SCC340168F0201.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

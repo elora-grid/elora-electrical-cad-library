@@ -30,41 +30,44 @@ The supplied configuration is “XT5X HVA8 3D drawing 4P CB+PB 100”. Keep thos
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK108471A5521 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5521&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5521&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the XT5X HVA8 3D drawing 4P CB+PB 100 reference
+## What the equipment does
 
-ABB XT5X HVA8 3D drawing 4P CB+PB 100: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 9AKK108471A5521.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 9AKK108471A5521\_en\_A\_XT5X\_HVA8\_3D\_drawing\_4P\_CB\_PB\_100.stp revision A for the supplied solid assembly in your 3D layout. Match the XT5X HVA8 3D drawing 4P CB+PB 100 configuration named by ABB.
+Use 9AKK108471A5521\_en\_A\_XT5X\_HVA8\_3D\_drawing\_4P\_CB\_PB\_100.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 9AKK108471A5521\_en\_A\_XT5X\_HVA8\_3D\_drawing\_4P\_CB\_PB\_100.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK108471A5521\_en\_A\_XT5X\_HVA8\_3D\_drawing\_4P\_CB\_PB\_100.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “XT5X HVA8 3D drawing 4P CB+PB 100”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT5X HVA8 3D drawing 4P CB+PB 100 reference for?
+- Match ABB XT5X HVA8 3D drawing 4P CB+PB 100 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK108471A5521\_en\_A\_XT5X\_HVA8\_3D\_drawing\_4P\_CB\_PB\_100.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “XT5X HVA8 3D drawing 4P CB+PB 100”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XT5X HVA8 3D drawing 4P CB+PB 100?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB XT5X HVA8 3D drawing 4P CB+PB 100: 9AKK108471A5521\_en\_A\_XT5X\_HVA8\_3D\_drawing\_4P\_CB\_PB\_100.stp (STEP).
 
-ABB reference 9AKK108471A5521. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5521&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5521&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A5521&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK108471A5521\_en\_A\_XT5X\_HVA8\_3D\_drawing\_4P\_CB\_PB\_100.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK108471A5521\_en\_A\_XT5X\_HVA8\_3D\_drawing\_4P\_CB\_PB\_100.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB XT5X HVA8 3D drawing 4P CB+PB 100: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt5x-hva8-3d-drawing-4p-cb-pb-100-7d1fd11b40/9fdf91cb63632ce6ce80?asset=9fdf91cb63632ce6ce80d05fc56d9b05fbfc852ddaaa0dde263177624a6e473b&view=thumb&v=0f16a7bbb0675dd3)
+![ABB XT5X HVA8 3D drawing 4P CB+PB 100: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7a/7a2ebcca7a804b57998b7942e5ad159d68ea9a71816da7d56ffbb5a3223c4b57.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt5x-hva8-3d-drawing-4p-cb-pb-100-7d1fd11b40). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-xt5x-hva8-3d-drawing-4p-cb-pb-100-7d1fd11b40)
 
 - 9AKK108471A5521\_en\_A\_XT5X\_HVA8\_3D\_drawing\_4P\_CB\_PB\_100.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

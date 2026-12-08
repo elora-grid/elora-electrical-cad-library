@@ -32,7 +32,7 @@ DS202CR 2D CAD Drawing
 - Available previews: 2 drawing previews
 - Recorded revisions: A, C
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,18 +48,18 @@ A residual-current device compares the current leaving a circuit with the curren
 
 Use 9AKK108467A0592.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use 9AKK108467A0592.dwg (revision A) to insert the supplied editable drawing into your layout. Use 9AKK108467A0585.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use 9AKK108467A0592.dwg (revision A) to insert the supplied editable drawing into your layout. Use 9AKK108467A0592.dxf (revision A) to insert the supplied editable drawing into your layout. Use 9AKK108467A0585.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
 - Match the recorded manufacturer configuration: DS202CR 2D CAD Drawing
 - Named pole configuration: 2P
-- The source was checked on 2026-11-11; recorded file revisions: 9AKK108467A0592.dwg — A; 9AKK108467A0585.pdf — C. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 9AKK108467A0592.dwg — A; 9AKK108467A0592.dxf — A; 9AKK108467A0585.pdf — C. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for DS202CR RCBO 2P?
 
-2 inspected originals for ABB DS202CR RCBO 2P: 9AKK108467A0592.dwg (DWG); 9AKK108467A0585.pdf (PDF). The manufacturer describes this configuration as DS202CR 2D CAD Drawing.
+3 inspected originals for ABB DS202CR RCBO 2P: 9AKK108467A0592.dwg (DWG); 9AKK108467A0592.dxf (DXF); 9AKK108467A0585.pdf (PDF). The manufacturer describes this configuration as DS202CR 2D CAD Drawing.
 
 ### Where did these ABB files come from?
 
@@ -69,11 +69,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 9AKK108467A0592.dwg (revision A) to insert the supplied editable drawing into your layout. Use 9AKK108467A0585.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use 9AKK108467A0592.dwg (revision A) to insert the supplied editable drawing into your layout. Use 9AKK108467A0592.dxf (revision A) to insert the supplied editable drawing into your layout. Use 9AKK108467A0585.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![ABB DS202CR RCBO 2P: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-ds202cr-rcbo-2p-37ba976abd/abb-2928c8b8eda34eb3fe3a?asset=8c6198df62f1f892d04d2f30606af326449b569021faae76546513df73ac6139)
+![ABB DS202CR RCBO 2P: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c0/c0bcd39fa59183741621233a8db4e0740dd8f284a31bed78e6c14cbfd765862a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ds202cr-rcbo-2p-37ba976abd). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 - 9AKK108467A0592.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 9AKK108467A0592.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - 9AKK108467A0585.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

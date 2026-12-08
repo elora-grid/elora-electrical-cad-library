@@ -36,7 +36,7 @@ The supplied configuration is “XT2 4p FIXED FCCuAl LOW”. Keep those frame, m
 - Available previews: 3 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -51,40 +51,37 @@ The supplied configuration is “XT2 4p FIXED FCCuAl LOW”. Keep those frame, m
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0365&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001295R0365\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_FCCuAl\_INF.stp: 109 × 40 × 13 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0365&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the XT2 4p FIXED FCCuAl LOW reference
+## What the equipment does
 
-ABB XT2 4p FIXED FCCuAl LOW: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001295R0285.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001295R0285\_1PA\_001\_00\_XT2\_4P\_FIXED\_FCCuAl\_INF.stp revision A for the supplied solid assembly in your 3D layout. Match the XT2 4p FIXED FCCuAl LOW configuration named by ABB.
+Use 1SDH001295R0285\_1PA\_001\_00\_XT2\_4P\_FIXED\_FCCuAl\_INF.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001295R0285\_1PA\_001\_00\_XT2\_4P\_FIXED\_FCCuAl\_INF.stp revision A for the supplied solid assembly in your 3D layout. Use 1SDH001295R0323\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_FCCuAl\_INF.stp revision A for the supplied solid assembly in your 3D layout. Match the XT2 4p PLUG-IN FCCuAl LOW configuration named by ABB. Use 1SDH001295R0365\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_FCCuAl\_INF.stp revision A for the supplied solid assembly in your 3D layout. Match the XT2 4p WITHDRAWABLE FCCuAl LOW configuration named by ABB.
+Use 1SDH001295R0285\_1PA\_001\_00\_XT2\_4P\_FIXED\_FCCuAl\_INF.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0285\_1PA\_001\_00\_XT2\_4P\_FIXED\_FCCuAl\_INF.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001295R0323\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_FCCuAl\_INF.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0323\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_FCCuAl\_INF.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001295R0365\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_FCCuAl\_INF.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0365\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_FCCuAl\_INF.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “XT2 4p FIXED FCCuAl LOW”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001295R0285\_1PA\_001\_00\_XT2\_4P\_FIXED\_FCCuAl\_INF.stp has approximate model bounds of 109 × 40 × 13 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “XT2 4p PLUG-IN FCCuAl LOW”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 1SDH001295R0323\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_FCCuAl\_INF.stp has approximate model bounds of 109 × 40 × 13 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “XT2 4p WITHDRAWABLE FCCuAl LOW”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 1SDH001295R0365\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_FCCuAl\_INF.stp has approximate model bounds of 109 × 40 × 13 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- This page groups 3 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT2 4p FIXED FCCuAl LOW reference for?
+- Match ABB XT2 4p FIXED FCCuAl LOW and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001295R0285\_1PA\_001\_00\_XT2\_4P\_FIXED\_FCCuAl\_INF.stp — A; 1SDH001295R0285\_1PA\_001\_00\_XT2\_4P\_FIXED\_FCCuAl\_INF.dxf — A; 1SDH001295R0323\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_FCCuAl\_INF.stp — A; 1SDH001295R0323\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_FCCuAl\_INF.dxf — A; 1SDH001295R0365\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_FCCuAl\_INF.stp — A; 1SDH001295R0365\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_FCCuAl\_INF.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “XT2 4p FIXED FCCuAl LOW”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XT2 4p FIXED FCCuAl LOW?
 
-### Which manufacturer reference identifies this drawing?
+6 inspected originals for ABB XT2 4p FIXED FCCuAl LOW: 1SDH001295R0285\_1PA\_001\_00\_XT2\_4P\_FIXED\_FCCuAl\_INF.stp (STEP); 1SDH001295R0285\_1PA\_001\_00\_XT2\_4P\_FIXED\_FCCuAl\_INF.dxf (DXF); 1SDH001295R0323\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_FCCuAl\_INF.stp (STEP); 1SDH001295R0323\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_FCCuAl\_INF.dxf (DXF); 1SDH001295R0365\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_FCCuAl\_INF.stp (STEP); 1SDH001295R0365\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_FCCuAl\_INF.dxf (DXF).
 
-ABB reference 1SDH001295R0285. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0285&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0285&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0285&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001295R0285\_1PA\_001\_00\_XT2\_4P\_FIXED\_FCCuAl\_INF.stp revision A for the supplied solid assembly in your 3D layout. Use 1SDH001295R0323\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_FCCuAl\_INF.stp revision A for the supplied solid assembly in your 3D layout. Match the XT2 4p PLUG-IN FCCuAl LOW configuration named by ABB. Use 1SDH001295R0365\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_FCCuAl\_INF.stp revision A for the supplied solid assembly in your 3D layout. Match the XT2 4p WITHDRAWABLE FCCuAl LOW configuration named by ABB.
+Use 1SDH001295R0285\_1PA\_001\_00\_XT2\_4P\_FIXED\_FCCuAl\_INF.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0285\_1PA\_001\_00\_XT2\_4P\_FIXED\_FCCuAl\_INF.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001295R0323\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_FCCuAl\_INF.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0323\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_FCCuAl\_INF.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001295R0365\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_FCCuAl\_INF.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0365\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_FCCuAl\_INF.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT2 4p FIXED FCCuAl LOW: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt2-4p-fixed-fccual-low-3de4ea48d7/97d2728763e3829a1c09?asset=97d2728763e3829a1c094745e9872252937d8d9a738d6e3848ce467117ba7fe3&view=thumb&v=f92dc0bbe178b348)
+![ABB XT2 4p FIXED FCCuAl LOW: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3b/3b391748c8b04f0b80f21334bd0f340a2e84ea8913fba358d14b080b3e90df3e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt2-4p-fixed-fccual-low-3de4ea48d7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -106,7 +103,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SDH001295R0323\_1PA\_001\_00\_XT2\_4P\_PLUG\_IN\_FCCuAl\_INF.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - 1SDH001295R0365\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_FCCuAl\_INF.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001295R0365\_1PA\_001\_00\_XT2\_4P\_WITHDRAWABLE\_FCCuAl\_INF.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,40 +30,44 @@ Manufacturer reference UD/2101979 identifies this communications-equipment refer
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: UD/2101979 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2101979&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2101979&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the User drawing - 2101979 - XRC Comm 2 (2100355 BD) to MDS Transnet 900 Radio (RS485) reference
+## What the equipment does
 
-ABB User drawing - 2101979 - XRC Comm 2 (2100355 BD) to MDS Transnet 900 Radio (RS485): communications-equipment reference for network-panel arrangement. Manufacturer reference UD/2101979.
+Communication equipment carries measurements, status and commands between devices. The devices must support the same connection and communication method.
 
-Use UD/2101979.pdf revision B to read the original manufacturer sheet and its annotations.
+Use UD/2101979.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use UD/2101979.pdf revision B to read the original manufacturer sheet and its annotations.
+Use UD/2101979.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the enclosure, mounting option and connector side. Device dimensions do not describe the project network topology or cable bending allowance.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the User drawing - 2101979 - XRC Comm 2 (2100355 BD) to MDS Transnet 900 Radio (RS485) reference for?
+- Match ABB User drawing - 2101979 - XRC Comm 2 (2100355 BD) to MDS Transnet 900 Radio (RS485) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: UD/2101979.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this communications-equipment reference for network-panel arrangement. Check the enclosure, mounting option and connector side. Device dimensions do not describe the project network topology or cable bending allowance.
+### Which original files are supplied for User drawing - 2101979 - XRC Comm 2 (2100355 BD) to MDS Transnet 900 Radio (RS485)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB User drawing - 2101979 - XRC Comm 2 (2100355 BD) to MDS Transnet 900 Radio (RS485): UD/2101979.pdf (PDF).
 
-ABB reference UD/2101979. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2101979&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2101979&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2101979&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use UD/2101979.pdf revision B to read the original manufacturer sheet and its annotations.
+Use UD/2101979.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB User drawing - 2101979 - XRC Comm 2 (2100355 BD) to MDS Transnet 900 Radio (RS485): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-user-drawing-2101979-xrc-comm-2-2100355-bd-to-mds-transnet-900-radio-rs485-bd5c9839cf/467e5510541f1fafdd89?asset=ecd63e2c57f2db137300110e7d74f68097089c9d9fdfffb46e37570da1b72abf)
+![ABB User drawing - 2101979 - XRC Comm 2 (2100355 BD) to MDS Transnet 900 Radio (RS485): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/da/da43ab9120bb01cba4ed23b1a325a1cb39cd1449640ac19318de2b90219d9d7a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2101979-xrc-comm-2-2100355-bd-to-mds-transnet-900-radio-rs485-bd5c9839cf). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-user-drawing-2101979-xrc-comm-2-2100355-bd-to-mds-transnet-900-radio-rs485-bd5c9839cf)
 
 - UD/2101979.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

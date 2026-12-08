@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use eaton-accessory-mcad-3d-models-m22-es-ms.stp to place the original solid geo
 
 ## Preview
 
-![Eaton M22-ES-MS2 — Key, MS2, for M22: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-111764/native-c239b9e54eab6edf732922be-dwg?asset=c239b9e54eab6edf732922be4bde86d11475272517fae05db7e25d5839c26510)
+![Eaton M22-ES-MS2 — Key, MS2, for M22: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c1/c1c4a7a6a61cad35e662ffe7886e902a9da293c489bbe09ea12972b7f0c27a6e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-111764). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-accessory-mcad-3d-models-m22-es-ms.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-accessory-mcad-drawings-schluessel-ms.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

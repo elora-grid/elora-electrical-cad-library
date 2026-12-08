@@ -32,7 +32,7 @@ stp-file, OSP160GN, OSP160GB, 1SCA114770R1001, 1SCA114769R1001, FOURTH POLE
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use 9AKK108470A1228.stp (revision B) to place the original solid geometry in you
 
 ## Preview
 
-![ABB OSP160GN, OSP160GB: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-osp160gn-osp160gb-983edb20c9/abb-e8dea3ead8f3b1fc9176?asset=ae5e02398a12215b0866e92844797034d6ad6bbdb7a80674a158ae0c36866afe&view=thumb&v=536c6ed61b966c86)
+![ABB OSP160GN, OSP160GB: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bf/bfd6be79fabe4f42953c4f4c662bcdfcea0e1510fb4404e851ac61dc037bc8cc.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-osp160gn-osp160gb-983edb20c9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-osp160gn-osp160gb-983edb20c9)
 
 - 9AKK108470A1228.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

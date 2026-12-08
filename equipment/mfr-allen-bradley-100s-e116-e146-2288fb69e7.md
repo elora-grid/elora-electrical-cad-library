@@ -31,7 +31,7 @@ Use the manufacturer configuration named 100S E116 E146.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Allen-Bradley-100S-E116-E146-STEP-3D-CAD-Block.zip is the original NHP Electrica
 
 ## Preview
 
-![Allen-Bradley 100S E116 E146: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-100s-e116-e146-2288fb69e7/nhp-208937?asset=b7e1bb76a64e8e46cb33bd32b3ea3c94081437f75c6a48356c2bdb12922663f4&view=thumb&v=fb40ebb805c07b12)
+![Allen-Bradley 100S E116 E146: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/63/6323ebe57183fd6e5e8c9650c7507de836848cd360b8b84edc7f29e5b9344e98.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-100s-e116-e146-2288fb69e7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-100s-e116-e146-2288fb69e7)
 
 - Allen-Bradley-100S-E116-E146-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

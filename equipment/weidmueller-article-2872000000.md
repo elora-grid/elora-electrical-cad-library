@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+Use 2872000000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2872000000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 2872000000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2872000000.stp. 2872000000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2872000000\_back.DXF, 2872000000\_bottom.DXF, 2872000000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to AL3C 4 DBL — Feed-through terminal block / Feed-through terminal block, PUSH IN, 4 mm², 1000 V, 32 A, Number of connections: 3 before placing it. 2872000000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2872000000\_back.DWG, 2872000000\_bottom.DWG, 2872000000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to AL3C 4 DBL — Feed-through terminal block / Feed-through terminal block, PUSH IN, 4 mm², 1000 V, 32 A, Number of connections: 3 before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2872000000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for AL3C 4 DBL — Feed-through terminal block / Feed-through terminal block, PUSH IN, 4 mm², 1000 V, 32 A, Number of connections: 3?
+
+3 inspected originals for Weidmüller AL3C 4 DBL — Feed-through terminal block / Feed-through terminal block, PUSH IN, 4 mm², 1000 V, 32 A, Number of connections: 3: 2872000000.stp (STEP); 2872000000\_DXF.zip (ZIP); 2872000000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/al3c-4-dbl/p/2872000000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/al3c-4-dbl/p/2872000000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2872000000. The files above belong to Weidmüller's AL3C 4 DBL — Feed-through terminal block / Feed-through terminal block, PUSH IN, 4 mm², 1000 V, 32 A, Number of connections: 3 resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 2872000000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2872000000.stp. 2872000000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2872000000\_back.DXF, 2872000000\_bottom.DXF, 2872000000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to AL3C 4 DBL — Feed-through terminal block / Feed-through terminal block, PUSH IN, 4 mm², 1000 V, 32 A, Number of connections: 3 before placing it. 2872000000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2872000000\_back.DWG, 2872000000\_bottom.DWG, 2872000000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to AL3C 4 DBL — Feed-through terminal block / Feed-through terminal block, PUSH IN, 4 mm², 1000 V, 32 A, Number of connections: 3 before placing it.
 
 ## Preview
 
-![Weidmüller AL3C 4 DBL — Feed-through terminal block / Feed-through terminal block, PUSH IN, 4 mm², 1000 V, 32 A, Number of connections: 3: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2872000000/native-5da6914c370c2016303e92cb-zip?asset=f9efe42357fbeb735851103e5ced640e3352f2990513557c9649ec603454daa2)
+![Weidmüller AL3C 4 DBL — Feed-through terminal block / Feed-through terminal block, PUSH IN, 4 mm², 1000 V, 32 A, Number of connections: 3: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ae/ae833c15f91ef43d3d1453b59e8797e0d29fad9f4fd31647e8c32c057adb084b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2872000000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2872000000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2872000000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2872000000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

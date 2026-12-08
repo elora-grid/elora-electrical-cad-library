@@ -34,7 +34,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -51,23 +51,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A transformer transfers electrical energy between coils of wire, commonly to change an AC supply from one voltage to another.
 
-In a microgrid substation, a transformer can connect a lower-voltage generator or inverter system to a higher-voltage distribution network.
+Use SK3A1000KB3S engineering drawing to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use SK3A1000KB3S engineering drawing to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Hammond Power Solutions SK3A1000KB3S and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SK3A1000KB3S — HPS Sentinel K?
+
+1 inspected original for Hammond Power Solutions SK3A1000KB3S — HPS Sentinel K: SK3A1000KB3S engineering drawing (PDF).
+
+### Where did these Hammond Power Solutions files come from?
+
+Hammond Power Solutions supplied the original files through https://americas.hammondpowersolutions.com/en/products/low-voltage-distribution/k-factor-rated-transformer. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Hammond Power Solutions official source](https://americas.hammondpowersolutions.com/en/products/low-voltage-distribution/k-factor-rated-transformer)
 
 ## Choosing a file
 
-Start with SK3A1000KB3S. The files above belong to Hammond Power Solutions's SK3A1000KB3S — HPS Sentinel K resource; match any model or option suffix in the filename to your selected unit.
-Available here: PDF. The original filename is SK3A1000KB3S engineering drawing.
+Use SK3A1000KB3S engineering drawing to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![Hammond Power Solutions SK3A1000KB3S — HPS Sentinel K: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/hammond-power-solutions-article-sk3a1000kb3s/native-a87e681b0b1b7028f5d73d9b-pdf?asset=a87e681b0b1b7028f5d73d9b71ee02bb43e23e4bb5b7774819b91cce368b1157-0eb236e50de35c59)
+![Hammond Power Solutions SK3A1000KB3S — HPS Sentinel K: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/45/45d41d374df6a38cc05c543907e7ad10fcdabc99f657e1c3b954b56e5a0d2b3f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-sk3a1000kb3s). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/hammond-power-solutions-article-sk3a1000kb3s)
 
 - SK3A1000KB3S engineering drawing: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

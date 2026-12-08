@@ -31,7 +31,7 @@ Use the manufacturer configuration named PUSH BUTTON OPERATOR 30MM T-KX.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use 9001kxrg137\_2D-front.DXF (revision 1.0) to insert the supplied editable dra
 
 ## Preview
 
-![Schneider Electric PUSH BUTTON OPERATOR 30MM T-KX: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-push-button-operator-30mm-t-kx-17b0f53742/se-ce11542f55b3e21cfa03?asset=500fcc4faf14e9ffa896e86a29ac74038b5eceac16f975c7d4171d71e3eb0623&view=thumb&v=6db4eeddeb2d7f90)
+![Schneider Electric PUSH BUTTON OPERATOR 30MM T-KX: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6c/6c1afcf920bf823dcc0f477cc28d2e3ff87cf623ed608b9dbd05b3d3ab785314.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-push-button-operator-30mm-t-kx-17b0f53742). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 9001kxrg137\_2D-front.DXF: public (public\_original); delivered format DXF, contained formats DXF.
 - 9001kxrg137\_3DCAD.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

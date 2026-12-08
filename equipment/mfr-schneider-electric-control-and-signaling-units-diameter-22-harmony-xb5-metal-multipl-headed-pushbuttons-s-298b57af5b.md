@@ -32,7 +32,7 @@ Use the manufacturer configuration named Control and signaling units diameter 22
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use MCADID0002714\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Control and signaling units diameter 22 - Harmony XB5 metal, multipl-headed pushbuttons, spring return, Double-headed pushbuttons: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-control-and-signaling-units-diameter-22-harmony-xb5-metal-multipl-headed-pushbuttons-s-298b57af5b/se-1e80c39017d4f83b96d6?asset=b714c40570d89f3e340f2c4838a8edbd5c79a533c185fd25fd8707bde70ec1b0&view=thumb&v=72dff84d205dfd57)
+![Schneider Electric Control and signaling units diameter 22 - Harmony XB5 metal, multipl-headed pushbuttons, spring return, Double-headed pushbuttons: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/19/19f814c0701fc990fb063f687fa56b4073c419ffe05732aa1e731a1187a4a7f9.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-control-and-signaling-units-diameter-22-harmony-xb5-metal-multipl-headed-pushbuttons-s-298b57af5b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002714\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0002714\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

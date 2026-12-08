@@ -33,7 +33,7 @@ Use the manufacturer configuration named ComPacT BREAKER NSX630HB2 AC 3P 2.3.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -77,7 +77,7 @@ Use MCADPP0000079\_2D-front.dxf.dxf (revision 1.0) to insert the supplied editab
 
 ## Preview
 
-![Schneider Electric ComPacT BREAKER NSX630HB2 AC 3P 2.3: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-compact-breaker-nsx630hb2-ac-3p-2-3-ff928a5bf2/se-901ac3b5a583d0740a56?asset=cad12a86fd69e330c9ee6cd0745bf337d8bc37402629007ef2a7aea5f85c752d&view=thumb&v=e5ac513bbd41e4d4)
+![Schneider Electric ComPacT BREAKER NSX630HB2 AC 3P 2.3: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/44/44b2d4840a614904ad2611c42ad08b762c49499f3801a681b202a06c64ce3a42.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-compact-breaker-nsx630hb2-ac-3p-2-3-ff928a5bf2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPP0000079\_2D-front.dxf.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - MCADPP0000079\_3D-simplified.stp.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

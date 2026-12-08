@@ -31,7 +31,7 @@ Use the manufacturer configuration named main busbar kit for 2 LH/regen power mo
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use mcadid0005908\_3d-simplified\_2D-front.dxf (revision 1.0) to insert the supp
 
 ## Preview
 
-![Schneider Electric main busbar kit for 2 LH/regen power module in cabinet - Altivar Process Modular: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-main-busbar-kit-for-2-lh-regen-power-module-in-cabinet-altivar-process-modular-51babc969c/se-a1895ae33ed8531d3dc2?asset=63aefdff8ac0fefad5d0b2794b9a186548dd2d95f8d4534df4d60682344c33f6&view=thumb&v=e849982c1eff59b4)
+![Schneider Electric main busbar kit for 2 LH/regen power module in cabinet - Altivar Process Modular: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/67/67b933d110911dcdf9cad05d01a9ec35ac95d3475e03abbc3117631460a2fffb.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-main-busbar-kit-for-2-lh-regen-power-module-in-cabinet-altivar-process-modular-51babc969c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - mcadid0005908\_3d-simplified\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0005908\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

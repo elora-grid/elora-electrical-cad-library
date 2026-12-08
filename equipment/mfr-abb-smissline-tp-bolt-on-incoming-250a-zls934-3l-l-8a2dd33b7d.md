@@ -29,7 +29,7 @@ Use the manufacturer configuration named SMISSLINE TP Bolt on Incoming 250A ZLS9
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use SMISSLINE TP\_ZLSP934-3L\_2D.dxf (revision A) to insert the supplied editabl
 
 ## Preview
 
-![ABB SMISSLINE TP Bolt on Incoming 250A ZLS934-3L-L: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-smissline-tp-bolt-on-incoming-250a-zls934-3l-l-8a2dd33b7d/abb-cbd04e7996a96bb73f76?asset=200358ce59a54652dd9aa4c284b58a29f78b94fd39a19565af44851196f65545)
+![ABB SMISSLINE TP Bolt on Incoming 250A ZLS934-3L-L: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/36/36b2c14eaa4ed01b5077bd17f51d8241e0a028c3bd28f91722e180a237257d2f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-smissline-tp-bolt-on-incoming-250a-zls934-3l-l-8a2dd33b7d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-smissline-tp-bolt-on-incoming-250a-zls934-3l-l-8a2dd33b7d)
 
 - SMISSLINE TP\_ZLSP934-3L\_2D.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

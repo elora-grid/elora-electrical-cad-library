@@ -30,7 +30,7 @@ Original STEP 3D geometry for OX\_500-800E\_3O2\_T\_; ABB document OX\_500-800E\
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for OX\_500-800E\_3O2\_T\_; ABB document OX\_500-800E\
 
 A transfer arrangement changes which supply feeds a load. Its controls and interlocks determine how the change between sources is made.
 
-When coordinating OX\_500-800E\_3O2\_T\_ in microgrids, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 512.0 × 312.5 × 210.0 mm along its own X, Y and Z axes.
+Use OX\_500\_800E\_3O2\_T\_LIGHT.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OX\_500\_800E\_3O2\_T\_LIGHT.stp for OX\_500-800E\_3O2\_T\_. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document OX\_500-800E\_3O2\_T\_.STP revision A when checking a replacement.
+Use OX\_500\_800E\_3O2\_T\_LIGHT.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “OX\_500-800E\_3O2\_T\_”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document OX\_500-800E\_3O2\_T\_.STP, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 512.0 × 312.5 × 210.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB OX\_500-800E\_3O2\_T\_ and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: OX\_500\_800E\_3O2\_T\_LIGHT.stp — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies OX\_500-800E\_3O2\_T\_?
+### Which original files are supplied for OX\_500-800E\_3O2\_T\_?
 
-The acquired file is OX\_500\_800E\_3O2\_T\_LIGHT.stp, document OX\_500-800E\_3O2\_T\_.STP, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB OX\_500-800E\_3O2\_T\_: OX\_500\_800E\_3O2\_T\_LIGHT.stp (STEP).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 512.0 × 312.5 × 210.0 mm along its own X, Y and Z axes. Use the installation requirements for OX\_500-800E\_3O2\_T\_ and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OX\_500-800E\_3O2\_T\_.STP&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OX_500-800E_3O2_T_.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OX\_500\_800E\_3O2\_T\_LIGHT.stp for OX\_500-800E\_3O2\_T\_. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document OX\_500-800E\_3O2\_T\_.STP revision A when checking a replacement.
+Use OX\_500\_800E\_3O2\_T\_LIGHT.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OX\_500-800E\_3O2\_T\_: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ox-500-800e-3o2-t-cbcc14b9/original?asset=be8c12c4998a2e7fcd2122a3341142181579221b3ecd0b384b47e4e7f964d4a2&view=thumb&v=da6c1e0b4451ea42)
+![ABB OX\_500-800E\_3O2\_T\_: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/51/51fd7126026325607ec3bb9b3bb17d9d0964ff708a821fbcac5d47467c9b9eba.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ox-500-800e-3o2-t-cbcc14b9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ox-500-800e-3o2-t-cbcc14b9)
 
 - OX\_500\_800E\_3O2\_T\_LIGHT.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Use the manufacturer configuration named ACS180 04S R0 1ph.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB ACS180 04S R0 1ph: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-acs180-04s-r0-1ph-0756efd267/abb-072f8555a69bbb864944?asset=ddea5d6c06be7e8d229204736fc3d761bc8e486a1163fac7e26875ddd944ea62&view=thumb&v=e94d8c8df22420c9)
+![ABB ACS180 04S R0 1ph: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c3/c3e90043413777282afa21ab23c1b721e5036ae5a6ea03db791156afc33e80f0.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-acs180-04s-r0-1ph-0756efd267). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-acs180-04s-r0-1ph-0756efd267)
 
 - 3AXD10001320931.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

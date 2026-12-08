@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_APST\_011B.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![LOVATO Electric 8LM2TBL7133 — Metal double touch actuator, white pilot light, spring return, both flush buttons, green/red, symbol START-STOP: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-40c1bb52f66fa15da10b55be/native-fb05f1ec747611ad69f9268f-dxf?asset=fb05f1ec747611ad69f9268f29e629c32e396f1c76461e4e9a207d735ebdfc70)
+![LOVATO Electric 8LM2TBL7133 — Metal double touch actuator, white pilot light, spring return, both flush buttons, green/red, symbol START-STOP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/43/430824fd2f973d48e1bf275bc1461a5436f7983dbd602bf5b09def41b48ef0b3.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-40c1bb52f66fa15da10b55be). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/lovato-order-40c1bb52f66fa15da10b55be)
 
 - 2D\_APST\_011B.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

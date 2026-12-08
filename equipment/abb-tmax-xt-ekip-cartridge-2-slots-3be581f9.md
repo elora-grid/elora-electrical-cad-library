@@ -30,7 +30,7 @@ Original STEP 3D geometry for Tmax XT Ekip Cartridge 2 slots; ABB document 1SDH0
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for Tmax XT Ekip Cartridge 2 slots; ABB document 1SDH0
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-When coordinating Tmax XT Ekip Cartridge 2 slots in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 63.0 × 100.6 × 64.5 mm along its own X, Y and Z axes.
+Use 1SDH002065A1558\_Tmax\_XT\_Ekip\_Cartridge\_2\_slots.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH002065A1558\_Tmax\_XT\_Ekip\_Cartridge\_2\_slots.stp for Tmax XT Ekip Cartridge 2 slots. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH002065A1558 revision A when checking a replacement.
+Use 1SDH002065A1558\_Tmax\_XT\_Ekip\_Cartridge\_2\_slots.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1558\_Tmax\_XT\_Ekip\_Cartridge\_2\_slots.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “Tmax XT Ekip Cartridge 2 slots”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH002065A1558, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 63.0 × 100.6 × 64.5 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB Tmax XT Ekip Cartridge 2 slots and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH002065A1558\_Tmax\_XT\_Ekip\_Cartridge\_2\_slots.stp — A; 1SDH002065A1558\_Tmax\_XT\_Ekip\_Cartridge\_2\_slots.dxf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies Tmax XT Ekip Cartridge 2 slots?
+### Which original files are supplied for Tmax XT Ekip Cartridge 2 slots?
 
-The acquired file is 1SDH002065A1558\_Tmax\_XT\_Ekip\_Cartridge\_2\_slots.stp, document 1SDH002065A1558, revision A. The manufacturer source and pinned original link appear below.
+2 inspected originals for ABB Tmax XT Ekip Cartridge 2 slots: 1SDH002065A1558\_Tmax\_XT\_Ekip\_Cartridge\_2\_slots.stp (STEP); 1SDH002065A1558\_Tmax\_XT\_Ekip\_Cartridge\_2\_slots.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 63.0 × 100.6 × 64.5 mm along its own X, Y and Z axes. Use the installation requirements for Tmax XT Ekip Cartridge 2 slots and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1558&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1558&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH002065A1558\_Tmax\_XT\_Ekip\_Cartridge\_2\_slots.stp for Tmax XT Ekip Cartridge 2 slots. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH002065A1558 revision A when checking a replacement.
+Use 1SDH002065A1558\_Tmax\_XT\_Ekip\_Cartridge\_2\_slots.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1558\_Tmax\_XT\_Ekip\_Cartridge\_2\_slots.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB Tmax XT Ekip Cartridge 2 slots: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-tmax-xt-ekip-cartridge-2-slots-3be581f9/original?asset=876e4ed08bd656ec7ac1f5bcdd8b2867e8055e13a707151be263afce93a40664&view=thumb&v=107ea3a873789a2b)
+![ABB Tmax XT Ekip Cartridge 2 slots: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/75/75064a81128d550bca1edfa6d486bae4cad63634a03a977256d54bf2e15ef3ad.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-tmax-xt-ekip-cartridge-2-slots-3be581f9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH002065A1558\_Tmax\_XT\_Ekip\_Cartridge\_2\_slots.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH002065A1558\_Tmax\_XT\_Ekip\_Cartridge\_2\_slots.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

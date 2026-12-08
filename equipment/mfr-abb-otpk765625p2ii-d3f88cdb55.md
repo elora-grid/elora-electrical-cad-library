@@ -33,7 +33,7 @@ OTPK765625P2II.stp, OS315BB3FCC3B, 1SCA022281R0380, OS400BB4FCC3B, 1SCA022302R66
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use OTPK765625P2II.STP.stp (revision A) to place the original solid geometry in 
 
 ## Preview
 
-![ABB OTPK765625P2II: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-otpk765625p2ii-d3f88cdb55/abb-ebd890067d02abb1b1a9?asset=6ef8cd925a18f92510248ca02ae109a3e3592d0a0723178a6d7b2d7d80b7e581&view=thumb&v=dbbdd62cd66cfec3)
+![ABB OTPK765625P2II: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1e/1e0828c8a5139fa13def9dee0e4afbd7b0183cab199e40e900a3734b3bd17ee2.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otpk765625p2ii-d3f88cdb55). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-otpk765625p2ii-d3f88cdb55)
 
 - OTPK765625P2II.STP.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

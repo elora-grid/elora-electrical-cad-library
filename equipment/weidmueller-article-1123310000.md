@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A relay socket supports a plug-in relay and provides fixed terminals for its wiring.
 
-In a substation alarm panel, it lets the selected relay be replaced while the panel wires stay on the socket.
+Use 1123310000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1123310000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 1123310000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1123310000.stp. 1123310000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1123310000\_back.DXF, 1123310000\_bottom.DXF, 1123310000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TRS 120VAC RC 1CO EMPTY — Relay socket / Relay socket, IP20, 120 V AC ±10 %, Rectifier, RC element, 1 CO contact , 10 A, Screw connection before placing it. 1123310000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1123310000\_back.DWG, 1123310000\_bottom.DWG, 1123310000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TRS 120VAC RC 1CO EMPTY — Relay socket / Relay socket, IP20, 120 V AC ±10 %, Rectifier, RC element, 1 CO contact , 10 A, Screw connection before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1123310000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for TRS 120VAC RC 1CO EMPTY — Relay socket / Relay socket, IP20, 120 V AC ±10 %, Rectifier, RC element, 1 CO contact , 10 A, Screw connection?
+
+3 inspected originals for Weidmüller TRS 120VAC RC 1CO EMPTY — Relay socket / Relay socket, IP20, 120 V AC ±10 %, Rectifier, RC element, 1 CO contact , 10 A, Screw connection: 1123310000.stp (STEP); 1123310000\_DXF.zip (ZIP); 1123310000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/trs-120vac-rc-1co-empty/p/1123310000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/trs-120vac-rc-1co-empty/p/1123310000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1123310000. The files above belong to Weidmüller's TRS 120VAC RC 1CO EMPTY — Relay socket / Relay socket, IP20, 120 V AC ±10 %, Rectifier, RC element, 1 CO contact , 10 A, Screw connection resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 1123310000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1123310000.stp. 1123310000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1123310000\_back.DXF, 1123310000\_bottom.DXF, 1123310000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TRS 120VAC RC 1CO EMPTY — Relay socket / Relay socket, IP20, 120 V AC ±10 %, Rectifier, RC element, 1 CO contact , 10 A, Screw connection before placing it. 1123310000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1123310000\_back.DWG, 1123310000\_bottom.DWG, 1123310000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TRS 120VAC RC 1CO EMPTY — Relay socket / Relay socket, IP20, 120 V AC ±10 %, Rectifier, RC element, 1 CO contact , 10 A, Screw connection before placing it.
 
 ## Preview
 
-![Weidmüller TRS 120VAC RC 1CO EMPTY — Relay socket / Relay socket, IP20, 120 V AC ±10 %, Rectifier, RC element, 1 CO contact , 10 A, Screw connection: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1123310000/native-99d202b6af6352b1cec8070d-zip?asset=95a65560ade641df778f625c4569fbc8ab437024145011b61b11f7fcb5ef9320)
+![Weidmüller TRS 120VAC RC 1CO EMPTY — Relay socket / Relay socket, IP20, 120 V AC ±10 %, Rectifier, RC element, 1 CO contact , 10 A, Screw connection: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ec/ec495366a339f03eeab94473cf91108e5615751c2cc2c80772345121dfdadbdd.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1123310000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1123310000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1123310000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1123310000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

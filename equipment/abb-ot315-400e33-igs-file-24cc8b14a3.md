@@ -31,41 +31,44 @@ The supplied configuration is “OT315-400E33”. Keep those frame, mounting and
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: OT315E33.IGS ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT315E33.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT315E33.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OT315-400E33 reference
+## What the equipment does
 
-ABB OT315-400E33: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OT315E33.IGS.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-OT315E33.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OT315E33.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-OT315E33.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OT315E33.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OT315-400E33”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OT315-400E33 reference for?
+- Match ABB OT315-400E33 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OT315E33.igs — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OT315-400E33”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OT315-400E33?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OT315-400E33: OT315E33.igs (IGS).
 
-ABB reference OT315E33.IGS. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OT315E33.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OT315E33.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OT315E33.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-OT315E33.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OT315E33.igs (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OT315-400E33: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ot315-400e33-igs-file-24cc8b14a3/9a6402938a3d17a27932?asset=9a6402938a3d17a27932063e3915cf57af699cfc2d787615fc63b77f41b0cb8b&view=thumb&v=be54a8a367ca6e90)
+![ABB OT315-400E33: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/73/73237885740b50264608a1cbd1e1a34140d7c55c9281959904e3642a473ab961.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ot315-400e33-igs-file-24cc8b14a3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ot315-400e33-igs-file-24cc8b14a3)
 
 - OT315E33.igs: public (public\_original); delivered format IGS, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named Key switch selector head, metal, black,
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use ZB4BG0F046\_2D-front.dxf (revision 1.0) to insert the supplied editable draw
 
 ## Preview
 
-![Schneider Electric Key switch selector head, metal, black, Ø22, key n°455, 3 positions, stay put, special key: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-key-switch-selector-head-metal-black-22-key-n-455-3-positions-stay-put-special-key-d4e9574625/se-88a5a5ed2c57a7dc6b55?asset=a7018682a5d7384700f709de07620347e94026ad853f75a5936c6c55573c4076&view=thumb&v=cc1610b3db06d0b8)
+![Schneider Electric Key switch selector head, metal, black, Ø22, key n°455, 3 positions, stay put, special key: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f8/f8dc1e8c5a87060bdac9752f4ea06a6da53958e6f5de7f81649eb38bab05a505.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-key-switch-selector-head-metal-black-22-key-n-455-3-positions-stay-put-special-key-d4e9574625). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - ZB4BG0F046\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - ZB4BG0F046.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

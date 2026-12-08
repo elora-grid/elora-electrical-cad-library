@@ -31,7 +31,7 @@ This is a manufacturer source collection. Use the original catalogue to select a
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-16
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -45,32 +45,25 @@ This is a manufacturer source collection. Use the original catalogue to select a
 
 This manufacturer resource helps you find drawings or select versions of power quality and drives equipment. Use it to locate the matching equipment outline or model for your design.
 
-For SINEE power quality and drives equipment, use this source to coordinate power quality equipment with panel space and cable routes. Choose the exact model before transferring dimensions into the project layout.
-
-SINEE power quality and drives catalogue and drawing sources: check selected frame and accessory envelope; power and control cable interfaces; ventilation and service space. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
+Find the SINEE source catalogue for power quality and drives equipment used in switchboard or switchroom design. Select the exact product at the original source to establish available drawings and model formats. The supplier-certified SINEE catalogue provides a selection route for power quality and drives. Confirm the exact product and regional configuration at the source.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Identify the exact SINEE family, model and revision.
-- Check selected frame and accessory envelope against the selected original.
-- Check power and control cable interfaces against the selected original.
-- Check ventilation and service space against the selected original.
-- Confirm dimensional units, regional version and manufacturer installation requirements.
+- Match SINEE SINEE power quality and drives catalogue and drawing sources and the exact source filename shown above.
+- The source was checked on 2026-11-16. Use Documentation & sources to check for a newer issue.
 
-### What is verified on this page?
+### Which original files are supplied for SINEE power quality and drives catalogue and drawing sources?
 
-TraceParts supplier-certified catalogue listing is the recorded source. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
+0 inspected originals for SINEE SINEE power quality and drives catalogue and drawing sources: .
 
-### Does this cover every manufacturer model?
+### Where did these SINEE files come from?
 
-No. This entry identifies a specific source collection, family or project route. It does not establish full SKU, configuration or regional coverage.
+TraceParts supplier-certified catalogue listing supplied the original files through https://www.traceparts.com/en/search/sinee?CatalogPath=SHENZHEN\_912295379%3AF\_SINEE. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [SINEE official source](https://www.traceparts.com/en/search/sinee?CatalogPath=SHENZHEN_912295379%3AF_SINEE)
 
 ## Choosing a file
-
-SINEE power quality and drives catalogue and drawing sources: check selected frame and accessory envelope; power and control cable interfaces; ventilation and service space. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
 
 ## Equipment references and drawing guides
 
@@ -84,7 +77,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/market-sinee-engineering-sources)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

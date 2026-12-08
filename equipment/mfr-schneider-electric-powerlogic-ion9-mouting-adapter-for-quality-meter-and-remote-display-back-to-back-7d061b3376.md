@@ -31,7 +31,7 @@ Use the manufacturer configuration named PowerLogic- ION9 mouting adapter for Qu
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADDE0000176\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric PowerLogic- ION9 mouting adapter for Quality Meter and Remote Display back to back: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-powerlogic-ion9-mouting-adapter-for-quality-meter-and-remote-display-back-to-back-7d061b3376/se-91cd940222295bb82414?asset=d3b5310001e712e51078dac117c69c2b00b110d053c48e7529596f6294f5da3b&view=thumb&v=2df86486c468d419)
+![Schneider Electric PowerLogic- ION9 mouting adapter for Quality Meter and Remote Display back to back: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/67/67294ce61b9e68a1d30de80114c9c721f9dbb81e50de655f842cf241f0ed908a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-powerlogic-ion9-mouting-adapter-for-quality-meter-and-remote-display-back-to-back-7d061b3376). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADDE0000176\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - MCADDE0000176\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

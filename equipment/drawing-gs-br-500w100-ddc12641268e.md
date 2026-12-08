@@ -27,32 +27,35 @@ Open GS-BR-500W100.DWG from the GS/DURApulse archive. Use the matching geometry 
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A braking resistor turns electrical energy returned by a slowing motor into heat when used with the selected drive's braking arrangement.
 
-A designer can use the outline to locate the resistor and then check the selected drive’s braking arrangement and the manufacturer’s installation requirements.
+gs\_durapulse.zip is the original AutomationDirect archive. Open GS-BR-500W100.DWG inside it to insert the supplied editable drawing into your layout.
 
-Open GS-BR-500W100.DWG from the GS/DURApulse archive. Use the matching geometry for fixing and layout. Its electrical and thermal selection must follow the exact resistor and drive documents; it is not interchangeable with the 300W400 model because the files share an archive.
+gs\_durapulse.zip is the original AutomationDirect archive. Open GS-BR-500W100.DWG inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match GS-BR-500W100 exactly.
-- Check the selected drive’s resistor requirements.
-- Coordinate heat-management and mounting instructions.
+- Match AutomationDirect GS-BR-500W100 and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### Is this simply another format of GS-BR-300W400?
+### Which original files are supplied for GS-BR-500W100 braking-resistor DWG?
 
-No. They are different component references with different electrical selection requirements. The two drawing pages identify different hardware, not duplicate file formats.
+1 inspected original for AutomationDirect GS-BR-500W100 braking-resistor DWG: gs\_durapulse.zip (ZIP).
+
+### Where did these AutomationDirect files come from?
+
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-Open GS-BR-500W100.DWG from the GS/DURApulse archive. Use the matching geometry for fixing and layout. Its electrical and thermal selection must follow the exact resistor and drive documents; it is not interchangeable with the 300W400 model because the files share an archive.
+gs\_durapulse.zip is the original AutomationDirect archive. Open GS-BR-500W100.DWG inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -73,7 +76,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-gs-br-500w100-ddc12641268e)
 
 - gs\_durapulse.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

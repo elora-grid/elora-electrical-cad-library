@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A mounting support attaches equipment to its base or surrounding structure and keeps it in the intended position.
 
-In a substation layout, a mounting-foot drawing helps coordinate the enclosure's fixing points with its support.
+Use 0687900000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 0687900000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 0687900000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 0687900000.stp. 0687900000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0687900000\_back.DWG, 0687900000\_bottom.DWG, 0687900000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to FM 4/TS35 — Mounting accessory (electrical cabinet) / Mounting foot on mounting rail, silver, Steel, bright finish, M 4, Width: 14 mm before placing it. 0687900000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0687900000\_back.DXF, 0687900000\_bottom.DXF, 0687900000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to FM 4/TS35 — Mounting accessory (electrical cabinet) / Mounting foot on mounting rail, silver, Steel, bright finish, M 4, Width: 14 mm before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 0687900000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for FM 4/TS35 — Mounting accessory (electrical cabinet) / Mounting foot on mounting rail, silver, Steel, bright finish, M 4, Width: 14 mm?
+
+3 inspected originals for Weidmüller FM 4/TS35 — Mounting accessory (electrical cabinet) / Mounting foot on mounting rail, silver, Steel, bright finish, M 4, Width: 14 mm: 0687900000.stp (STEP); 0687900000\_DWG.zip (ZIP); 0687900000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/fm-4ts35/p/0687900000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/fm-4ts35/p/0687900000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 0687900000. The files above belong to Weidmüller's FM 4/TS35 — Mounting accessory (electrical cabinet) / Mounting foot on mounting rail, silver, Steel, bright finish, M 4, Width: 14 mm resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 0687900000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 0687900000.stp. 0687900000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0687900000\_back.DWG, 0687900000\_bottom.DWG, 0687900000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to FM 4/TS35 — Mounting accessory (electrical cabinet) / Mounting foot on mounting rail, silver, Steel, bright finish, M 4, Width: 14 mm before placing it. 0687900000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0687900000\_back.DXF, 0687900000\_bottom.DXF, 0687900000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to FM 4/TS35 — Mounting accessory (electrical cabinet) / Mounting foot on mounting rail, silver, Steel, bright finish, M 4, Width: 14 mm before placing it.
 
 ## Preview
 
-![Weidmüller FM 4/TS35 — Mounting accessory (electrical cabinet) / Mounting foot on mounting rail, silver, Steel, bright finish, M 4, Width: 14 mm: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-0687900000/native-4611bdc8fcc0e0183895729c-zip?asset=251f8639a030f96797a4a940a0bfe73ff3c7e4b1bf21f5a64c29e43e4e238d51)
+![Weidmüller FM 4/TS35 — Mounting accessory (electrical cabinet) / Mounting foot on mounting rail, silver, Steel, bright finish, M 4, Width: 14 mm: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c2/c2cc0ab4b6f6580108905600d24bc16130001ac352518dbc222aec9a867b922e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0687900000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -78,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 - 0687900000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 0687900000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 0687900000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

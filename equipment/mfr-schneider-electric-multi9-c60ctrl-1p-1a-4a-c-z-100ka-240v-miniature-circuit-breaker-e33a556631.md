@@ -32,7 +32,7 @@ Use the manufacturer configuration named Multi9 C60CTRL 1P 1A-4A C-Z 100kA 240V 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use MCADFD0002471\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Multi9 C60CTRL 1P 1A-4A C-Z 100kA 240V Miniature Circuit Breaker: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-multi9-c60ctrl-1p-1a-4a-c-z-100ka-240v-miniature-circuit-breaker-e33a556631/se-635d65c42bc260f72153?asset=84cb3ad479dc2a70cecb3336c37a7f4c1e107b1013fbb05b071754acd462714b&view=thumb&v=700360c0f852f8f4)
+![Schneider Electric Multi9 C60CTRL 1P 1A-4A C-Z 100kA 240V Miniature Circuit Breaker: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e3/e3dc400c7cd9c482f69964603a1ae4ff949eb43da33dbaf3aac3c112702eb59b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-multi9-c60ctrl-1p-1a-4a-c-z-100ka-240v-miniature-circuit-breaker-e33a556631). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADFD0002471\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADFD0002471\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

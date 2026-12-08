@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2d\_LPZP1A8.dwg to insert the supplied editable drawing into your layout. Th
 
 ## Preview
 
-![LOVATO Electric LPZP1A8 — Empty enclosure without actuators, gray, 1 hole: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-78c8e6c47f1ca525747ce441/native-3bdfc1075db90364d2bdb96d-dxf?asset=3bdfc1075db90364d2bdb96d3c0fa984b46e42107dbe449893afe29d50c93b31)
+![LOVATO Electric LPZP1A8 — Empty enclosure without actuators, gray, 1 hole: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9d/9dd03fb0bd20f879c44b39f9b617c7f09bc459bb1b0574cdc31a47c631c63330.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-78c8e6c47f1ca525747ce441). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 2d\_LPZP1A8.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2D\_APST\_095.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

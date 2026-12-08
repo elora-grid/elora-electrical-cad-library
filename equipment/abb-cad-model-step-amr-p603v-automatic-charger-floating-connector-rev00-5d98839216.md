@@ -31,7 +31,7 @@ Manufacturer reference 3HKA00000288915 identifies this auxiliary-power reference
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,34 +39,37 @@ Manufacturer reference 3HKA00000288915 identifies this auxiliary-power reference
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3HKA00000288915&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 3HKA00000288915\_en\_A\_CAD\_Model\_\_STEP\_\_AMR\_P603V\_Automatic\_Charger\_Floating\_Connector\_\_rev00.stp: 494 × 225.5 × 602.2 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=3HKA00000288915&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the CAD Model, STEP, AMR P603V Automatic Charger Floating Connector, rev00 reference
+## What the equipment does
 
-ABB CAD Model, STEP, AMR P603V Automatic Charger Floating Connector, rev00: auxiliary-power reference for auxiliary supply or transfer-system arrangement. Manufacturer reference 3HKA00000288915.
+A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-Use 3HKA00000288915\_en\_A\_CAD\_Model\_\_STEP\_\_AMR\_P603V\_Automatic\_Charger\_Floating\_Connector\_\_rev00.stp revision A for the supplied solid assembly in your 3D layout. Match the CAD Model, STEP, AMR P603V Automatic Charger Floating Connector, rev00 configuration named by ABB.
+Use 3HKA00000288915\_en\_A\_CAD\_Model\_\_STEP\_\_AMR\_P603V\_Automatic\_Charger\_Floating\_Connector\_\_rev00.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 3HKA00000288915\_en\_A\_CAD\_Model\_\_STEP\_\_AMR\_P603V\_Automatic\_Charger\_Floating\_Connector\_\_rev00.stp revision A for the supplied solid assembly in your 3D layout.
+Use 3HKA00000288915\_en\_A\_CAD\_Model\_\_STEP\_\_AMR\_P603V\_Automatic\_Charger\_Floating\_Connector\_\_rev00.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- Distinguish the equipment outline from its electrical single-line or connection diagram. A one-line diagram does not provide cabinet dimensions, access space or cable bending clearances.
-- 3HKA00000288915\_en\_A\_CAD\_Model\_\_STEP\_\_AMR\_P603V\_Automatic\_Charger\_Floating\_Connector\_\_rev00.stp has approximate model bounds of 494 × 225.5 × 602.2 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the CAD Model, STEP, AMR P603V Automatic Charger Floating Connector, rev00 reference for?
+- Match ABB CAD Model, STEP, AMR P603V Automatic Charger Floating Connector, rev00 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 3HKA00000288915\_en\_A\_CAD\_Model\_\_STEP\_\_AMR\_P603V\_Automatic\_Charger\_Floating\_Connector\_\_rev00.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this auxiliary-power reference for auxiliary supply or transfer-system arrangement. Distinguish the equipment outline from its electrical single-line or connection diagram. A one-line diagram does not provide cabinet dimensions, access space or cable bending clearances.
+### Which original files are supplied for CAD Model, STEP, AMR P603V Automatic Charger Floating Connector, rev00?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB CAD Model, STEP, AMR P603V Automatic Charger Floating Connector, rev00: 3HKA00000288915\_en\_A\_CAD\_Model\_\_STEP\_\_AMR\_P603V\_Automatic\_Charger\_Floating\_Connector\_\_rev00.stp (STEP).
 
-ABB reference 3HKA00000288915. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=3HKA00000288915&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=3HKA00000288915&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=3HKA00000288915&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 3HKA00000288915\_en\_A\_CAD\_Model\_\_STEP\_\_AMR\_P603V\_Automatic\_Charger\_Floating\_Connector\_\_rev00.stp revision A for the supplied solid assembly in your 3D layout.
+Use 3HKA00000288915\_en\_A\_CAD\_Model\_\_STEP\_\_AMR\_P603V\_Automatic\_Charger\_Floating\_Connector\_\_rev00.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB CAD Model, STEP, AMR P603V Automatic Charger Floating Connector, rev00: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-cad-model-step-amr-p603v-automatic-charger-floating-connector-rev00-5d98839216/ead6b6196dc9c0a20530?asset=ead6b6196dc9c0a205309ba7fa7bba2eaf1927229f8aee530a022c5d2d601238&view=thumb&v=2b3f769975bd8dda)
+![ABB CAD Model, STEP, AMR P603V Automatic Charger Floating Connector, rev00: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/04/048591906453be2acfa2c015f411597c5ee160cec7841c88a7ee22418aa7411b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-cad-model-step-amr-p603v-automatic-charger-floating-connector-rev00-5d98839216). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-cad-model-step-amr-p603v-automatic-charger-floating-connector-rev00-5d98839216)
 
 - 3HKA00000288915\_en\_A\_CAD\_Model\_\_STEP\_\_AMR\_P603V\_Automatic\_Charger\_Floating\_Connector\_\_rev00.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

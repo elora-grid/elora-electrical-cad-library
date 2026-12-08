@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An actuator turns a control input into physical movement, such as moving a valve or operating a mechanism.
 
-In a microgrid generator system, an electrically operated valve can control an auxiliary fluid path when the controller requests it.
+1938600000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1938600000\_back.DWG, 1938600000\_bottom.DWG, 1938600000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAI-AU M8 SB 8DI — Sensor-actuator interfaces / SAI Active, Subbus, Complete modul before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1938600000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1938600000\_back.DWG, 1938600000\_bottom.DWG, 1938600000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAI-AU M8 SB 8DI — Sensor-actuator interfaces / SAI Active, Subbus, Complete modul before placing it. 1938600000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1938600000\_back.DXF, 1938600000\_bottom.DXF, 1938600000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAI-AU M8 SB 8DI — Sensor-actuator interfaces / SAI Active, Subbus, Complete modul before placing it. Use 1938600000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1938600000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1938600000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SAI-AU M8 SB 8DI — Sensor-actuator interfaces / SAI Active, Subbus, Complete modul?
+
+3 inspected originals for Weidmüller SAI-AU M8 SB 8DI — Sensor-actuator interfaces / SAI Active, Subbus, Complete modul: 1938600000\_DWG.zip (ZIP); 1938600000\_DXF.zip (ZIP); 1938600000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/sai-au-m8-sb-8di/p/1938600000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/sai-au-m8-sb-8di/p/1938600000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1938600000. The files above belong to Weidmüller's SAI-AU M8 SB 8DI — Sensor-actuator interfaces / SAI Active, Subbus, Complete modul resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1938600000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1938600000\_back.DWG, 1938600000\_bottom.DWG, 1938600000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAI-AU M8 SB 8DI — Sensor-actuator interfaces / SAI Active, Subbus, Complete modul before placing it. 1938600000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1938600000\_back.DXF, 1938600000\_bottom.DXF, 1938600000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAI-AU M8 SB 8DI — Sensor-actuator interfaces / SAI Active, Subbus, Complete modul before placing it. Use 1938600000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1938600000.stp.
 
 ## Preview
 
-![Weidmüller SAI-AU M8 SB 8DI — Sensor-actuator interfaces / SAI Active, Subbus, Complete modul: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1938600000/native-3e68999bf6187b5de67711a2-zip?asset=64093afc53dfc1805928626a386fcbc7a4af84d652ebcb9e17f995b1a3742024)
+![Weidmüller SAI-AU M8 SB 8DI — Sensor-actuator interfaces / SAI Active, Subbus, Complete modul: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d6/d615890cd1a17d32f4772875b8bd73bb47f4f7ff85daae4a743fe422c7249bd0.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1938600000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1938600000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1938600000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1938600000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

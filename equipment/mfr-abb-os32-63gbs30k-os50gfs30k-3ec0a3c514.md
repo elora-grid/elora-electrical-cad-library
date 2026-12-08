@@ -33,7 +33,7 @@ OS32GBS30K, OS63GBS30K, OS50GFS30K, igs-file
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use OS63GB\_F\_S30K.IGS.igs (revision A) to place the original solid geometry in
 
 ## Preview
 
-![ABB OS32...63GBS30K, OS50GFS30K: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os32-63gbs30k-os50gfs30k-3ec0a3c514/abb-cd0a96c51c1e40c60773?asset=e74e9f678c1b7eba0f4eb578cfc535e66afa88214a019ddcdbaabd2ee2eada3f&view=thumb&v=e0944c0037b81e2a)
+![ABB OS32...63GBS30K, OS50GFS30K: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0a/0aef0730f4b4bd1a5d77c4f16a62bed53b6ff7c9d9e0018206bcbeca4c494108.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os32-63gbs30k-os50gfs30k-3ec0a3c514). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-os32-63gbs30k-os50gfs30k-3ec0a3c514)
 
 - OS63GB\_F\_S30K.IGS.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

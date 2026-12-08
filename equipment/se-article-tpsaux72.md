@@ -29,7 +29,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,19 +40,29 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An auxiliary contact reports a device's state or provides a related control connection. It is separate from the main power contacts.
 
-In a switchgear panel, an auxiliary contact can report a switch position to the control system.
+Use TPSAUX71\_3D-simplified.stp to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use TPSAUX71\_3D-simplified.stp to place the original solid geometry in your 3D assembly. Use TPSAUX71\_2D-front.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Schneider Electric TPSAUX72 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for TPSAUX72 — auxiliary contact, TransferPacT, indication for OFF position, frame 800-1600A?
+
+2 inspected originals for Schneider Electric TPSAUX72 — auxiliary contact, TransferPacT, indication for OFF position, frame 800-1600A: TPSAUX71\_3D-simplified.stp (STEP); TPSAUX71\_2D-front.dxf (DXF).
+
+### Where did these Schneider Electric files come from?
+
+Schneider Electric supplied the original files through https://www.se.com/uk/en/product/TPSAUX72/auxiliary-contact-transferpact-indication-for-off-position-frame-8001600a/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Schneider Electric official source](https://www.se.com/uk/en/product/TPSAUX72/auxiliary-contact-transferpact-indication-for-off-position-frame-8001600a/)
 
 ## Choosing a file
 
-Start with TPSAUX72. The files above belong to Schneider Electric's TPSAUX72 — auxiliary contact, TransferPacT, indication for OFF position, frame 800-1600A resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DXF. The individual filenames above distinguish the supplied variants.
+Use TPSAUX71\_3D-simplified.stp to place the original solid geometry in your 3D assembly. Use TPSAUX71\_2D-front.dxf to insert the supplied editable drawing into your layout.
 
 ## Equipment references and drawing guides
 
@@ -69,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 
 - TPSAUX71\_3D-simplified.stp: public (official\_source); delivered format STEP, contained formats STEP.
 - TPSAUX71\_2D-front.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

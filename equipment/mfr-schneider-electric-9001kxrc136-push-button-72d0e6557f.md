@@ -32,7 +32,7 @@ Use the manufacturer configuration named 9001KXRC136 Push Button.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use 9001kxrc136\_2D-front.DXF (revision 1.0) to insert the supplied editable dra
 
 ## Preview
 
-![Schneider Electric 9001KXRC136 Push Button: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-9001kxrc136-push-button-72d0e6557f/se-b091454f7a08d1a5e7bf?asset=e1e5090b188645139cead1fea8e39799c9ca1e5976f16a46926fd1ade344cbe9&view=thumb&v=8c9cb26aabb22c20)
+![Schneider Electric 9001KXRC136 Push Button: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fe/fe63fdd7fd6be2c71771881ca5c37cfa3a088d4036346cce3ab5c7c5671a3feb.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-9001kxrc136-push-button-72d0e6557f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 9001kxrc136\_2D-front.DXF: public (public\_original); delivered format DXF, contained formats DXF.
 - 9001kxrc136\_3DCAD.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

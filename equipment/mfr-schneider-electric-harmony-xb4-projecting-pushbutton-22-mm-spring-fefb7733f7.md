@@ -32,7 +32,7 @@ Use the manufacturer configuration named Harmony XB4, projecting pushbutton Ø22
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use mcadid0005940\_3d-simplified\_2D-front.dxf (revision 1.0) to insert the supp
 
 ## Preview
 
-![Schneider Electric Harmony XB4, projecting pushbutton Ø22 mm spring: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-harmony-xb4-projecting-pushbutton-22-mm-spring-fefb7733f7/se-370b9d85618bff08c834?asset=304b93a99b0f109bb8402aa2abddc57be973506fd3631225d5e5b38772d2250b&view=thumb&v=6190e3d2716b1a0c)
+![Schneider Electric Harmony XB4, projecting pushbutton Ø22 mm spring: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bd/bdaa0b4bddf3a3fc3b4105a09c762966a73f180ff3718a19781465d1d8209973.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-harmony-xb4-projecting-pushbutton-22-mm-spring-fefb7733f7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - mcadid0005940\_3d-simplified\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0005940\_3D-simplified.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

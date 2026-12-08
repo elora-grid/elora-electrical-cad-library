@@ -33,7 +33,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: B, A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use 1SCC318037F0002.dxf (revision B) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB OSM250 3M: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-osm250-3m-df3eeaf26f/abb-c6d0ac6dabf8a0bce8bb?asset=fd14f938a38e4ad46c3d8d2de5c172cd9a888aa9caed412556738fc96daf12dc&view=thumb&v=d254d5c19b10c69f)
+![ABB OSM250 3M: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5a/5a88bf919e252b45f4b4d2cf96a1343935975af6750a57246221ea43437390b7.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-osm250-3m-df3eeaf26f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SCC318037F0002.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - OSM250\_3.IGS.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

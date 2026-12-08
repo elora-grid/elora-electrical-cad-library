@@ -30,41 +30,44 @@ The supplied configuration is “STP file for OVR PV T2 40-1000/1500 WITHOUT TS 
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK108466A2019 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A2019&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A2019&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the STP file for OVR PV T2 40-1000/1500 WITHOUT TS (auxiliary contact) reference
+## What the equipment does
 
-ABB STP file for OVR PV T2 40-1000/1500 WITHOUT TS (auxiliary contact): breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 9AKK108466A2019.
+An auxiliary contact reports a device's state or provides a related control connection. It is separate from the main power contacts.
 
-Use 9AKK108466A2019.stp revision A for the supplied solid assembly in your 3D layout. Match the STP file for OVR PV T2 40-1000/1500 WITHOUT TS (auxiliary contact) configuration named by ABB.
+Use 9AKK108466A2019.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 9AKK108466A2019.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK108466A2019.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “STP file for OVR PV T2 40-1000/1500 WITHOUT TS (auxiliary contact)”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the STP file for OVR PV T2 40-1000/1500 WITHOUT TS (auxiliary contact) reference for?
+- Match ABB STP file for OVR PV T2 40-1000/1500 WITHOUT TS (auxiliary contact) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK108466A2019.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “STP file for OVR PV T2 40-1000/1500 WITHOUT TS (auxiliary contact)”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for STP file for OVR PV T2 40-1000/1500 WITHOUT TS (auxiliary contact)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB STP file for OVR PV T2 40-1000/1500 WITHOUT TS (auxiliary contact): 9AKK108466A2019.stp (STEP).
 
-ABB reference 9AKK108466A2019. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A2019&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A2019&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A2019&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK108466A2019.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK108466A2019.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB STP file for OVR PV T2 40-1000/1500 WITHOUT TS (auxiliary contact): drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-stp-file-for-ovr-pv-t2-40-1000-1500-without-ts-auxiliary-contact-dc19ba1d84/3b51b04d2e4ea0ca827f?asset=3b51b04d2e4ea0ca827f25d714de11d819cf40592e60b0f60a5a4a7723f4188d&view=thumb&v=28218394cea30790)
+![ABB STP file for OVR PV T2 40-1000/1500 WITHOUT TS (auxiliary contact): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e6/e63a928385169a20a7789d796d09574a3eaef37132e413f6d523a334e5d625d4.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-stp-file-for-ovr-pv-t2-40-1000-1500-without-ts-auxiliary-contact-dc19ba1d84). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-stp-file-for-ovr-pv-t2-40-1000-1500-without-ts-auxiliary-contact-dc19ba1d84)
 
 - 9AKK108466A2019.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

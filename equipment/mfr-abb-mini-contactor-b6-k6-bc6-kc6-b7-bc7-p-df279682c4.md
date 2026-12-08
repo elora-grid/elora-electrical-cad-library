@@ -29,7 +29,7 @@ Use the manufacturer configuration named Mini Contactor B6 K6 BC6 KC6 B7 BC7 (-P
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use GJL1200403F0001.dxf to insert the supplied editable drawing into your layout
 
 ## Preview
 
-![ABB Mini Contactor B6 K6 BC6 KC6 B7 BC7 (-P): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-mini-contactor-b6-k6-bc6-kc6-b7-bc7-p-df279682c4/abb-bc43c3348c26aa21ec63?asset=87b3c90374d5196e2a5c101546a79dbb9fa9f41f5c94f122b570026e1afbea97)
+![ABB Mini Contactor B6 K6 BC6 KC6 B7 BC7 (-P): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c2/c2132de54e26c7c04e9da47f2a3b1550692f8e7a0736164b1a4e01bfaee95a1d.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-mini-contactor-b6-k6-bc6-kc6-b7-bc7-p-df279682c4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-mini-contactor-b6-k6-bc6-kc6-b7-bc7-p-df279682c4)
 
 - GJL1200403F0001.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -26,32 +26,31 @@ Follow the O3R documentation’s hardware table to the exact unit’s drawing ro
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-27
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What this resource helps you do
 
 This manufacturer resource helps you find drawings or select versions of vision sensors, industrial sensing, O3R cameras. Use it to locate the matching equipment outline or model for your design.
 
-A machine layout can place the processing unit inside an enclosure and position the selected camera head where it can view the intended area.
-
-Follow the O3R documentation’s hardware table to the exact unit’s drawing route. Identify the OVP or O3R reference and check hardware/documentation version. Use mechanical CAD for placement, then obtain the separate connector, cable and sensing/visibility requirements.
+The ifm O3R system uses camera hardware and a processing unit as separate equipment items. A model for an OVP processing unit is not the same as the geometry or viewing arrangement of a camera head.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Identify camera-head and processing-unit references separately.
-- Confirm the hardware revision and matching documentation.
-- Request mounting geometry plus connector and viewing information.
+- Match ifm ifm O3R camera and processing-unit CAD guide and the exact source filename shown above.
+- The source was checked on 2026-10-27. Use Documentation & sources to check for a newer issue.
 
-### Does the processing-unit CAD model show the camera’s field of view?
+### Which original files are supplied for ifm O3R camera and processing-unit CAD guide?
 
-No. Processing-unit geometry and camera viewing requirements describe different parts of the system. Obtain the information for the actual camera and mounting arrangement.
+0 inspected originals for ifm ifm O3R camera and processing-unit CAD guide: .
+
+### Where did these ifm files come from?
+
+ifm supplied the original files through https://www.ifm.com/us/en/product/OVP800?tab=documents. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ifm official source](https://ifm3d.com/v1.1.30/Technology/Hardware_Interfaces/CAD_Drawings.html)
 
 ## Choosing a file
-
-Follow the O3R documentation’s hardware table to the exact unit’s drawing route. Identify the OVP or O3R reference and check hardware/documentation version. Use mechanical CAD for placement, then obtain the separate connector, cable and sensing/visibility requirements.
 
 ## Equipment references and drawing guides
 
@@ -65,7 +64,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/ifm-o3r-hardware-cad)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

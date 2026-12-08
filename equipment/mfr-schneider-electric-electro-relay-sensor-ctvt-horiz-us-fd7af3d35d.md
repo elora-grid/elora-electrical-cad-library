@@ -31,7 +31,7 @@ Use the manufacturer configuration named Electro relay sensor CTVT Horiz US.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use SB115309\_2D-front.dxf (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric Electro relay sensor CTVT Horiz US: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-electro-relay-sensor-ctvt-horiz-us-fd7af3d35d/se-1faacd39b2d9894b60ca?asset=a2ed118e7c4f10d392a505a3c28de23697bec256a616d4ecf4c1c732c3a9677e&view=thumb&v=2f62eed6a7207b34)
+![Schneider Electric Electro relay sensor CTVT Horiz US: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/01/01e2cddfa569932205ee3ab4e54f15a659f8d9ff32b36fce98701bf9cd671b60.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-electro-relay-sensor-ctvt-horiz-us-fd7af3d35d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SB115309\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - SB115309\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

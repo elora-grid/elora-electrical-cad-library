@@ -32,7 +32,7 @@ Use the manufacturer configuration named Multi9 comb busbar UL489 1P 2P 3P 12 pi
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use MCADFD0002528\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Multi9 comb busbar UL489 1P 2P 3P 12 pins UL508 for C60BP: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-multi9-comb-busbar-ul489-1p-2p-3p-12-pins-ul508-for-c60bp-13472fb431/se-391b4073edf7e7af8702?asset=c69a2a187af0d5ff4d8958b8f22058bccd409a6c6e7be71afbb3e788ecb43194&view=thumb&v=1115384f3b3bfee1)
+![Schneider Electric Multi9 comb busbar UL489 1P 2P 3P 12 pins UL508 for C60BP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/29/2987b8cfaeb68addd6461128ac6d7ae95503ff85abf86fd10a61a247488f7eab.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-multi9-comb-busbar-ul489-1p-2p-3p-12-pins-ul508-for-c60bp-13472fb431). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADFD0002528\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADFD0002528\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

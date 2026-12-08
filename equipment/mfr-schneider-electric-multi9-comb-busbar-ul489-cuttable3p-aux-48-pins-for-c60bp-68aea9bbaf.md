@@ -31,7 +31,7 @@ Use the manufacturer configuration named Multi9 comb busbar UL489 Cuttable3P+Aux
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADFD0002523\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Multi9 comb busbar UL489 Cuttable3P+Aux 48 pins for C60BP: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-multi9-comb-busbar-ul489-cuttable3p-aux-48-pins-for-c60bp-68aea9bbaf/se-59c527c5888579817f34?asset=86e74f67a4ef8c123ab968939cac747b7cdf872d6151b741ebac7e8cccdcbf9f&view=thumb&v=29dc8d379dd44cd9)
+![Schneider Electric Multi9 comb busbar UL489 Cuttable3P+Aux 48 pins for C60BP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/62/62db97e7363bad6183b8e264e6c26d628bf31487eb8b41068541da93333c3d32.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-multi9-comb-busbar-ul489-cuttable3p-aux-48-pins-for-c60bp-68aea9bbaf). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADFD0002523\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADFD0002523\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

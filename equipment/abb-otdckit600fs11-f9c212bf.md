@@ -30,7 +30,7 @@ Original STEP 3D geometry for OTDCKIT600FS11; ABB document 9AKK108467A8526
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,35 +40,33 @@ Original STEP 3D geometry for OTDCKIT600FS11; ABB document 9AKK108467A8526
 
 Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-When coordinating OTDCKIT600FS11 in microgrids, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 89.0 × 61.0 × 150.0 mm along its own X, Y and Z axes.
+Use 9AKK108467A8526.stp (revision B) to place the original solid geometry in your 3D assembly.
 
-Use 9AKK108467A8528.dwg (DWG) to read the supplied 2D drawing, and 9AKK108467A8526.stp (STEP) for the 3D layout. Both manufacturer source titles identify OTDCKIT600FS11. Match the document and revision shown on each file before coordinating the selected equipment.
+Use 9AKK108467A8526.stp (revision B) to place the original solid geometry in your 3D assembly. Use 9AKK108467A8528.dwg (revision B) to insert the supplied editable drawing into your layout. Use 9AKK108467A8528.dxf (revision B) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “OTDCKIT600FS11”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 9AKK108467A8526, revision B, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 89.0 × 61.0 × 150.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
-- The 2D source is ABB document 9AKK108467A8528, revision B. Check its fixing and connection details against the STEP geometry.
+- Match ABB OTDCKIT600FS11 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 9AKK108467A8526.stp — B; 9AKK108467A8528.dwg — B; 9AKK108467A8528.dxf — B. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies OTDCKIT600FS11?
+### Which original files are supplied for OTDCKIT600FS11?
 
-The acquired file is 9AKK108467A8526.stp, document 9AKK108467A8526, revision B. The manufacturer source and pinned original link appear below.
+3 inspected originals for ABB OTDCKIT600FS11: 9AKK108467A8526.stp (STEP); 9AKK108467A8528.dwg (DWG); 9AKK108467A8528.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 89.0 × 61.0 × 150.0 mm along its own X, Y and Z axes. Use the installation requirements for OTDCKIT600FS11 and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A8526&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A8526&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 9AKK108467A8528.dwg (DWG) to read the supplied 2D drawing, and 9AKK108467A8526.stp (STEP) for the 3D layout. Both manufacturer source titles identify OTDCKIT600FS11. Match the document and revision shown on each file before coordinating the selected equipment.
+Use 9AKK108467A8526.stp (revision B) to place the original solid geometry in your 3D assembly. Use 9AKK108467A8528.dwg (revision B) to insert the supplied editable drawing into your layout. Use 9AKK108467A8528.dxf (revision B) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB OTDCKIT600FS11: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-otdckit600fs11-f9c212bf/original?asset=7f3667d16c9c64417fe7bbc8f663a0c216b902ea0fd5a6e6dfe1f7b07532ffa0&view=thumb&v=b3ac1efa8e6e0d16)
+![ABB OTDCKIT600FS11: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a1/a117abee65fdb5ad9e1cca14c0098d1ad54f3325a93b350a3cd245d06b91a498.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-otdckit600fs11-f9c212bf). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 - 9AKK108467A8526.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 9AKK108467A8528.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 9AKK108467A8528.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

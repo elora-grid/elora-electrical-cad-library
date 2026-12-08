@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A programmable controller reads equipment signals, follows its program and sends commands to other devices. Input and output modules connect it to the equipment.
 
-In a switchroom, it can read temperature and fan-status signals, then request ventilation and report an alarm if the fan fails to run.
+Use easy800.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified easy800.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use easy800.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified easy800.stp. Use eaton-compact-plc-mcad-drawings-easy800.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-compact-plc-mcad-drawings-easy800.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 106395 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for EC4P-221-MTAD1 — Compact PLC, 24 V DC, 12DI(of 4AI), 8DO(T), 1AO, CAN, display?
+
+2 inspected originals for Eaton EC4P-221-MTAD1 — Compact PLC, 24 V DC, 12DI(of 4AI), 8DO(T), 1AO, CAN, display: easy800.stp (STEP); eaton-compact-plc-mcad-drawings-easy800.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/7e3daeb8-5cd2-4fc6-b025-c5974f62b50b/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/7e3daeb8-5cd2-4fc6-b025-c5974f62b50b/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 106395. The files above belong to Eaton's EC4P-221-MTAD1 — Compact PLC, 24 V DC, 12DI(of 4AI), 8DO(T), 1AO, CAN, display resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use easy800.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified easy800.stp. Use eaton-compact-plc-mcad-drawings-easy800.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-compact-plc-mcad-drawings-easy800.dwg.
 
 ## Preview
 
-![Eaton EC4P-221-MTAD1 — Compact PLC, 24 V DC, 12DI(of 4AI), 8DO(T), 1AO, CAN, display: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-106395/native-dc60f6f02d5964b4af636522-dwg?asset=dc60f6f02d5964b4af636522b0e40729a7a637e7c8ce4b1572dc725f4b307ef6)
+![Eaton EC4P-221-MTAD1 — Compact PLC, 24 V DC, 12DI(of 4AI), 8DO(T), 1AO, CAN, display: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/39/39285c7bf617e5360a42f56ce68ab0147bfc7175ae18b77f555d42c4de7b2f99.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-106395). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - easy800.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-compact-plc-mcad-drawings-easy800.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

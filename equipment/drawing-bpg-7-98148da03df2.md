@@ -26,41 +26,35 @@ The exact supplied files are BPG 7.STEP, BPG7.dwg. Use STEP for placing the encl
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-For a layout that specifies BPG 7, place its STEP model beside the other equipment and check cover access before committing the mounting position. Use the matching DWG when preparing the panel elevation.
+BPG 7.zip is the original Abtech archive. Open BPG 7.STEP inside it to place the original solid geometry in your 3D assembly.
 
-The exact supplied files are BPG 7.STEP, BPG7.dwg. Use STEP for placing the enclosure in a 3D layout and DWG for a 2D drawing. Keep the manufacturer model suffix when comparing it with another size in the same range.
+BPG 7.zip is the original Abtech archive. Open BPG 7.STEP inside it to place the original solid geometry in your 3D assembly. bpg.zip is the original Abtech archive. Open BPG7.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the BPG 7 size and suffix to the selected Abtech enclosure or accessory.
-- Find BPG 7.STEP in the archive path shown above.
-- Check cable-entry locations, mounting features and cover access against the selected product documentation.
-- Confirm material and any hazardous-area approval from the selected product documentation; the CAD filename does not establish these.
+- Match Abtech Abtech BPG 7 enclosure CAD files and the exact source filename shown above.
+- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
 
-### Which CAD formats are available for BPG 7?
+### Which original files are supplied for Abtech BPG 7 enclosure CAD files?
 
-This page lists STEP and DWG geometry. The exact native filenames are BPG 7.STEP, BPG7.dwg. Downloads retain the original manufacturer ZIPs.
+2 inspected originals for Abtech Abtech BPG 7 enclosure CAD files: BPG 7.zip (ZIP); bpg.zip (ZIP).
 
-### Does the BPG 7 CAD file establish an enclosure approval?
+### Where did these Abtech files come from?
 
-The geometry helps with placement and mounting coordination. Material, environmental rating and any hazardous-area certification belong to the selected product documentation and configuration.
-
-### How do I find the BPG 7 drawing inside the download?
-
-Use the exact archive path printed under each download. A 2D range archive can include other enclosure sizes; a 3D archive can contain the selected assembly. This page keeps the matching model filenames together.
+Abtech supplied the original files through https://www.abtech-inc.com/resources/cad-2d-3d. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Abtech official source](https://www.abtech-inc.com/resources/cad-2d-3d)
 
 ## Choosing a file
 
-The exact supplied files are BPG 7.STEP, BPG7.dwg. Use STEP for placing the enclosure in a 3D layout and DWG for a 2D drawing. Keep the manufacturer model suffix when comparing it with another size in the same range.
+BPG 7.zip is the original Abtech archive. Open BPG 7.STEP inside it to place the original solid geometry in your 3D assembly. bpg.zip is the original Abtech archive. Open BPG7.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -71,7 +65,7 @@ The exact supplied files are BPG 7.STEP, BPG7.dwg. Use STEP for placing the encl
 
 ## Preview
 
-![Abtech Abtech BPG 7 enclosure CAD files: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/drawing-bpg-7-98148da03df2/reviewed-4044031fb5a61b60b38c?asset=dc500ab56ffd427e41bd4144f8911ebadad4624eb91593e6c899fc7ed06e2e78-e9324321526c059a&view=thumb&v=6a21841310536d49)
+![Abtech Abtech BPG 7 enclosure CAD files: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4c/4c763fda4156583e18f4c0e65bc75e33fa8c8443916e656f3ba135461edcd99d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/drawing-bpg-7-98148da03df2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,31 +79,13 @@ The exact supplied files are BPG 7.STEP, BPG7.dwg. Use STEP for placing the encl
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### BPG 7.STEP
-
-- Format: STEP
-- Original bytes: 1584469
-- Original SHA-256: e345f81fecba5ecead7438695ef55c3fc0dce0c2658a4ea61f27ec3d427f39a6
-- Containing archive SHA-256: dc500ab56ffd427e41bd4144f8911ebadad4624eb91593e6c899fc7ed06e2e78
-- [Original publisher source](https://www.abtech-inc.com/downloads/179/BPG%207.zip)
-
-### BPG7.dwg
-
-- Format: DWG
-- Original bytes: 44654
-- Original SHA-256: d4efe6b275b7402fa6b86d970b7ea8da9280cf3ac59b5068a11182717591fd15
-- Containing archive SHA-256: 4908f8d73874a44eaf051107f493df7451e6e4df9ba9c90b9c32b9bd2dfc3d85
-- [Original publisher source](https://www.abtech-inc.com/downloads/127/bpg.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-bpg-7-98148da03df2)
 
 - BPG 7.zip: public (public\_original); delivered format ZIP, contained formats STEP.
 - bpg.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

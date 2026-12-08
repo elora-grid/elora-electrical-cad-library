@@ -31,7 +31,7 @@ The supplied configuration is “Drawing STP T2 Pluggable ProM Profile 1N U”. 
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “Drawing STP T2 Pluggable ProM Profile 1N U”. 
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F2902.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 2CTC800020F2902.stp: 64.8 × 90.5 × 35.6 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F2902.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Drawing STP T2 Pluggable ProM Profile 1N U reference
+## What the equipment does
 
-ABB Drawing STP T2 Pluggable ProM Profile 1N U: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 2CTC800020F2902.STP; 2CTC800020F2900.PDF.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 2CTC800020F2902.stp revision A for the supplied solid assembly in your 3D layout. Match the Drawing STP T2 Pluggable ProM Profile 1N U configuration named by ABB.
+Use 2CTC800020F2902.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 2CTC800020F2902.stp revision A for the supplied solid assembly in your 3D layout. Use 2CTC800020F2900.PDF.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 2CTC800020F2902.stp (revision A) to place the original solid geometry in your 3D assembly. Use 2CTC800020F2900.PDF (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “Drawing STP T2 Pluggable ProM Profile 1N U”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 2CTC800020F2902.stp has approximate model bounds of 64.8 × 90.5 × 35.6 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing STP T2 Pluggable ProM Profile 1N U reference for?
+- Match ABB Drawing STP T2 Pluggable ProM Profile 1N U and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 2CTC800020F2902.stp — A; 2CTC800020F2900.PDF — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “Drawing STP T2 Pluggable ProM Profile 1N U”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Drawing STP T2 Pluggable ProM Profile 1N U?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB Drawing STP T2 Pluggable ProM Profile 1N U: 2CTC800020F2902.stp (STEP); 2CTC800020F2900.PDF (PDF).
 
-ABB reference 2CTC800020F2902.STP; 2CTC800020F2900.PDF. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F2902.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F2902.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800020F2902.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 2CTC800020F2902.stp revision A for the supplied solid assembly in your 3D layout. Use 2CTC800020F2900.PDF.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 2CTC800020F2902.stp (revision A) to place the original solid geometry in your 3D assembly. Use 2CTC800020F2900.PDF (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing STP T2 Pluggable ProM Profile 1N U: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-drawing-stp-t2-pluggable-prom-profile-1n-u-5f6725a71b/5fe19ae6d3f33baa2c66?asset=5fe19ae6d3f33baa2c6693339bfe7e1a1c1309fc94adc07615aa2b325fc5a75d&view=thumb&v=d2a448d7a013667f)
+![ABB Drawing STP T2 Pluggable ProM Profile 1N U: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c7/c783d5f5d4b9804c06807129f7451dbcb5742c3e3023dc98f529c77b3a925281.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-stp-t2-pluggable-prom-profile-1n-u-5f6725a71b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 2CTC800020F2902.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 2CTC800020F2900.PDF: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Manufacturer reference 9AKK107992A7125 identifies this connection-hardware refer
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,34 +39,37 @@ Manufacturer reference 9AKK107992A7125 identifies this connection-hardware refer
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7125&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 9AKK107992A7125.stp: 23.1 × 35.3 × 145 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7125&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the VBB 2/125 reference
+## What the equipment does
 
-ABB VBB 2/125: connection-hardware reference for terminal and conductor routing. Manufacturer reference 9AKK107992A7125.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-Use 9AKK107992A7125.stp revision A for the supplied solid assembly in your 3D layout. Match the 3D\_file VBB 2/125 configuration named by ABB.
+Use 9AKK107992A7125.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 9AKK107992A7125.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK107992A7125.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
-- 9AKK107992A7125.stp has approximate model bounds of 23.1 × 35.3 × 145 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the VBB 2/125 reference for?
+- Match ABB VBB 2/125 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK107992A7125.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this connection-hardware reference for terminal and conductor routing. Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+### Which original files are supplied for VBB 2/125?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB VBB 2/125: 9AKK107992A7125.stp (STEP).
 
-ABB reference 9AKK107992A7125. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7125&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7125&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7125&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK107992A7125.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK107992A7125.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB VBB 2/125: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-3d-file-vbb-2-125-e4683a8ee9/5f76d3a97f317307605e?asset=5f76d3a97f317307605e580c14b2456f6694e240b9b5704ae183dbf1e1c3b848&view=thumb&v=f3e82d360de2083b)
+![ABB VBB 2/125: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8e/8e0692eb5fb31c747384f6327c7d8fe45c56605bc3cf9188d5d8ab169f4b375e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-3d-file-vbb-2-125-e4683a8ee9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-3d-file-vbb-2-125-e4683a8ee9)
 
 - 9AKK107992A7125.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

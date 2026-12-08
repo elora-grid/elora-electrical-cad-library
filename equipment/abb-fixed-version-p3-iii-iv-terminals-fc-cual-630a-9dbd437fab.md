@@ -30,42 +30,44 @@ This reference covers the connection or accessory named in “Fixed version P3 I
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH002124A1106 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002124A1106&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002124A1106&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Fixed version P3 III-IV terminals FC-CuAl 630A reference
+## What the equipment does
 
-ABB Fixed version P3 III-IV terminals FC-CuAl 630A: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH002124A1106.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH002124A1106.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SDH002124A1106.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SDH002124A1106.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SDH002124A1106.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- This reference covers the connection or accessory named in “Fixed version P3 III-IV terminals FC-CuAl 630A”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “Fixed version P3 III-IV terminals FC-CuAl 630A”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Fixed version P3 III-IV terminals FC-CuAl 630A reference for?
+- Match ABB Fixed version P3 III-IV terminals FC-CuAl 630A and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SDH002124A1106.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “Fixed version P3 III-IV terminals FC-CuAl 630A”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for Fixed version P3 III-IV terminals FC-CuAl 630A?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Fixed version P3 III-IV terminals FC-CuAl 630A: 1SDH002124A1106.pdf (PDF).
 
-ABB reference 1SDH002124A1106. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002124A1106&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002124A1106&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002124A1106&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH002124A1106.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 1SDH002124A1106.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Fixed version P3 III-IV terminals FC-CuAl 630A: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-fixed-version-p3-iii-iv-terminals-fc-cual-630a-9dbd437fab/97a3d0f773a1238238ec?asset=226016a8039feca51c0ee1d4a2580b02cf2ad13f921910853344ce0d8a762e93)
+![ABB Fixed version P3 III-IV terminals FC-CuAl 630A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/42/42a75d51528457195986e1eb3d0b9b6910105344330d3b24538067aacd1392d1.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-fixed-version-p3-iii-iv-terminals-fc-cual-630a-9dbd437fab). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-fixed-version-p3-iii-iv-terminals-fc-cual-630a-9dbd437fab)
 
 - 1SDH002124A1106.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

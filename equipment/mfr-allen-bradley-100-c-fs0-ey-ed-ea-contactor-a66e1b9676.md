@@ -31,7 +31,7 @@ Use the manufacturer configuration named 100-C FS0 EY ED EA Contactor.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Use Allen-Bradley-100-C-FS0-EY-ED-EA-Contactor-DXF-2D-CAD-Block.dxf to insert th
 
 ## Preview
 
-![Allen-Bradley 100-C FS0 EY ED EA Contactor: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-100-c-fs0-ey-ed-ea-contactor-a66e1b9676/nhp-197773?asset=8cd3bd6769be9f93c6269db55ce5f077821ed4a998b98cd778e1b33df4a82b55&view=thumb&v=2574f6d7797a82e1)
+![Allen-Bradley 100-C FS0 EY ED EA Contactor: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f1/f1632dfc6b206c4a641c8662767a9ca092e4a0889cb9bbd29fff38f39d72b8ef.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-100-c-fs0-ey-ed-ea-contactor-a66e1b9676). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Allen-Bradley-100-C-FS0-EY-ED-EA-Contactor-DXF-2D-CAD-Block.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - Allen-Bradley-100-C-FS0-EY-ED-EA-Contactor-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

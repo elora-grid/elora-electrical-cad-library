@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An analogue output module turns a controller's requested value into a changing electrical signal for another device.
 
-In a switchroom cooling system, it can send an adjustable speed request to a fan drive.
+2489910000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2489910000\_back.DXF, 2489910000\_bottom.DXF, 2489910000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to ACT20P-CML-10-AO-RC-P — Current value transformer / Current-measuring transducer, Analogue output, Relay output, Input: 0...1/5/10 A, Output: 0(4)-20 mA, Relay before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2489910000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2489910000\_back.DXF, 2489910000\_bottom.DXF, 2489910000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to ACT20P-CML-10-AO-RC-P — Current value transformer / Current-measuring transducer, Analogue output, Relay output, Input: 0...1/5/10 A, Output: 0(4)-20 mA, Relay before placing it. Use 2489910000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2489910000.stp. 2489910000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2489910000\_back.DWG, 2489910000\_bottom.DWG, 2489910000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to ACT20P-CML-10-AO-RC-P — Current value transformer / Current-measuring transducer, Analogue output, Relay output, Input: 0...1/5/10 A, Output: 0(4)-20 mA, Relay before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2489910000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for ACT20P-CML-10-AO-RC-P — Current value transformer / Current-measuring transducer, Analogue output, Relay output, Input: 0...1/5/10 A, Output: 0(4)-20 mA, Relay?
+
+3 inspected originals for Weidmüller ACT20P-CML-10-AO-RC-P — Current value transformer / Current-measuring transducer, Analogue output, Relay output, Input: 0...1/5/10 A, Output: 0(4)-20 mA, Relay: 2489910000\_DXF.zip (ZIP); 2489910000.stp (STEP); 2489910000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/act20p-cml-10-ao-rc-p/p/2489910000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/act20p-cml-10-ao-rc-p/p/2489910000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2489910000. The files above belong to Weidmüller's ACT20P-CML-10-AO-RC-P — Current value transformer / Current-measuring transducer, Analogue output, Relay output, Input: 0...1/5/10 A, Output: 0(4)-20 mA, Relay resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2489910000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2489910000\_back.DXF, 2489910000\_bottom.DXF, 2489910000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to ACT20P-CML-10-AO-RC-P — Current value transformer / Current-measuring transducer, Analogue output, Relay output, Input: 0...1/5/10 A, Output: 0(4)-20 mA, Relay before placing it. Use 2489910000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2489910000.stp. 2489910000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2489910000\_back.DWG, 2489910000\_bottom.DWG, 2489910000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to ACT20P-CML-10-AO-RC-P — Current value transformer / Current-measuring transducer, Analogue output, Relay output, Input: 0...1/5/10 A, Output: 0(4)-20 mA, Relay before placing it.
 
 ## Preview
 
-![Weidmüller ACT20P-CML-10-AO-RC-P — Current value transformer / Current-measuring transducer, Analogue output, Relay output, Input: 0...1/5/10 A, Output: 0(4)-20 mA, Relay: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2489910000/native-1b88a8e901fcde4c0a22a06a-zip?asset=d4768ac83a38fb130b3ce14c5b837b4a17b63f02d419e4229438d211edb7d025)
+![Weidmüller ACT20P-CML-10-AO-RC-P — Current value transformer / Current-measuring transducer, Analogue output, Relay output, Input: 0...1/5/10 A, Output: 0(4)-20 mA, Relay: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/50/5047717af8c8696125f320b94f76c9480c8440f759c80dc7b813ea4a55adc629.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2489910000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2489910000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2489910000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2489910000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

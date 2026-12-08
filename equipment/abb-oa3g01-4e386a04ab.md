@@ -31,7 +31,7 @@ The supplied configuration is “OA3G01”. Keep those frame, mounting and acces
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “OA3G01”. Keep those frame, mounting and acces
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OA3G01.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: oa3g01.stp: 37 × 21.7 × 15.8 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OA3G01.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OA3G01 reference
+## What the equipment does
 
-ABB OA3G01: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OA3G01.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use oa3g01.stp revision A for the supplied solid assembly in your 3D layout. Match the OA3G01 configuration named by ABB.
+Use oa3g01.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use oa3g01.stp revision A for the supplied solid assembly in your 3D layout.
+Use oa3g01.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OA3G01”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- oa3g01.stp has approximate model bounds of 37 × 21.7 × 15.8 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OA3G01 reference for?
+- Match ABB OA3G01 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: oa3g01.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OA3G01”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OA3G01?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OA3G01: oa3g01.stp (STEP).
 
-ABB reference OA3G01.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OA3G01.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OA3G01.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OA3G01.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use oa3g01.stp revision A for the supplied solid assembly in your 3D layout.
+Use oa3g01.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OA3G01: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-oa3g01-4e386a04ab/93d8804179f2b6f2227c?asset=93d8804179f2b6f2227cbff4314315374469155ee81e614aa7604a3cf4583877&view=thumb&v=136f65f0799715e7)
+![ABB OA3G01: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8b/8b01c9b3dc8fde264546b3eb5d7c932f776a3c6f67fc4289c849862e2dd68c69.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-oa3g01-4e386a04ab). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-oa3g01-4e386a04ab)
 
 - oa3g01.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

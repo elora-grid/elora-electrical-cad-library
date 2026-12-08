@@ -32,7 +32,7 @@ CAD model
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB NEXT VERT MAIN MTG KIT XT5 40W OFFSET - VMX540F: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-next-vert-main-mtg-kit-xt5-40w-offset-vmx540f-c83ec39b75/abb-298217367fce60c96523?asset=41020fe57d06e7ce80d48aa5d1545f3c073dfa4b36bf4b3bf228025409acc939&view=thumb&v=8b5d1279e3d9e9c4)
+![ABB NEXT VERT MAIN MTG KIT XT5 40W OFFSET - VMX540F: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a2/a253cff3a229b3852890f12ed139d7b2798e65318275bb09b437e04d8761f291.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-vert-main-mtg-kit-xt5-40w-offset-vmx540f-c83ec39b75). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-next-vert-main-mtg-kit-xt5-40w-offset-vmx540f-c83ec39b75)
 
 - 1SQC900602D0201.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

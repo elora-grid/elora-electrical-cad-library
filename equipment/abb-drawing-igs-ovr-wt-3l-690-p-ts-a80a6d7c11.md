@@ -30,40 +30,44 @@ Manufacturer reference 2CTC800030F0103.IGS identifies this protection or meterin
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 2CTC800030F0103.IGS ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800030F0103.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800030F0103.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Drawing IGS OVR WT 3L 690 P TS reference
+## What the equipment does
 
-ABB Drawing IGS OVR WT 3L 690 P TS: protection or metering reference for protection-panel and metering arrangement. Manufacturer reference 2CTC800030F0103.IGS.
+A measuring instrument turns a quantity such as current, voltage or power into a reading or signal that people and control systems can use.
 
-2CTC800030F0103.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use 2CTC800030F0103.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-2CTC800030F0103.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use 2CTC800030F0103.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-- Check the exact case, terminal arrangement and mounting option. A device outline does not determine protection settings, CT ratios or the electrical design of the protected circuit.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing IGS OVR WT 3L 690 P TS reference for?
+- Match ABB Drawing IGS OVR WT 3L 690 P TS and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 2CTC800030F0103.igs — A. Use Documentation & sources to check for a newer issue.
 
-Use this protection or metering reference for protection-panel and metering arrangement. Check the exact case, terminal arrangement and mounting option. A device outline does not determine protection settings, CT ratios or the electrical design of the protected circuit.
+### Which original files are supplied for Drawing IGS OVR WT 3L 690 P TS?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Drawing IGS OVR WT 3L 690 P TS: 2CTC800030F0103.igs (IGS).
 
-ABB reference 2CTC800030F0103.IGS. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800030F0103.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=2CTC800030F0103.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=2CTC800030F0103.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-2CTC800030F0103.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use 2CTC800030F0103.igs (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB Drawing IGS OVR WT 3L 690 P TS: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-drawing-igs-ovr-wt-3l-690-p-ts-a80a6d7c11/4f7f5a1aa006b54da48d?asset=4f7f5a1aa006b54da48d97cffa937e8e45f19335eb1324b0d17bbaf265412d35&view=thumb&v=530e33cfcc86e89a)
+![ABB Drawing IGS OVR WT 3L 690 P TS: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a7/a7b74edb0a63c6ac28303ff4d6e4156faffad7e466939ccdca74399e6e9ac74c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-igs-ovr-wt-3l-690-p-ts-a80a6d7c11). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-drawing-igs-ovr-wt-3l-690-p-ts-a80a6d7c11)
 
 - 2CTC800030F0103.igs: public (public\_original); delivered format IGS, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

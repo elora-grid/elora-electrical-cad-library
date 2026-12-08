@@ -31,7 +31,7 @@ Use the manufacturer configuration named Flush mounted green illum selector swit
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0002150\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Flush mounted green illum selector switch 3 pos stay put 24VAC/DC 1NO 1NC screw: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-flush-mounted-green-illum-selector-switch-3-pos-stay-put-24vac-dc-1no-1nc-screw-d109670fa3/se-acb1de0868fc98f4c983?asset=3881c43fb77f063b40562baf6f497c77c86f861822de0e2c8ced86247afa1fa6&view=thumb&v=42a574a4cb7534f2)
+![Schneider Electric Flush mounted green illum selector switch 3 pos stay put 24VAC/DC 1NO 1NC screw: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/32/32bcceb87f540e8b91e657a672ab3fbe2359e2411454e81087be745d75f90591.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-flush-mounted-green-illum-selector-switch-3-pos-stay-put-24vac-dc-1no-1nc-screw-d109670fa3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002150\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - MCADID0002150\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

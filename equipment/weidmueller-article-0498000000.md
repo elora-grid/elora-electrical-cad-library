@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An electrical isolator passes information or energy between circuits without a direct conducting connection across its isolation barrier.
 
-Inside a substation relay, an isolation interface can pass a measurement or command between separate electronic circuits.
+0498000000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0498000000\_back.DXF, 0498000000\_bottom.DXF, 0498000000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TS 35X15/2.3 2M/ST/ZN — DIN rail / Terminal rail, without slot, Accessories, 35 x 15 x 2000 mm, Steel, galvanic zinc plated and passivated before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+0498000000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0498000000\_back.DXF, 0498000000\_bottom.DXF, 0498000000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TS 35X15/2.3 2M/ST/ZN — DIN rail / Terminal rail, without slot, Accessories, 35 x 15 x 2000 mm, Steel, galvanic zinc plated and passivated before placing it. 0498000000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0498000000\_back.DWG, 0498000000\_bottom.DWG, 0498000000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TS 35X15/2.3 2M/ST/ZN — DIN rail / Terminal rail, without slot, Accessories, 35 x 15 x 2000 mm, Steel, galvanic zinc plated and passivated before placing it. Use 0498000000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 0498000000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 0498000000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for TS 35X15/2.3 2M/ST/ZN — DIN rail / Terminal rail, without slot, Accessories, 35 x 15 x 2000 mm, Steel, galvanic zinc plated and passivated?
+
+3 inspected originals for Weidmüller TS 35X15/2.3 2M/ST/ZN — DIN rail / Terminal rail, without slot, Accessories, 35 x 15 x 2000 mm, Steel, galvanic zinc plated and passivated: 0498000000\_DXF.zip (ZIP); 0498000000\_DWG.zip (ZIP); 0498000000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/ts-35x15x2-3-stzn/p/0498000000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/ts-35x15x2-3-stzn/p/0498000000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 0498000000. The files above belong to Weidmüller's TS 35X15/2.3 2M/ST/ZN — DIN rail / Terminal rail, without slot, Accessories, 35 x 15 x 2000 mm, Steel, galvanic zinc plated and passivated resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+0498000000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0498000000\_back.DXF, 0498000000\_bottom.DXF, 0498000000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TS 35X15/2.3 2M/ST/ZN — DIN rail / Terminal rail, without slot, Accessories, 35 x 15 x 2000 mm, Steel, galvanic zinc plated and passivated before placing it. 0498000000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 0498000000\_back.DWG, 0498000000\_bottom.DWG, 0498000000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TS 35X15/2.3 2M/ST/ZN — DIN rail / Terminal rail, without slot, Accessories, 35 x 15 x 2000 mm, Steel, galvanic zinc plated and passivated before placing it. Use 0498000000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 0498000000.stp.
 
 ## Preview
 
-![Weidmüller TS 35X15/2.3 2M/ST/ZN — DIN rail / Terminal rail, without slot, Accessories, 35 x 15 x 2000 mm, Steel, galvanic zinc plated and passivated: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-0498000000/native-fb1b037a527603e528a7635c-zip?asset=b8e78f4091d1cf26e1666e27c07c4b0de0b4e2814c576817f2579a4a9ecca277)
+![Weidmüller TS 35X15/2.3 2M/ST/ZN — DIN rail / Terminal rail, without slot, Accessories, 35 x 15 x 2000 mm, Steel, galvanic zinc plated and passivated: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2c/2c2057f07e43186e07ee6db6bdc299b8c8bb9c496b59f767b0b4a171f690f406.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0498000000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 0498000000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 0498000000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 0498000000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

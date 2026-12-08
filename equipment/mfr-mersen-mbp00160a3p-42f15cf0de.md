@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use Mersen-MBP00160A3P-DWG-2D-CAD-Block.dwg to insert the supplied editable draw
 
 ## Preview
 
-![Mersen MBP00160A3P: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-mersen-mbp00160a3p-42f15cf0de/native-0c927bb732ceda1b99a13108-dwg?asset=0c927bb732ceda1b99a13108a18d511fe8299002b85ef213b0ea547c18245619)
+![Mersen MBP00160A3P: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7f/7f530ce486f042190f50d61955b42d7e71010eb1815d3aaa88ccf21d4055cc03.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-mersen-mbp00160a3p-42f15cf0de). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Mersen-MBP00160A3P-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - Mersen-MBP00160A3P-STP-3D-CAD-Block.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

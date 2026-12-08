@@ -30,41 +30,44 @@ The supplied configuration is “OTM4000E3”. Keep those frame, mounting and ac
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SCC307164F0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC307164F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC307164F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OTM4000E3 reference
+## What the equipment does
 
-ABB OTM4000E3: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 1SCC307164F0001.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use 1SCC307164F0001.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SCC307164F0001.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use 1SCC307164F0001.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SCC307164F0001.dwg (revision A) to insert the supplied editable drawing into your layout. Use 1SCC307164F0001.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “OTM4000E3”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OTM4000E3 reference for?
+- Match ABB OTM4000E3 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SCC307164F0001.dwg — A; 1SCC307164F0001.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OTM4000E3”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OTM4000E3?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB OTM4000E3: 1SCC307164F0001.dwg (DWG); 1SCC307164F0001.dxf (DXF).
 
-ABB reference 1SCC307164F0001. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC307164F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SCC307164F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC307164F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SCC307164F0001.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SCC307164F0001.dwg (revision A) to insert the supplied editable drawing into your layout. Use 1SCC307164F0001.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB OTM4000E3: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-otm4000e3-bd4c6f612c/293194581547e99b67b3?asset=293194581547e99b67b3640d7f6c7423376bce5b7bfedae323856ce3175f53a2&view=thumb&v=b2fda440fde0fea9)
+![ABB OTM4000E3: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/df/dff589bb9ad2ad28daad131f06e6875fccf691358fcb9bc8517b19a6d8a86e7d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-otm4000e3-bd4c6f612c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SCC307164F0001.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 1SCC307164F0001.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

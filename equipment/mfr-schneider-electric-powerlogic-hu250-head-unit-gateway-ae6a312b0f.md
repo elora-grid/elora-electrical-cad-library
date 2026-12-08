@@ -31,7 +31,7 @@ Use the manufacturer configuration named PowerLogic HU250: Head Unit gateway.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use EMS59000\_2D-front.dxf (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric PowerLogic HU250: Head Unit gateway: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-powerlogic-hu250-head-unit-gateway-ae6a312b0f/se-8f9d7c5c9ab4f7ea5ba9?asset=194db40b8bf500b9973d1b4d69be2ef89fbc7e131cd826680952a1f3fc69526b&view=thumb&v=f2a528c09da745cd)
+![Schneider Electric PowerLogic HU250: Head Unit gateway: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f3/f345db4d84e52fec2d23701c44bfc729077d15730b1e9cdecb516dd244d25832.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-powerlogic-hu250-head-unit-gateway-ae6a312b0f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - EMS59000\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - EMS59000\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -34,7 +34,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -50,23 +50,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A transformer transfers electrical energy between coils of wire, commonly to change an AC supply from one voltage to another.
 
-In a microgrid substation, a transformer can connect a lower-voltage generator or inverter system to a higher-voltage distribution network.
+Use DM063KDC engineering drawing to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use DM063KDC engineering drawing to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1. Use NH3-N3R enclosure outline drawing to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Hammond Power Solutions DM063KDC and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for HPS Tribune DM063KDC?
+
+2 inspected originals for Hammond Power Solutions HPS Tribune DM063KDC: DM063KDC engineering drawing (PDF); NH3-N3R enclosure outline drawing (PDF).
+
+### Where did these Hammond Power Solutions files come from?
+
+Hammond Power Solutions supplied the original files through https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Hammond Power Solutions official source](https://americas.hammondpowersolutions.com/products/control-automation/drive-isolation-transformers-low-efficiency)
 
 ## Choosing a file
 
-Start with DM063KDC. The files above belong to Hammond Power Solutions's HPS Tribune DM063KDC resource; match any model or option suffix in the filename to your selected unit.
-Available here: PDF. The individual filenames above distinguish the supplied variants.
+Use DM063KDC engineering drawing to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1. Use NH3-N3R enclosure outline drawing to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![Hammond Power Solutions HPS Tribune DM063KDC: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/hammond-power-solutions-article-dm063kdc/native-19839a781f4f3769d7fc5c87-pdf?asset=19839a781f4f3769d7fc5c87a589cc113362ac040da087f6ac2c8287d2f09081-0eb236e50de35c59)
+![Hammond Power Solutions HPS Tribune DM063KDC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/73/73d021dbfc80422a989ee65263cdfe8a201c57bbbbe3cf03c0d470f8a38df149.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/hammond-power-solutions-article-dm063kdc). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - DM063KDC engineering drawing: public (public\_original); delivered format PDF, contained formats PDF.
 - NH3-N3R enclosure outline drawing: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

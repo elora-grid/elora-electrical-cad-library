@@ -30,7 +30,7 @@ Original STEP 3D geometry for SMISSLINE ZLS202 auxiliary busbar; ABB document SM
 - Available previews: 1 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for SMISSLINE ZLS202 auxiliary busbar; ABB document SM
 
 A busbar is a common electrical connection that distributes power to several circuits. Its supports and enclosure keep the conductors in their intended positions.
 
-When coordinating SMISSLINE ZLS202 auxiliary busbar in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 2.0 × 5.0 × 1979.0 mm along its own X, Y and Z axes.
+Use SMISSLINE\_ZLS202\_busbar\_5x2x1979.step (revision -) to place the original solid geometry in your 3D assembly.
 
-Use SMISSLINE\_ZLS202\_busbar\_5x2x1979.step for SMISSLINE ZLS202 auxiliary busbar. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document SMISSLINE ZLS202\_BUSBAR-5X2X1979 revision - when checking a replacement.
+Use SMISSLINE\_ZLS202\_busbar\_5x2x1979.step (revision -) to place the original solid geometry in your 3D assembly. Use SMISSLINE\_ZLS202\_busbar\_5x2x1979.3mf (revision -) to open the manufacturer package and select its exact named drawing. Use SMISSLINE\_ZLS202\_busbar\_5x2x1979.igs (revision -) to place the original solid geometry in your 3D assembly. Use SMISSLINE\_ZLS202\_busbar\_5x2x1979.stl (revision -) to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “SMISSLINE ZLS202 auxiliary busbar”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document SMISSLINE ZLS202\_BUSBAR-5X2X1979, revision -, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 2.0 × 5.0 × 1979.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB SMISSLINE ZLS202 auxiliary busbar and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: SMISSLINE\_ZLS202\_busbar\_5x2x1979.step — -; SMISSLINE\_ZLS202\_busbar\_5x2x1979.3mf — -; SMISSLINE\_ZLS202\_busbar\_5x2x1979.igs — -; SMISSLINE\_ZLS202\_busbar\_5x2x1979.stl — -. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies SMISSLINE ZLS202 auxiliary busbar?
+### Which original files are supplied for SMISSLINE ZLS202 auxiliary busbar?
 
-The acquired file is SMISSLINE\_ZLS202\_busbar\_5x2x1979.step, document SMISSLINE ZLS202\_BUSBAR-5X2X1979, revision -. The manufacturer source and pinned original link appear below.
+4 inspected originals for ABB SMISSLINE ZLS202 auxiliary busbar: SMISSLINE\_ZLS202\_busbar\_5x2x1979.step (STEP); SMISSLINE\_ZLS202\_busbar\_5x2x1979.3mf (3MF); SMISSLINE\_ZLS202\_busbar\_5x2x1979.igs (IGES); SMISSLINE\_ZLS202\_busbar\_5x2x1979.stl (STL).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 2.0 × 5.0 × 1979.0 mm along its own X, Y and Z axes. Use the installation requirements for SMISSLINE ZLS202 auxiliary busbar and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS202\_BUSBAR-5X2X1979&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=SMISSLINE%20ZLS202_BUSBAR-5X2X1979&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use SMISSLINE\_ZLS202\_busbar\_5x2x1979.step for SMISSLINE ZLS202 auxiliary busbar. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document SMISSLINE ZLS202\_BUSBAR-5X2X1979 revision - when checking a replacement.
+Use SMISSLINE\_ZLS202\_busbar\_5x2x1979.step (revision -) to place the original solid geometry in your 3D assembly. Use SMISSLINE\_ZLS202\_busbar\_5x2x1979.3mf (revision -) to open the manufacturer package and select its exact named drawing. Use SMISSLINE\_ZLS202\_busbar\_5x2x1979.igs (revision -) to place the original solid geometry in your 3D assembly. Use SMISSLINE\_ZLS202\_busbar\_5x2x1979.stl (revision -) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB SMISSLINE ZLS202 auxiliary busbar: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-smissline-zls202-auxiliary-busbar-b1d2e272/original?asset=1aef955871585590b43baca1a552ac91112f13ae18b0673c999ae50d8551fd13&view=thumb&v=0ccc676e67f05302)
+![ABB SMISSLINE ZLS202 auxiliary busbar: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8a/8a162c0364045b47f2f78d4ce145a2b818742e623f37bc9a9998b0c5a011b03f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-smissline-zls202-auxiliary-busbar-b1d2e272). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - SMISSLINE\_ZLS202\_busbar\_5x2x1979.3mf: cad_account (exclusive\_conversion); delivered format 3MF, contained formats 3MF.
 - SMISSLINE\_ZLS202\_busbar\_5x2x1979.igs: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
 - SMISSLINE\_ZLS202\_busbar\_5x2x1979.stl: cad_account (exclusive\_conversion); delivered format STL, contained formats STL.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

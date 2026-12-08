@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A network switch connects devices on an Ethernet network so they can exchange information.
 
-In a substation panel, it can connect protection relays and a station controller to the same communication network.
+1504280000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1504280000\_back.DWG, 1504280000\_bottom.DWG, 1504280000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to IE-SW-VL05M-5TX — Managed Switch (wired, industrial application) / Network switch (managed) managed, Fast Ethernet, Number of ports: 5x RJ45, -10 °C...60 °C, IP30 before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1504280000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1504280000\_back.DWG, 1504280000\_bottom.DWG, 1504280000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to IE-SW-VL05M-5TX — Managed Switch (wired, industrial application) / Network switch (managed) managed, Fast Ethernet, Number of ports: 5x RJ45, -10 °C...60 °C, IP30 before placing it. Use 1504280000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1504280000.stp. 1504280000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1504280000\_back.DXF, 1504280000\_bottom.DXF, 1504280000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to IE-SW-VL05M-5TX — Managed Switch (wired, industrial application) / Network switch (managed) managed, Fast Ethernet, Number of ports: 5x RJ45, -10 °C...60 °C, IP30 before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1504280000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for IE-SW-VL05M-5TX — Managed Switch (wired, industrial application) / Network switch (managed) managed, Fast Ethernet, Number of ports: 5x RJ45, -10 °C...60 °C, IP30?
+
+3 inspected originals for Weidmüller IE-SW-VL05M-5TX — Managed Switch (wired, industrial application) / Network switch (managed) managed, Fast Ethernet, Number of ports: 5x RJ45, -10 °C...60 °C, IP30: 1504280000\_DWG.zip (ZIP); 1504280000.stp (STEP); 1504280000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/ie-sw-vl05m-5tx/p/1504280000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/ie-sw-vl05m-5tx/p/1504280000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1504280000. The files above belong to Weidmüller's IE-SW-VL05M-5TX — Managed Switch (wired, industrial application) / Network switch (managed) managed, Fast Ethernet, Number of ports: 5x RJ45, -10 °C...60 °C, IP30 resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1504280000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1504280000\_back.DWG, 1504280000\_bottom.DWG, 1504280000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to IE-SW-VL05M-5TX — Managed Switch (wired, industrial application) / Network switch (managed) managed, Fast Ethernet, Number of ports: 5x RJ45, -10 °C...60 °C, IP30 before placing it. Use 1504280000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1504280000.stp. 1504280000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1504280000\_back.DXF, 1504280000\_bottom.DXF, 1504280000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to IE-SW-VL05M-5TX — Managed Switch (wired, industrial application) / Network switch (managed) managed, Fast Ethernet, Number of ports: 5x RJ45, -10 °C...60 °C, IP30 before placing it.
 
 ## Preview
 
-![Weidmüller IE-SW-VL05M-5TX — Managed Switch (wired, industrial application) / Network switch (managed) managed, Fast Ethernet, Number of ports: 5x RJ45, -10 °C...60 °C, IP30: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1504280000/native-06ec8baf71c4980bd2bd3088-zip?asset=55f7c4696f0234fe761ccf07983c26f752677daa43e09abbdc70246092183d9d)
+![Weidmüller IE-SW-VL05M-5TX — Managed Switch (wired, industrial application) / Network switch (managed) managed, Fast Ethernet, Number of ports: 5x RJ45, -10 °C...60 °C, IP30: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9c/9cb216d947808d5d80bbdaa17fc45bf13a5596f790f65c11c614e0a2c318c58b.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1504280000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1504280000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1504280000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1504280000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

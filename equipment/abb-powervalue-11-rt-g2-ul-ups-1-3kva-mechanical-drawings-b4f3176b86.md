@@ -30,40 +30,44 @@ Manufacturer reference 9AKK107991A2497 identifies this auxiliary-power reference
 - Available previews: 7 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK107991A2497 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2497&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2497&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the PowerValue 11 RT G2 UL UPS 1-3kVA - Mechanical drawings reference
+## What the equipment does
 
-ABB PowerValue 11 RT G2 UL UPS 1-3kVA - Mechanical drawings: auxiliary-power reference for auxiliary supply or transfer-system arrangement. Manufacturer reference 9AKK107991A2497.
+A UPS uses stored energy or another designed supply arrangement to keep selected loads powered when the normal supply is interrupted.
 
-9AKK107991A2497.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+9AKK107991A2497.zip (revision A) is the original ABB archive. Its 71 indexed drawing/model members include Mechanical drawings/2D/UPS PowerValue 11RT G2 1 kVA B UL/External battery module 11RT G2 1 kVA UL- Front View Without Front Panel.dwg, Mechanical drawings/2D/UPS PowerValue 11RT G2 1 kVA B UL/External battery module 11RT G2 1 kVA UL- Front View Without Front Panel.pdf, Mechanical drawings/2D/UPS PowerValue 11RT G2 1 kVA B UL/External battery module 11RT G2 1 kVA UL- Front View.dwg. Open the unmodified archive for its complete contents. Match the member to PowerValue 11 RT G2 UL UPS 1-3kVA - Mechanical drawings before placing it.
 
-9AKK107991A2497.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+9AKK107991A2497.zip (revision A) is the original ABB archive. Its 71 indexed drawing/model members include Mechanical drawings/2D/UPS PowerValue 11RT G2 1 kVA B UL/External battery module 11RT G2 1 kVA UL- Front View Without Front Panel.dwg, Mechanical drawings/2D/UPS PowerValue 11RT G2 1 kVA B UL/External battery module 11RT G2 1 kVA UL- Front View Without Front Panel.pdf, Mechanical drawings/2D/UPS PowerValue 11RT G2 1 kVA B UL/External battery module 11RT G2 1 kVA UL- Front View.dwg. Open the unmodified archive for its complete contents. Match the member to PowerValue 11 RT G2 UL UPS 1-3kVA - Mechanical drawings before placing it.
 
-- Distinguish the equipment outline from its electrical single-line or connection diagram. A one-line diagram does not provide cabinet dimensions, access space or cable bending clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the PowerValue 11 RT G2 UL UPS 1-3kVA - Mechanical drawings reference for?
+- Match ABB PowerValue 11 RT G2 UL UPS 1-3kVA - Mechanical drawings and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK107991A2497.zip — A. Use Documentation & sources to check for a newer issue.
 
-Use this auxiliary-power reference for auxiliary supply or transfer-system arrangement. Distinguish the equipment outline from its electrical single-line or connection diagram. A one-line diagram does not provide cabinet dimensions, access space or cable bending clearances.
+### Which original files are supplied for PowerValue 11 RT G2 UL UPS 1-3kVA - Mechanical drawings?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB PowerValue 11 RT G2 UL UPS 1-3kVA - Mechanical drawings: 9AKK107991A2497.zip (ZIP).
 
-ABB reference 9AKK107991A2497. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2497&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2497&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A2497&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-9AKK107991A2497.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+9AKK107991A2497.zip (revision A) is the original ABB archive. Its 71 indexed drawing/model members include Mechanical drawings/2D/UPS PowerValue 11RT G2 1 kVA B UL/External battery module 11RT G2 1 kVA UL- Front View Without Front Panel.dwg, Mechanical drawings/2D/UPS PowerValue 11RT G2 1 kVA B UL/External battery module 11RT G2 1 kVA UL- Front View Without Front Panel.pdf, Mechanical drawings/2D/UPS PowerValue 11RT G2 1 kVA B UL/External battery module 11RT G2 1 kVA UL- Front View.dwg. Open the unmodified archive for its complete contents. Match the member to PowerValue 11 RT G2 UL UPS 1-3kVA - Mechanical drawings before placing it.
 
 ## Preview
 
-![ABB PowerValue 11 RT G2 UL UPS 1-3kVA - Mechanical drawings: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-powervalue-11-rt-g2-ul-ups-1-3kva-mechanical-drawings-b4f3176b86/4a92a6dfadc35a51b4be?asset=bf38ab2fe6ca3eae06dd6a7cd626c4dc03b1c88221ac0a774c4383dbd7ea8de7&view=thumb&v=63d785c21dc55f08)
+![ABB PowerValue 11 RT G2 UL UPS 1-3kVA - Mechanical drawings: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1c/1cd4e3caebea63d55a40e0f506be1e47da69858b9722dff1d98192c514205c4b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-powervalue-11-rt-g2-ul-ups-1-3kva-mechanical-drawings-b4f3176b86). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-powervalue-11-rt-g2-ul-ups-1-3kva-mechanical-drawings-b4f3176b86)
 
 - 9AKK107991A2497.zip: public (public\_original); delivered format ZIP, contained formats DWG, PDF, STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

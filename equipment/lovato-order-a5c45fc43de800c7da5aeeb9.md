@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_OGR\_001.dxf to insert the supplied editable drawing into your layout. T
 
 ## Preview
 
-![LOVATO Electric SA11PA320R — Surge protection devices Type 1 and 2, monoblock version: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-a5c45fc43de800c7da5aeeb9/native-e774c82b0776a8aa8f96a7f1-dxf?asset=e774c82b0776a8aa8f96a7f1a49a889f2d09e804c9dc4f7240a20a2bd42a3b35)
+![LOVATO Electric SA11PA320R — Surge protection devices Type 1 and 2, monoblock version: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/05/050014813709a7157ad8377e175837f16443bcf3dc4307fc214fe8062bbe2a24.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-a5c45fc43de800c7da5aeeb9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/lovato-order-a5c45fc43de800c7da5aeeb9)
 
 - 2D\_OGR\_001.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

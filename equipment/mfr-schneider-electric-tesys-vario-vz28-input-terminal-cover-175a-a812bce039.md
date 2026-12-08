@@ -31,7 +31,7 @@ Use the manufacturer configuration named TeSys Vario - VZ28 INPUT TERMINAL COVER
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use VZ28\_3D.stp (revision 1.0) to place the original solid geometry in your 3D 
 
 ## Preview
 
-![Schneider Electric TeSys Vario - VZ28 INPUT TERMINAL COVER 175A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-vario-vz28-input-terminal-cover-175a-a812bce039/se-b5b7c873e35debb1c68a?asset=ae9448fd6c4ada2a3d898ce394a458d1d207335b4853bdba068d7f68679f26fe&view=thumb&v=5b386780bd97cc2e)
+![Schneider Electric TeSys Vario - VZ28 INPUT TERMINAL COVER 175A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5a/5a9872b586432f1113308cfba91dffa8b9066af937114f23e0a90520c38ac105.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-vario-vz28-input-terminal-cover-175a-a812bce039). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-tesys-vario-vz28-input-terminal-cover-175a-a812bce039)
 
 - VZ28\_3D.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

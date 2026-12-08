@@ -29,7 +29,7 @@ Use the manufacturer configuration named M109SC09P Allen Bradley Electronic Moto
 - Available previews: 4 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ M109SC09P-Allen-Bradley-Electronic-Motor-Starter-2D-CAD-Block.zip is the origina
 
 ## Preview
 
-![Allen-Bradley M109SC09P Allen Bradley Electronic Motor Starter: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-allen-bradley-m109sc09p-allen-bradley-electronic-motor-starter-65094d0f5d/nhp-181279?asset=0c6de28cffb3653a0f2b19307c45faf7922bb2d9b8660e7005d5c01ad68c6bd0)
+![Allen-Bradley M109SC09P Allen Bradley Electronic Motor Starter: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/47/471f4c475bb3d47dc4c295b9919c67c9003312a4c7a1f08da740a9bf3ea5287e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-m109sc09p-allen-bradley-electronic-motor-starter-65094d0f5d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 
 - M109SC09P-Allen-Bradley-Electronic-Motor-Starter-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - M109SC09P-Allen-Bradley-Electronic-Motor-Starter-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

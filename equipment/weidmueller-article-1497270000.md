@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Conductors carry electrical power or signals between equipment. The drawing marks show which paths connect and which simply pass one another.
 
-In a substation control panel, the wiring diagram lets a technician trace a trip signal from a relay through terminals to the breaker circuit.
+Use 1497270000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1497270000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 1497270000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1497270000.stp. 1497270000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1497270000\_back.DWG, 1497270000\_bottom.DWG, 1497270000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to KRN-M14/-240 — Standard tubular cable lug for CU-conductor / Standard tubular cable lug for CU-conductor, Euro series, standard, 240 mm², M 14 before placing it. 1497270000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1497270000\_back.DXF, 1497270000\_bottom.DXF, 1497270000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to KRN-M14/-240 — Standard tubular cable lug for CU-conductor / Standard tubular cable lug for CU-conductor, Euro series, standard, 240 mm², M 14 before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1497270000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for KRN-M14/-240 — Standard tubular cable lug for CU-conductor / Standard tubular cable lug for CU-conductor, Euro series, standard, 240 mm², M 14?
+
+3 inspected originals for Weidmüller KRN-M14/-240 — Standard tubular cable lug for CU-conductor / Standard tubular cable lug for CU-conductor, Euro series, standard, 240 mm², M 14: 1497270000.stp (STEP); 1497270000\_DWG.zip (ZIP); 1497270000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/krn-m14-240/p/1497270000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/krn-m14-240/p/1497270000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1497270000. The files above belong to Weidmüller's KRN-M14/-240 — Standard tubular cable lug for CU-conductor / Standard tubular cable lug for CU-conductor, Euro series, standard, 240 mm², M 14 resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 1497270000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1497270000.stp. 1497270000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1497270000\_back.DWG, 1497270000\_bottom.DWG, 1497270000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to KRN-M14/-240 — Standard tubular cable lug for CU-conductor / Standard tubular cable lug for CU-conductor, Euro series, standard, 240 mm², M 14 before placing it. 1497270000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1497270000\_back.DXF, 1497270000\_bottom.DXF, 1497270000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to KRN-M14/-240 — Standard tubular cable lug for CU-conductor / Standard tubular cable lug for CU-conductor, Euro series, standard, 240 mm², M 14 before placing it.
 
 ## Preview
 
-![Weidmüller KRN-M14/-240 — Standard tubular cable lug for CU-conductor / Standard tubular cable lug for CU-conductor, Euro series, standard, 240 mm², M 14: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1497270000/native-7ca2e570ac6dbd668f76b93c-zip?asset=fd8b6eda1d3a7c481d6dc11e84d7a8a84d3e85b223c87d098a18088c8fc0a935)
+![Weidmüller KRN-M14/-240 — Standard tubular cable lug for CU-conductor / Standard tubular cable lug for CU-conductor, Euro series, standard, 240 mm², M 14: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a1/a16e4323df4615de64c9d915ee1531e27cad2f7d584ca8c3cc0509bf25ec7362.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1497270000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1497270000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1497270000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1497270000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

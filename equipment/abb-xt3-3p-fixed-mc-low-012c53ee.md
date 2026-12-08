@@ -30,7 +30,7 @@ Original STEP 3D geometry for XT3 3p FIXED MC LOW; ABB document 1SDH001295R0422
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for XT3 3p FIXED MC LOW; ABB document 1SDH001295R0422
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-When coordinating XT3 3p FIXED MC LOW in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 100.0 × 40.0 × 55.0 mm along its own X, Y and Z axes.
+Use 1SDH001295R0422\_1PA\_001\_00\_XT3\_3P\_FIXED\_MC\_INF.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001295R0422\_1PA\_001\_00\_XT3\_3P\_FIXED\_MC\_INF.stp for XT3 3p FIXED MC LOW. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001295R0422 revision A when checking a replacement.
+Use 1SDH001295R0422\_1PA\_001\_00\_XT3\_3P\_FIXED\_MC\_INF.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0422\_1PA\_001\_00\_XT3\_3P\_FIXED\_MC\_INF.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “XT3 3p FIXED MC LOW”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH001295R0422, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 100.0 × 40.0 × 55.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB XT3 3p FIXED MC LOW and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001295R0422\_1PA\_001\_00\_XT3\_3P\_FIXED\_MC\_INF.stp — A; 1SDH001295R0422\_1PA\_001\_00\_XT3\_3P\_FIXED\_MC\_INF.dxf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies XT3 3p FIXED MC LOW?
+### Which original files are supplied for XT3 3p FIXED MC LOW?
 
-The acquired file is 1SDH001295R0422\_1PA\_001\_00\_XT3\_3P\_FIXED\_MC\_INF.stp, document 1SDH001295R0422, revision A. The manufacturer source and pinned original link appear below.
+2 inspected originals for ABB XT3 3p FIXED MC LOW: 1SDH001295R0422\_1PA\_001\_00\_XT3\_3P\_FIXED\_MC\_INF.stp (STEP); 1SDH001295R0422\_1PA\_001\_00\_XT3\_3P\_FIXED\_MC\_INF.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 100.0 × 40.0 × 55.0 mm along its own X, Y and Z axes. Use the installation requirements for XT3 3p FIXED MC LOW and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0422&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0422&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001295R0422\_1PA\_001\_00\_XT3\_3P\_FIXED\_MC\_INF.stp for XT3 3p FIXED MC LOW. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001295R0422 revision A when checking a replacement.
+Use 1SDH001295R0422\_1PA\_001\_00\_XT3\_3P\_FIXED\_MC\_INF.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0422\_1PA\_001\_00\_XT3\_3P\_FIXED\_MC\_INF.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT3 3p FIXED MC LOW: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt3-3p-fixed-mc-low-012c53ee/original?asset=22d094f8842120380ec87bbd4a33255a23dbf9f217b8d67d51cf51bc2b2cf32b&view=thumb&v=90f78a1d8f69602a)
+![ABB XT3 3p FIXED MC LOW: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f3/f342e52a08e25b94b8467566f0cf0d84b628c637b891926091e84daf5d116d6e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt3-3p-fixed-mc-low-012c53ee). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001295R0422\_1PA\_001\_00\_XT3\_3P\_FIXED\_MC\_INF.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001295R0422\_1PA\_001\_00\_XT3\_3P\_FIXED\_MC\_INF.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

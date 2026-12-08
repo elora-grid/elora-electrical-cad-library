@@ -26,25 +26,31 @@ Formats listed at library scope are not guaranteed for every individual product.
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 Conductors carry electrical power or signals between equipment. The drawing marks show which paths connect and which simply pass one another.
 
-In a substation control panel, the wiring diagram lets a technician trace a trip signal from a relay through terminals to the breaker circuit.
-
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Official 3D-design guide explains component downloads and manufacturer-authorised TraceParts models. Assemble routes from exact components.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
+- Match nVent ERIFLEX FleXbus configurable 3D components and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for FleXbus configurable 3D components?
+
+0 inspected originals for nVent ERIFLEX FleXbus configurable 3D components: .
+
+### Where did these nVent ERIFLEX files come from?
+
+nVent ERIFLEX supplied the original files through https://www.nvent.com/en-gb/eriflex/products/nvent-eriflex-flexbus-system. The source reference, revision, original bytes and checksum are retained with each download.
+
 - [nVent ERIFLEX official source](https://www.nvent.com/sites/default/files/acquiadam/assets/FleXbus_Diseno_3D-SP.pdf)
 
 ## Choosing a file
-
-This is nVent ERIFLEX's FleXbus configurable 3D components collection. Select the model or accessory named in each file, rather than choosing solely by format.
-Use the official configurator to select the equipment options and generate its drawings.
 
 ## Equipment references and drawing guides
 
@@ -58,7 +64,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/nvent-flexbus)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

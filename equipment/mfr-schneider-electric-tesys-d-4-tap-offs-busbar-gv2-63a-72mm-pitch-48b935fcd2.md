@@ -31,7 +31,7 @@ Use the manufacturer configuration named TeSys D - 4 TAP-OFFS BUSBAR GV2 63A 72M
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0003986\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys D - 4 TAP-OFFS BUSBAR GV2 63A 72MM PITCH: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-d-4-tap-offs-busbar-gv2-63a-72mm-pitch-48b935fcd2/se-2bcc803e5e46caa4238f?asset=7099cbed0d68a54e2642fafdf27bd36afa3ed1d41c924d08c31c74b69db04bae&view=thumb&v=e1335c8ce56dbed0)
+![Schneider Electric TeSys D - 4 TAP-OFFS BUSBAR GV2 63A 72MM PITCH: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/96/967aecf3724e73971e86c214e32c603fc0dd620684d26538eeb490f417fe6ca7.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-d-4-tap-offs-busbar-gv2-63a-72mm-pitch-48b935fcd2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0003986\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0003986\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

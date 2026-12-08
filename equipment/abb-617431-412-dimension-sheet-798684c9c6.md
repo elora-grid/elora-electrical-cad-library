@@ -33,7 +33,7 @@ The supplied configuration is “617431-412: Dimension Sheet”. Keep those fram
 - Available previews: 2 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -43,36 +43,37 @@ The supplied configuration is “617431-412: Dimension Sheet”. Keep those fram
 - Drawing units (617431-412.pdf, page 1): inches ([source](https://search.abb.com/library/Download.aspx?DocumentID=617431-412&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 - Drawing units (617431-412.pdf, page 2): millimetres ([source](https://search.abb.com/library/Download.aspx?DocumentID=617431-412&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 
-## Using the 617431-412 motor dimension drawing reference
+## What the equipment does
 
-ABB 617431-412 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 617431-412.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 617431-412.pdf revision E to read the original manufacturer sheet and its annotations. Start with page 1, 2 for the dimension or mounting references identified in the document.
+Use 617431-412.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 617431-412.pdf revision E to read the original manufacturer sheet and its annotations. Start with page 1, 2 for the dimension or mounting references identified in the document.
+Use 617431-412.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “617431-412: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The unit note on 617431-412.pdf, page 1, states inches. Use that unit setting when inserting or scaling the source.
-- The manufacturer sheet identifies enclosure: TOTALLY ENCLOSED SQUIRREL-CAGE INDUCTION.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 617431-412 motor dimension drawing reference for?
+- Match ABB 617431-412 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 617431-412.pdf — E. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “617431-412: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 617431-412 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 617431-412 motor dimension drawing: 617431-412.pdf (PDF).
 
-ABB reference 617431-412. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=617431-412&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=617431-412&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=617431-412&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use 617431-412.pdf revision E to read the original manufacturer sheet and its annotations. Start with page 1, 2 for the dimension or mounting references identified in the document.
+Use 617431-412.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 617431-412 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-617431-412-dimension-sheet-798684c9c6/e01ba3ed2c92ddb5655a?asset=6cc34cdceb2c97c0b957fc8c6392298dbafdc35941ae2aa93379da4401ee8626)
+![ABB 617431-412 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e6/e6de7f3922143cebe4bb4addb09770ae71fbc8b9672eeab75f640a3519cb1233.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-617431-412-dimension-sheet-798684c9c6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-617431-412-dimension-sheet-798684c9c6)
 
 - 617431-412.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

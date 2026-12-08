@@ -31,7 +31,7 @@ Use the manufacturer configuration named 1783 ETAP.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -45,7 +45,7 @@ Communication equipment carries measurements, status and commands between device
 
 Use Allen-Bradley-1783-ETAP-3D-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use Allen-Bradley-1783-ETAP-3D-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Allen-Bradley-1783-ETAP-STP-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open 1783-ETAP.stp inside it to place the original solid geometry in your 3D assembly.
+Use Allen-Bradley-1783-ETAP-3D-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Allen-Bradley-1783-ETAP-3D-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Allen-Bradley-1783-ETAP-STP-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open 1783-ETAP.stp inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -57,7 +57,7 @@ Use Allen-Bradley-1783-ETAP-3D-DWG-2D-CAD-Block.dwg to insert the supplied edita
 
 ### Which original files are supplied for 1783 ETAP?
 
-2 inspected originals for Allen-Bradley 1783 ETAP: Allen-Bradley-1783-ETAP-3D-DWG-2D-CAD-Block.dwg (DWG); Allen-Bradley-1783-ETAP-STP-3D-CAD-Block.zip (ZIP).
+3 inspected originals for Allen-Bradley 1783 ETAP: Allen-Bradley-1783-ETAP-3D-DWG-2D-CAD-Block.dwg (DWG); Allen-Bradley-1783-ETAP-3D-DWG-2D-CAD-Block.dxf (DXF); Allen-Bradley-1783-ETAP-STP-3D-CAD-Block.zip (ZIP).
 
 ### Where did these Allen-Bradley files come from?
 
@@ -67,11 +67,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use Allen-Bradley-1783-ETAP-3D-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Allen-Bradley-1783-ETAP-STP-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open 1783-ETAP.stp inside it to place the original solid geometry in your 3D assembly.
+Use Allen-Bradley-1783-ETAP-3D-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Allen-Bradley-1783-ETAP-3D-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Allen-Bradley-1783-ETAP-STP-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open 1783-ETAP.stp inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![Allen-Bradley 1783 ETAP: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-1783-etap-8d3975da8c/nhp-204237?asset=fcac9300485aac8cfee2ac798a2a5f5223e30d11f620baf076b305ff3518e19a&view=thumb&v=1a96765275182e49)
+![Allen-Bradley 1783 ETAP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/de/de54e58b83fcfbadac7200fd99a8695b56ae7012ba5f87ea94f14a720aee0c55.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1783-etap-8d3975da8c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 - Allen-Bradley-1783-ETAP-3D-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - Allen-Bradley-1783-ETAP-3D-DWG-2D-CAD-Block.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - Allen-Bradley-1783-ETAP-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

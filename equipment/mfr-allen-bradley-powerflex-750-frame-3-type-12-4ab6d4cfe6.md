@@ -27,7 +27,7 @@ Use the manufacturer configuration named PowerFlex 750 Frame-3 Type 12.
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use Allen-Bradley-PowerFlex-750-Frame-3-Type-12-DXF-2D-CAD-Block.dxf to insert t
 
 ## Preview
 
-![Allen-Bradley PowerFlex 750 Frame-3 Type 12: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-allen-bradley-powerflex-750-frame-3-type-12-4ab6d4cfe6/nhp-196861?asset=a50eb763b32c3456e18a8c4ae5c5a72dc3e4e723fad1ff50fee6eb6e91ed3c65)
+![Allen-Bradley PowerFlex 750 Frame-3 Type 12: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/de/de8610be240989d7eccc1fa07b3a48bc6c037406a31ec770aada446efcb7e21e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-powerflex-750-frame-3-type-12-4ab6d4cfe6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +80,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-powerflex-750-frame-3-type-12-4ab6d4cfe6)
 
 - Allen-Bradley-PowerFlex-750-Frame-3-Type-12-DXF-2D-CAD-Block.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

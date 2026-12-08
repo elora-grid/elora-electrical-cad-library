@@ -31,7 +31,7 @@ Use the manufacturer configuration named EasyLine XLP000.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use 9AKK107991A8283.igs (revision A) to place the original solid geometry in you
 
 ## Preview
 
-![ABB EasyLine XLP000: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-easyline-xlp000-4f4d3868c5/abb-7b0ed3d0097632a92d53?asset=a107d742ccfc770c253c37c68705099de74b7d51478dcd048406fd4bf9146f5a&view=thumb&v=fdffa4fdaec85b60)
+![ABB EasyLine XLP000: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4e/4e855bc847fc7abe93f5e36fdb1312576316f77d47d4747ee53045a38dcfedb2.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-easyline-xlp000-4f4d3868c5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-easyline-xlp000-4f4d3868c5)
 
 - 9AKK107991A8283.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

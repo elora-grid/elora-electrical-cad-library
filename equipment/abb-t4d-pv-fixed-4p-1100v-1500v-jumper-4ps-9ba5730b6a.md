@@ -30,37 +30,40 @@ The supplied configuration is “T4D PV Fixed 4P 1100V - 1500V Jumper 4PS”. Ke
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH000779R0102 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000779R0102&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000779R0102&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the T4D PV Fixed 4P 1100V - 1500V Jumper 4PS reference
+## What the equipment does
 
-ABB T4D PV Fixed 4P 1100V - 1500V Jumper 4PS: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH000779R0102.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH000779R0102\_1DR\_001\_00\_T4D\_PV\_F\_IV\_1100V\_4PS\_Foglio\_1.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH000779R0102\_1DR\_001\_00\_T4D\_PV\_F\_IV\_1100V\_4PS\_Foglio\_1.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-Use 1SDH000779R0102\_1DR\_001\_00\_T4D\_PV\_F\_IV\_1100V\_4PS\_Foglio\_1.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH000779R0102\_1DR\_001\_00\_T4D\_PV\_F\_IV\_1100V\_4PS\_Foglio\_1.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “T4D PV Fixed 4P 1100V - 1500V Jumper 4PS”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the T4D PV Fixed 4P 1100V - 1500V Jumper 4PS reference for?
+- Match ABB T4D PV Fixed 4P 1100V - 1500V Jumper 4PS and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SDH000779R0102\_1DR\_001\_00\_T4D\_PV\_F\_IV\_1100V\_4PS\_Foglio\_1.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “T4D PV Fixed 4P 1100V - 1500V Jumper 4PS”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for T4D PV Fixed 4P 1100V - 1500V Jumper 4PS?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB T4D PV Fixed 4P 1100V - 1500V Jumper 4PS: 1SDH000779R0102\_1DR\_001\_00\_T4D\_PV\_F\_IV\_1100V\_4PS\_Foglio\_1.dxf (DXF).
 
-ABB reference 1SDH000779R0102. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000779R0102&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH000779R0102&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH000779R0102&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH000779R0102\_1DR\_001\_00\_T4D\_PV\_F\_IV\_1100V\_4PS\_Foglio\_1.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1SDH000779R0102\_1DR\_001\_00\_T4D\_PV\_F\_IV\_1100V\_4PS\_Foglio\_1.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Equipment references and drawing guides
 
@@ -75,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-t4d-pv-fixed-4p-1100v-1500v-jumper-4ps-9ba5730b6a)
 
 - 1SDH000779R0102\_1DR\_001\_00\_T4D\_PV\_F\_IV\_1100V\_4PS\_Foglio\_1.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

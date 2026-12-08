@@ -26,42 +26,35 @@ The acquired source archive contains Enclosures and Wiring/ZIPport Multi-Wire Co
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-For example, in a removable field-wiring connector on an enclosure wall, use the ZP-MC10A-GSK reference to coordinate panel mounting, insert position and mating hood approach. Show the neighbouring equipment and the connection route so the installer can understand the intended arrangement.
+zipportmultiwireconn.zip is the original AutomationDirect archive. Open Enclosures and Wiring/ZIPport Multi-Wire Connectors/ZP-MC10A-GSK.dwg inside it to insert the supplied editable drawing into your layout.
 
-The acquired source archive contains Enclosures and Wiring/ZIPport Multi-Wire Connectors/ZP-MC10A-GSK.dwg, a 133,488-byte DWG native file. Its file signature and SHA-256 were checked against the held original. Native non-text geometry was also compared to identify repeated mechanical outlines. A component outline does not prove that the housing, insert, contacts and seals form a compatible complete connector. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+zipportmultiwireconn.zip is the original AutomationDirect archive. Open Enclosures and Wiring/ZIPport Multi-Wire Connectors/ZP-MC10A-GSK.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that ZP-MC10A-GSK is the intended drawing identity for the selected connector housing.
-- Check native drawing units and import scale before taking any dimensions.
-- Keep the mating or release direction clear of cable duct and the enclosure wall.
-- Check the complete assembly and its current installation instructions, including any omitted hardware.
-- Retain the manufacturer drawing revision and the source archive identity with the project record.
+- Match AutomationDirect ZP-MC10A-GSK connector housing and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the ZP-MC10A-GSK file identify?
+### Which original files are supplied for ZP-MC10A-GSK connector housing?
 
-It identifies the named connector housing drawing in the official ZIPport Multi-Wire Connectors archive. Its native member path and checksum are recorded below; this is stronger evidence than a search result or an inferred catalogue number.
+1 inspected original for AutomationDirect ZP-MC10A-GSK connector housing: zipportmultiwireconn.zip (ZIP).
 
-### Does this drawing include the complete installation?
+### Where did these AutomationDirect files come from?
 
-A component outline does not prove that the housing, insert, contacts and seals form a compatible complete connector. Coordinate adjacent components, wiring and required working space separately.
-
-### Which file should I use?
-
-Download the official original archive and select the recorded native member. Follow publisher access terms; this page does not replace the current manufacturer drawing or grant redistribution rights.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The acquired source archive contains Enclosures and Wiring/ZIPport Multi-Wire Connectors/ZP-MC10A-GSK.dwg, a 133,488-byte DWG native file. Its file signature and SHA-256 were checked against the held original. Native non-text geometry was also compared to identify repeated mechanical outlines. A component outline does not prove that the housing, insert, contacts and seals form a compatible complete connector. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+zipportmultiwireconn.zip is the original AutomationDirect archive. Open Enclosures and Wiring/ZIPport Multi-Wire Connectors/ZP-MC10A-GSK.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -78,22 +71,12 @@ The acquired source archive contains Enclosures and Wiring/ZIPport Multi-Wire Co
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Enclosures and Wiring/ZIPport Multi-Wire Connectors/ZP-MC10A-GSK.dwg
-
-- Format: DWG
-- Original bytes: 133488
-- Original SHA-256: fe25e8f09e5f3a5823c13859d4a5e7d8d9d7ebcbef6bd1587336304dc76e1bac
-- Containing archive SHA-256: 8ab51fe2a53a06290932ffe66518f5a37e0394db2032728b7f93f344fa2f2c45
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/zipportmultiwireconn.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-zp-mc10a-gsk-a4d13f65f907)
 
 - zipportmultiwireconn.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

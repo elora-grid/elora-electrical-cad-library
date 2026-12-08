@@ -31,34 +31,40 @@ Manufacturer reference dvc-350-3d-pdf.pdf; dvc-350-3d-step-file.stp; 4921240615 
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: F
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Published dimensions: 140 mm length × 125 mm width × 52.9 mm height; data sheet 4921240615-F, page 7. ([source](https://deif-cdn-umbraco.azureedge.net/media/unfbu4ta/dvc-350-data-sheet-4921240615-uk.pdf?rnd=134097573582030000&v=9))
 - Fixing pattern and weight: 115 × 100 mm fixing centres shown on the dimension view; nominal weight 0.45 kg. ([source](https://deif-cdn-umbraco.azureedge.net/media/unfbu4ta/dvc-350-data-sheet-4921240615-uk.pdf?rnd=134097573582030000&v=9))
 
-## What the DVC 350 does
+## What the equipment does
 
-DEIF DVC 350 digital automatic voltage regulator: manufacturer STEP geometry and a dimensioned datasheet view for generator-cabinet layouts.
+An automatic voltage regulator adjusts a generator's excitation to help keep its output voltage near the requested value.
 
-In a generator control assembly, this regulator controls alternator excitation. The drawing helps place its board and fixings while the electrical design uses the matching installation documentation.
+Use dvc-350-3d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-Use dvc-350-3d-step-file.stp for the complete supplied regulator geometry in a 3D layout. Use dvc-350-data-sheet-4921240615-uk.pdf, page 7, for the dimensioned plan, fixing pattern and overall-height table. The dvc-350-3d-pdf.pdf file contains interactive PDF content. Use a compatible PDF application; it is not a flat dimension drawing.
+Use dvc-350-3d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions. Use dvc-350-3d-step-file.stp to place the original solid geometry in your 3D assembly. Use dvc-350-data-sheet-4921240615-uk.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions.
 
-- Use the published 52.9 mm overall height when reserving depth. The 19 mm callout on the side illustration is a different local dimension.
-- The fixing centres shown are 115 × 100 mm. Keep the 140 × 125 mm outer footprint separate when setting out the mounting plate.
-- The layout files describe physical space. Confirm alternator excitation and connection details in the DVC 350 installation documentation.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### Is the regulator only 19 mm high?
+- Match DEIF DVC 350 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: dvc-350-data-sheet-4921240615-uk.pdf — F. Use Documentation & sources to check for a newer issue.
 
-No. The side illustration includes a 19 mm local callout, but the dimensions table gives a 52.9 mm overall height. Use the overall-height value when reserving cabinet depth.
+### Which original files are supplied for DVC 350?
 
-- [DEIF source](https://www.deif.com/documentation/dvc-350/)
+3 inspected originals for DEIF DVC 350: dvc-350-3d-pdf.pdf (PDF); dvc-350-3d-step-file.stp (STEP); dvc-350-data-sheet-4921240615-uk.pdf (PDF).
+
+### Where did these DEIF files come from?
+
+DEIF supplied the original files through https://www.deif.com/documentation/dvc-350/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [DEIF official source](https://www.deif.com/documentation/dvc-350/)
 
 ## Choosing a file
 
-Use dvc-350-3d-step-file.stp for the complete supplied regulator geometry in a 3D layout. Use dvc-350-data-sheet-4921240615-uk.pdf, page 7, for the dimensioned plan, fixing pattern and overall-height table. The dvc-350-3d-pdf.pdf file contains interactive PDF content. Use a compatible PDF application; it is not a flat dimension drawing.
+Use dvc-350-3d-pdf.pdf to read the original sheet, including its annotations and any marked dimensions. Use dvc-350-3d-step-file.stp to place the original solid geometry in your 3D assembly. Use dvc-350-data-sheet-4921240615-uk.pdf (revision F) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -75,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 - dvc-350-3d-pdf.pdf: public (official\_source); delivered format PDF, contained formats PDF.
 - dvc-350-3d-step-file.stp: public (official\_source); delivered format STEP, contained formats STEP.
 - dvc-350-data-sheet-4921240615-uk.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

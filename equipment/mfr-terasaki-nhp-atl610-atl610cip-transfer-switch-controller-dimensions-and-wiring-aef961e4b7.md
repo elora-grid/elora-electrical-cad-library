@@ -28,7 +28,7 @@ Use the manufacturer configuration named NHP ATL610 ATL610CIP Transfer Switch Co
 - Available previews: 5 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -64,7 +64,7 @@ NHP-ATL610-ATL610CIP-Transfer-Switch-Controller-Dimensions-and-Wiring-2D-DWG-CAD
 
 ## Preview
 
-![Terasaki NHP ATL610 ATL610CIP Transfer Switch Controller Dimensions and Wiring: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-terasaki-nhp-atl610-atl610cip-transfer-switch-controller-dimensions-and-wiring-aef961e4b7/nhp-37608?asset=fbaa8ae5bc934b2f353f2119fa0a41f5f458b164c72979825b95a0e71e500204)
+![Terasaki NHP ATL610 ATL610CIP Transfer Switch Controller Dimensions and Wiring: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bd/bd741a1613a75701b6071732d145e9d5ed1c62de92aab2acf1092f1bcb0b6a0f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-terasaki-nhp-atl610-atl610cip-transfer-switch-controller-dimensions-and-wiring-aef961e4b7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-terasaki-nhp-atl610-atl610cip-transfer-switch-controller-dimensions-and-wiring-aef961e4b7)
 
 - NHP-ATL610-ATL610CIP-Transfer-Switch-Controller-Dimensions-and-Wiring-2D-DWG-CAD-Block.ZIP: public (public\_original); delivered format ZIP, contained formats DWG, PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

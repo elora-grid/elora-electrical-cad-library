@@ -31,7 +31,7 @@ OS100GB02BB, OS100GB02BBP, OS125GB02BB, OS125GB02BBP, OS160GB02BB, OS160GB02BBP,
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -69,7 +69,7 @@ Use 1SCC318235F0001.dxf (revision A) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB OS100...160GB02BB: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os100-160gb02bb-0754af29cd/abb-0e4312f329a754ca0e21?asset=9a5416da1ac55c060b343e140692c521c84ed6e2a533fb0beb2028d710f5929d&view=thumb&v=b9b7d65026de7da4)
+![ABB OS100...160GB02BB: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e4/e472d795be8751e6a912bfa0af64f0954640f99390430b78a53f9cd77eeb3752.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os100-160gb02bb-0754af29cd). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-os100-160gb02bb-0754af29cd)
 
 - 1SCC318235F0001.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

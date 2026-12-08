@@ -29,40 +29,39 @@ Original DXF drawing for AF09.S, AF12.S, AF16..-30-10/01S contactors; 4-pole NF.
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A contactor is an electrically operated switch. A small control signal operates its mechanism to switch a separate power circuit.
 
-When coordinating AF09.S, AF12.S, AF16..-30-10/01S contactors; 4-pole NF.S contactor relays with spring terminals in substations, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 1SBB505012D3501.dxf (revision -) to insert the supplied editable drawing into your layout.
 
-Use 1SBB505012D3501.dxf for AF09.S, AF12.S, AF16..-30-10/01S contactors; 4-pole NF.S contactor relays with spring terminals. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SBB505012D3501.DXF revision - when checking a replacement.
+Use 1SBB505012D3501.dxf (revision -) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “AF09.S, AF12.S, AF16..-30-10/01S contactors; 4-pole NF.S contactor relays with spring terminals”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SBB505012D3501.DXF, revision -, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in 1SBB505012D3501.dxf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB AF09.S, AF12.S, AF16..-30-10/01S contactors; 4-pole NF.S contactor relays with spring terminals and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SBB505012D3501.dxf — -. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies AF09.S, AF12.S, AF16..-30-10/01S contactors; 4-pole NF.S contactor relays with spring terminals?
+### Which original files are supplied for AF09.S, AF12.S, AF16..-30-10/01S contactors; 4-pole NF.S contactor relays with spring terminals?
 
-The acquired file is 1SBB505012D3501.dxf, document 1SBB505012D3501.DXF, revision -. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB AF09.S, AF12.S, AF16..-30-10/01S contactors; 4-pole NF.S contactor relays with spring terminals: 1SBB505012D3501.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for AF09.S, AF12.S, AF16..-30-10/01S contactors; 4-pole NF.S contactor relays with spring terminals and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SBB505012D3501.DXF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SBB505012D3501.DXF&LanguageCode=en&LanguageCode=fr&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use 1SBB505012D3501.dxf for AF09.S, AF12.S, AF16..-30-10/01S contactors; 4-pole NF.S contactor relays with spring terminals. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SBB505012D3501.DXF revision - when checking a replacement.
+Use 1SBB505012D3501.dxf (revision -) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB AF09.S, AF12.S, AF16..-30-10/01S contactors; 4-pole NF.S contactor relays with spring terminals: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-af09-s-af12-s-af16-30-10-01s-contactors-4-pole-nf-s-contactor-relays-with-spring-term-17c669ba/original?asset=01cfd2f1c02bfccc8b39946c81ad68714e402c83734c3664a1422ced75bb0eb4)
+![ABB AF09.S, AF12.S, AF16..-30-10/01S contactors; 4-pole NF.S contactor relays with spring terminals: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5a/5a762a7e8243d0311e13205645401cb97e4f7db4160cee2b10a407f1415f0424.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-af09-s-af12-s-af16-30-10-01s-contactors-4-pole-nf-s-contactor-relays-with-spring-term-17c669ba). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-af09-s-af12-s-af16-30-10-01s-contactors-4-pole-nf-s-contactor-relays-with-spring-term-17c669ba)
 
 - 1SBB505012D3501.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

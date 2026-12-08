@@ -31,7 +31,7 @@ Use the manufacturer configuration named Partition Plate 2pt for NSYTRR22 termin
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPE0010445\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Partition Plate 2pt for NSYTRR22 terminal: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-partition-plate-2pt-for-nsytrr22-terminal-a03953f9ec/se-a8da560445a20f3cb753?asset=ca837724cd838819e6c530cf86640be725f370d27005ad21c0e9745b93ffef4f&view=thumb&v=6f416ae7735dbf67)
+![Schneider Electric Partition Plate 2pt for NSYTRR22 terminal: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/44/4496f0dc0d899a21693846efb1e2ced80225fc80377a5d547dc454a3cee1405a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-partition-plate-2pt-for-nsytrr22-terminal-a03953f9ec). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0010445\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0010445\_3D-simplified.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

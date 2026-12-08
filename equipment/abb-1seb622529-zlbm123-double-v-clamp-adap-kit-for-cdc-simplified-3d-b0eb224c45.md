@@ -30,41 +30,44 @@ The supplied configuration is “1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_ki
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK107991A0407 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A0407&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A0407&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the 1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_kit\_for\_CDC\_Simplified\_3D reference
+## What the equipment does
 
-ABB 1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_kit\_for\_CDC\_Simplified\_3D: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 9AKK107991A0407.
+A lamp provides illumination or a visible indication. An indicator lamp shows a control state; an inspection light helps someone see equipment.
 
-Use 1sep622529r0001\_ZLBM123\_Double\_V\_clamp\_adap.\_kit\_for\_CDC\_Simplified\_3D.stp revision A for the supplied solid assembly in your 3D layout. Match the 1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_kit\_for\_CDC\_Simplified\_3D configuration named by ABB.
+Use 1sep622529r0001\_ZLBM123\_Double\_V\_clamp\_adap.\_kit\_for\_CDC\_Simplified\_3D.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1sep622529r0001\_ZLBM123\_Double\_V\_clamp\_adap.\_kit\_for\_CDC\_Simplified\_3D.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1sep622529r0001\_ZLBM123\_Double\_V\_clamp\_adap.\_kit\_for\_CDC\_Simplified\_3D.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_kit\_for\_CDC\_Simplified\_3D”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_kit\_for\_CDC\_Simplified\_3D reference for?
+- Match ABB 1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_kit\_for\_CDC\_Simplified\_3D and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1sep622529r0001\_ZLBM123\_Double\_V\_clamp\_adap.\_kit\_for\_CDC\_Simplified\_3D.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_kit\_for\_CDC\_Simplified\_3D”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_kit\_for\_CDC\_Simplified\_3D?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_kit\_for\_CDC\_Simplified\_3D: 1sep622529r0001\_ZLBM123\_Double\_V\_clamp\_adap.\_kit\_for\_CDC\_Simplified\_3D.stp (STEP).
 
-ABB reference 9AKK107991A0407. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A0407&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A0407&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A0407&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1sep622529r0001\_ZLBM123\_Double\_V\_clamp\_adap.\_kit\_for\_CDC\_Simplified\_3D.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1sep622529r0001\_ZLBM123\_Double\_V\_clamp\_adap.\_kit\_for\_CDC\_Simplified\_3D.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB 1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_kit\_for\_CDC\_Simplified\_3D: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-1seb622529-zlbm123-double-v-clamp-adap-kit-for-cdc-simplified-3d-b0eb224c45/e903bf1d4acaa5b2e9f4?asset=e903bf1d4acaa5b2e9f46b2858ff5a7e72a741532b70e6d37798ec512c295d83&view=thumb&v=69800ed80841a41a)
+![ABB 1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_kit\_for\_CDC\_Simplified\_3D: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e5/e51ef109623567570d48e1083d98c166db67f94a9f968e9572bcf0c42a3e5899.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-1seb622529-zlbm123-double-v-clamp-adap-kit-for-cdc-simplified-3d-b0eb224c45). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-1seb622529-zlbm123-double-v-clamp-adap-kit-for-cdc-simplified-3d-b0eb224c45)
 
 - 1sep622529r0001\_ZLBM123\_Double\_V\_clamp\_adap.\_kit\_for\_CDC\_Simplified\_3D.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

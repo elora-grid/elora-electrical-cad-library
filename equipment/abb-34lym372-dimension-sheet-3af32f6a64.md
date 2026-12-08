@@ -31,7 +31,7 @@ The supplied configuration is “34LYM372: Dimension Sheet”. Keep those frame,
 - Available previews: 1 drawing previews
 - Recorded revisions: D
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “34LYM372: Dimension Sheet”. Keep those frame,
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=34LYM372&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 - Motor drawing designation: VERT 34L NEMA 56C TEFC W/MTO IN KOBX, (FARM DUTY) ([source](https://search.abb.com/library/Download.aspx?DocumentID=34LYM372&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 
-## Using the 34LYM372 motor dimension drawing reference
+## What the equipment does
 
-ABB 34LYM372 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 34LYM372.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 34LYM372.pdf revision D to read the original manufacturer sheet and its annotations.
+Use 34LYM372.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 34LYM372.pdf revision D to read the original manufacturer sheet and its annotations.
+Use 34LYM372.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “34LYM372: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: VERT 34L NEMA 56C TEFC W/MTO IN KOBX, (FARM DUTY).
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 34LYM372 motor dimension drawing reference for?
+- Match ABB 34LYM372 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 34LYM372.pdf — D. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “34LYM372: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 34LYM372 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 34LYM372 motor dimension drawing: 34LYM372.pdf (PDF).
 
-ABB reference 34LYM372. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=34LYM372&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=34LYM372&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=34LYM372&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
 
 ## Choosing a file
 
-Use 34LYM372.pdf revision D to read the original manufacturer sheet and its annotations.
+Use 34LYM372.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 34LYM372 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-34lym372-dimension-sheet-3af32f6a64/07618b2e4888f6e73763?asset=e8f3da8645d6260f19cae1f2f77ee2fa68260b4648cfa561cd1c523157742335)
+![ABB 34LYM372 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0d/0d7631fdd7c6b14dbd39324bc3a44539938966d59899894885acd4a41c94ceda.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-34lym372-dimension-sheet-3af32f6a64). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-34lym372-dimension-sheet-3af32f6a64)
 
 - 34LYM372.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

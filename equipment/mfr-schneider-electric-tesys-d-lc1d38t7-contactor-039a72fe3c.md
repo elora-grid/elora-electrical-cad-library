@@ -32,7 +32,7 @@ Use the manufacturer configuration named TeSys D - LC1D38T7 CONTACTOR.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use LC1D38T7\_2D-front.dxf (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric TeSys D - LC1D38T7 CONTACTOR: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-d-lc1d38t7-contactor-039a72fe3c/se-d1f2f6f940bc91f061fa?asset=cd9d3773cc43b627963130f52c210349fd710eb9eb22095bc528eacb2b24fc1e&view=thumb&v=bcc90fbb477fcec1)
+![Schneider Electric TeSys D - LC1D38T7 CONTACTOR: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/74/74824e6c961d0be9296c7f884d2e6fbadf3c18829318035057efe67438f2dbda.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-d-lc1d38t7-contactor-039a72fe3c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LC1D38T7\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - LC1D38T7\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -29,7 +29,7 @@ Use the manufacturer configuration named P1040.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Use NVENT-P1040-2D-CAD-Block.dxf to insert the supplied editable drawing into yo
 
 ## Preview
 
-![nVent HOFFMAN P1040: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-hoffman-p1040-fdd510ecff/nhp-179080?asset=005ce2c22cfc829a5795bf5823921b5587c8694e08eea7eed67dc7d274a96652&view=thumb&v=99beaef0784e5d6c)
+![nVent HOFFMAN P1040: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bb/bbe9d2c9962e1222da965eb3e43729682d21be101b2fb684dd002d7829a91cb5.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-p1040-fdd510ecff). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nvent-hoffman-p1040-fdd510ecff)
 
 - NVENT-P1040-2D-CAD-Block.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

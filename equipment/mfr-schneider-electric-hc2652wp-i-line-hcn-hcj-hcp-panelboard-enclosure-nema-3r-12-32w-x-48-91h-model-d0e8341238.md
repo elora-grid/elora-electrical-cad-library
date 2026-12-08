@@ -30,7 +30,7 @@ Use the manufacturer configuration named HC2652WP I-Line HCN, HCJ, HCP Panelboar
 - Available previews: 1 drawing previews
 - Recorded revisions: 1.1
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -67,7 +67,7 @@ Use PBA475\_EN.dxf (revision 1.1) to insert the supplied editable drawing into y
 
 ## Preview
 
-![Schneider Electric HC2652WP I-Line HCN, HCJ, HCP Panelboard Enclosure NEMA 3R/12 32W x 48-91H Model: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-hc2652wp-i-line-hcn-hcj-hcp-panelboard-enclosure-nema-3r-12-32w-x-48-91h-model-d0e8341238/se-2b7d459c9df191534ded?asset=c301c5d5cd3e3c86bf48f404f8801cde03ec2cb38bc51cb8a86dd9eb4843b744)
+![Schneider Electric HC2652WP I-Line HCN, HCJ, HCP Panelboard Enclosure NEMA 3R/12 32W x 48-91H Model: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5c/5cc5663713d0f0dcd753745c2069d1067054b39ab75028b5e9f8af888898b19c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-hc2652wp-i-line-hcn-hcj-hcp-panelboard-enclosure-nema-3r-12-32w-x-48-91h-model-d0e8341238). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-hc2652wp-i-line-hcn-hcj-hcp-panelboard-enclosure-nema-3r-12-32w-x-48-91h-model-d0e8341238)
 
 - PBA475\_EN.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

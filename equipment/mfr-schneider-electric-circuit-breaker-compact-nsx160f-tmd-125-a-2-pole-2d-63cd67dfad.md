@@ -31,7 +31,7 @@ Use the manufacturer configuration named circuit breaker Compact NSX160F - TMD -
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPP0000002\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric circuit breaker Compact NSX160F - TMD - 125 A - 2 pole 2d: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-circuit-breaker-compact-nsx160f-tmd-125-a-2-pole-2d-63cd67dfad/se-b9165e5bb73c194b48b7?asset=25fee5734aa1569e8d7e5016f2895351ff6acfa1d58f99120e95a5ef187ff24e&view=thumb&v=dd6c99e4c986d7c0)
+![Schneider Electric circuit breaker Compact NSX160F - TMD - 125 A - 2 pole 2d: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/01/014916df1e27680ef1a8c107a06377561a7c8307ad7daa9cd75bb659d5c29464.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-circuit-breaker-compact-nsx160f-tmd-125-a-2-pole-2d-63cd67dfad). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPP0000002\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPP0000002\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ The supplied configuration is “OTPS80FD”. Keep those frame, mounting and acc
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,35 +40,37 @@ The supplied configuration is “OTPS80FD”. Keep those frame, mounting and acc
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPS80FD.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: OTPS80FD.stp: 72.4 × 45.6 × 20.1 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OTPS80FD.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OTPS80FD reference
+## What the equipment does
 
-ABB OTPS80FD: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OTPS80FD.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OTPS80FD.stp revision A for the supplied solid assembly in your 3D layout. Match the OTPS80FD configuration named by ABB.
+Use OTPS80FD.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OTPS80FD.stp revision A for the supplied solid assembly in your 3D layout.
+Use OTPS80FD.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OTPS80FD”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- OTPS80FD.stp has approximate model bounds of 72.4 × 45.6 × 20.1 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OTPS80FD reference for?
+- Match ABB 1SCA105458R1001 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OTPS80FD.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OTPS80FD”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OTPS80FD?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OTPS80FD: OTPS80FD.stp (STEP).
 
-ABB reference OTPS80FD.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OTPS80FD.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OTPS80FD.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OTPS80FD.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OTPS80FD.stp revision A for the supplied solid assembly in your 3D layout.
+Use OTPS80FD.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OTPS80FD: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-otps80fd-e3b945431a/c5dd84ff85707ebf86cf?asset=c5dd84ff85707ebf86cf41b9e3846b1512f2e3faa72886aab89b0f1b727c49c1&view=thumb&v=cf0f5467a7b7798a)
+![ABB OTPS80FD: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9b/9bf1c3c5230c214469cd360cedc0544c3699a5024db145f5434f5be92a2fda26.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-otps80fd-e3b945431a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-otps80fd-e3b945431a)
 
 - OTPS80FD.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

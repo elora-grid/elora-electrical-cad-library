@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2d\_VLA107A240.dwg to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![LOVATO Electric VLA107A240 — Variable speed drive, VLA1 type, single-phase, supply 200...240VAC (50/60Hz). Built-in EMC suppressor, cat. C2, 0.75kW: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-c109cd4214d9ae6b6a927f3a/native-3051b8497857b8f5926bf88c-dxf?asset=3051b8497857b8f5926bf88c0e1cc2fb01083e75acb0a686a8e03a9cf11b4838)
+![LOVATO Electric VLA107A240 — Variable speed drive, VLA1 type, single-phase, supply 200...240VAC (50/60Hz). Built-in EMC suppressor, cat. C2, 0.75kW: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f6/f6e53c98cd35ee3c4a1314ceee4daa5659d6b5c1d8a22df0501b242cf412c346.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-c109cd4214d9ae6b6a927f3a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 - 2d\_VLA107A240.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 3d\_VLA107A240.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2D\_FALO\_055.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -33,7 +33,7 @@ MOTORIZED SWITCH, OTM2000E3M230C, 1SCA115372R1001, OTM2500E3M230C, 1SCA115373R10
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use OTM2000-2500E3M.STP.stp (revision A) to place the original solid geometry in
 
 ## Preview
 
-![ABB OTM2000-2500E3M: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-otm2000-2500e3m-4f5fa716da/abb-480000a6682005deb3b5?asset=373fd8c5cfb5ca72144c4da9d240ee6c2c5d637dc0a7f5d5782def975644f48a&view=thumb&v=4efd0b53965e4ec9)
+![ABB OTM2000-2500E3M: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8e/8eee8dbb35ab3d956e5f9f18b4ac5bc56d15151d3d488c6c1ca1d13bbbf637d0.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otm2000-2500e3m-4f5fa716da). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-otm2000-2500e3m-4f5fa716da)
 
 - OTM2000-2500E3M.STP.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

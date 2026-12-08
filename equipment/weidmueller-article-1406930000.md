@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A UPS uses stored energy or another designed supply arrangement to keep selected loads powered when the normal supply is interrupted.
 
-In a substation, a UPS can keep communication and monitoring equipment running through an interruption of their normal supply.
+1406930000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1406930000\_back.DWG, 1406930000\_bottom.DWG, 1406930000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to CP A BATTERY 24V DC1.3AH — Battery (UPS) / Battery (UPS), 24 V DC, 1.3 Ah before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1406930000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1406930000\_back.DWG, 1406930000\_bottom.DWG, 1406930000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to CP A BATTERY 24V DC1.3AH — Battery (UPS) / Battery (UPS), 24 V DC, 1.3 Ah before placing it. Use 1406930000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1406930000.stp. 1406930000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1406930000\_back.DXF, 1406930000\_bottom.DXF, 1406930000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to CP A BATTERY 24V DC1.3AH — Battery (UPS) / Battery (UPS), 24 V DC, 1.3 Ah before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1406930000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for CP A BATTERY 24V DC1.3AH — Battery (UPS) / Battery (UPS), 24 V DC, 1.3 Ah?
+
+3 inspected originals for Weidmüller CP A BATTERY 24V DC1.3AH — Battery (UPS) / Battery (UPS), 24 V DC, 1.3 Ah: 1406930000\_DWG.zip (ZIP); 1406930000.stp (STEP); 1406930000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/cp-a-battery-24v-dc1-3ah/p/1406930000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/cp-a-battery-24v-dc1-3ah/p/1406930000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1406930000. The files above belong to Weidmüller's CP A BATTERY 24V DC1.3AH — Battery (UPS) / Battery (UPS), 24 V DC, 1.3 Ah resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1406930000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1406930000\_back.DWG, 1406930000\_bottom.DWG, 1406930000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to CP A BATTERY 24V DC1.3AH — Battery (UPS) / Battery (UPS), 24 V DC, 1.3 Ah before placing it. Use 1406930000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1406930000.stp. 1406930000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1406930000\_back.DXF, 1406930000\_bottom.DXF, 1406930000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to CP A BATTERY 24V DC1.3AH — Battery (UPS) / Battery (UPS), 24 V DC, 1.3 Ah before placing it.
 
 ## Preview
 
-![Weidmüller CP A BATTERY 24V DC1.3AH — Battery (UPS) / Battery (UPS), 24 V DC, 1.3 Ah: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1406930000/native-9bb8c1fe374a3ce69800646d-zip?asset=82078b19e4f42e961ba9a0f7deec62a93fe29c7c6e71c0462077fbd8c249793c)
+![Weidmüller CP A BATTERY 24V DC1.3AH — Battery (UPS) / Battery (UPS), 24 V DC, 1.3 Ah: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/89/897559ebb7b1b2cb3d448d8b50ba9d4166517c8620dea2e4082ba24d05e905eb.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1406930000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -78,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 - 1406930000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1406930000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1406930000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

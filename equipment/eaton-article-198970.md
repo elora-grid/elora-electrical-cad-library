@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An actuator turns a control input into physical movement, such as moving a valve or operating a mechanism.
 
-In a microgrid generator system, an electrically operated valve can control an auxiliary fluid path when the controller requests it.
+Use rasp5\_v35.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified rasp5\_v35.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use rasp5\_v35.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified rasp5\_v35.stp. Use eaton-micro-compact-drives-mcad-drawings-ramo5-v35.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-micro-compact-drives-mcad-drawings-ramo5-v35.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 198970 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for RASP5-4422PNT-4120100S1 — Speed controllers, 4.3 A, 1.5 kW, Sensor input 4, Actuator output 2, 230/277 V AC, PROFINET, HAN Q4/2, with braking resistance?
+
+2 inspected originals for Eaton RASP5-4422PNT-4120100S1 — Speed controllers, 4.3 A, 1.5 kW, Sensor input 4, Actuator output 2, 230/277 V AC, PROFINET, HAN Q4/2, with braking resistance: rasp5\_v35.stp (STEP); eaton-micro-compact-drives-mcad-drawings-ramo5-v35.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/1542b704-db42-45a9-86e4-d6292559f3e5/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/1542b704-db42-45a9-86e4-d6292559f3e5/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 198970. The files above belong to Eaton's RASP5-4422PNT-4120100S1 — Speed controllers, 4.3 A, 1.5 kW, Sensor input 4, Actuator output 2, 230/277 V AC, PROFINET, HAN Q4/2, with braking resistance resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use rasp5\_v35.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified rasp5\_v35.stp. Use eaton-micro-compact-drives-mcad-drawings-ramo5-v35.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-micro-compact-drives-mcad-drawings-ramo5-v35.dwg.
 
 ## Preview
 
-![Eaton RASP5-4422PNT-4120100S1 — Speed controllers, 4.3 A, 1.5 kW, Sensor input 4, Actuator output 2, 230/277 V AC, PROFINET, HAN Q4/2, with braking resistance: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-198970/native-01cf87b47896812e6d958ed5-dwg?asset=01cf87b47896812e6d958ed558b878f0a970bac5614ec48d83406d532c1b2ae4)
+![Eaton RASP5-4422PNT-4120100S1 — Speed controllers, 4.3 A, 1.5 kW, Sensor input 4, Actuator output 2, 230/277 V AC, PROFINET, HAN Q4/2, with braking resistance: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e6/e61e87b0f68c8a132242e9307fa7e3513712541f1366180a60832464a2e27990.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-198970). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - rasp5\_v35.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-micro-compact-drives-mcad-drawings-ramo5-v35.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

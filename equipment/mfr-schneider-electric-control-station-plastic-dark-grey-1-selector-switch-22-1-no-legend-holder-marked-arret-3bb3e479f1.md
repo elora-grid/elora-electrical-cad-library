@@ -31,7 +31,7 @@ Use the manufacturer configuration named Control station, plastic, dark grey, 1 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use xald132-3d\_2D-front.DXF (revision 1.0) to insert the supplied editable draw
 
 ## Preview
 
-![Schneider Electric Control station, plastic, dark grey, 1 selector switch, Ø22, 1 NO, legend holder marked ARRET / MARCHE: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-control-station-plastic-dark-grey-1-selector-switch-22-1-no-legend-holder-marked-arret-3bb3e479f1/se-b0768f593eaffb8e18e0?asset=7ca2fd1624867106f47dc05f3e06ae5a6ec80193f069700f16398bdbb597216c&view=thumb&v=5ae95b64dfcf71e8)
+![Schneider Electric Control station, plastic, dark grey, 1 selector switch, Ø22, 1 NO, legend holder marked ARRET / MARCHE: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/47/479388f7d9447ef5cebceb5968c9af4647e761b6f1fadff1a46486cefc54185b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-control-station-plastic-dark-grey-1-selector-switch-22-1-no-legend-holder-marked-arret-3bb3e479f1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - xald132-3d\_2D-front.DXF: public (public\_original); delivered format ZIP, contained formats DXF.
 - xald132-3d.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

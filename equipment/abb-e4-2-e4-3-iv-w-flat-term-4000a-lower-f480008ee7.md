@@ -34,7 +34,7 @@ The supplied configuration is “E4.2/E4.3 IV W FLAT TERM 4000A LOWER”. Keep t
 - Available previews: 2 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,38 +46,37 @@ The supplied configuration is “E4.2/E4.3 IV W FLAT TERM 4000A LOWER”. Keep t
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0449&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Model envelope: 1SDH001252R0449.stp: 458 × 98.4 × 80 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0449&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the E4.2/E4.3 IV W FLAT TERM 4000A LOWER reference
+## What the equipment does
 
-ABB E4.2/E4.3 IV W FLAT TERM 4000A LOWER: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001252R0450.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001252R0450.stp revision - for the supplied solid assembly in your 3D layout. Match the E4.2/E4.3 IV W FLAT TERM 4000A LOWER configuration named by ABB.
+Use 1SDH001252R0450.stp (revision -) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001252R0450.stp revision - for the supplied solid assembly in your 3D layout. Use 1SDH001252R0449.stp revision - for the supplied solid assembly in your 3D layout. Match the E4.2/E4.3 IV W FLAT TERM 4000A UPPER configuration named by ABB.
+Use 1SDH001252R0450.stp (revision -) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0450.dxf (revision -) to insert the supplied editable drawing into your layout. Use 1SDH001252R0449.stp (revision -) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0449.dxf (revision -) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “E4.2/E4.3 IV W FLAT TERM 4000A LOWER”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001252R0450.stp has approximate model bounds of 458 × 98.4 × 80 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “E4.2/E4.3 IV W FLAT TERM 4000A UPPER”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 1SDH001252R0449.stp has approximate model bounds of 458 × 98.4 × 80 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- This page groups 2 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E4.2/E4.3 IV W FLAT TERM 4000A LOWER reference for?
+- Match ABB E4.2/E4.3 IV W FLAT TERM 4000A LOWER and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001252R0450.stp — -; 1SDH001252R0450.dxf — -; 1SDH001252R0449.stp — -; 1SDH001252R0449.dxf — -. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “E4.2/E4.3 IV W FLAT TERM 4000A LOWER”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for E4.2/E4.3 IV W FLAT TERM 4000A LOWER?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for ABB E4.2/E4.3 IV W FLAT TERM 4000A LOWER: 1SDH001252R0450.stp (STEP); 1SDH001252R0450.dxf (DXF); 1SDH001252R0449.stp (STEP); 1SDH001252R0449.dxf (DXF).
 
-ABB reference 1SDH001252R0450. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0450&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0450&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0450&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use 1SDH001252R0450.stp revision - for the supplied solid assembly in your 3D layout. Use 1SDH001252R0449.stp revision - for the supplied solid assembly in your 3D layout. Match the E4.2/E4.3 IV W FLAT TERM 4000A UPPER configuration named by ABB.
+Use 1SDH001252R0450.stp (revision -) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0450.dxf (revision -) to insert the supplied editable drawing into your layout. Use 1SDH001252R0449.stp (revision -) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0449.dxf (revision -) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E4.2/E4.3 IV W FLAT TERM 4000A LOWER: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e4-2-e4-3-iv-w-flat-term-4000a-lower-f480008ee7/972c73c4abfb7228d59c?asset=972c73c4abfb7228d59ce4aeabacb3b54a98a0f9624fe108f16f4a1766b0d9b6&view=thumb&v=a6c3612c48a31707)
+![ABB E4.2/E4.3 IV W FLAT TERM 4000A LOWER: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d3/d35ce70cbebb80cd024b7d0eb29525b8fca543eac44455cae2edc9d59e9c0c12.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e4-2-e4-3-iv-w-flat-term-4000a-lower-f480008ee7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -97,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SDH001252R0450.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - 1SDH001252R0449.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001252R0449.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

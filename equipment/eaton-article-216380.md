@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use kontaktelement\_schraube\_boden.stp to place the original solid geometry in 
 
 ## Preview
 
-![Eaton M22-KC10 — Contact element, Screw terminals, Base fixing, 1 N/O, 24 V 3 A, 220 V 230 V 240 V 6 A: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-216380/native-6d7be9781db6e449a68cb43e-dwg?asset=6d7be9781db6e449a68cb43e089dc3eeb322ac5cf928eda157243885384414a9)
+![Eaton M22-KC10 — Contact element, Screw terminals, Base fixing, 1 N/O, 24 V 3 A, 220 V 230 V 240 V 6 A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/96/96e9a7f3bcc652a02ac4afdb664db128a5874d6af78115ae3ccb7a5dd74967e2.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-216380). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - kontaktelement\_schraube\_boden.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-cont-blocks-mcad-drawings-kontakt-schraube-boden.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

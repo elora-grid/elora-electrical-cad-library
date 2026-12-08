@@ -30,42 +30,44 @@ Keep the terminal-box side, mounting code and accessories stated in “M3BP200 2
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 3GZF500020-1290 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500020-1290&LanguageCode=en&DocumentPartId=M3BP%203D&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500020-1290&LanguageCode=en&DocumentPartId=M3BP%203D&Action=Launch&DocumentRevisionId=A))
 
-## Using the M3BP200 2-12 (M-gen) MLC 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal box LHS;183 Sep cooling fan motor reference
+## What the equipment does
 
-ABB M3BP200 2-12 (M-gen) MLC 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal box LHS;183 Sep cooling fan motor: motor configuration or accessory outline for motor footprint and drive-end arrangement. Manufacturer reference 3GZF500020-1290.
+A fan moves air. In an electrical installation it can supply cooler air, exhaust warm air or support another planned ventilation duty.
 
-Use 3GZF500020-1290.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 3GZF500020-1290.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 3GZF500020-1290.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 3GZF500020-1290.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the terminal-box side, mounting code and accessories stated in “M3BP200 2-12 (M-gen) MLC 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal box LHS;183 Sep cooling fan motor” with this outline. Another arrangement of the same motor frame may occupy different space.
-- The supplied configuration is “M3BP200 2-12 (M-gen) MLC 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal box LHS;183 Sep cooling fan motor”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the M3BP200 2-12 (M-gen) MLC 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal box LHS;183 Sep cooling fan motor reference for?
+- Match ABB M3BP200 2-12 (M-gen) MLC 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal box LHS;183 Sep cooling fan motor and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 3GZF500020-1290.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this motor configuration or accessory outline for motor footprint and drive-end arrangement. Keep the terminal-box side, mounting code and accessories stated in “M3BP200 2-12 (M-gen) MLC 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal box LHS;183 Sep cooling fan motor” with this outline. Another arrangement of the same motor frame may occupy different space.
+### Which original files are supplied for M3BP200 2-12 (M-gen) MLC 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal box LHS;183 Sep cooling fan motor?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB M3BP200 2-12 (M-gen) MLC 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal box LHS;183 Sep cooling fan motor: 3GZF500020-1290.pdf (PDF).
 
-ABB reference 3GZF500020-1290. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500020-1290&LanguageCode=en&DocumentPartId=M3BP%203D&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=3GZF500020-1290&LanguageCode=en&DocumentPartId=M3BP%203D&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500020-1290&LanguageCode=en&DocumentPartId=M3BP%203D&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 3GZF500020-1290.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 3GZF500020-1290.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB M3BP200 2-12 (M-gen) MLC 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal box LHS;183 Sep cooling fan motor: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-left-160-021-terminal-box-l-58ffb7f858/b4e68a363589ba5106a6?asset=9ffd1a1a2597b15389272a1e26f798d91e0a45c5b8f0547e409ada83ee07fdd3)
+![ABB M3BP200 2-12 (M-gen) MLC 6;IMB35/IM2001;IMV15/IM2011;IMV35/IM2031;LEFT 160;021 Terminal box LHS;183 Sep cooling fan motor: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ac/ac8f4f59225ebddf47dd565931eb0d327599ed2358bc16dd2b074141b66969ad.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-left-160-021-terminal-box-l-58ffb7f858). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-m3bp200-2-12-m-gen-mlc-6-imb35-im2001-imv15-im2011-imv35-im2031-left-160-021-terminal-box-l-58ffb7f858)
 
 - 3GZF500020-1290.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

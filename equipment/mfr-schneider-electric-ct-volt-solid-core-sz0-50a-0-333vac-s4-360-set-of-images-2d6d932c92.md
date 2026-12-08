@@ -31,7 +31,7 @@ Use the manufacturer configuration named CT, Volt, Solid Core, Sz0, 50A:0.333VAC
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use LVCT20050S\_2D-front.dxf (revision 1.0) to insert the supplied editable draw
 
 ## Preview
 
-![Schneider Electric CT, Volt, Solid Core, Sz0, 50A:0.333VAC, S4 - 360 Set of Images: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-ct-volt-solid-core-sz0-50a-0-333vac-s4-360-set-of-images-2d6d932c92/se-4ce59f0e2cc4fadd6a45?asset=8e140aa6530d38203fba71b274c117daf5a14936b2e110921d7b28605cc18408&view=thumb&v=022569cde010d973)
+![Schneider Electric CT, Volt, Solid Core, Sz0, 50A:0.333VAC, S4 - 360 Set of Images: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6a/6a76a7c61b3cab4c06e7cf674f4450e79d29c8eb4c162feb981b11c443597f82.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-ct-volt-solid-core-sz0-50a-0-333vac-s4-360-set-of-images-2d6d932c92). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LVCT20050S\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - LVCT20050S\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

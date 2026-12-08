@@ -34,7 +34,7 @@ Manufacturer source discovery; confirm the exact regional equipment configuratio
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -77,7 +77,7 @@ Use 1SCC304001F0001.dxf (revision A) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB OT160-250E03Y: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-ot160-250e03y-55fcdc109e/abb-1713f06f8bb0a5efec7a?asset=7e5ee27e060a2b89d7b188eae4a0d3af36d737bfc8bba41aabd8c42bfa0eacb4&view=thumb&v=6cdb8ad183adc04a)
+![ABB OT160-250E03Y: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ce/ced0f6d98c8ad511a90955fa5e069268057b1ba6f1dbf764924665f731e994d6.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot160-250e03y-55fcdc109e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -96,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SCC304001F0001.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - OT160-250E03Y.STP.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

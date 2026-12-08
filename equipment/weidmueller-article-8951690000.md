@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A surge protective device limits brief voltage spikes by providing a path for surge current under its designed conditions.
 
-At a substation cable interface, it can help limit a transient voltage reaching connected equipment.
+Use 8951690000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 8951690000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 8951690000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 8951690000.stp. 8951690000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 8951690000\_back.DXF, 8951690000\_bottom.DXF, 8951690000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VSPC 2CL HF 12VDC R — Information Technology / Surge arrester information, VSPC, High frequency signal circuits, Analogue signal, DC, Rated voltage (AC): , Rated voltage (DC): 12 V before placing it. 8951690000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 8951690000\_back.DWG, 8951690000\_bottom.DWG, 8951690000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VSPC 2CL HF 12VDC R — Information Technology / Surge arrester information, VSPC, High frequency signal circuits, Analogue signal, DC, Rated voltage (AC): , Rated voltage (DC): 12 V before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 8951690000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for VSPC 2CL HF 12VDC R — Information Technology / Surge arrester information, VSPC, High frequency signal circuits, Analogue signal, DC, Rated voltage (AC): , Rated voltage (DC): 12 V?
+
+3 inspected originals for Weidmüller VSPC 2CL HF 12VDC R — Information Technology / Surge arrester information, VSPC, High frequency signal circuits, Analogue signal, DC, Rated voltage (AC): , Rated voltage (DC): 12 V: 8951690000.stp (STEP); 8951690000\_DXF.zip (ZIP); 8951690000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/vspc-2cl-hf-12vdc-r/p/8951690000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/vspc-2cl-hf-12vdc-r/p/8951690000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 8951690000. The files above belong to Weidmüller's VSPC 2CL HF 12VDC R — Information Technology / Surge arrester information, VSPC, High frequency signal circuits, Analogue signal, DC, Rated voltage (AC): , Rated voltage (DC): 12 V resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 8951690000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 8951690000.stp. 8951690000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 8951690000\_back.DXF, 8951690000\_bottom.DXF, 8951690000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VSPC 2CL HF 12VDC R — Information Technology / Surge arrester information, VSPC, High frequency signal circuits, Analogue signal, DC, Rated voltage (AC): , Rated voltage (DC): 12 V before placing it. 8951690000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 8951690000\_back.DWG, 8951690000\_bottom.DWG, 8951690000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VSPC 2CL HF 12VDC R — Information Technology / Surge arrester information, VSPC, High frequency signal circuits, Analogue signal, DC, Rated voltage (AC): , Rated voltage (DC): 12 V before placing it.
 
 ## Preview
 
-![Weidmüller VSPC 2CL HF 12VDC R — Information Technology / Surge arrester information, VSPC, High frequency signal circuits, Analogue signal, DC, Rated voltage (AC): , Rated voltage (DC): 12 V: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-8951690000/native-97714d2216abe2b1596f192f-zip?asset=a08437ac648a8733cbd67a461302d012f657e07b19848dae524bdbd2b1032ff3)
+![Weidmüller VSPC 2CL HF 12VDC R — Information Technology / Surge arrester information, VSPC, High frequency signal circuits, Analogue signal, DC, Rated voltage (AC): , Rated voltage (DC): 12 V: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/72/72524e356cc7c980ec7a99d89b39d9c34b50bd60696ea9063f4075b964218ae8.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-8951690000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 8951690000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 8951690000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 8951690000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

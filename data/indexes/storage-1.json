@@ -4,6 +4,110 @@
   "page": 1,
   "entries": [
     {
+      "id": "audit-power-ingeteam-ingegrid-storage-utility-pcs-and-container-solution",
+      "name": "INGEGRID STORAGE utility PCS and container solution",
+      "manufacturer": "Ingeteam",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/audit-power-ingeteam-ingegrid-storage-utility-pcs-and-container-solution",
+      "recordPath": "equipment/audit-power-ingeteam-ingegrid-storage-utility-pcs-and-container-solution.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/audit-power-ingeteam-ingegrid-storage-utility-pcs-and-container-solution.json"
+    },
+    {
+      "id": "audit-power-sungrow-sc5000ud-mv-us-p3-utility-pcs-discovery",
+      "name": "SC5000UD-MV-US-P3 utility PCS discovery",
+      "manufacturer": "Sungrow",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/audit-power-sungrow-sc5000ud-mv-us-p3-utility-pcs-discovery",
+      "recordPath": "equipment/audit-power-sungrow-sc5000ud-mv-us-p3-utility-pcs-discovery.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/audit-power-sungrow-sc5000ud-mv-us-p3-utility-pcs-discovery.json"
+    },
+    {
+      "id": "tesla-megapack-engineering-geometry-request",
+      "name": "Megapack engineering geometry request",
+      "manufacturer": "Tesla",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/tesla-megapack-engineering-geometry-request",
+      "recordPath": "equipment/tesla-megapack-engineering-geometry-request.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/tesla-megapack-engineering-geometry-request.json"
+    },
+    {
+      "id": "open-hardware-bms-c1",
+      "name": "BMS C1 hardware and enclosure",
+      "manufacturer": "Libre Solar",
+      "formats": [
+        "FCSTD",
+        "KICAD_PCB",
+        "KICAD_SCH"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/open-hardware-bms-c1",
+      "recordPath": "equipment/open-hardware-bms-c1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/open-hardware-bms-c1.json"
+    },
+    {
+      "id": "huawei-article-luna2000-2-0mwh-1h1",
+      "name": "LUNA2000-2.0MWH-1H1 Smart String ESS",
+      "manufacturer": "Huawei",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huawei-article-luna2000-2-0mwh-1h1",
+      "recordPath": "equipment/huawei-article-luna2000-2-0mwh-1h1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huawei-article-luna2000-2-0mwh-1h1.json"
+    },
+    {
+      "id": "goodwe-article-gw10-0-bat-lv-g10",
+      "name": "Lynx A G4 Series — GW10.0-BAT-LV-G10",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw10-0-bat-lv-g10",
+      "recordPath": "equipment/goodwe-article-gw10-0-bat-lv-g10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw10-0-bat-lv-g10.json"
+    },
+    {
+      "id": "audit-power-sma-sunny-central-storage-up-utility-battery-inverter",
+      "name": "Sunny Central Storage UP utility battery inverter",
+      "manufacturer": "SMA",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/audit-power-sma-sunny-central-storage-up-utility-battery-inverter",
+      "recordPath": "equipment/audit-power-sma-sunny-central-storage-up-utility-battery-inverter.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/audit-power-sma-sunny-central-storage-up-utility-battery-inverter.json"
+    },
+    {
+      "id": "audit-power-sungrow-st2752ux-au-utility-storage-blocks-discovery",
+      "name": "ST2752UX-AU utility storage blocks discovery",
+      "manufacturer": "Sungrow",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/audit-power-sungrow-st2752ux-au-utility-storage-blocks-discovery",
+      "recordPath": "equipment/audit-power-sungrow-st2752ux-au-utility-storage-blocks-discovery.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/audit-power-sungrow-st2752ux-au-utility-storage-blocks-discovery.json"
+    },
+    {
+      "id": "open-hardware-bms-8s50-ic",
+      "name": "BMS 8S50 IC hardware and enclosure",
+      "manufacturer": "Libre Solar",
+      "formats": [
+        "FCSTD",
+        "KICAD_PCB",
+        "SCH"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/open-hardware-bms-8s50-ic",
+      "recordPath": "equipment/open-hardware-bms-8s50-ic.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/open-hardware-bms-8s50-ic.json"
+    },
+    {
+      "id": "huawei-article-luna2000-213ktl-h0",
+      "name": "LUNA2000-213KTL-H0 Smart PCS",
+      "manufacturer": "Huawei",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huawei-article-luna2000-213ktl-h0",
+      "recordPath": "equipment/huawei-article-luna2000-213ktl-h0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huawei-article-luna2000-213ktl-h0.json"
+    },
+    {
       "id": "victron-energy-lithium-ng-batteries",
       "name": "Lithium NG Batteries",
       "manufacturer": "Victron Energy",
@@ -13,6 +117,28 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/victron-energy-lithium-ng-batteries",
       "recordPath": "equipment/victron-energy-lithium-ng-batteries.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-lithium-ng-batteries.json"
+    },
+    {
+      "id": "sungrow-sungrow-inverter-and-storage-official-documents",
+      "name": "Sungrow inverter and storage official documents",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/sungrow-sungrow-inverter-and-storage-official-documents",
+      "recordPath": "equipment/sungrow-sungrow-inverter-and-storage-official-documents.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-sungrow-inverter-and-storage-official-documents.json"
+    },
+    {
+      "id": "huawei-article-luna2000-241-series",
+      "name": "LUNA2000-241 Series — Huawei commercial and industrial battery energy storage system",
+      "manufacturer": "Huawei",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huawei-article-luna2000-241-series",
+      "recordPath": "equipment/huawei-article-luna2000-241-series.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huawei-article-luna2000-241-series.json"
     },
     {
       "id": "victron-energy-lynx-distributor",
@@ -26,6 +152,17 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-lynx-distributor.json"
     },
     {
+      "id": "huawei-article-luna2000-4472-2s",
+      "name": "LUNA2000-4472-2S Smart String ESS",
+      "manufacturer": "Huawei",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huawei-article-luna2000-4472-2s",
+      "recordPath": "equipment/huawei-article-luna2000-4472-2s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huawei-article-luna2000-4472-2s.json"
+    },
+    {
       "id": "victron-energy-lynx-smart-bms-ng",
       "name": "Lynx Smart BMS NG",
       "manufacturer": "Victron Energy",
@@ -35,6 +172,28 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/victron-energy-lynx-smart-bms-ng",
       "recordPath": "equipment/victron-energy-lynx-smart-bms-ng.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-lynx-smart-bms-ng.json"
+    },
+    {
+      "id": "huawei-article-luna2000-5-7-10-12-14-15-17-19-21-s1",
+      "name": "Smart String Energy Storage System (ESS) LUNA2000-5/7/10/12/14/15/17/19/21-S1",
+      "manufacturer": "Huawei",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huawei-article-luna2000-5-7-10-12-14-15-17-19-21-s1",
+      "recordPath": "equipment/huawei-article-luna2000-5-7-10-12-14-15-17-19-21-s1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huawei-article-luna2000-5-7-10-12-14-15-17-19-21-s1.json"
+    },
+    {
+      "id": "huawei-article-luna2000-5015-2s",
+      "name": "Smart String Grid Forming ESS LUNA2000-5015-2S",
+      "manufacturer": "Huawei",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huawei-article-luna2000-5015-2s",
+      "recordPath": "equipment/huawei-article-luna2000-5015-2s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huawei-article-luna2000-5015-2s.json"
     },
     {
       "id": "victron-energy-multiplus-ii",
@@ -70,6 +229,15 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-quattro.json"
     },
     {
+      "id": "europe-socomec-sunsys-iec",
+      "name": "SUNSYS HES L IEC BESS drawing resources",
+      "manufacturer": "Socomec",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/europe-socomec-sunsys-iec",
+      "recordPath": "equipment/europe-socomec-sunsys-iec.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/europe-socomec-sunsys-iec.json"
+    },
+    {
       "id": "victron-energy-smartshunt",
       "name": "SmartShunt",
       "manufacturer": "Victron Energy",
@@ -83,95 +251,282 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-smartshunt.json"
     },
     {
-      "id": "audit-power-ingeteam-ingegrid-storage-utility-pcs-and-container-solution",
-      "name": "INGEGRID STORAGE utility PCS and container solution",
-      "manufacturer": "Ingeteam",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/audit-power-ingeteam-ingegrid-storage-utility-pcs-and-container-solution",
-      "recordPath": "equipment/audit-power-ingeteam-ingegrid-storage-utility-pcs-and-container-solution.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/audit-power-ingeteam-ingegrid-storage-utility-pcs-and-container-solution.json"
+      "id": "comap-intelineo-530-bess-e455e5d419",
+      "name": "InteliNeo 530 BESS",
+      "manufacturer": "ComAp",
+      "drawingNumber": "gtc 1.0.2 en.pdf",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/comap-intelineo-530-bess-e455e5d419",
+      "recordPath": "equipment/comap-intelineo-530-bess-e455e5d419.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/comap-intelineo-530-bess-e455e5d419.json"
     },
     {
-      "id": "audit-power-sma-sunny-central-storage-up-utility-battery-inverter",
-      "name": "Sunny Central Storage UP utility battery inverter",
-      "manufacturer": "SMA",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/audit-power-sma-sunny-central-storage-up-utility-battery-inverter",
-      "recordPath": "equipment/audit-power-sma-sunny-central-storage-up-utility-battery-inverter.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/audit-power-sma-sunny-central-storage-up-utility-battery-inverter.json"
-    },
-    {
-      "id": "audit-power-sungrow-sc5000ud-mv-us-p3-utility-pcs-discovery",
-      "name": "SC5000UD-MV-US-P3 utility PCS discovery",
-      "manufacturer": "Sungrow",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/audit-power-sungrow-sc5000ud-mv-us-p3-utility-pcs-discovery",
-      "recordPath": "equipment/audit-power-sungrow-sc5000ud-mv-us-p3-utility-pcs-discovery.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/audit-power-sungrow-sc5000ud-mv-us-p3-utility-pcs-discovery.json"
-    },
-    {
-      "id": "audit-power-sungrow-st2752ux-au-utility-storage-blocks-discovery",
-      "name": "ST2752UX-AU utility storage blocks discovery",
-      "manufacturer": "Sungrow",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/audit-power-sungrow-st2752ux-au-utility-storage-blocks-discovery",
-      "recordPath": "equipment/audit-power-sungrow-st2752ux-au-utility-storage-blocks-discovery.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/audit-power-sungrow-st2752ux-au-utility-storage-blocks-discovery.json"
-    },
-    {
-      "id": "sungrow-sungrow-inverter-and-storage-official-documents",
-      "name": "Sungrow inverter and storage official documents",
+      "id": "sungrow-article-st2752ux-au-4980ud-mv",
+      "name": "ST2752UX-AU (4980UD-MV) — Sungrow liquid-cooled battery energy storage system",
       "manufacturer": "Sungrow",
       "formats": [
         "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/sungrow-sungrow-inverter-and-storage-official-documents",
-      "recordPath": "equipment/sungrow-sungrow-inverter-and-storage-official-documents.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-sungrow-inverter-and-storage-official-documents.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-st2752ux-au-4980ud-mv",
+      "recordPath": "equipment/sungrow-article-st2752ux-au-4980ud-mv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-st2752ux-au-4980ud-mv.json"
     },
     {
-      "id": "tesla-megapack-engineering-geometry-request",
-      "name": "Megapack engineering geometry request",
-      "manufacturer": "Tesla",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/tesla-megapack-engineering-geometry-request",
-      "recordPath": "equipment/tesla-megapack-engineering-geometry-request.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/tesla-megapack-engineering-geometry-request.json"
-    },
-    {
-      "id": "open-hardware-bms-c1",
-      "name": "BMS C1 hardware and enclosure",
-      "manufacturer": "Libre Solar",
+      "id": "sungrow-article-st2752ux-au-6900ud-mv",
+      "name": "ST2752UX-AU (6900UD-MV) — Sungrow liquid-cooled battery energy storage system",
+      "manufacturer": "Sungrow",
       "formats": [
-        "FCSTD",
-        "KICAD_PCB",
-        "KICAD_SCH"
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/open-hardware-bms-c1",
-      "recordPath": "equipment/open-hardware-bms-c1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/open-hardware-bms-c1.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-st2752ux-au-6900ud-mv",
+      "recordPath": "equipment/sungrow-article-st2752ux-au-6900ud-mv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-st2752ux-au-6900ud-mv.json"
     },
     {
-      "id": "open-hardware-bms-8s50-ic",
-      "name": "BMS 8S50 IC hardware and enclosure",
-      "manufacturer": "Libre Solar",
+      "id": "sungrow-article-st2752ux",
+      "name": "ST2752UX — Sungrow liquid-cooled battery energy storage container",
+      "manufacturer": "Sungrow",
       "formats": [
-        "FCSTD",
-        "KICAD_PCB",
-        "SCH"
+        "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/open-hardware-bms-8s50-ic",
-      "recordPath": "equipment/open-hardware-bms-8s50-ic.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/open-hardware-bms-8s50-ic.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-st2752ux",
+      "recordPath": "equipment/sungrow-article-st2752ux.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-st2752ux.json"
     },
     {
-      "id": "europe-socomec-sunsys-iec",
-      "name": "SUNSYS HES L IEC BESS drawing resources",
-      "manufacturer": "Socomec",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/europe-socomec-sunsys-iec",
-      "recordPath": "equipment/europe-socomec-sunsys-iec.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/europe-socomec-sunsys-iec.json"
+      "id": "sungrow-article-st5015ux-3h",
+      "name": "ST5015UX-3H — Sungrow liquid-cooled battery energy storage container",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-st5015ux-3h",
+      "recordPath": "equipment/sungrow-article-st5015ux-3h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-st5015ux-3h.json"
+    },
+    {
+      "id": "sungrow-article-st5015ux-4h",
+      "name": "ST5015UX-4H — Sungrow liquid-cooled battery energy storage container",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-st5015ux-4h",
+      "recordPath": "equipment/sungrow-article-st5015ux-4h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-st5015ux-4h.json"
+    },
+    {
+      "id": "sungrow-article-st5015ux-6h",
+      "name": "PowerTitan 2.0 ST5015UX-6H",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-st5015ux-6h",
+      "recordPath": "equipment/sungrow-article-st5015ux-6h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-st5015ux-6h.json"
+    },
+    {
+      "id": "sungrow-article-st5015ux-s-2h",
+      "name": "PowerTitan 2.0 ST5015UX-S-2H",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-st5015ux-s-2h",
+      "recordPath": "equipment/sungrow-article-st5015ux-s-2h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-st5015ux-s-2h.json"
+    },
+    {
+      "id": "sungrow-article-st6900ux-4h",
+      "name": "PowerTitan 3.0 ST6900UX-4H",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-st6900ux-4h",
+      "recordPath": "equipment/sungrow-article-st6900ux-4h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-st6900ux-4h.json"
+    },
+    {
+      "id": "goodwe-article-gw5-0-bat-lvi-g10",
+      "name": "Lynx A G4 Series — GW5.0-BAT-LVI-G10",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw5-0-bat-lvi-g10",
+      "recordPath": "equipment/goodwe-article-gw5-0-bat-lvi-g10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw5-0-bat-lvi-g10.json"
+    },
+    {
+      "id": "goodwe-article-lx-a5-0-10",
+      "name": "Lynx A Series — LX A5.0-10",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lx-a5-0-10",
+      "recordPath": "equipment/goodwe-article-lx-a5-0-10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lx-a5-0-10.json"
+    },
+    {
+      "id": "goodwe-article-lx-a5-0-30",
+      "name": "Lynx A G3 Series — LX A5.0-30",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lx-a5-0-30",
+      "recordPath": "equipment/goodwe-article-lx-a5-0-30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lx-a5-0-30.json"
+    },
+    {
+      "id": "goodwe-article-lx-d5-0-10",
+      "name": "Lynx D Series — LX D5.0-10",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lx-d5-0-10",
+      "recordPath": "equipment/goodwe-article-lx-d5-0-10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lx-d5-0-10.json"
+    },
+    {
+      "id": "goodwe-article-lx-f12-8-h-20",
+      "name": "Lynx F G2 Series — LX F12.8-H-20",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lx-f12-8-h-20",
+      "recordPath": "equipment/goodwe-article-lx-f12-8-h-20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lx-f12-8-h-20.json"
+    },
+    {
+      "id": "goodwe-article-lx-f16-0-h-20",
+      "name": "Lynx F G2 Series — LX F16.0-H-20",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lx-f16-0-h-20",
+      "recordPath": "equipment/goodwe-article-lx-f16-0-h-20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lx-f16-0-h-20.json"
+    },
+    {
+      "id": "goodwe-article-lx-f19-2-h-20",
+      "name": "Lynx F G2 Series LX F19.2-H-20",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lx-f19-2-h-20",
+      "recordPath": "equipment/goodwe-article-lx-f19-2-h-20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lx-f19-2-h-20.json"
+    },
+    {
+      "id": "goodwe-article-lx-f22-4-h-20",
+      "name": "Lynx F G2 Series LX F22.4-H-20",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lx-f22-4-h-20",
+      "recordPath": "equipment/goodwe-article-lx-f22-4-h-20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lx-f22-4-h-20.json"
+    },
+    {
+      "id": "goodwe-article-lx-f25-6-h-20",
+      "name": "Lynx F G2 Series LX F25.6-H-20",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lx-f25-6-h-20",
+      "recordPath": "equipment/goodwe-article-lx-f25-6-h-20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lx-f25-6-h-20.json"
+    },
+    {
+      "id": "victron-energy-article-shu067210050",
+      "name": "SHU067210050 — SmartShunt IP65 1000A/50mV",
+      "manufacturer": "Victron Energy",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-shu067210050",
+      "recordPath": "equipment/victron-energy-article-shu067210050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-shu067210050.json"
+    },
+    {
+      "id": "goodwe-article-lx-f28-8-h-20",
+      "name": "Lynx F G2 Series LX F28.8-H-20",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lx-f28-8-h-20",
+      "recordPath": "equipment/goodwe-article-lx-f28-8-h-20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lx-f28-8-h-20.json"
+    },
+    {
+      "id": "victron-energy-article-shu067220050",
+      "name": "SHU067220050 — SmartShunt IP65 2000A/50mV",
+      "manufacturer": "Victron Energy",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-shu067220050",
+      "recordPath": "equipment/victron-energy-article-shu067220050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-shu067220050.json"
+    },
+    {
+      "id": "goodwe-article-lx-f6-4-h-20",
+      "name": "Lynx F G2 Series LX F6.4-H-20",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lx-f6-4-h-20",
+      "recordPath": "equipment/goodwe-article-lx-f6-4-h-20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lx-f6-4-h-20.json"
+    },
+    {
+      "id": "goodwe-article-lx-f9-6-h-20",
+      "name": "Lynx F G2 Series — LX F9.6-H-20",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lx-f9-6-h-20",
+      "recordPath": "equipment/goodwe-article-lx-f9-6-h-20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lx-f9-6-h-20.json"
+    },
+    {
+      "id": "goodwe-article-lxu-5-0-30",
+      "name": "Lynx U G3 Series — LXU 5.0-30",
+      "manufacturer": "GoodWe",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lxu-5-0-30",
+      "recordPath": "equipment/goodwe-article-lxu-5-0-30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lxu-5-0-30.json"
+    },
+    {
+      "id": "mfr-schneider-electric-battery-table-charger-5v-f068eb0346",
+      "name": "BATTERY TABLE CHARGER 5V",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-battery-table-charger-5v-f068eb0346",
+      "recordPath": "equipment/mfr-schneider-electric-battery-table-charger-5v-f068eb0346.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-battery-table-charger-5v-f068eb0346.json"
     },
     {
       "id": "abb-lithium-136s-battery-1000a-dc-junction-ul-mechanical-installation-drawing-f994509a",
@@ -232,65 +587,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-lithium-136s-battery-cabinet-ul-mechanical-installation-drawing-0a42606c",
       "recordPath": "equipment/abb-lithium-136s-battery-cabinet-ul-mechanical-installation-drawing-0a42606c.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-lithium-136s-battery-cabinet-ul-mechanical-installation-drawing-0a42606c.json"
-    },
-    {
-      "id": "comap-intelineo-530-bess-e455e5d419",
-      "name": "InteliNeo 530 BESS",
-      "manufacturer": "ComAp",
-      "drawingNumber": "gtc 1.0.2 en.pdf",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/comap-intelineo-530-bess-e455e5d419",
-      "recordPath": "equipment/comap-intelineo-530-bess-e455e5d419.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/comap-intelineo-530-bess-e455e5d419.json"
-    },
-    {
-      "id": "abb-abb-aski-load-management-for-battery-storage-pv-and-ev-charging-drawing-6-pdf-6694411ac0",
-      "name": "ABB ASKI load management for battery storage, PV and EV-Charging Drawing 6",
-      "manufacturer": "ABB",
-      "drawingNumber": "9AKK108472A3443",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-abb-aski-load-management-for-battery-storage-pv-and-ev-charging-drawing-6-pdf-6694411ac0",
-      "recordPath": "equipment/abb-abb-aski-load-management-for-battery-storage-pv-and-ev-charging-drawing-6-pdf-6694411ac0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-abb-aski-load-management-for-battery-storage-pv-and-ev-charging-drawing-6-pdf-6694411ac0.json"
-    },
-    {
-      "id": "mfr-schneider-electric-battery-table-charger-5v-f068eb0346",
-      "name": "BATTERY TABLE CHARGER 5V",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-battery-table-charger-5v-f068eb0346",
-      "recordPath": "equipment/mfr-schneider-electric-battery-table-charger-5v-f068eb0346.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-battery-table-charger-5v-f068eb0346.json"
-    },
-    {
-      "id": "mfr-abb-dpa-ul-vrla-uvr-battery-top-hat-c70c760f0f",
-      "name": "DPA UL VRLA UVR Battery Top Hat",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-dpa-ul-vrla-uvr-battery-top-hat-c70c760f0f",
-      "recordPath": "equipment/mfr-abb-dpa-ul-vrla-uvr-battery-top-hat-c70c760f0f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-dpa-ul-vrla-uvr-battery-top-hat-c70c760f0f.json"
-    },
-    {
-      "id": "mfr-abb-sld-arc-flash-mitigation-for-battery-systems-in-data-centers-45bf848c93",
-      "name": "SLD - Arc Flash Mitigation for battery systems in Data Centers",
-      "manufacturer": "ABB",
-      "formats": [
-        "DWG",
-        "PDF",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-sld-arc-flash-mitigation-for-battery-systems-in-data-centers-45bf848c93",
-      "recordPath": "equipment/mfr-abb-sld-arc-flash-mitigation-for-battery-systems-in-data-centers-45bf848c93.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-sld-arc-flash-mitigation-for-battery-systems-in-data-centers-45bf848c93.json"
     },
     {
       "id": "lovato-order-376e453ec666b5cd84b2ebc0",
@@ -508,6 +804,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1251110000.json"
     },
     {
+      "id": "abb-abb-aski-load-management-for-battery-storage-pv-and-ev-charging-drawing-6-pdf-6694411ac0",
+      "name": "ABB ASKI load management for battery storage, PV and EV-Charging Drawing 6",
+      "manufacturer": "ABB",
+      "drawingNumber": "9AKK108472A3443",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/abb-abb-aski-load-management-for-battery-storage-pv-and-ev-charging-drawing-6-pdf-6694411ac0",
+      "recordPath": "equipment/abb-abb-aski-load-management-for-battery-storage-pv-and-ev-charging-drawing-6-pdf-6694411ac0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-abb-aski-load-management-for-battery-storage-pv-and-ev-charging-drawing-6-pdf-6694411ac0.json"
+    },
+    {
       "id": "weidmueller-article-1251090000",
       "name": "CP A BATTERY 24V DC12AH — Battery (UPS) / Battery (UPS), 24 V DC, 12 Ah",
       "manufacturer": "Weidmüller",
@@ -534,336 +842,42 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1251080000.json"
     },
     {
-      "id": "victron-energy-article-shu067210050",
-      "name": "SHU067210050 — SmartShunt IP65 1000A/50mV",
-      "manufacturer": "Victron Energy",
+      "id": "mfr-abb-dpa-ul-vrla-uvr-battery-top-hat-c70c760f0f",
+      "name": "DPA UL VRLA UVR Battery Top Hat",
+      "manufacturer": "ABB",
       "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-dpa-ul-vrla-uvr-battery-top-hat-c70c760f0f",
+      "recordPath": "equipment/mfr-abb-dpa-ul-vrla-uvr-battery-top-hat-c70c760f0f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-dpa-ul-vrla-uvr-battery-top-hat-c70c760f0f.json"
+    },
+    {
+      "id": "mfr-abb-sld-arc-flash-mitigation-for-battery-systems-in-data-centers-45bf848c93",
+      "name": "SLD - Arc Flash Mitigation for battery systems in Data Centers",
+      "manufacturer": "ABB",
+      "formats": [
+        "DWG",
         "PDF",
-        "STEP"
+        "DXF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-shu067210050",
-      "recordPath": "equipment/victron-energy-article-shu067210050.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-shu067210050.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-sld-arc-flash-mitigation-for-battery-systems-in-data-centers-45bf848c93",
+      "recordPath": "equipment/mfr-abb-sld-arc-flash-mitigation-for-battery-systems-in-data-centers-45bf848c93.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-sld-arc-flash-mitigation-for-battery-systems-in-data-centers-45bf848c93.json"
     },
     {
-      "id": "victron-energy-article-shu067220050",
-      "name": "SHU067220050 — SmartShunt IP65 2000A/50mV",
-      "manufacturer": "Victron Energy",
+      "id": "puls-article-uzs24-100",
+      "name": "UZS24.100 — PULS battery module sensor board",
+      "manufacturer": "PULS",
       "formats": [
+        "DWG",
+        "DXF",
         "PDF",
-        "STEP"
+        "ZIP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/victron-energy-article-shu067220050",
-      "recordPath": "equipment/victron-energy-article-shu067220050.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/victron-energy-article-shu067220050.json"
-    },
-    {
-      "id": "huawei-article-luna2000-2-0mwh-1h1",
-      "name": "LUNA2000-2.0MWH-1H1 Smart String ESS",
-      "manufacturer": "Huawei",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huawei-article-luna2000-2-0mwh-1h1",
-      "recordPath": "equipment/huawei-article-luna2000-2-0mwh-1h1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huawei-article-luna2000-2-0mwh-1h1.json"
-    },
-    {
-      "id": "huawei-article-luna2000-213ktl-h0",
-      "name": "LUNA2000-213KTL-H0 Smart PCS",
-      "manufacturer": "Huawei",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huawei-article-luna2000-213ktl-h0",
-      "recordPath": "equipment/huawei-article-luna2000-213ktl-h0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huawei-article-luna2000-213ktl-h0.json"
-    },
-    {
-      "id": "huawei-article-luna2000-241-series",
-      "name": "LUNA2000-241 Series — Huawei commercial and industrial battery energy storage system",
-      "manufacturer": "Huawei",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huawei-article-luna2000-241-series",
-      "recordPath": "equipment/huawei-article-luna2000-241-series.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huawei-article-luna2000-241-series.json"
-    },
-    {
-      "id": "huawei-article-luna2000-4472-2s",
-      "name": "LUNA2000-4472-2S Smart String ESS",
-      "manufacturer": "Huawei",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huawei-article-luna2000-4472-2s",
-      "recordPath": "equipment/huawei-article-luna2000-4472-2s.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huawei-article-luna2000-4472-2s.json"
-    },
-    {
-      "id": "huawei-article-luna2000-5-7-10-12-14-15-17-19-21-s1",
-      "name": "Smart String Energy Storage System (ESS) LUNA2000-5/7/10/12/14/15/17/19/21-S1",
-      "manufacturer": "Huawei",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huawei-article-luna2000-5-7-10-12-14-15-17-19-21-s1",
-      "recordPath": "equipment/huawei-article-luna2000-5-7-10-12-14-15-17-19-21-s1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huawei-article-luna2000-5-7-10-12-14-15-17-19-21-s1.json"
-    },
-    {
-      "id": "huawei-article-luna2000-5015-2s",
-      "name": "Smart String Grid Forming ESS LUNA2000-5015-2S",
-      "manufacturer": "Huawei",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huawei-article-luna2000-5015-2s",
-      "recordPath": "equipment/huawei-article-luna2000-5015-2s.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huawei-article-luna2000-5015-2s.json"
-    },
-    {
-      "id": "goodwe-article-gw10-0-bat-lv-g10",
-      "name": "Lynx A G4 Series — GW10.0-BAT-LV-G10",
-      "manufacturer": "GoodWe",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw10-0-bat-lv-g10",
-      "recordPath": "equipment/goodwe-article-gw10-0-bat-lv-g10.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw10-0-bat-lv-g10.json"
-    },
-    {
-      "id": "goodwe-article-gw5-0-bat-lvi-g10",
-      "name": "Lynx A G4 Series — GW5.0-BAT-LVI-G10",
-      "manufacturer": "GoodWe",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-gw5-0-bat-lvi-g10",
-      "recordPath": "equipment/goodwe-article-gw5-0-bat-lvi-g10.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-gw5-0-bat-lvi-g10.json"
-    },
-    {
-      "id": "goodwe-article-lx-a5-0-10",
-      "name": "Lynx A Series — LX A5.0-10",
-      "manufacturer": "GoodWe",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lx-a5-0-10",
-      "recordPath": "equipment/goodwe-article-lx-a5-0-10.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lx-a5-0-10.json"
-    },
-    {
-      "id": "goodwe-article-lx-a5-0-30",
-      "name": "Lynx A G3 Series — LX A5.0-30",
-      "manufacturer": "GoodWe",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lx-a5-0-30",
-      "recordPath": "equipment/goodwe-article-lx-a5-0-30.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lx-a5-0-30.json"
-    },
-    {
-      "id": "goodwe-article-lx-d5-0-10",
-      "name": "Lynx D Series — LX D5.0-10",
-      "manufacturer": "GoodWe",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lx-d5-0-10",
-      "recordPath": "equipment/goodwe-article-lx-d5-0-10.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lx-d5-0-10.json"
-    },
-    {
-      "id": "goodwe-article-lx-f12-8-h-20",
-      "name": "Lynx F G2 Series — LX F12.8-H-20",
-      "manufacturer": "GoodWe",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lx-f12-8-h-20",
-      "recordPath": "equipment/goodwe-article-lx-f12-8-h-20.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lx-f12-8-h-20.json"
-    },
-    {
-      "id": "goodwe-article-lx-f16-0-h-20",
-      "name": "Lynx F G2 Series — LX F16.0-H-20",
-      "manufacturer": "GoodWe",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lx-f16-0-h-20",
-      "recordPath": "equipment/goodwe-article-lx-f16-0-h-20.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lx-f16-0-h-20.json"
-    },
-    {
-      "id": "goodwe-article-lx-f19-2-h-20",
-      "name": "Lynx F G2 Series LX F19.2-H-20",
-      "manufacturer": "GoodWe",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lx-f19-2-h-20",
-      "recordPath": "equipment/goodwe-article-lx-f19-2-h-20.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lx-f19-2-h-20.json"
-    },
-    {
-      "id": "goodwe-article-lx-f22-4-h-20",
-      "name": "Lynx F G2 Series LX F22.4-H-20",
-      "manufacturer": "GoodWe",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lx-f22-4-h-20",
-      "recordPath": "equipment/goodwe-article-lx-f22-4-h-20.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lx-f22-4-h-20.json"
-    },
-    {
-      "id": "goodwe-article-lx-f25-6-h-20",
-      "name": "Lynx F G2 Series LX F25.6-H-20",
-      "manufacturer": "GoodWe",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lx-f25-6-h-20",
-      "recordPath": "equipment/goodwe-article-lx-f25-6-h-20.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lx-f25-6-h-20.json"
-    },
-    {
-      "id": "goodwe-article-lx-f28-8-h-20",
-      "name": "Lynx F G2 Series LX F28.8-H-20",
-      "manufacturer": "GoodWe",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lx-f28-8-h-20",
-      "recordPath": "equipment/goodwe-article-lx-f28-8-h-20.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lx-f28-8-h-20.json"
-    },
-    {
-      "id": "goodwe-article-lx-f6-4-h-20",
-      "name": "Lynx F G2 Series LX F6.4-H-20",
-      "manufacturer": "GoodWe",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lx-f6-4-h-20",
-      "recordPath": "equipment/goodwe-article-lx-f6-4-h-20.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lx-f6-4-h-20.json"
-    },
-    {
-      "id": "goodwe-article-lx-f9-6-h-20",
-      "name": "Lynx F G2 Series — LX F9.6-H-20",
-      "manufacturer": "GoodWe",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lx-f9-6-h-20",
-      "recordPath": "equipment/goodwe-article-lx-f9-6-h-20.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lx-f9-6-h-20.json"
-    },
-    {
-      "id": "goodwe-article-lxu-5-0-30",
-      "name": "Lynx U G3 Series — LXU 5.0-30",
-      "manufacturer": "GoodWe",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/goodwe-article-lxu-5-0-30",
-      "recordPath": "equipment/goodwe-article-lxu-5-0-30.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/goodwe-article-lxu-5-0-30.json"
-    },
-    {
-      "id": "sungrow-article-st2752ux-au-4980ud-mv",
-      "name": "ST2752UX-AU (4980UD-MV) — Sungrow liquid-cooled battery energy storage system",
-      "manufacturer": "Sungrow",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-st2752ux-au-4980ud-mv",
-      "recordPath": "equipment/sungrow-article-st2752ux-au-4980ud-mv.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-st2752ux-au-4980ud-mv.json"
-    },
-    {
-      "id": "sungrow-article-st2752ux-au-6900ud-mv",
-      "name": "ST2752UX-AU (6900UD-MV) — Sungrow liquid-cooled battery energy storage system",
-      "manufacturer": "Sungrow",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-st2752ux-au-6900ud-mv",
-      "recordPath": "equipment/sungrow-article-st2752ux-au-6900ud-mv.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-st2752ux-au-6900ud-mv.json"
-    },
-    {
-      "id": "sungrow-article-st2752ux",
-      "name": "ST2752UX — Sungrow liquid-cooled battery energy storage container",
-      "manufacturer": "Sungrow",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-st2752ux",
-      "recordPath": "equipment/sungrow-article-st2752ux.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-st2752ux.json"
-    },
-    {
-      "id": "sungrow-article-st5015ux-3h",
-      "name": "ST5015UX-3H — Sungrow liquid-cooled battery energy storage container",
-      "manufacturer": "Sungrow",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-st5015ux-3h",
-      "recordPath": "equipment/sungrow-article-st5015ux-3h.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-st5015ux-3h.json"
-    },
-    {
-      "id": "sungrow-article-st5015ux-4h",
-      "name": "ST5015UX-4H — Sungrow liquid-cooled battery energy storage container",
-      "manufacturer": "Sungrow",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-st5015ux-4h",
-      "recordPath": "equipment/sungrow-article-st5015ux-4h.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-st5015ux-4h.json"
-    },
-    {
-      "id": "sungrow-article-st5015ux-6h",
-      "name": "PowerTitan 2.0 ST5015UX-6H",
-      "manufacturer": "Sungrow",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-st5015ux-6h",
-      "recordPath": "equipment/sungrow-article-st5015ux-6h.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-st5015ux-6h.json"
-    },
-    {
-      "id": "sungrow-article-st5015ux-s-2h",
-      "name": "PowerTitan 2.0 ST5015UX-S-2H",
-      "manufacturer": "Sungrow",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-st5015ux-s-2h",
-      "recordPath": "equipment/sungrow-article-st5015ux-s-2h.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-st5015ux-s-2h.json"
-    },
-    {
-      "id": "sungrow-article-st6900ux-4h",
-      "name": "PowerTitan 3.0 ST6900UX-4H",
-      "manufacturer": "Sungrow",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-st6900ux-4h",
-      "recordPath": "equipment/sungrow-article-st6900ux-4h.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-st6900ux-4h.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-uzs24-100",
+      "recordPath": "equipment/puls-article-uzs24-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-uzs24-100.json"
     }
   ]
 }

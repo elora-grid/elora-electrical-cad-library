@@ -31,7 +31,7 @@ Use the manufacturer configuration named 802MATY5 Heavy Duty Limit Switch.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Preview
 
-![Allen-Bradley 802MATY5 Heavy Duty Limit Switch: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-802maty5-heavy-duty-limit-switch-ff7aad3739/nhp-189082?asset=eb7b1e32317c29c55ed793b17b915409cedd4efaa813f1076da8a3077815c242&view=thumb&v=b70a191f8357ff03)
+![Allen-Bradley 802MATY5 Heavy Duty Limit Switch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a2/a2ad434c5d5c1efde077793ed4fe85f05b701d752c46455ebd1334da4c78f4e0.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-802maty5-heavy-duty-limit-switch-ff7aad3739). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-802maty5-heavy-duty-limit-switch-ff7aad3739)
 
 - 802MATY5-Heavy-Duty-Limit-Switch-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

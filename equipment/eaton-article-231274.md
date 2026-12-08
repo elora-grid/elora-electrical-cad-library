@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A selector lets a person choose an operating mode or control position. Its contact arrangement determines which circuits are connected in each position.
 
-In a switchroom ventilation panel, a selector can offer manual, off and automatic modes.
+Use schutzkragen\_wahltaste.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified schutzkragen\_wahltaste.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use schutzkragen\_wahltaste.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified schutzkragen\_wahltaste.stp. Use eaton-accessory-mcad-drawings-schutzkragen-wahltaste.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-accessory-mcad-drawings-schutzkragen-wahltaste.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 231274 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for M22-XGWK — Guard-ring, selector switch?
+
+2 inspected originals for Eaton M22-XGWK — Guard-ring, selector switch: schutzkragen\_wahltaste.stp (STEP); eaton-accessory-mcad-drawings-schutzkragen-wahltaste.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/047c8e91-0706-4df1-8518-a34474a8b022/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/047c8e91-0706-4df1-8518-a34474a8b022/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 231274. The files above belong to Eaton's M22-XGWK — Guard-ring, selector switch resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use schutzkragen\_wahltaste.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified schutzkragen\_wahltaste.stp. Use eaton-accessory-mcad-drawings-schutzkragen-wahltaste.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-accessory-mcad-drawings-schutzkragen-wahltaste.dwg.
 
 ## Preview
 
-![Eaton M22-XGWK — Guard-ring, selector switch: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-231274/native-0ded4ab6659c5d12f3747d70-dwg?asset=0ded4ab6659c5d12f3747d70e61236144256cad301d6b0a7e326607be7762e54)
+![Eaton M22-XGWK — Guard-ring, selector switch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5a/5aebfef575422d648f1fe0b3ece5de97a95a333584d2583da85db28bb7ec0677.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-231274). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - schutzkragen\_wahltaste.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-accessory-mcad-drawings-schutzkragen-wahltaste.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

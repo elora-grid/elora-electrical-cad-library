@@ -26,42 +26,35 @@ The acquired source archive contains Other PLC Products/Konnect-It/KN-D12GRY.dwg
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When placing KN-D12GRY in a rail-mounted terminal strip, import the original file into the project model and establish the installation orientation before positioning adjacent equipment. Check conductor approach, screwdriver access and identification space before fixing the next device. Compare the selected item with its complete manufacturer assembly before issuing a fabrication layout.
+konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-D12GRY.dwg inside it to insert the supplied editable drawing into your layout.
 
-The acquired source archive contains Other PLC Products/Konnect-It/KN-D12GRY.dwg, a 149,060-byte DWG native file. Its file signature and SHA-256 were checked against the held original. Native non-text geometry was also compared to identify repeated mechanical outlines. A terminal drawing does not establish the circuit connection or the current permitted for a complete terminal strip. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-D12GRY.dwg inside it to insert the supplied editable drawing into your layout. konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-D12BLK.dwg inside it to insert the supplied editable drawing into your layout. konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-D12BLU.dwg inside it to insert the supplied editable drawing into your layout. konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-D12GRN.dwg inside it to insert the supplied editable drawing into your layout. konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-D12ORG.dwg inside it to insert the supplied editable drawing into your layout. konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-D12RED.dwg inside it to insert the supplied editable drawing into your layout. konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-D12YEL.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that KN-D12GRY is the intended drawing identity for the selected double-level terminal block.
-- Check native drawing units and import scale before taking any dimensions.
-- Check conductor approach, screwdriver access and identification space before fixing the next device.
-- Check the complete assembly and its current installation instructions, including any omitted hardware.
-- Retain the manufacturer drawing revision and the source archive identity with the project record.
+- Match AutomationDirect KN-D12GRY double-level terminal block drawing and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the KN-D12GRY file identify?
+### Which original files are supplied for KN-D12GRY double-level terminal block drawing?
 
-It identifies the named double-level terminal block drawing in the official Konnect-It DIN-Rail Terminal Blocks archive. Its native member path and checksum are recorded below; this is stronger evidence than a search result or an inferred catalogue number.
+7 inspected originals for AutomationDirect KN-D12GRY double-level terminal block drawing: konnect.zip (ZIP); konnect.zip (ZIP); konnect.zip (ZIP); konnect.zip (ZIP); konnect.zip (ZIP); konnect.zip (ZIP); konnect.zip (ZIP).
 
-### Does this drawing include the complete installation?
+### Where did these AutomationDirect files come from?
 
-A terminal drawing does not establish the circuit connection or the current permitted for a complete terminal strip. Coordinate adjacent components, wiring and required working space separately.
-
-### Which file should I use?
-
-Download the official original archive and select the recorded native member. Follow publisher access terms; this page does not replace the current manufacturer drawing or grant redistribution rights.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The acquired source archive contains Other PLC Products/Konnect-It/KN-D12GRY.dwg, a 149,060-byte DWG native file. Its file signature and SHA-256 were checked against the held original. Native non-text geometry was also compared to identify repeated mechanical outlines. A terminal drawing does not establish the circuit connection or the current permitted for a complete terminal strip. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-D12GRY.dwg inside it to insert the supplied editable drawing into your layout. konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-D12BLK.dwg inside it to insert the supplied editable drawing into your layout. konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-D12BLU.dwg inside it to insert the supplied editable drawing into your layout. konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-D12GRN.dwg inside it to insert the supplied editable drawing into your layout. konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-D12ORG.dwg inside it to insert the supplied editable drawing into your layout. konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-D12RED.dwg inside it to insert the supplied editable drawing into your layout. konnect.zip is the original AutomationDirect archive. Open Other PLC Products/Konnect-It/KN-D12YEL.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -84,64 +77,6 @@ The acquired source archive contains Other PLC Products/Konnect-It/KN-D12GRY.dwg
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Other PLC Products/Konnect-It/KN-D12GRY.dwg
-
-- Format: DWG
-- Original bytes: 149060
-- Original SHA-256: 65ab3f590f679a709fd3ffaad9e7893837b783fdd0dc364044cf836b8cd4434e
-- Containing archive SHA-256: 5d4b2ce688541e422ba6f79b2def8dd7d6603e987a719b415641264c0275dc11
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
-
-### Other PLC Products/Konnect-It/KN-D12BLK.dwg
-
-- Format: DWG
-- Original bytes: 149061
-- Original SHA-256: e44feb09a0e30d9042a7ab3a6b36f8cf333695aee95eb89b030e07ffd14718b2
-- Containing archive SHA-256: 5d4b2ce688541e422ba6f79b2def8dd7d6603e987a719b415641264c0275dc11
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
-
-### Other PLC Products/Konnect-It/KN-D12BLU.dwg
-
-- Format: DWG
-- Original bytes: 149060
-- Original SHA-256: 5c6ecadccd9a6a4dc58f6eb7a3a712d5896df233c6249edf2abcadb53620506a
-- Containing archive SHA-256: 5d4b2ce688541e422ba6f79b2def8dd7d6603e987a719b415641264c0275dc11
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
-
-### Other PLC Products/Konnect-It/KN-D12GRN.dwg
-
-- Format: DWG
-- Original bytes: 144572
-- Original SHA-256: b622a78af4902fe41729286de397835b769dce5a45ed65976d5ae06602c29bd6
-- Containing archive SHA-256: 5d4b2ce688541e422ba6f79b2def8dd7d6603e987a719b415641264c0275dc11
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
-
-### Other PLC Products/Konnect-It/KN-D12ORG.dwg
-
-- Format: DWG
-- Original bytes: 148707
-- Original SHA-256: 535041891a337861d26e54ee19e6f5df29eaecbc4b94f1a6daf8aeca18dcb9c2
-- Containing archive SHA-256: 5d4b2ce688541e422ba6f79b2def8dd7d6603e987a719b415641264c0275dc11
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
-
-### Other PLC Products/Konnect-It/KN-D12RED.dwg
-
-- Format: DWG
-- Original bytes: 149059
-- Original SHA-256: 4fd014f4139136d67740d78cc6270af15d52b5d6b1970a2695c2fc27564706ee
-- Containing archive SHA-256: 5d4b2ce688541e422ba6f79b2def8dd7d6603e987a719b415641264c0275dc11
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
-
-### Other PLC Products/Konnect-It/KN-D12YEL.dwg
-
-- Format: DWG
-- Original bytes: 144574
-- Original SHA-256: ce343ff287a5bf59c94f91533f0ad5af94135344e02980a3a45420d2abe3f78b
-- Containing archive SHA-256: 5d4b2ce688541e422ba6f79b2def8dd7d6603e987a719b415641264c0275dc11
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/konnect.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-kn-d12gry-c3b9bce6fe1b)
@@ -153,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 - konnect.zip: public (official\_source); delivered format ZIP, contained formats DWG.
 - konnect.zip: public (official\_source); delivered format ZIP, contained formats DWG.
 - konnect.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

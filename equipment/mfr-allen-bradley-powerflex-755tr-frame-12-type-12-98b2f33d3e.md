@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use Allen-Bradley-PowerFlex-755TR-Frame-12-Type-12-DXF-2D-CAD-Block.dxf to inser
 
 ## Preview
 
-![Allen-Bradley PowerFlex 755TR Frame 12 Type 12: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-allen-bradley-powerflex-755tr-frame-12-type-12-98b2f33d3e/native-7381d50ddef78871c20c176a-dxf?asset=7381d50ddef78871c20c176a7ac473bf1892fb71ef0e5da6945c32be05c93c9c)
+![Allen-Bradley PowerFlex 755TR Frame 12 Type 12: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/af/afaae4c58948ac5ce2d9939ef01ff1b3b42e89be2821f115ef685462c8489e6a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-powerflex-755tr-frame-12-type-12-98b2f33d3e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Allen-Bradley-PowerFlex-755TR-Frame-12-Type-12-DXF-2D-CAD-Block.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - Allen-Bradley-PowerFlex-755-TR-Frame-12-TYPE-12-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

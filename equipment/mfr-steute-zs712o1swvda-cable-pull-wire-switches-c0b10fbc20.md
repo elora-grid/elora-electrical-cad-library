@@ -32,7 +32,7 @@ Use the manufacturer configuration named ZS712O1SWVDA Cable Pull Wire Switches.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Steute-ZS712O1SWVDA-Cable-Pull-Wire-Switches-STEP-3D-CAD-Block.zip is the origin
 
 ## Preview
 
-![Steute ZS712O1SWVDA Cable Pull Wire Switches: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-zs712o1swvda-cable-pull-wire-switches-c0b10fbc20/nhp-186093?asset=627f863dc9b3d5f3174df459eb9dff040bb65ea5a8594e9954cf110f49b51cbb&view=thumb&v=4b518eae87ae19a5)
+![Steute ZS712O1SWVDA Cable Pull Wire Switches: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/84/84793630b1c791c978b163d2c86674e53fa7b8b69276e8b6ffcef36434418cb0.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-zs712o1swvda-cable-pull-wire-switches-c0b10fbc20). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-zs712o1swvda-cable-pull-wire-switches-c0b10fbc20)
 
 - Steute-ZS712O1SWVDA-Cable-Pull-Wire-Switches-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

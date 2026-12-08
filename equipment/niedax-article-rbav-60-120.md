@@ -39,7 +39,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -60,19 +60,25 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A cable support carries and organises cables along a route. Trays, ladders, baskets and wiring ducts suit different cable sizes and locations.
 
-In a switchroom, a cable ladder can carry power cables above the switchgear while smaller wiring ducts organise wires inside the panels.
-
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Niedax RBAV 60.120 HOEKSTUK INSTELBAAR. Manufacturer datasheet for adjustable cable tray bend selection and layout, identified by part number RBAV-60-120.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
+- Match Niedax RBAV-60-120 and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for RBAV 60.120 HOEKSTUK INSTELBAAR?
+
+0 inspected originals for Niedax RBAV 60.120 HOEKSTUK INSTELBAAR: .
+
+### Where did these Niedax files come from?
+
+Niedax supplied the original files through https://www.niedax.nl/product/161740/. The source reference, revision, original bytes and checksum are retained with each download.
+
 - [Niedax official source](https://www.niedax.nl/product/161740/)
 
 ## Choosing a file
-
-Start with RBAV-60-120. The files above belong to Niedax's RBAV 60.120 HOEKSTUK INSTELBAAR resource; match any model or option suffix in the filename to your selected unit.
-No individual CAD file is currently listed. Use the source or request drawings for your catalogue number.
 
 ## Equipment references and drawing guides
 
@@ -86,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/niedax-article-rbav-60-120)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

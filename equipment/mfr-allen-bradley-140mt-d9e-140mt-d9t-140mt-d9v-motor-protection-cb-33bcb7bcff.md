@@ -29,7 +29,7 @@ Use the manufacturer configuration named 140MT-D9E, 140MT-D9T, 140MT-D9V Motor P
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -41,7 +41,7 @@ Overload protection responds when a motor is carrying excessive current for too 
 
 Use Allen-Bradley-140MTD9E-140MTD9T-140MTD9V-Motor-Protection-CB-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use Allen-Bradley-140MTD9E-140MTD9T-140MTD9V-Motor-Protection-CB-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use Allen-Bradley-140MTD9E-140MTD9T-140MTD9V-Motor-Protection-CB-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Allen-Bradley-140MTD9E-140MTD9T-140MTD9V-Motor-Protection-CB-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -51,7 +51,7 @@ Use Allen-Bradley-140MTD9E-140MTD9T-140MTD9V-Motor-Protection-CB-DWG-2D-CAD-Bloc
 
 ### Which original files are supplied for 140MT-D9E, 140MT-D9T, 140MT-D9V Motor Protection CB?
 
-1 inspected original for Allen-Bradley 140MT-D9E, 140MT-D9T, 140MT-D9V Motor Protection CB: Allen-Bradley-140MTD9E-140MTD9T-140MTD9V-Motor-Protection-CB-DWG-2D-CAD-Block.dwg (DWG).
+2 inspected originals for Allen-Bradley 140MT-D9E, 140MT-D9T, 140MT-D9V Motor Protection CB: Allen-Bradley-140MTD9E-140MTD9T-140MTD9V-Motor-Protection-CB-DWG-2D-CAD-Block.dwg (DWG); Allen-Bradley-140MTD9E-140MTD9T-140MTD9V-Motor-Protection-CB-DWG-2D-CAD-Block.dxf (DXF).
 
 ### Where did these Allen-Bradley files come from?
 
@@ -61,11 +61,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use Allen-Bradley-140MTD9E-140MTD9T-140MTD9V-Motor-Protection-CB-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use Allen-Bradley-140MTD9E-140MTD9T-140MTD9V-Motor-Protection-CB-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Allen-Bradley-140MTD9E-140MTD9T-140MTD9V-Motor-Protection-CB-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![Allen-Bradley 140MT-D9E, 140MT-D9T, 140MT-D9V Motor Protection CB: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-allen-bradley-140mt-d9e-140mt-d9t-140mt-d9v-motor-protection-cb-33bcb7bcff/nhp-207214?asset=5f7e410581700b35f59cf29e92339647d6b97c955ef1e120c55cbcfa1cb33b7f)
+![Allen-Bradley 140MT-D9E, 140MT-D9T, 140MT-D9V Motor Protection CB: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/04/047ad51adaeeb40e7bc2e5bfec2253379fd82320fe8d8ebf005cd5e8f2943ead.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-140mt-d9e-140mt-d9t-140mt-d9v-motor-protection-cb-33bcb7bcff). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Allen-Bradley-140MTD9E-140MTD9T-140MTD9V-Motor-Protection-CB-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - Allen-Bradley-140MTD9E-140MTD9T-140MTD9V-Motor-Protection-CB-DWG-2D-CAD-Block.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

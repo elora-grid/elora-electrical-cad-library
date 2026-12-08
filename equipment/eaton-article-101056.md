@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use 4\_xm65de.stp to place the original solid geometry in your 3D assembly. The 
 
 ## Preview
 
-![Eaton PKZM4-XM65DE — Kit, motor starter, for DILM40-M65 and PKZM4: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-101056/native-21989ac9f3d513c47c11c7f5-dwg?asset=21989ac9f3d513c47c11c7f5b45e133893e039216056af5e33d23f42735d25c5)
+![Eaton PKZM4-XM65DE — Kit, motor starter, for DILM40-M65 and PKZM4: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/11/1115db81cae66512e33639ae5dce589fafd386d02841f627e2b8d88cb3d1677e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-101056). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 4\_xm65de.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-other-accessories-mcad-drawings-4-xm65de.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

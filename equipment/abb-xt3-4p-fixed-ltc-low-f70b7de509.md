@@ -31,7 +31,7 @@ The supplied configuration is “XT3 4p FIXED LTC LOW”. Keep those frame, moun
 - Available previews: 1 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “XT3 4p FIXED LTC LOW”. Keep those frame, moun
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0494&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Model envelope: 1SDH001295R0494.stp: 140 × 72.1 × 25 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0494&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the XT3 4p FIXED LTC LOW reference
+## What the equipment does
 
-ABB XT3 4p FIXED LTC LOW: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001295R0494.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001295R0494.stp revision B for the supplied solid assembly in your 3D layout. Match the XT3 4p FIXED LTC LOW configuration named by ABB.
+Use 1SDH001295R0494.stp (revision B) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001295R0494.stp revision B for the supplied solid assembly in your 3D layout.
+Use 1SDH001295R0494.stp (revision B) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0494.dxf (revision B) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “XT3 4p FIXED LTC LOW”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001295R0494.stp has approximate model bounds of 140 × 72.1 × 25 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT3 4p FIXED LTC LOW reference for?
+- Match ABB XT3 4p FIXED LTC LOW and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001295R0494.stp — B; 1SDH001295R0494.dxf — B. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “XT3 4p FIXED LTC LOW”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XT3 4p FIXED LTC LOW?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB XT3 4p FIXED LTC LOW: 1SDH001295R0494.stp (STEP); 1SDH001295R0494.dxf (DXF).
 
-ABB reference 1SDH001295R0494. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0494&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0494&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0494&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 1SDH001295R0494.stp revision B for the supplied solid assembly in your 3D layout.
+Use 1SDH001295R0494.stp (revision B) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0494.dxf (revision B) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT3 4p FIXED LTC LOW: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt3-4p-fixed-ltc-low-f70b7de509/ad844667f4e1ee49450c?asset=ad844667f4e1ee49450c17cb8d06d8e0c2e3230efd30efb433d7cf0f021142ee&view=thumb&v=adf015b0d62e5025)
+![ABB XT3 4p FIXED LTC LOW: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c9/c99b643103258b7046c381b596aad10866b50b437fd1ecc84354c6c8e53cf4ed.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt3-4p-fixed-ltc-low-f70b7de509). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001295R0494.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001295R0494.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Use the manufacturer configuration named Masterpact MTZ - Horizontal rear bottom
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use MCADPD0005130\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Masterpact MTZ - Horizontal rear bottom connection - Masterpact MTZ3 40-50 - 4P fixed or drawout: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-masterpact-mtz-horizontal-rear-bottom-connection-masterpact-mtz3-40-50-4p-fixed-or-dra-02ed044fbd/se-5c1f183d626dddd9ed74?asset=d68dfde182b2c3a3c735a46cda338ba40bf63b454e4f9d2b7cb42c455d6e735f&view=thumb&v=0324d841f5972a42)
+![Schneider Electric Masterpact MTZ - Horizontal rear bottom connection - Masterpact MTZ3 40-50 - 4P fixed or drawout: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cd/cdf015e0178c1539657418286e5c68262e924d50b8a688ddc4ca1fc33d5aa500.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-masterpact-mtz-horizontal-rear-bottom-connection-masterpact-mtz3-40-50-4p-fixed-or-dra-02ed044fbd). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0005130\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0005130\_3D-simplified.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

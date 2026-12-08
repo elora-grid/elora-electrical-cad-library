@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A communication interface helps devices exchange information. A gateway may translate between communication systems, while a transceiver sends and receives their signals.
 
-In a substation, a gateway can make equipment measurements available to a station control system using the supported communication protocols.
+Use eaton-low-voltage-soft-starters-mcad-3d-models-s711-net-communication-card.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-low-voltage-soft-starters-mcad-3d-models-s711-net-communication-card.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-low-voltage-soft-starters-mcad-3d-models-s711-net-communication-card.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-low-voltage-soft-starters-mcad-3d-models-s711-net-communication-card.stp. Use eaton-low-voltage-soft-starters-mcad-drawing-s711-net-communication-card.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-low-voltage-soft-starters-mcad-drawing-s711-net-communication-card.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton EP-401551 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for S711-NET-MODBUSTCP-2 — 2-port Modbus TCP communication module for S711 soft starter?
+
+2 inspected originals for Eaton S711-NET-MODBUSTCP-2 — 2-port Modbus TCP communication module for S711 soft starter: eaton-low-voltage-soft-starters-mcad-3d-models-s711-net-communication-card.stp (STEP); eaton-low-voltage-soft-starters-mcad-drawing-s711-net-communication-card.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with EP-401551. The files above belong to Eaton's S711-NET-MODBUSTCP-2 — 2-port Modbus TCP communication module for S711 soft starter resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-low-voltage-soft-starters-mcad-3d-models-s711-net-communication-card.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-low-voltage-soft-starters-mcad-3d-models-s711-net-communication-card.stp. Use eaton-low-voltage-soft-starters-mcad-drawing-s711-net-communication-card.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-low-voltage-soft-starters-mcad-drawing-s711-net-communication-card.dwg.
 
 ## Preview
 
-![Eaton S711-NET-MODBUSTCP-2 — 2-port Modbus TCP communication module for S711 soft starter: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-9eff9b07329c78574f598afe/native-1c81e93200832a8aee4a27ac-dwg?asset=1c81e93200832a8aee4a27accc665e45f85ae1a8edf056af4cdb902a837e8a21)
+![Eaton S711-NET-MODBUSTCP-2 — 2-port Modbus TCP communication module for S711 soft starter: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f7/f72fc550e31f52304446b52d5a01daf7524fa1bcc3f5a2ae8d3c36aa4b852aaf.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-9eff9b07329c78574f598afe). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-low-voltage-soft-starters-mcad-3d-models-s711-net-communication-card.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-low-voltage-soft-starters-mcad-drawing-s711-net-communication-card.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

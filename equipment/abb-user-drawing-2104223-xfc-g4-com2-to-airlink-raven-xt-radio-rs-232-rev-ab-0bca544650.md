@@ -30,40 +30,44 @@ Manufacturer reference UD/2104223 identifies this communications-equipment refer
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: UD/2104223 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104223&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104223&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the User drawing - 2104223 - XFC-G4 Com2 to Airlink Raven XT Radio RS-232 (rev. AB) reference
+## What the equipment does
 
-ABB User drawing - 2104223 - XFC-G4 Com2 to Airlink Raven XT Radio RS-232 (rev. AB): communications-equipment reference for network-panel arrangement. Manufacturer reference UD/2104223.
+A communication interface helps devices exchange information. A gateway may translate between communication systems, while a transceiver sends and receives their signals.
 
-Use UD/2104223.pdf revision B to read the original manufacturer sheet and its annotations.
+Use UD/2104223.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use UD/2104223.pdf revision B to read the original manufacturer sheet and its annotations.
+Use UD/2104223.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the enclosure, mounting option and connector side. Device dimensions do not describe the project network topology or cable bending allowance.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the User drawing - 2104223 - XFC-G4 Com2 to Airlink Raven XT Radio RS-232 (rev. AB) reference for?
+- Match ABB User drawing - 2104223 - XFC-G4 Com2 to Airlink Raven XT Radio RS-232 (rev. AB) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: UD/2104223.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this communications-equipment reference for network-panel arrangement. Check the enclosure, mounting option and connector side. Device dimensions do not describe the project network topology or cable bending allowance.
+### Which original files are supplied for User drawing - 2104223 - XFC-G4 Com2 to Airlink Raven XT Radio RS-232 (rev. AB)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB User drawing - 2104223 - XFC-G4 Com2 to Airlink Raven XT Radio RS-232 (rev. AB): UD/2104223.pdf (PDF).
 
-ABB reference UD/2104223. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104223&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104223&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2104223&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use UD/2104223.pdf revision B to read the original manufacturer sheet and its annotations.
+Use UD/2104223.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB User drawing - 2104223 - XFC-G4 Com2 to Airlink Raven XT Radio RS-232 (rev. AB): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-user-drawing-2104223-xfc-g4-com2-to-airlink-raven-xt-radio-rs-232-rev-ab-0bca544650/a9c29b2f5b03e6cc9738?asset=4da7e2711872d226f759a44f028329ad1775e1cd3adfe0af049be79331cf9a07)
+![ABB User drawing - 2104223 - XFC-G4 Com2 to Airlink Raven XT Radio RS-232 (rev. AB): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a4/a43758bc0debf3fbd621944bbd9adc1c9fe8fb798912e4ef61b81ffdc493a4e7.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2104223-xfc-g4-com2-to-airlink-raven-xt-radio-rs-232-rev-ab-0bca544650). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-user-drawing-2104223-xfc-g4-com2-to-airlink-raven-xt-radio-rs-232-rev-ab-0bca544650)
 
 - UD/2104223.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

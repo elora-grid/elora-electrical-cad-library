@@ -32,7 +32,7 @@ Confirm the exact regional configuration against the selected manufacturer drawi
 - Available previews: 1 drawing previews
 - Recorded revisions: G
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -41,35 +41,37 @@ Confirm the exact regional configuration against the selected manufacturer drawi
 - Drawing units (303B915AAP025.pdf, page 1): inches ([source](https://search.abb.com/library/Download.aspx?DocumentID=303B915AAP025&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G))
 - Drawing views (303B915AAP025.pdf, page 1): bottom view, isometric view, rear view, side view ([source](https://search.abb.com/library/Download.aspx?DocumentID=303B915AAP025&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G))
 
-## Using the 1-Phase Servicenter 25kVA Outline Drawing reference
+## What the equipment does
 
-ABB 1-Phase Servicenter 25kVA Outline Drawing: substation-equipment reference for substation equipment arrangement. Manufacturer reference 303B915AAP025.
+A source, load or station reference represents a part of the overall power system. It shows where power comes from, where it goes or which installation a connection belongs to.
 
-Use 303B915AAP025.pdf revision G to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 303B915AAP025.pdf (revision G) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 303B915AAP025.pdf revision G to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 303B915AAP025.pdf (revision G) to read the original sheet, including its annotations and any marked dimensions.
 
-- 303B915AAP025.pdf, page 1, includes bottom view, isometric view, rear view, side view. Select the view matching your GA orientation.
-- The unit note on 303B915AAP025.pdf, page 1, states inches. Use that unit setting when inserting or scaling the source.
-- Check the named apparatus and its fixing interfaces. A component outline does not establish project-specific electrical clearances or the complete substation arrangement.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 1-Phase Servicenter 25kVA Outline Drawing reference for?
+- Match ABB 1-Phase Servicenter 25kVA Outline Drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 303B915AAP025.pdf — G. Use Documentation & sources to check for a newer issue.
 
-Use this substation-equipment reference for substation equipment arrangement. 303B915AAP025.pdf, page 1, includes bottom view, isometric view, rear view, side view. Select the view matching your GA orientation.
+### Which original files are supplied for 1-Phase Servicenter 25kVA Outline Drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 1-Phase Servicenter 25kVA Outline Drawing: 303B915AAP025.pdf (PDF).
 
-ABB reference 303B915AAP025. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=303B915AAP025&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=303B915AAP025&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=303B915AAP025&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=G)
 
 ## Choosing a file
 
-Use 303B915AAP025.pdf revision G to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 303B915AAP025.pdf (revision G) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 1-Phase Servicenter 25kVA Outline Drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-1-phase-servicenter-25kva-outline-drawing-202e36d21b/16fcfff890b185356b8b?asset=d98cbe1cbe5950b5b4f60425f3fdec68008153767914c8f46897d9e5b82e8edc)
+![ABB 1-Phase Servicenter 25kVA Outline Drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/88/88cf239d46cc7dda68b030394183770fab2a6f590cb776e4efba549d34349193.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-1-phase-servicenter-25kva-outline-drawing-202e36d21b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-1-phase-servicenter-25kva-outline-drawing-202e36d21b)
 
 - 303B915AAP025.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

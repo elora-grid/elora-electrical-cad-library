@@ -33,7 +33,7 @@ Use the manufacturer configuration named Terminal Shrouds 3P G630-800 IP20.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 01
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -78,7 +78,7 @@ Use LA9G3703\_2D-front.dxf (revision 01) to insert the supplied editable drawing
 
 ## Preview
 
-![Schneider Electric Terminal Shrouds 3P G630-800 IP20: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-terminal-shrouds-3p-g630-800-ip20-127b5a8443/se-bd62ce0b485c08f18f62?asset=e89a38d22a9cb4eb327c11af69a322643cab816dfc1dd7e1d8bff7ed899530a0&view=thumb&v=9160b2cf86a56113)
+![Schneider Electric Terminal Shrouds 3P G630-800 IP20: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fb/fb8bd1d1201747a408dcfc6f178189a0ac66198d19d6ce5d619cf13f04c3f493.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-terminal-shrouds-3p-g630-800-ip20-127b5a8443). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -96,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LA9G3703\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - FR7\_3P\_TES\_simplified\_00.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

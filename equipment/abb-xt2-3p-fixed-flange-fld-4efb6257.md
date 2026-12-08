@@ -30,7 +30,7 @@ Original STEP 3D geometry for XT2 3p FIXED FLANGE FLD; ABB document 1SDH001295R0
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for XT2 3p FIXED FLANGE FLD; ABB document 1SDH001295R0
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-When coordinating XT2 3p FIXED FLANGE FLD in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 104.5 × 7.5 × 114.3 mm along its own X, Y and Z axes.
+Use 1SDH001295R0173\_1PA\_001\_00\_XT2\_3P\_FIXED\_MOSTRINA\_FLD.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001295R0173\_1PA\_001\_00\_XT2\_3P\_FIXED\_MOSTRINA\_FLD.stp for XT2 3p FIXED FLANGE FLD. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001295R0173 revision A when checking a replacement.
+Use 1SDH001295R0173\_1PA\_001\_00\_XT2\_3P\_FIXED\_MOSTRINA\_FLD.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0173\_1PA\_001\_00\_XT2\_3P\_FIXED\_MOSTRINA\_FLD.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001295R0173\_1PA\_001\_00\_XT2\_3P\_FIXED\_MOSTRINA\_FLD.igs (revision A) to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “XT2 3p FIXED FLANGE FLD”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH001295R0173, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 104.5 × 7.5 × 114.3 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB XT2 3p FIXED FLANGE FLD and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001295R0173\_1PA\_001\_00\_XT2\_3P\_FIXED\_MOSTRINA\_FLD.stp — A; 1SDH001295R0173\_1PA\_001\_00\_XT2\_3P\_FIXED\_MOSTRINA\_FLD.dxf — A; 1SDH001295R0173\_1PA\_001\_00\_XT2\_3P\_FIXED\_MOSTRINA\_FLD.igs — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies XT2 3p FIXED FLANGE FLD?
+### Which original files are supplied for XT2 3p FIXED FLANGE FLD?
 
-The acquired file is 1SDH001295R0173\_1PA\_001\_00\_XT2\_3P\_FIXED\_MOSTRINA\_FLD.stp, document 1SDH001295R0173, revision A. The manufacturer source and pinned original link appear below.
+3 inspected originals for ABB XT2 3p FIXED FLANGE FLD: 1SDH001295R0173\_1PA\_001\_00\_XT2\_3P\_FIXED\_MOSTRINA\_FLD.stp (STEP); 1SDH001295R0173\_1PA\_001\_00\_XT2\_3P\_FIXED\_MOSTRINA\_FLD.dxf (DXF); 1SDH001295R0173\_1PA\_001\_00\_XT2\_3P\_FIXED\_MOSTRINA\_FLD.igs (IGES).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 104.5 × 7.5 × 114.3 mm along its own X, Y and Z axes. Use the installation requirements for XT2 3p FIXED FLANGE FLD and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0173&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0173&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001295R0173\_1PA\_001\_00\_XT2\_3P\_FIXED\_MOSTRINA\_FLD.stp for XT2 3p FIXED FLANGE FLD. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001295R0173 revision A when checking a replacement.
+Use 1SDH001295R0173\_1PA\_001\_00\_XT2\_3P\_FIXED\_MOSTRINA\_FLD.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0173\_1PA\_001\_00\_XT2\_3P\_FIXED\_MOSTRINA\_FLD.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001295R0173\_1PA\_001\_00\_XT2\_3P\_FIXED\_MOSTRINA\_FLD.igs (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB XT2 3p FIXED FLANGE FLD: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt2-3p-fixed-flange-fld-4efb6257/original?asset=ce71ef42e78b6c2971ba3b8b2f455c2679ed92c5c13329c94f1e76ae2dbfe737&view=thumb&v=c7eab6d75157792c)
+![ABB XT2 3p FIXED FLANGE FLD: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/25/251bb927d5eeb6aef3f63d76371fa1fd349f2fde467a4170ff0c94eb9c5fb19c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt2-3p-fixed-flange-fld-4efb6257). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SDH001295R0173\_1PA\_001\_00\_XT2\_3P\_FIXED\_MOSTRINA\_FLD.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001295R0173\_1PA\_001\_00\_XT2\_3P\_FIXED\_MOSTRINA\_FLD.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - 1SDH001295R0173\_1PA\_001\_00\_XT2\_3P\_FIXED\_MOSTRINA\_FLD.igs: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

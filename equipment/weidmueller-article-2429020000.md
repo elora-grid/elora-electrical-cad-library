@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+2429020000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2429020000\_back.DXF, 2429020000\_bottom.DXF, 2429020000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to AEP AP21 — End and partition plate for terminal block / End plate (terminals) 80.65 mm x 2.35 mm, dark beige before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2429020000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2429020000\_back.DXF, 2429020000\_bottom.DXF, 2429020000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to AEP AP21 — End and partition plate for terminal block / End plate (terminals) 80.65 mm x 2.35 mm, dark beige before placing it. Use 2429020000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2429020000.stp. 2429020000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2429020000\_back.DWG, 2429020000\_bottom.DWG, 2429020000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to AEP AP21 — End and partition plate for terminal block / End plate (terminals) 80.65 mm x 2.35 mm, dark beige before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2429020000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for AEP AP21 — End and partition plate for terminal block / End plate (terminals) 80.65 mm x 2.35 mm, dark beige?
+
+3 inspected originals for Weidmüller AEP AP21 — End and partition plate for terminal block / End plate (terminals) 80.65 mm x 2.35 mm, dark beige: 2429020000\_DXF.zip (ZIP); 2429020000.stp (STEP); 2429020000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/aep-ap21/p/2429020000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/aep-ap21/p/2429020000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2429020000. The files above belong to Weidmüller's AEP AP21 — End and partition plate for terminal block / End plate (terminals) 80.65 mm x 2.35 mm, dark beige resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2429020000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2429020000\_back.DXF, 2429020000\_bottom.DXF, 2429020000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to AEP AP21 — End and partition plate for terminal block / End plate (terminals) 80.65 mm x 2.35 mm, dark beige before placing it. Use 2429020000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2429020000.stp. 2429020000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2429020000\_back.DWG, 2429020000\_bottom.DWG, 2429020000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to AEP AP21 — End and partition plate for terminal block / End plate (terminals) 80.65 mm x 2.35 mm, dark beige before placing it.
 
 ## Preview
 
-![Weidmüller AEP AP21 — End and partition plate for terminal block / End plate (terminals) 80.65 mm x 2.35 mm, dark beige: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2429020000/native-4d7c01254180896c409e6b32-zip?asset=3a44a8ce3caf4e0c4d683fca8596ce64584f5844592341986b81abe8b99cd377)
+![Weidmüller AEP AP21 — End and partition plate for terminal block / End plate (terminals) 80.65 mm x 2.35 mm, dark beige: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1e/1e384c9be0190d223f3308832a6f67fe9f1fd7b88b56f8865e67747e4d86bfa0.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2429020000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2429020000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2429020000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2429020000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

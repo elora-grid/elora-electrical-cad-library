@@ -31,7 +31,7 @@ Use the manufacturer configuration named Empty enclosure control station, Harmon
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use 9001KYG1Y\_2D-front.dwg.DXF (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Empty enclosure control station, Harmony 9001K, Harmony 9001SK, aluminium, yellow, 1 cut out, 30mm: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-empty-enclosure-control-station-harmony-9001k-harmony-9001sk-aluminium-yellow-1-cut-ou-99c106f87c/se-a45ebf2d415d04a2af97?asset=96ae1489b90a0fecd4f86a721ab6f72ee6d481ec63950c37fe70c5fb009b47b9&view=thumb&v=0488e8f71f27cb14)
+![Schneider Electric Empty enclosure control station, Harmony 9001K, Harmony 9001SK, aluminium, yellow, 1 cut out, 30mm: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f5/f5d61e4a5766eb6dedbfcf924861bafc2830d6a9e3481026c2ae090f24dc6363.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-empty-enclosure-control-station-harmony-9001k-harmony-9001sk-aluminium-yellow-1-cut-ou-99c106f87c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 9001KYG1Y\_2D-front.dwg.DXF: public (public\_original); delivered format ZIP, contained formats DXF.
 - 9001KYG1Y.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

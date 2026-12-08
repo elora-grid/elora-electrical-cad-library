@@ -31,7 +31,7 @@ Use the manufacturer configuration named Connector set CMS-820.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use 9AKK10103A3053.step to place the original solid geometry in your 3D assembly
 
 ## Preview
 
-![ABB Connector set CMS-820: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-connector-set-cms-820-c8acce3453/abb-536bc94ea4f16d8ac463?asset=5709ed7f7bf56120a9d24425f335927cac4c0843da45689ea7ccc5a4951f788d&view=thumb&v=5c5d9aa7134ba1fd)
+![ABB Connector set CMS-820: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/af/af9a135b35802f2ab079271ce68143fcaa1ead87339e25e0a1e364747d358fba.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-connector-set-cms-820-c8acce3453). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-connector-set-cms-820-c8acce3453)
 
 - 9AKK10103A3053.step: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

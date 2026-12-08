@@ -4,6 +4,786 @@
   "page": 10,
   "entries": [
     {
+      "id": "eaton-article-136502",
+      "name": "ZEB65-45 — Overload relay, Direct mounting, Earth-fault protection: none, Ir= 9 - 45 A, 1 N/O, 1 N/C",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-136502",
+      "recordPath": "equipment/eaton-article-136502.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-136502.json"
+    },
+    {
+      "id": "eaton-article-136487",
+      "name": "ZEB32-5 — Overload relay, Direct mounting, Earth-fault protection: none, Ir= 1 - 5 A, 1 N/O, 1 N/C",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-136487",
+      "recordPath": "equipment/eaton-article-136487.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-136487.json"
+    },
+    {
+      "id": "eaton-article-136492",
+      "name": "ZEB32-20-GF — Overload relay, Direct mounting, Earth-fault protection: with, Ir= 4 - 20 A, 1 N/O, 1 N/C",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-136492",
+      "recordPath": "equipment/eaton-article-136492.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-136492.json"
+    },
+    {
+      "id": "eaton-article-136494",
+      "name": "ZEB32-1,65/KK — Overload relay, Separate mounting, Earth-fault protection: none, Ir= 0.33 - 1.65 A, 1 N/O, 1 N/C",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-136494",
+      "recordPath": "equipment/eaton-article-136494.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-136494.json"
+    },
+    {
+      "id": "eaton-article-136491",
+      "name": "ZEB32-5-GF — Overload relay, Direct mounting, Earth-fault protection: with, Ir= 1 - 5 A, 1 N/O, 1 N/C",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-136491",
+      "recordPath": "equipment/eaton-article-136491.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-136491.json"
+    },
+    {
+      "id": "eaton-article-136490",
+      "name": "ZEB32-1,65-GF — Overload relay, Direct mounting, Earth-fault protection: with, Ir= 0.33 - 1.65 A, 1 N/O, 1 N/C",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-136490",
+      "recordPath": "equipment/eaton-article-136490.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-136490.json"
+    },
+    {
+      "id": "eaton-article-136499",
+      "name": "ZEB32-5-GF/KK — Overload relay, Separate mounting, Earth-fault protection: with, Ir= 1 - 5 A, 1 N/O, 1 N/C",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-136499",
+      "recordPath": "equipment/eaton-article-136499.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-136499.json"
+    },
+    {
+      "id": "eaton-article-136508",
+      "name": "ZEB150-100/KK — Overload relay, Separate mounting, Earth-fault protection: none, Ir= 20 - 100 A, 1 N/O, 1 N/C",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-136508",
+      "recordPath": "equipment/eaton-article-136508.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-136508.json"
+    },
+    {
+      "id": "eaton-article-139577",
+      "name": "Z5-250/FF225A — Overload relay, Ir= 200 - 250 A, 1 N/O, 1 N/C, For use with: DILM185A, DILM225A",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-139577",
+      "recordPath": "equipment/eaton-article-139577.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-139577.json"
+    },
+    {
+      "id": "eaton-article-139578",
+      "name": "Z5-300/FF250 — Overload relay, Ir= 200 - 300 A, 1 N/O, 1 N/C, For use with: DILM300A",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-139578",
+      "recordPath": "equipment/eaton-article-139578.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-139578.json"
+    },
+    {
+      "id": "eaton-article-136482",
+      "name": "ZEB12-20 — Overload relay, Direct mounting, Earth-fault protection: none, Ir= 4 - 20 A, 1 N/O, 1 N/C",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-136482",
+      "recordPath": "equipment/eaton-article-136482.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-136482.json"
+    },
+    {
+      "id": "eaton-article-136486",
+      "name": "ZEB32-1,65 — Overload relay, Direct mounting, Earth-fault protection: none, Ir= 0.33 - 1.65 A, 1 N/O, 1 N/C",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-136486",
+      "recordPath": "equipment/eaton-article-136486.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-136486.json"
+    },
+    {
+      "id": "eaton-article-136489",
+      "name": "ZEB32-45 — Overload relay, Direct mounting, Earth-fault protection: none, Ir= 9 - 45 A, 1 N/O, 1 N/C",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-136489",
+      "recordPath": "equipment/eaton-article-136489.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-136489.json"
+    },
+    {
+      "id": "eaton-article-136505",
+      "name": "ZEB65-100-GF — Overload relay, Direct mounting, Earth-fault protection: with, Ir= 20 - 100 A, 1 N/O, 1 N/C",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-136505",
+      "recordPath": "equipment/eaton-article-136505.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-136505.json"
+    },
+    {
+      "id": "eaton-article-136501",
+      "name": "ZEB32-45-GF/KK — Overload relay, Separate mounting, Earth-fault protection: with, Ir= 9 - 45 A, 1 N/O, 1 N/C",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-136501",
+      "recordPath": "equipment/eaton-article-136501.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-136501.json"
+    },
+    {
+      "id": "eaton-article-136498",
+      "name": "ZEB32-1,65-GF/KK — Overload relay, Separate mounting, Earth-fault protection: with, Ir= 0.33 - 1.65 A, 1 N/O, 1 N/C",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-136498",
+      "recordPath": "equipment/eaton-article-136498.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-136498.json"
+    },
+    {
+      "id": "eaton-article-139573",
+      "name": "Z5-100/FF225A — Overload relay, Ir= 70 - 100 A, 1 N/O, 1 N/C, For use with: DILM185A, DILM225A",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-139573",
+      "recordPath": "equipment/eaton-article-139573.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-139573.json"
+    },
+    {
+      "id": "eaton-article-139572",
+      "name": "Z5-70/FF225A — Overload relay, Ir= 50 - 70 A, 1 N/O, 1 N/C, For use with: DILM185A, DILM225A",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-139572",
+      "recordPath": "equipment/eaton-article-139572.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-139572.json"
+    },
+    {
+      "id": "mfr-abb-uvitec-field-meter-bod-cod-toc-doc-5a611d73d0",
+      "name": "UviTec | Field Meter | BOD/COD, TOC/DOC",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-uvitec-field-meter-bod-cod-toc-doc-5a611d73d0",
+      "recordPath": "equipment/mfr-abb-uvitec-field-meter-bod-cod-toc-doc-5a611d73d0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-uvitec-field-meter-bod-cod-toc-doc-5a611d73d0.json"
+    },
+    {
+      "id": "mfr-abb-uvitec-field-meter-uv254-4e07d9cf4f",
+      "name": "UviTec | Field Meter | UV254",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-uvitec-field-meter-uv254-4e07d9cf4f",
+      "recordPath": "equipment/mfr-abb-uvitec-field-meter-uv254-4e07d9cf4f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-uvitec-field-meter-uv254-4e07d9cf4f.json"
+    },
+    {
+      "id": "mfr-abb-of-b21-meter-f7f07447dc",
+      "name": "of B21 meter",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-of-b21-meter-f7f07447dc",
+      "recordPath": "equipment/mfr-abb-of-b21-meter-f7f07447dc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-of-b21-meter-f7f07447dc.json"
+    },
+    {
+      "id": "eaton-article-278471",
+      "name": "ZB150-125/KK — Overload relay, ZB150, Ir= 95 - 125 A, 1 N/O, 1 N/C, Separate mounting, IP00",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278471",
+      "recordPath": "equipment/eaton-article-278471.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278471.json"
+    },
+    {
+      "id": "eaton-article-278469",
+      "name": "ZB150-70/KK — Overload relay, ZB150, Ir= 50 - 70 A, 1 N/O, 1 N/C, Separate mounting, IP00",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278469",
+      "recordPath": "equipment/eaton-article-278469.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278469.json"
+    },
+    {
+      "id": "eaton-article-278461",
+      "name": "ZB150-35 — Overload relay, ZB150, Ir= 25 - 35 A, 1 N/O, 1 N/C, Direct mounting, IP00",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278461",
+      "recordPath": "equipment/eaton-article-278461.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278461.json"
+    },
+    {
+      "id": "eaton-article-278473",
+      "name": "ZB32-XEZ — Individual mounting base, for ZB32 overload relay",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278473",
+      "recordPath": "equipment/eaton-article-278473.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278473.json"
+    },
+    {
+      "id": "eaton-article-278459",
+      "name": "ZB65-57 — Overload relay, ZB65, Ir= 40 - 57 A, 1 N/O, 1 N/C, Direct mounting, IP00",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278459",
+      "recordPath": "equipment/eaton-article-278459.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278459.json"
+    },
+    {
+      "id": "eaton-article-278458",
+      "name": "ZB65-40 — Overload relay, ZB65, Ir= 24 - 40 A, 1 N/O, 1 N/C, Direct mounting, IP00",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278458",
+      "recordPath": "equipment/eaton-article-278458.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278458.json"
+    },
+    {
+      "id": "eaton-article-278455",
+      "name": "ZB65-10 — Overload relay, ZB65, Ir= 6 - 10 A, 1 N/O, 1 N/C, Direct mounting, IP00",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278455",
+      "recordPath": "equipment/eaton-article-278455.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278455.json"
+    },
+    {
+      "id": "eaton-article-278464",
+      "name": "ZB150-100 — Overload relay, ZB150, Ir= 70 - 100 A, 1 N/O, 1 N/C, Direct mounting, IP00",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278464",
+      "recordPath": "equipment/eaton-article-278464.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278464.json"
+    },
+    {
+      "id": "eaton-article-278472",
+      "name": "ZB150-150/KK — Overload relay, ZB150, Ir= 120 - 150 A, 1 N/O, 1 N/C, Separate mounting, IP00",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278472",
+      "recordPath": "equipment/eaton-article-278472.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278472.json"
+    },
+    {
+      "id": "eaton-article-278468",
+      "name": "ZB150-50/KK — Overload relay, ZB150, Ir= 35 - 50 A, 1 N/O, 1 N/C, Separate mounting, IP00",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278468",
+      "recordPath": "equipment/eaton-article-278468.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278468.json"
+    },
+    {
+      "id": "eaton-article-278466",
+      "name": "ZB150-150 — Overload relay, ZB150, Ir= 120 - 150 A, 1 N/O, 1 N/C, Direct mounting, IP00",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278466",
+      "recordPath": "equipment/eaton-article-278466.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278466.json"
+    },
+    {
+      "id": "eaton-article-278457",
+      "name": "ZB65-24 — Overload relay, ZB65, Ir= 16 - 24 A, 1 N/O, 1 N/C, Direct mounting, IP00",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278457",
+      "recordPath": "equipment/eaton-article-278457.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278457.json"
+    },
+    {
+      "id": "eaton-article-278474",
+      "name": "ZB65-XEZ — Individual mounting base, for ZB65 overload relay",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278474",
+      "recordPath": "equipment/eaton-article-278474.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278474.json"
+    },
+    {
+      "id": "eaton-article-278463",
+      "name": "ZB150-70 — Overload relay, ZB150, Ir= 50 - 70 A, 1 N/O, 1 N/C, Direct mounting, IP00",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278463",
+      "recordPath": "equipment/eaton-article-278463.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278463.json"
+    },
+    {
+      "id": "eaton-article-278456",
+      "name": "ZB65-16 — Overload relay, ZB65, Ir= 10 - 16 A, 1 N/O, 1 N/C, Direct mounting, IP00",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278456",
+      "recordPath": "equipment/eaton-article-278456.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278456.json"
+    },
+    {
+      "id": "eaton-article-278470",
+      "name": "ZB150-100/KK — Overload relay, ZB150, Ir= 70 - 100 A, 1 N/O, 1 N/C, Separate mounting, IP00",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278470",
+      "recordPath": "equipment/eaton-article-278470.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278470.json"
+    },
+    {
+      "id": "eaton-article-278462",
+      "name": "ZB150-50 — Overload relay, ZB150, Ir= 35 - 50 A, 1 N/O, 1 N/C, Direct mounting, IP00",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278462",
+      "recordPath": "equipment/eaton-article-278462.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278462.json"
+    },
+    {
+      "id": "eaton-article-278465",
+      "name": "ZB150-125 — Overload relay, ZB150, Ir= 95 - 125 A, 1 N/O, 1 N/C, Direct mounting, IP00",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278465",
+      "recordPath": "equipment/eaton-article-278465.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278465.json"
+    },
+    {
+      "id": "eaton-article-278460",
+      "name": "ZB65-65 — Overload relay, ZB65, Ir= 50 - 65 A, 1 N/O, 1 N/C, Direct mounting, IP00",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278460",
+      "recordPath": "equipment/eaton-article-278460.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278460.json"
+    },
+    {
+      "id": "eaton-article-278467",
+      "name": "ZB150-35/KK — Overload relay, ZB150, Ir= 25 - 35 A, 1 N/O, 1 N/C, Separate mounting, IP00",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-278467",
+      "recordPath": "equipment/eaton-article-278467.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-278467.json"
+    },
+    {
+      "id": "eaton-article-269471",
+      "name": "EMT6-KDB — Thermistor overload relay for machine protection, 1N/O+1N/C, 24-240VAC/DC, with reclosing lockout",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-269471",
+      "recordPath": "equipment/eaton-article-269471.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-269471.json"
+    },
+    {
+      "id": "eaton-article-066166",
+      "name": "EMT6 — Thermistor overload relay for machine protection, 1W , 24-240V50/60Hz, 24-240VDC, without reclosing lockout",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-066166",
+      "recordPath": "equipment/eaton-article-066166.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-066166.json"
+    },
+    {
+      "id": "eaton-article-269470",
+      "name": "EMT6-K — Thermistor overload relay for machine protection, 1N/O+1N/C, 24-240VAC/DC, without reclosing lockout",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-269470",
+      "recordPath": "equipment/eaton-article-269470.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-269470.json"
+    },
+    {
+      "id": "eaton-article-066168",
+      "name": "EMT6-DBK — Thermistor overload relay for machine protection, multi-function, 24-240V50/60HZ/DC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-066168",
+      "recordPath": "equipment/eaton-article-066168.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-066168.json"
+    },
+    {
+      "id": "eaton-article-066167",
+      "name": "EMT6-DB — Thermistor overload relay for machine protection, 24-240V50/60HZ/DC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-066167",
+      "recordPath": "equipment/eaton-article-066167.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-066167.json"
+    },
+    {
+      "id": "eaton-article-031891",
+      "name": "ETR4-69-A — Timing relay, 1W, 0.05s-100h, multi-function, 24-240VAC/DC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-031891",
+      "recordPath": "equipment/eaton-article-031891.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-031891.json"
+    },
+    {
+      "id": "eaton-article-031882",
+      "name": "ETR4-11-A — Timing relay, 1W, 0.05s-100h, 24-240V50/60Hz, 24-240VDC, on-delayed",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-031882",
+      "recordPath": "equipment/eaton-article-031882.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-031882.json"
+    },
+    {
+      "id": "eaton-article-031887",
+      "name": "ETR4-69-W — Timing relay, 1W, 0.05s-100h, multi-function, 400VAC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-031887",
+      "recordPath": "equipment/eaton-article-031887.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-031887.json"
+    },
+    {
+      "id": "eaton-article-031883",
+      "name": "ETR4-11-W — Timing relay, 1W, 0.05s-60h, on-delayed, 400VAC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-031883",
+      "recordPath": "equipment/eaton-article-031883.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-031883.json"
+    },
+    {
+      "id": "eaton-article-031884",
+      "name": "ETR4-51-A — Timing relay, star-delta, 50 ms, 1W, 3-60s, 24-240VAC/DC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-031884",
+      "recordPath": "equipment/eaton-article-031884.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-031884.json"
+    },
+    {
+      "id": "eaton-article-031888",
+      "name": "ETR4-70-A — Timing relay, 2W, 0.05s-100h, multi-function, 24-240VAC/DC, potentiometer connection",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-031888",
+      "recordPath": "equipment/eaton-article-031888.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-031888.json"
+    },
+    {
+      "id": "eaton-article-031885",
+      "name": "ETR4-51-W — Timing relay, star-delta, 50 ms, 1W, 3-60s, 400VAC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-031885",
+      "recordPath": "equipment/eaton-article-031885.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-031885.json"
+    },
+    {
+      "id": "eaton-article-100665",
+      "name": "Z-S48/4S — Impulse relay, 48AC/24DC, 4 N/O, 16A, 50Hz, 2HP",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-100665",
+      "recordPath": "equipment/eaton-article-100665.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-100665.json"
+    },
+    {
+      "id": "eaton-article-103168",
+      "name": "Z-TN230/2S2O — Pre-selection relay, 230V 50Hz, 2N/C+2N/O",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-103168",
+      "recordPath": "equipment/eaton-article-103168.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-103168.json"
+    },
+    {
+      "id": "eaton-article-119428",
+      "name": "ETR2-69-D — Timing relay, 2W, 0.05s-100h, multi-function, 12-240VAC 50/60Hz, 12-240VDC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-119428",
+      "recordPath": "equipment/eaton-article-119428.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-119428.json"
+    },
+    {
+      "id": "eaton-article-119426",
+      "name": "ETR2-11-D — Timing relay, 2W, 0.05s-100h, on-delayed, 24-240VAC 50/60Hz, 24-48VDC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-119426",
+      "recordPath": "equipment/eaton-article-119426.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-119426.json"
+    },
+    {
+      "id": "eaton-article-119427",
+      "name": "ETR2-12-D — Timing relay, 2W, 0.05s-100h, off-delayed, 24-240VAC 50/60Hz, 24-48VDC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-119427",
+      "recordPath": "equipment/eaton-article-119427.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-119427.json"
+    },
+    {
+      "id": "eaton-article-262689",
+      "name": "ETR2-69 — Timing relay, 1W, 0.05s-100h, multi-function, 24-240VAC 50/60Hz, 24-48VDC",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-262689",
+      "recordPath": "equipment/eaton-article-262689.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-262689.json"
+    },
+    {
+      "id": "eaton-article-262686",
+      "name": "ETR2-12 — Timing relay, 0.05s-100h, 24-240VAC 50/60Hz, 24-48VDC, 1W, off-delayed",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-262686",
+      "recordPath": "equipment/eaton-article-262686.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-262686.json"
+    },
+    {
+      "id": "eaton-article-262684",
+      "name": "ETR2-11 — Timing relay, 1W, 0.05s-100h, 24-240VAV 50/60Hz, 24-48VDC, on-delayed",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-262684",
+      "recordPath": "equipment/eaton-article-262684.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-262684.json"
+    },
+    {
+      "id": "eaton-article-262688",
+      "name": "ETR2-42 — Timing relay, 0.05s-100h, 24-240VAC 50/60Hz, 24-48VDC, 1W, flashing",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-262688",
+      "recordPath": "equipment/eaton-article-262688.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-262688.json"
+    },
+    {
+      "id": "eaton-article-262730",
+      "name": "ETR2-44 — Timing relay, 0.05s-100h, 24-240VAC 50/60Hz, 24-48VDC, 1W, flashing, 2 times",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-262730",
+      "recordPath": "equipment/eaton-article-262730.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-262730.json"
+    },
+    {
+      "id": "eaton-article-262687",
+      "name": "ETR2-21 — Timing relay, 0.05s-100h, 24-240VAC 50/60Hz, 24-48VDC, 1W, fleeting contact on energization",
+      "manufacturer": "Eaton",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-262687",
+      "recordPath": "equipment/eaton-article-262687.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-262687.json"
+    },
+    {
+      "id": "eaton-article-265261",
+      "name": "Z-S240/S — Impulse relay, 240AC, 1 N/O, 16A, 50Hz, 1HP",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-265261",
+      "recordPath": "equipment/eaton-article-265261.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-265261.json"
+    },
+    {
+      "id": "eaton-article-265262",
+      "name": "Z-S230/S — Impulse relay, 230AC, 1 N/O, 16A, 50Hz, 1HP",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-265262",
+      "recordPath": "equipment/eaton-article-265262.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-265262.json"
+    },
+    {
+      "id": "eaton-article-265269",
+      "name": "Z-S240/SS — Impulse relay, 240AC, 2 N/O, 16A, 50Hz, 1HP",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-265269",
+      "recordPath": "equipment/eaton-article-265269.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-265269.json"
+    },
+    {
       "id": "eaton-article-265291",
       "name": "Z-S110/W — Impulse relay, 110AC, 1 W, 16A, 50Hz, 1HP",
       "manufacturer": "Eaton",
@@ -1228,730 +2008,869 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-178779.json"
     },
     {
-      "id": "schneider-electric-article-lv431485",
-      "name": "LV431485 — MicroLogic 2.2 G trip unit",
+      "id": "schneider-electric-article-la4ke1fc",
+      "name": "LA4KE1FC — TeSys K, Suppressor module, varistor, 50...129 V",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431485",
-      "recordPath": "equipment/schneider-electric-article-lv431485.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431485.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-la4ke1fc",
+      "recordPath": "equipment/schneider-electric-article-la4ke1fc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-la4ke1fc.json"
     },
     {
-      "id": "schneider-electric-article-lv430506",
-      "name": "LV430506 — trip unit Micrologic 6.2E, Compact NSX 160/250, LSIG distribution protections, electronic, 160 A rating, 3P 3d",
+      "id": "schneider-electric-article-la4ka1u",
+      "name": "LA4KA1U — TeSys K, Suppressor module, RC circuit, 110...250V",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv430506",
-      "recordPath": "equipment/schneider-electric-article-lv430506.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv430506.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-la4ka1u",
+      "recordPath": "equipment/schneider-electric-article-la4ka1u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-la4ka1u.json"
     },
     {
-      "id": "schneider-electric-article-lv847280",
-      "name": "LV847280 — Micrologic 2.0 X control unit",
+      "id": "schneider-electric-article-la4ke1b",
+      "name": "LA4KE1B — TeSys K, Suppressor module, varistor, 12...24V",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847280",
-      "recordPath": "equipment/schneider-electric-article-lv847280.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847280.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-la4ke1b",
+      "recordPath": "equipment/schneider-electric-article-la4ke1b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-la4ke1b.json"
     },
     {
-      "id": "schneider-electric-article-lv848499",
-      "name": "LV848499 — Micrologic 5.0 X control unit",
+      "id": "abb-article-1saz741201r1008",
+      "name": "1SAZ741201R1008 — TF42-0.17B",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1saz741201r1008",
+      "recordPath": "equipment/abb-article-1saz741201r1008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1saz741201r1008.json"
+    },
+    {
+      "id": "abb-article-1saz741201r1005",
+      "name": "1SAZ741201R1005 — TF42-0.13B",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1saz741201r1005",
+      "recordPath": "equipment/abb-article-1saz741201r1005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1saz741201r1005.json"
+    },
+    {
+      "id": "abb-article-1saz741201r1009",
+      "name": "1SAZ741201R1009 — TF42-0.23B",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1saz741201r1009",
+      "recordPath": "equipment/abb-article-1saz741201r1009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1saz741201r1009.json"
+    },
+    {
+      "id": "abb-article-1saz741201r1014",
+      "name": "1SAZ741201R1014 — TF42-0.41B",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1saz741201r1014",
+      "recordPath": "equipment/abb-article-1saz741201r1014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1saz741201r1014.json"
+    },
+    {
+      "id": "abb-article-1saz741201r1017",
+      "name": "1SAZ741201R1017 — TF42-0.55B",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1saz741201r1017",
+      "recordPath": "equipment/abb-article-1saz741201r1017.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1saz741201r1017.json"
+    },
+    {
+      "id": "abb-article-1saz741201r1021",
+      "name": "1SAZ741201R1021 — TF42-0.74B",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1saz741201r1021",
+      "recordPath": "equipment/abb-article-1saz741201r1021.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1saz741201r1021.json"
+    },
+    {
+      "id": "abb-article-1saz741201r1013",
+      "name": "1SAZ741201R1013 — TF42-0.31B",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1saz741201r1013",
+      "recordPath": "equipment/abb-article-1saz741201r1013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1saz741201r1013.json"
+    },
+    {
+      "id": "abb-article-1saz741201r1051",
+      "name": "1SAZ741201R1051 — TF42-24B",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1saz741201r1051",
+      "recordPath": "equipment/abb-article-1saz741201r1051.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1saz741201r1051.json"
+    },
+    {
+      "id": "abb-article-1saz741201r1023",
+      "name": "1SAZ741201R1023 — TF42-1.0B",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1saz741201r1023",
+      "recordPath": "equipment/abb-article-1saz741201r1023.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1saz741201r1023.json"
+    },
+    {
+      "id": "abb-article-1saz741201r1055",
+      "name": "1SAZ741201R1055 — TF42-38B",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1saz741201r1055",
+      "recordPath": "equipment/abb-article-1saz741201r1055.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1saz741201r1055.json"
+    },
+    {
+      "id": "abb-article-1saz741201r1053",
+      "name": "1SAZ741201R1053 — TF42-35B",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1saz741201r1053",
+      "recordPath": "equipment/abb-article-1saz741201r1053.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1saz741201r1053.json"
+    },
+    {
+      "id": "abb-article-1sam201904r1001",
+      "name": "1SAM201904R1001 — UA1-24",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam201904r1001",
+      "recordPath": "equipment/abb-article-1sam201904r1001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam201904r1001.json"
+    },
+    {
+      "id": "abb-article-1sam201904r1005",
+      "name": "1SAM201904R1005 — UA1-230",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam201904r1005",
+      "recordPath": "equipment/abb-article-1sam201904r1005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam201904r1005.json"
+    },
+    {
+      "id": "abb-article-1sam201904r1009",
+      "name": "1SAM201904R1009 — UA1-575",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam201904r1009",
+      "recordPath": "equipment/abb-article-1sam201904r1009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam201904r1009.json"
+    },
+    {
+      "id": "abb-article-1sam201904r1008",
+      "name": "1SAM201904R1008 — UA1-208",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam201904r1008",
+      "recordPath": "equipment/abb-article-1sam201904r1008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam201904r1008.json"
+    },
+    {
+      "id": "abb-article-1sam201910r1001",
+      "name": "1SAM201910R1001 — AA1-24 Shunt Trip",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam201910r1001",
+      "recordPath": "equipment/abb-article-1sam201910r1001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam201910r1001.json"
+    },
+    {
+      "id": "abb-article-1sam201910r1002",
+      "name": "1SAM201910R1002 — AA1-110 Shunt Trip",
+      "manufacturer": "ABB",
+      "formats": [
+        "EDZ",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam201910r1002",
+      "recordPath": "equipment/abb-article-1sam201910r1002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam201910r1002.json"
+    },
+    {
+      "id": "abb-article-1sam461000r1017",
+      "name": "1SAM461000R1017 — MO165-65",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam461000r1017",
+      "recordPath": "equipment/abb-article-1sam461000r1017.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam461000r1017.json"
+    },
+    {
+      "id": "abb-article-1sam461000r1015",
+      "name": "1SAM461000R1015 — MO165-42",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam461000r1015",
+      "recordPath": "equipment/abb-article-1sam461000r1015.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam461000r1015.json"
+    },
+    {
+      "id": "abb-article-1sam461000r1019",
+      "name": "1SAM461000R1019 — MO165-80",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam461000r1019",
+      "recordPath": "equipment/abb-article-1sam461000r1019.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam461000r1019.json"
+    },
+    {
+      "id": "abb-article-1sam461000r1018",
+      "name": "1SAM461000R1018 — MO165-73",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam461000r1018",
+      "recordPath": "equipment/abb-article-1sam461000r1018.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam461000r1018.json"
+    },
+    {
+      "id": "abb-article-1sam461000r1016",
+      "name": "1SAM461000R1016 — MO165-54",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam461000r1016",
+      "recordPath": "equipment/abb-article-1sam461000r1016.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam461000r1016.json"
+    },
+    {
+      "id": "abb-article-1sam461000r1014",
+      "name": "1SAM461000R1014 — MO165-32",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-1sam461000r1014",
+      "recordPath": "equipment/abb-article-1sam461000r1014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-1sam461000r1014.json"
+    },
+    {
+      "id": "schneider-electric-article-xcsa501",
+      "name": "XCSA501 — Schneider Electric key-operated safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848499",
-      "recordPath": "equipment/schneider-electric-article-lv848499.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848499.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsa501",
+      "recordPath": "equipment/schneider-electric-article-xcsa501.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsa501.json"
     },
     {
-      "id": "schneider-electric-article-lv850011",
-      "name": "LV850011 — Digital module, MasterPact MTZ, ANSI 32P - reverse active power",
+      "id": "schneider-electric-article-xcsb501",
+      "name": "XCSB501 — Schneider Electric key-operated safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv850011",
-      "recordPath": "equipment/schneider-electric-article-lv850011.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv850011.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsb501",
+      "recordPath": "equipment/schneider-electric-article-xcsb501.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsb501.json"
     },
     {
-      "id": "schneider-electric-article-lv430496",
-      "name": "LV430496 — Trip unit MicroLogic 5.2 E for ComPact NSX 160/250 circuit breakers, electronic, rating 160A, 4 poles 4d",
+      "id": "schneider-electric-article-xcsc501",
+      "name": "XCSC501 — Schneider Electric key-operated safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv430496",
-      "recordPath": "equipment/schneider-electric-article-lv430496.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv430496.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsc501",
+      "recordPath": "equipment/schneider-electric-article-xcsc501.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsc501.json"
     },
     {
-      "id": "schneider-electric-article-lv433880",
-      "name": "LV433880 — trip unit MicroLogic 7.2 E for ComPact NSX 100/160/250 circuit breakers, electronic, rating 100A, 4 poles 4d",
+      "id": "schneider-electric-article-xcsa701",
+      "name": "XCSA701 — Schneider Electric key-operated safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv433880",
-      "recordPath": "equipment/schneider-electric-article-lv433880.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv433880.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsa701",
+      "recordPath": "equipment/schneider-electric-article-xcsa701.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsa701.json"
     },
     {
-      "id": "schneider-electric-article-lv433881",
-      "name": "LV433881 — trip unit MicroLogic 7.2 E for ComPact NSX 160/250 circuit breakers, electronic, rating 160A, 4 poles 4d",
+      "id": "schneider-electric-article-xcsa703",
+      "name": "XCSA703 — Schneider Electric key-operated safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DXF",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv433881",
-      "recordPath": "equipment/schneider-electric-article-lv433881.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv433881.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsa703",
+      "recordPath": "equipment/schneider-electric-article-xcsa703.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsa703.json"
     },
     {
-      "id": "schneider-electric-article-lv433901",
-      "name": "LV433901 — MicroLogic 7.2 E AL trip unit for ComPact NSX250",
+      "id": "schneider-electric-article-xcsa702",
+      "name": "XCSA702 — Schneider Electric key-operated safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DXF",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv433901",
-      "recordPath": "equipment/schneider-electric-article-lv433901.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv433901.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsa702",
+      "recordPath": "equipment/schneider-electric-article-xcsa702.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsa702.json"
     },
     {
-      "id": "schneider-electric-article-lv429172",
-      "name": "LV429172 — MicroLogic 2.2 M trip unit for ComPact NSX100/160/250",
+      "id": "schneider-electric-article-xcsa502",
+      "name": "XCSA502 — Schneider Electric key-operated safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429172",
-      "recordPath": "equipment/schneider-electric-article-lv429172.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429172.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsa502",
+      "recordPath": "equipment/schneider-electric-article-xcsa502.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsa502.json"
     },
     {
-      "id": "schneider-electric-article-lv431475",
-      "name": "LV431475 — trip unit MicroLogic 2.2 G for ComPact NSX 250 circuit breakers, electronic, rating 250 A, 3 poles 3d",
+      "id": "schneider-electric-article-xcsa803",
+      "name": "XCSA803 — Schneider Electric key-operated safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DXF",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431475",
-      "recordPath": "equipment/schneider-electric-article-lv431475.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431475.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsa803",
+      "recordPath": "equipment/schneider-electric-article-xcsa803.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsa803.json"
     },
     {
-      "id": "schneider-electric-article-lv430520",
-      "name": "LV430520 — trip unit Micrologic 2.2M, Compact NSX 160/250, LSoI motor protections, electronic, 150 A rating, 3P 3d",
+      "id": "schneider-electric-article-xcsa802",
+      "name": "XCSA802 — Schneider Electric key-operated safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DXF",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv430520",
-      "recordPath": "equipment/schneider-electric-article-lv430520.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv430520.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsa802",
+      "recordPath": "equipment/schneider-electric-article-xcsa802.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsa802.json"
     },
     {
-      "id": "schneider-electric-article-c60wm",
-      "name": "C60WM — MicroLogic 6.0",
+      "id": "schneider-electric-article-xcsa503",
+      "name": "XCSA503 — Schneider Electric key-operated safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c60wm",
-      "recordPath": "equipment/schneider-electric-article-c60wm.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c60wm.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsa503",
+      "recordPath": "equipment/schneider-electric-article-xcsa503.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsa503.json"
     },
     {
-      "id": "schneider-electric-article-lv430495",
-      "name": "LV430495 — Trip unit MicroLogic 5.2 A for ComPact NSX 160/250 circuit breakers, electronic, rating 160A, 4 poles 4d",
+      "id": "schneider-electric-article-xcsa801",
+      "name": "XCSA801 — Schneider Electric key-operated safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DXF",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv430495",
-      "recordPath": "equipment/schneider-electric-article-lv430495.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv430495.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsa801",
+      "recordPath": "equipment/schneider-electric-article-xcsa801.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsa801.json"
     },
     {
-      "id": "schneider-electric-article-lv431490",
-      "name": "LV431490 — Trip unit Micrologic 5.2A, Compact NSX 250, LSI distribution protections, electronic, 250 A rating, 3P 3d",
+      "id": "schneider-electric-article-xcsc701",
+      "name": "XCSC701 — Schneider Electric key-operated safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431490",
-      "recordPath": "equipment/schneider-electric-article-lv431490.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431490.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsc701",
+      "recordPath": "equipment/schneider-electric-article-xcsc701.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsc701.json"
     },
     {
-      "id": "schneider-electric-article-lv431496",
-      "name": "LV431496 — Trip unit MicroLogic 5.2 E for ComPact NSX 250 circuit breakers, electronic, rating 250A, 4 poles 4d",
+      "id": "schneider-electric-article-xcsc702",
+      "name": "XCSC702 — Schneider Electric key-operated safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431496",
-      "recordPath": "equipment/schneider-electric-article-lv431496.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431496.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsc702",
+      "recordPath": "equipment/schneider-electric-article-xcsc702.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsc702.json"
     },
     {
-      "id": "schneider-electric-article-lv429174",
-      "name": "LV429174 — MicroLogic 2.2 M",
+      "id": "schneider-electric-article-xcsd3702n12",
+      "name": "XCSD3702N12 — Schneider Electric safety limit switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429174",
-      "recordPath": "equipment/schneider-electric-article-lv429174.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429174.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsd3702n12",
+      "recordPath": "equipment/schneider-electric-article-xcsd3702n12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsd3702n12.json"
     },
     {
-      "id": "schneider-electric-article-lv432103",
-      "name": "LV432103 — Micrologic 6.3A",
+      "id": "schneider-electric-article-xcsd3702g13",
+      "name": "XCSD3702G13 — Schneider Electric safety limit switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432103",
-      "recordPath": "equipment/schneider-electric-article-lv432103.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432103.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsd3702g13",
+      "recordPath": "equipment/schneider-electric-article-xcsd3702g13.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsd3702g13.json"
     },
     {
-      "id": "schneider-electric-article-lv432106",
-      "name": "LV432106 — Micrologic 6.3 A",
+      "id": "schneider-electric-article-xcsd3702p20",
+      "name": "XCSD3702P20 — Schneider Electric safety limit switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432106",
-      "recordPath": "equipment/schneider-electric-article-lv432106.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432106.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsd3702p20",
+      "recordPath": "equipment/schneider-electric-article-xcsd3702p20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsd3702p20.json"
     },
     {
-      "id": "schneider-electric-article-lv432071",
-      "name": "LV432071 — MicroLogic 2.3 M",
+      "id": "schneider-electric-article-xcsb502",
+      "name": "XCSB502 — Schneider Electric safety interlock switch with guard locking",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432071",
-      "recordPath": "equipment/schneider-electric-article-lv432071.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432071.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsb502",
+      "recordPath": "equipment/schneider-electric-article-xcsb502.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsb502.json"
     },
     {
-      "id": "schneider-electric-article-lv432072",
-      "name": "LV432072 — MicroLogic 2.3 M",
+      "id": "schneider-electric-article-xcsb503",
+      "name": "XCSB503 — Schneider Electric safety interlock switch with guard locking",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432072",
-      "recordPath": "equipment/schneider-electric-article-lv432072.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432072.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsb503",
+      "recordPath": "equipment/schneider-electric-article-xcsb503.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsb503.json"
     },
     {
-      "id": "schneider-electric-article-lv432080",
-      "name": "LV432080 — MicroLogic 2.3",
+      "id": "schneider-electric-article-xcsd3710p20",
+      "name": "XCSD3710P20 — Schneider Electric safety limit switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432080",
-      "recordPath": "equipment/schneider-electric-article-lv432080.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432080.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsd3710p20",
+      "recordPath": "equipment/schneider-electric-article-xcsd3710p20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsd3710p20.json"
     },
     {
-      "id": "schneider-electric-article-lv432081",
-      "name": "LV432081 — trip unit MicroLogic 2.3 for ComPact NSX 400/630 circuit breakers, electronic, rating 400A, 3 poles 3d",
+      "id": "schneider-electric-article-xcsd3710n12",
+      "name": "XCSD3710N12 — Schneider Electric safety limit switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432081",
-      "recordPath": "equipment/schneider-electric-article-lv432081.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432081.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsd3710n12",
+      "recordPath": "equipment/schneider-electric-article-xcsd3710n12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsd3710n12.json"
     },
     {
-      "id": "schneider-electric-article-lv432084",
-      "name": "LV432084 — trip unit MicroLogic 2.3 for ComPact NSX 630 circuit breakers, electronic, rating 630A, 4 poles 4d",
+      "id": "schneider-electric-article-xcsb701",
+      "name": "XCSB701 — Schneider Electric safety interlock switch with guard locking",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432084",
-      "recordPath": "equipment/schneider-electric-article-lv432084.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432084.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsb701",
+      "recordPath": "equipment/schneider-electric-article-xcsb701.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsb701.json"
     },
     {
-      "id": "schneider-electric-article-lv432085",
-      "name": "LV432085 — trip unit MicroLogic 2.3 for ComPact NSX 400/630 circuit breakers, electronic, rating 400A, 4 poles 4d",
+      "id": "schneider-electric-article-xcsb702",
+      "name": "XCSB702 — Schneider Electric safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432085",
-      "recordPath": "equipment/schneider-electric-article-lv432085.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432085.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsb702",
+      "recordPath": "equipment/schneider-electric-article-xcsb702.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsb702.json"
     },
     {
-      "id": "schneider-electric-article-lv433952",
-      "name": "LV433952 — Compact - trip unit - Micrologic 7.3 E Vigi 4P 400A for NSX400-630",
+      "id": "schneider-electric-article-xcsb801",
+      "name": "XCSB801 — Schneider Electric safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv433952",
-      "recordPath": "equipment/schneider-electric-article-lv433952.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv433952.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsb801",
+      "recordPath": "equipment/schneider-electric-article-xcsb801.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsb801.json"
     },
     {
-      "id": "schneider-electric-article-lv433953",
-      "name": "LV433953 — trip unit MicroLogic 7.3 E for ComPact NSX 630 circuit breakers, electronic, rating 570A, 4 poles 4d",
+      "id": "schneider-electric-article-xcsb802",
+      "name": "XCSB802 — Schneider Electric safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv433953",
-      "recordPath": "equipment/schneider-electric-article-lv433953.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv433953.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsb802",
+      "recordPath": "equipment/schneider-electric-article-xcsb802.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsb802.json"
     },
     {
-      "id": "schneider-electric-article-lv432096",
-      "name": "LV432096 — trip unit MicroLogic 5.3 E for ComPact NSX 630 circuit breakers, electronic, rating 630A, 3 poles 3d",
+      "id": "schneider-electric-article-xcsb803",
+      "name": "XCSB803 — Schneider Electric safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432096",
-      "recordPath": "equipment/schneider-electric-article-lv432096.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432096.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsb803",
+      "recordPath": "equipment/schneider-electric-article-xcsb803.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsb803.json"
     },
     {
-      "id": "schneider-electric-article-lv432100",
-      "name": "LV432100 — Trip unit MicroLogic 5.3 E for ComPact NSX 400/630 circuit breakers, electronic, rating 400A, 4 poles 4d",
+      "id": "schneider-electric-article-xcsb703",
+      "name": "XCSB703 — Schneider Electric safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432100",
-      "recordPath": "equipment/schneider-electric-article-lv432100.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432100.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsb703",
+      "recordPath": "equipment/schneider-electric-article-xcsb703.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsb703.json"
     },
     {
-      "id": "schneider-electric-article-lv431430",
-      "name": "LV431430 — Trip unit TM250D for ComPact NSX 250 circuit breakers",
+      "id": "schneider-electric-article-xcsd3919g13",
+      "name": "XCSD3919G13 — Schneider Electric safety limit switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431430",
-      "recordPath": "equipment/schneider-electric-article-lv431430.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431430.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsd3919g13",
+      "recordPath": "equipment/schneider-electric-article-xcsd3919g13.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsd3919g13.json"
     },
     {
-      "id": "schneider-electric-article-lv431452",
-      "name": "LV431452 — Trip unit TM160D for ComPact NSX 250 circuit breakers",
+      "id": "schneider-electric-article-xcsd3918n12",
+      "name": "XCSD3918N12 — Schneider Electric safety limit switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431452",
-      "recordPath": "equipment/schneider-electric-article-lv431452.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431452.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsd3918n12",
+      "recordPath": "equipment/schneider-electric-article-xcsd3918n12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsd3918n12.json"
     },
     {
-      "id": "schneider-electric-article-lv432097",
-      "name": "LV432097 — trip unit MicroLogic 5.3 E for ComPact NSX 400/630 circuit breakers, electronic, rating 400A, 3 poles 3d",
+      "id": "schneider-electric-article-xcse5341",
+      "name": "XCSE5341 — Schneider Electric solenoid locking safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
+        "DWG",
         "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432097",
-      "recordPath": "equipment/schneider-electric-article-lv432097.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432097.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcse5341",
+      "recordPath": "equipment/schneider-electric-article-xcse5341.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcse5341.json"
     },
     {
-      "id": "schneider-electric-article-lv431491",
-      "name": "LV431491 — trip unit MicroLogic 5.2 E for ComPact NSX 250 circuit breakers, electronic, rating 250A, 3 poles 3d",
+      "id": "schneider-electric-article-xcse5331",
+      "name": "XCSE5331 — Schneider Electric solenoid locking safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
+        "DWG",
         "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431491",
-      "recordPath": "equipment/schneider-electric-article-lv431491.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431491.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcse5331",
+      "recordPath": "equipment/schneider-electric-article-xcse5331.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcse5331.json"
     },
     {
-      "id": "schneider-electric-article-lv947281",
-      "name": "LV947281 — MicroLogic Active 2.0E control unit",
+      "id": "schneider-electric-article-xcse5312",
+      "name": "XCSE5312 — Schneider Electric solenoid locking safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv947281",
-      "recordPath": "equipment/schneider-electric-article-lv947281.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv947281.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcse5312",
+      "recordPath": "equipment/schneider-electric-article-xcse5312.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcse5312.json"
     },
     {
-      "id": "schneider-electric-article-lv947284",
-      "name": "LV947284 — MicroLogic Active 5.0E control unit",
+      "id": "schneider-electric-article-xcse7311",
+      "name": "XCSE7311 — Schneider Electric solenoid locking safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv947284",
-      "recordPath": "equipment/schneider-electric-article-lv947284.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv947284.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcse7311",
+      "recordPath": "equipment/schneider-electric-article-xcse7311.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcse7311.json"
     },
     {
-      "id": "schneider-electric-article-lv947292",
-      "name": "LV947292 — MicroLogic Active 6.0E control unit",
+      "id": "schneider-electric-article-xcse7312",
+      "name": "XCSE7312 — Schneider Electric solenoid locking safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv947292",
-      "recordPath": "equipment/schneider-electric-article-lv947292.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv947292.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcse7312",
+      "recordPath": "equipment/schneider-electric-article-xcse7312.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcse7312.json"
     },
     {
-      "id": "schneider-electric-article-lv965304",
-      "name": "LV965304 — MicroLogic Active 2.0A control unit",
+      "id": "schneider-electric-article-xcsd3919n12",
+      "name": "XCSD3919N12 — Schneider Electric safety limit switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv965304",
-      "recordPath": "equipment/schneider-electric-article-lv965304.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv965304.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsd3919n12",
+      "recordPath": "equipment/schneider-electric-article-xcsd3919n12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsd3919n12.json"
     },
     {
-      "id": "schneider-electric-article-lv965305",
-      "name": "LV965305 — MicroLogic Active 5.0A control unit",
+      "id": "schneider-electric-article-xcse7341",
+      "name": "XCSE7341 — Schneider Electric key-operated safety interlock switch with solenoid locking",
       "manufacturer": "Schneider Electric",
       "formats": [
+        "DWG",
         "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv965305",
-      "recordPath": "equipment/schneider-electric-article-lv965305.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv965305.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcse7341",
+      "recordPath": "equipment/schneider-electric-article-xcse7341.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcse7341.json"
     },
     {
-      "id": "schneider-electric-article-lv965306",
-      "name": "LV965306 — MicroLogic Active 6.0A control unit",
+      "id": "schneider-electric-article-xcse8311",
+      "name": "XCSE8311 — Schneider Electric key-operated safety interlock switch with solenoid locking",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv965306",
-      "recordPath": "equipment/schneider-electric-article-lv965306.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv965306.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcse8311",
+      "recordPath": "equipment/schneider-electric-article-xcse8311.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcse8311.json"
     },
     {
-      "id": "schneider-electric-article-lv847600fs",
-      "name": "LV847600FS — MicroLogic 2.0X control unit, MasterPact MTZ, spare part",
+      "id": "schneider-electric-article-xcse7331",
+      "name": "XCSE7331 — Schneider Electric key-operated safety interlock switch with solenoid locking",
       "manufacturer": "Schneider Electric",
       "formats": [
+        "DWG",
         "PDF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847600fs",
-      "recordPath": "equipment/schneider-electric-article-lv847600fs.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847600fs.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcse7331",
+      "recordPath": "equipment/schneider-electric-article-xcse7331.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcse7331.json"
     },
     {
-      "id": "schneider-electric-article-lv847602fs",
-      "name": "LV847602FS — MicroLogic 5.0X control unit, MasterPact MTZ, spare part",
+      "id": "schneider-electric-article-xcse8312",
+      "name": "XCSE8312 — Schneider Electric key-operated safety interlock switch with solenoid locking",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847602fs",
-      "recordPath": "equipment/schneider-electric-article-lv847602fs.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847602fs.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcse8312",
+      "recordPath": "equipment/schneider-electric-article-xcse8312.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcse8312.json"
     },
     {
-      "id": "schneider-electric-article-lv847603fs",
-      "name": "LV847603FS — MicroLogic 6.0X control unit, MasterPact MTZ, spare part",
+      "id": "schneider-electric-article-xcspa892",
+      "name": "XCSPA892 — Schneider Electric key-operated safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847603fs",
-      "recordPath": "equipment/schneider-electric-article-lv847603fs.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847603fs.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcspa892",
+      "recordPath": "equipment/schneider-electric-article-xcspa892.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcspa892.json"
     },
     {
-      "id": "schneider-electric-article-lv433898",
-      "name": "LV433898 — Compact - trip unit - Micrologic 7.2 E AL Vigi 4P 40A for NSX100-250",
+      "id": "schneider-electric-article-xcspa891",
+      "name": "XCSPA891 — Schneider Electric key-operated safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "DXF",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv433898",
-      "recordPath": "equipment/schneider-electric-article-lv433898.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv433898.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcspa891",
+      "recordPath": "equipment/schneider-electric-article-xcspa891.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcspa891.json"
     },
     {
-      "id": "schneider-electric-article-lv429182",
-      "name": "LV429182 — MicroLogic 6.2 E-M",
+      "id": "schneider-electric-article-xcsta591",
+      "name": "XCSTA591 — Schneider Electric key-operated safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429182",
-      "recordPath": "equipment/schneider-electric-article-lv429182.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429182.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcsta591",
+      "recordPath": "equipment/schneider-electric-article-xcsta591.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcsta591.json"
     },
     {
-      "id": "schneider-electric-article-lv432111",
-      "name": "LV432111 — MicroLogic 6.3 E",
+      "id": "schneider-electric-article-xcse7313",
+      "name": "XCSE7313 — Schneider Electric solenoid-locking safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432111",
-      "recordPath": "equipment/schneider-electric-article-lv432111.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432111.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcse7313",
+      "recordPath": "equipment/schneider-electric-article-xcse7313.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcse7313.json"
     },
     {
-      "id": "schneider-electric-article-lv434557",
-      "name": "LV434557 — trip unit MicroLogic 2.3 AB for ComPact NSX 400/630 circuit breakers, electronic, rating 400 A, 4 poles 4d",
+      "id": "schneider-electric-article-xcse8313",
+      "name": "XCSE8313 — Schneider Electric solenoid-locking safety interlock switch",
       "manufacturer": "Schneider Electric",
       "formats": [
-        "PDF"
+        "DWG",
+        "PDF",
+        "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434557",
-      "recordPath": "equipment/schneider-electric-article-lv434557.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434557.json"
-    },
-    {
-      "id": "schneider-electric-article-lv432091",
-      "name": "LV432091 — trip unit MicroLogic 5.3 A for ComPact NSX 400/630 A circuit breakers, electronic, rating 400A, 3 poles 3d",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432091",
-      "recordPath": "equipment/schneider-electric-article-lv432091.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432091.json"
-    },
-    {
-      "id": "schneider-electric-article-lv847287",
-      "name": "LV847287 — Micrologic 7.0 X control unit, for Masterpact MTZ1/MTZ2 circuit breakers, fixed, LSIV protections",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847287",
-      "recordPath": "equipment/schneider-electric-article-lv847287.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847287.json"
-    },
-    {
-      "id": "schneider-electric-article-lv847604",
-      "name": "LV847604 — MicroLogic 7.0X control unit, MasterPact MTZ",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847604",
-      "recordPath": "equipment/schneider-electric-article-lv847604.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847604.json"
-    },
-    {
-      "id": "schneider-electric-article-lv848362",
-      "name": "LV848362 — Micrologic 7.0 X control unit, for Masterpact MTZ2 circuit breakers, drawout, LSIV protections",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848362",
-      "recordPath": "equipment/schneider-electric-article-lv848362.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848362.json"
-    },
-    {
-      "id": "schneider-electric-article-lv430451",
-      "name": "LV430451 — Trip unit TM125D for ComPact NSX 160/250 circuit breakers",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv430451",
-      "recordPath": "equipment/schneider-electric-article-lv430451.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv430451.json"
-    },
-    {
-      "id": "schneider-electric-article-lv431442",
-      "name": "LV431442 — Trip unit TM160D for ComPact NSX 250 circuit breakers",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431442",
-      "recordPath": "equipment/schneider-electric-article-lv431442.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431442.json"
-    },
-    {
-      "id": "schneider-electric-article-lv430096",
-      "name": "LV430096 — Trip unit TM200G for ComPact NSX 250 circuit breakers, thermal magnetic, rating 200 A, 4 poles 4d",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv430096",
-      "recordPath": "equipment/schneider-electric-article-lv430096.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv430096.json"
-    },
-    {
-      "id": "schneider-electric-article-lv431510",
-      "name": "LV431510 — Trip unit MA220 for ComPact NSX 250 circuit breakers, magnetic, rating 220 A, 4 poles 4d",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431510",
-      "recordPath": "equipment/schneider-electric-article-lv431510.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431510.json"
-    },
-    {
-      "id": "schneider-electric-article-lv948358",
-      "name": "LV948358 — MicroLogic Active 2.0A control unit, no wireless, MasterPacT MTZ2/MTZ3, drawout circuit breakers, LI protections",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv948358",
-      "recordPath": "equipment/schneider-electric-article-lv948358.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv948358.json"
-    },
-    {
-      "id": "schneider-electric-article-lv948360",
-      "name": "LV948360 — MicroLogic Active 5.0A control unit, no wireless, MasterPacT MTZ2/MTZ3, drawout circuit breakers, LSI protections",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv948360",
-      "recordPath": "equipment/schneider-electric-article-lv948360.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv948360.json"
-    },
-    {
-      "id": "schneider-electric-article-lv948361",
-      "name": "LV948361 — MicroLogic Active 6.0A control unit, no wireless, MasterPacT MTZ2/MTZ3, drawout circuit breakers, LSIG protections",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv948361",
-      "recordPath": "equipment/schneider-electric-article-lv948361.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv948361.json"
-    },
-    {
-      "id": "schneider-electric-article-lv948498",
-      "name": "LV948498 — MicroLogic Active 2.0E control unit, no wireless, MasterPacT MTZ2/MTZ3, drawout circuit breakers, LI protections",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv948498",
-      "recordPath": "equipment/schneider-electric-article-lv948498.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv948498.json"
-    },
-    {
-      "id": "schneider-electric-article-lv948499",
-      "name": "LV948499 — MicroLogic Active 5.0E control unit, no wireless, MasterPacT MTZ2/MTZ3, drawout circuit breakers, LSI protections",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv948499",
-      "recordPath": "equipment/schneider-electric-article-lv948499.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv948499.json"
-    },
-    {
-      "id": "schneider-electric-article-lv948500",
-      "name": "LV948500 — MicroLogic Active 6.0E control unit, no wireless, MasterPacT MTZ2/MTZ3, drawout circuit breakers, LSIG protections",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv948500",
-      "recordPath": "equipment/schneider-electric-article-lv948500.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv948500.json"
-    },
-    {
-      "id": "schneider-electric-article-lv850012",
-      "name": "LV850012 — Digital module, MasterPact MTZ, ANSI 27/59 - under/over voltage, MicroLogic X control unit",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv850012",
-      "recordPath": "equipment/schneider-electric-article-lv850012.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv850012.json"
-    },
-    {
-      "id": "schneider-electric-article-lv850037",
-      "name": "LV850037 — Digital module, MasterPact MTZ, ANSI 51 - IDMTL overcurrent protection, MicroLogic X control unit",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv850037",
-      "recordPath": "equipment/schneider-electric-article-lv850037.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv850037.json"
-    },
-    {
-      "id": "mennekes-article-18635",
-      "name": "18635 — Überspannungsschutz AMTRON® Prof. TC",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18635",
-      "recordPath": "equipment/mennekes-article-18635.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18635.json"
-    },
-    {
-      "id": "mennekes-article-18665",
-      "name": "18665 — ÜSS AMTRON® 4Y/4B 500/700",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18665",
-      "recordPath": "equipment/mennekes-article-18665.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18665.json"
-    },
-    {
-      "id": "mennekes-article-18670",
-      "name": "18670 — Kombiableiter AMTRON® Prof. TC",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18670",
-      "recordPath": "equipment/mennekes-article-18670.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18670.json"
-    },
-    {
-      "id": "mennekes-article-320012",
-      "name": "320012 — Prüfbox Universal für Ladesysteme",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-320012",
-      "recordPath": "equipment/mennekes-article-320012.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-320012.json"
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-xcse8313",
+      "recordPath": "equipment/schneider-electric-article-xcse8313.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-xcse8313.json"
     }
   ]
 }

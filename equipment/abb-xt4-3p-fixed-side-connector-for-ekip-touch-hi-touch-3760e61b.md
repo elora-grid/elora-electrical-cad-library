@@ -30,7 +30,7 @@ Original STEP 3D geometry for XT4 3p Fixed Side connector for Ekip Touch/Hi-Touc
 - Available previews: 1 interactive model variants
 - Recorded revisions: C
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for XT4 3p Fixed Side connector for Ekip Touch/Hi-Touc
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-When coordinating XT4 3p Fixed Side connector for Ekip Touch/Hi-Touch in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 10.0 × 37.5 × 14.9 mm along its own X, Y and Z axes.
+Use 1SDH001295R0906.stp (revision C) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001295R0906.stp for XT4 3p Fixed Side connector for Ekip Touch/Hi-Touch. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001295R0906 revision C when checking a replacement.
+Use 1SDH001295R0906.stp (revision C) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0906.dxf (revision C) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “XT4 3p Fixed Side connector for Ekip Touch/Hi-Touch”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH001295R0906, revision C, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 10.0 × 37.5 × 14.9 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB XT4 3p Fixed Side connector for Ekip Touch/Hi-Touch and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001295R0906.stp — C; 1SDH001295R0906.dxf — C. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies XT4 3p Fixed Side connector for Ekip Touch/Hi-Touch?
+### Which original files are supplied for XT4 3p Fixed Side connector for Ekip Touch/Hi-Touch?
 
-The acquired file is 1SDH001295R0906.stp, document 1SDH001295R0906, revision C. The manufacturer source and pinned original link appear below.
+2 inspected originals for ABB XT4 3p Fixed Side connector for Ekip Touch/Hi-Touch: 1SDH001295R0906.stp (STEP); 1SDH001295R0906.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 10.0 × 37.5 × 14.9 mm along its own X, Y and Z axes. Use the installation requirements for XT4 3p Fixed Side connector for Ekip Touch/Hi-Touch and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0906&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001295R0906&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 1SDH001295R0906.stp for XT4 3p Fixed Side connector for Ekip Touch/Hi-Touch. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001295R0906 revision C when checking a replacement.
+Use 1SDH001295R0906.stp (revision C) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0906.dxf (revision C) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT4 3p Fixed Side connector for Ekip Touch/Hi-Touch: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt4-3p-fixed-side-connector-for-ekip-touch-hi-touch-3760e61b/original?asset=02e6df8ee23441970af7dccf9613f48081fefe118ba00c9fecc649e9655a491d&view=thumb&v=a9e19ffbd36c99de)
+![ABB XT4 3p Fixed Side connector for Ekip Touch/Hi-Touch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/63/637f6fe7452515587765579f21a5f9f8b153b2ee76b159651870a9ba67bdd7e8.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt4-3p-fixed-side-connector-for-ekip-touch-hi-touch-3760e61b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001295R0906.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001295R0906.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

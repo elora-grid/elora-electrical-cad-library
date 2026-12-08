@@ -36,7 +36,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -54,19 +54,26 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-In a substation, the feeder breaker opens when the protection system detects a fault on the outgoing circuit.
-
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Legrand LG-028566 — ACB DMX3 draw-out version 3P - 2500A - 1000Vac - 50kA - Frame 2. DMX3 air circuit breaker draw-out version 3P - In= 2500A - Ue= 1000Vac - Icu= 50kA - Frame 2. Protection unit type MPX.10. Manufacturer datasheet and equipment manual for air circuit breaker selection and layout, identified by part number LG-028566.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
+- Match Legrand LG-028566 and the exact source filename shown above.
+- Number of poles: 3
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for LG-028566 — ACB DMX3 draw-out version 3P - 2500A - 1000Vac - 50kA - Frame 2?
+
+0 inspected originals for Legrand LG-028566 — ACB DMX3 draw-out version 3P - 2500A - 1000Vac - 50kA - Frame 2: .
+
+### Where did these Legrand files come from?
+
+Legrand supplied the original files through https://www.bticino.com/products/low-voltage-protection-and-power-distribution/photovoltaic-solutions/circuit-breakers/lg-028566. The source reference, revision, original bytes and checksum are retained with each download.
+
 - [Legrand official source](https://www.bticino.com/products/low-voltage-protection-and-power-distribution/photovoltaic-solutions/circuit-breakers/lg-028566)
 
 ## Choosing a file
-
-Start with LG-028566. The files above belong to Legrand's LG-028566 — ACB DMX3 draw-out version 3P - 2500A - 1000Vac - 50kA - Frame 2 resource; match any model or option suffix in the filename to your selected unit.
-No individual CAD file is currently listed. Use the source or request drawings for your catalogue number.
 
 ## Equipment references and drawing guides
 
@@ -80,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/legrand-article-lg-028566)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Manufacturer reference rmc-111-122-132d-data-sheet-4921240102i-fr.pdf; rmc-111-1
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -41,30 +41,33 @@ Manufacturer reference rmc-111-122-132d-data-sheet-4921240102i-fr.pdf; rmc-111-1
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
 - Manufacturer reference: rmc-111-122-132d-data-sheet-4921240102i-fr.pdf; rmc-111-122-132d-data-sheet-4921240102-uk.pdf; epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip; rmc-111-122-132d-选型手册-4921240102-中文.pdf ([source](https://www.deif.com/documentation/rmc-132d/))
 
-## Using the RMC-122D reference
+## What the equipment does
 
-DEIF RMC-122D: instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference rmc-111-122-132d-data-sheet-4921240102i-fr.pdf; rmc-111-122-132d-data-sheet-4921240102-uk.pdf; epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip.
+A protection relay watches electrical measurements for faults or abnormal conditions. When its configured rules are met, it can send a command to open a circuit breaker.
 
-Use rmc-111-122-132d-data-sheet-4921240102i-fr.pdf to read the original manufacturer sheet and its annotations. Start with page 2, 5, 6 for the dimension or mounting references identified in the document.
+Use rmc-111-122-132d-data-sheet-4921240102i-fr.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-Use rmc-111-122-132d-data-sheet-4921240102i-fr.pdf to read the original manufacturer sheet and its annotations. Start with page 2, 5, 6 for the dimension or mounting references identified in the document. Use rmc-111-122-132d-data-sheet-4921240102-uk.pdf to read the original manufacturer sheet and its annotations. Start with page 2, 5, 6 for the dimension or mounting references identified in the document. epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. Use rmc-111-122-132d-选型手册-4921240102-中文.pdf to read the original manufacturer sheet and its annotations.
+Use rmc-111-122-132d-data-sheet-4921240102i-fr.pdf to read the original sheet, including its annotations and any marked dimensions. Use rmc-111-122-132d-data-sheet-4921240102-uk.pdf to read the original sheet, including its annotations and any marked dimensions. epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to RMC-122D before placing it. Use rmc-111-122-132d-选型手册-4921240102-中文.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
-- This page groups 2 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the RMC-122D reference for?
+- Match DEIF RMC-122D and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+### Which original files are supplied for RMC-122D?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for DEIF RMC-122D: rmc-111-122-132d-data-sheet-4921240102i-fr.pdf (PDF); rmc-111-122-132d-data-sheet-4921240102-uk.pdf (PDF); epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip (ZIP); rmc-111-122-132d-选型手册-4921240102-中文.pdf (PDF).
 
-DEIF reference rmc-111-122-132d-data-sheet-4921240102i-fr.pdf; rmc-111-122-132d-data-sheet-4921240102-uk.pdf; epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip. The file list retains the original source and recorded revision.
+### Where did these DEIF files come from?
 
-- [DEIF source](https://www.deif.com/documentation/rmc-122d/)
+DEIF supplied the original files through https://www.deif.com/documentation/rmc-122d/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [DEIF official source](https://www.deif.com/documentation/rmc-122d/)
 
 ## Choosing a file
 
-Use rmc-111-122-132d-data-sheet-4921240102i-fr.pdf to read the original manufacturer sheet and its annotations. Start with page 2, 5, 6 for the dimension or mounting references identified in the document. Use rmc-111-122-132d-data-sheet-4921240102-uk.pdf to read the original manufacturer sheet and its annotations. Start with page 2, 5, 6 for the dimension or mounting references identified in the document. epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package. Use rmc-111-122-132d-选型手册-4921240102-中文.pdf to read the original manufacturer sheet and its annotations.
+Use rmc-111-122-132d-data-sheet-4921240102i-fr.pdf to read the original sheet, including its annotations and any marked dimensions. Use rmc-111-122-132d-data-sheet-4921240102-uk.pdf to read the original sheet, including its annotations and any marked dimensions. epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip is the original DEIF archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to RMC-122D before placing it. Use rmc-111-122-132d-选型手册-4921240102-中文.pdf to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 - rmc-111-122-132d-data-sheet-4921240102-uk.pdf: public (official\_source); delivered format PDF, contained formats PDF.
 - epn-rmc-rmv-rmp-rmq-rmf-lmr-3d-step-files.zip: public (official\_source); delivered format ZIP, contained formats not recorded.
 - rmc-111-122-132d-选型手册-4921240102-中文.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

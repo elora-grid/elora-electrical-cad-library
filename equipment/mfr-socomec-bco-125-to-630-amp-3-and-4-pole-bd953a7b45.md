@@ -28,7 +28,7 @@ Use the manufacturer configuration named BCO 125 to 630 amp 3 and 4 pole.
 - Available previews: 14 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -64,7 +64,7 @@ Socomec-BCO-125-to-630-amp-3-and-4-pole-2D-CAD-Blocks-CAD-Block.zip is the origi
 
 ## Preview
 
-![Socomec BCO 125 to 630 amp 3 and 4 pole: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-socomec-bco-125-to-630-amp-3-and-4-pole-bd953a7b45/nhp-46809?asset=aa028a057226feabf43a326e8006056174a0bc8a072284c3dfb3d01360734ea5)
+![Socomec BCO 125 to 630 amp 3 and 4 pole: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4a/4adbca2d86c263b2353c1fb076f49122ad8c925b4724921993cd9ab1a40dd66d.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-socomec-bco-125-to-630-amp-3-and-4-pole-bd953a7b45). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-socomec-bco-125-to-630-amp-3-and-4-pole-bd953a7b45)
 
 - Socomec-BCO-125-to-630-amp-3-and-4-pole-2D-CAD-Blocks-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Use the manufacturer configuration named Monolithic push button, plastic, green,
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use XB7NH31-3d.stp (revision 1.0) to place the original solid geometry in your 3
 
 ## Preview
 
-![Schneider Electric Monolithic push button, plastic, green, Ø22, push and push to release, unmarked, 1 NO: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-monolithic-push-button-plastic-green-22-push-and-push-to-release-unmarked-1-no-b419b1d5e3/se-62d63b9dffec02418ea7?asset=8bb741059ef7f71888b3ad4757ac83b72326493a633282a2fc835e8b3cf46e46&view=thumb&v=c600ad0bbbfba6fa)
+![Schneider Electric Monolithic push button, plastic, green, Ø22, push and push to release, unmarked, 1 NO: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a4/a49345ee613c7b56fd59a76a3fbf115b944a7efee632343b14e67d51c22b1ca1.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-monolithic-push-button-plastic-green-22-push-and-push-to-release-unmarked-1-no-b419b1d5e3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-monolithic-push-button-plastic-green-22-push-and-push-to-release-unmarked-1-no-b419b1d5e3)
 
 - XB7NH31-3d.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -26,42 +26,35 @@ The acquired source archive contains Enclosures and Wiring/Enclosure Accessories
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-For example, in a cabinet door with a selected handle and locking arrangement, use the WAL3ASS reference to coordinate handle fixing, operating hand space and door movement. Show the neighbouring equipment and the connection route so the installer can understand the intended arrangement.
+enclacc.zip is the original AutomationDirect archive. Open Enclosures and Wiring/Enclosure Accessories/WAL3ASS.dwg inside it to insert the supplied editable drawing into your layout.
 
-The acquired source archive contains Enclosures and Wiring/Enclosure Accessories/WAL3ASS.dwg, a 304,267-byte DWG native file. Its file signature and SHA-256 were checked against the held original. Native non-text geometry was also compared to identify repeated mechanical outlines. An enclosure component does not establish a finished assembly rating, environmental protection or accessory compatibility. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+enclacc.zip is the original AutomationDirect archive. Open Enclosures and Wiring/Enclosure Accessories/WAL3ASS.dwg inside it to insert the supplied editable drawing into your layout. enclacc.zip is the original AutomationDirect archive. Open Enclosures and Wiring/Enclosure Accessories/WAL3BSS.dwg inside it to insert the supplied editable drawing into your layout. enclacc.zip is the original AutomationDirect archive. Open Enclosures and Wiring/Enclosure Accessories/WAL3CSS.dwg inside it to insert the supplied editable drawing into your layout. enclacc.zip is the original AutomationDirect archive. Open Enclosures and Wiring/Enclosure Accessories/WAL3DSS.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that WAL3ASS is the intended drawing identity for the selected enclosure handle.
-- Check native drawing units and import scale before taking any dimensions.
-- Check attachment, opening and service access against surrounding panels and the intended mounting surface.
-- Check the complete assembly and its current installation instructions, including any omitted hardware.
-- Retain the manufacturer drawing revision and the source archive identity with the project record.
+- Match AutomationDirect WAL3ASS enclosure handle and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the WAL3ASS file identify?
+### Which original files are supplied for WAL3ASS enclosure handle?
 
-It identifies the named enclosure handle drawing in the official Enclosure Accessories archive. Its native member path and checksum are recorded below; this is stronger evidence than a search result or an inferred catalogue number.
+4 inspected originals for AutomationDirect WAL3ASS enclosure handle: enclacc.zip (ZIP); enclacc.zip (ZIP); enclacc.zip (ZIP); enclacc.zip (ZIP).
 
-### Does this drawing include the complete installation?
+### Where did these AutomationDirect files come from?
 
-An enclosure component does not establish a finished assembly rating, environmental protection or accessory compatibility. Coordinate adjacent components, wiring and required working space separately.
-
-### Which file should I use?
-
-Download the official original archive and select the recorded native member. Follow publisher access terms; this page does not replace the current manufacturer drawing or grant redistribution rights.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The acquired source archive contains Enclosures and Wiring/Enclosure Accessories/WAL3ASS.dwg, a 304,267-byte DWG native file. Its file signature and SHA-256 were checked against the held original. Native non-text geometry was also compared to identify repeated mechanical outlines. An enclosure component does not establish a finished assembly rating, environmental protection or accessory compatibility. Use the original drawing annotations and current installation instructions to confirm units, revision and service space.
+enclacc.zip is the original AutomationDirect archive. Open Enclosures and Wiring/Enclosure Accessories/WAL3ASS.dwg inside it to insert the supplied editable drawing into your layout. enclacc.zip is the original AutomationDirect archive. Open Enclosures and Wiring/Enclosure Accessories/WAL3BSS.dwg inside it to insert the supplied editable drawing into your layout. enclacc.zip is the original AutomationDirect archive. Open Enclosures and Wiring/Enclosure Accessories/WAL3CSS.dwg inside it to insert the supplied editable drawing into your layout. enclacc.zip is the original AutomationDirect archive. Open Enclosures and Wiring/Enclosure Accessories/WAL3DSS.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -82,40 +75,6 @@ The acquired source archive contains Enclosures and Wiring/Enclosure Accessories
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Enclosures and Wiring/Enclosure Accessories/WAL3ASS.dwg
-
-- Format: DWG
-- Original bytes: 304267
-- Original SHA-256: 47de3979349a19485250cd6438a4b765040c70efc8bb92c012631adc7ad3be1e
-- Containing archive SHA-256: 8e75f2d89776d2fc0f9565a952d7df2032b23c878b2457a28910b46d59bb55d0
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/enclacc.zip)
-
-### Enclosures and Wiring/Enclosure Accessories/WAL3BSS.dwg
-
-- Format: DWG
-- Original bytes: 304275
-- Original SHA-256: 7eb18592004888faa2935ccf0b31b5ad080726eb672d0e86f21718daf838539d
-- Containing archive SHA-256: 8e75f2d89776d2fc0f9565a952d7df2032b23c878b2457a28910b46d59bb55d0
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/enclacc.zip)
-
-### Enclosures and Wiring/Enclosure Accessories/WAL3CSS.dwg
-
-- Format: DWG
-- Original bytes: 298502
-- Original SHA-256: 9faf3801bdd5a94301d9cc01a149eb00cc935fc86bf742b6bb67a0b03e0d421e
-- Containing archive SHA-256: 8e75f2d89776d2fc0f9565a952d7df2032b23c878b2457a28910b46d59bb55d0
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/enclacc.zip)
-
-### Enclosures and Wiring/Enclosure Accessories/WAL3DSS.dwg
-
-- Format: DWG
-- Original bytes: 298469
-- Original SHA-256: 3c136a7a1139c948eefe79dbea2660bde5021b847853b1370a0445c17503c97c
-- Containing archive SHA-256: 8e75f2d89776d2fc0f9565a952d7df2032b23c878b2457a28910b46d59bb55d0
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/enclacc.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-wal3ass-a076664a7da9)
@@ -124,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 - enclacc.zip: public (official\_source); delivered format ZIP, contained formats DWG.
 - enclacc.zip: public (official\_source); delivered format ZIP, contained formats DWG.
 - enclacc.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

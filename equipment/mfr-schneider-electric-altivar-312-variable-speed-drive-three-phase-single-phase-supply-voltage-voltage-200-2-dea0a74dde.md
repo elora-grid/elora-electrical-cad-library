@@ -30,7 +30,7 @@ Use the manufacturer configuration named Altivar 312 - Variable speed drive, thr
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use MCADID0001653\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Altivar 312 - Variable speed drive, three-phase single-phase supply voltage voltage: 200…240V / 380…500V, 50/60 Hz, with integrated EMC filter: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-altivar-312-variable-speed-drive-three-phase-single-phase-supply-voltage-voltage-200-2-dea0a74dde/se-e314606f40f725f75d2d?asset=7472772b1dd9629f04cf7ae480291708a677bcc723bb2b4c1bf618050e392345&view=thumb&v=dbf8348add33a6f8)
+![Schneider Electric Altivar 312 - Variable speed drive, three-phase single-phase supply voltage voltage: 200…240V / 380…500V, 50/60 Hz, with integrated EMC filter: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/05/05b073ffd1312c7b994894fe26a846c205201a373c010c53135ee8b935e150bc.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-altivar-312-variable-speed-drive-three-phase-single-phase-supply-voltage-voltage-200-2-dea0a74dde). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0001653\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0001653\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

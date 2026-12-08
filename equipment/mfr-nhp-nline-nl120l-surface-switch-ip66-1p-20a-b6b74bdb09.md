@@ -31,7 +31,7 @@ Use the manufacturer configuration named NL120L Surface switch IP66 1P 20A.
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -70,7 +70,7 @@ NL120L-Surface-switch-IP66-1P-20A-CAD-PDF-3D-PDF-DWG-STEP-CAD-Block.zip is the o
 
 ## Preview
 
-![NHP NLINE NL120L Surface switch IP66 1P 20A: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-nhp-nline-nl120l-surface-switch-ip66-1p-20a-b6b74bdb09/nhp-46793?asset=9949e78662244ca29d0dde502e701ab333d72dbe5c591c2fffb266662b198ab7)
+![NHP NLINE NL120L Surface switch IP66 1P 20A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c7/c7b0b11a5858f9ad4fcdf582a482291321bb104dd9c7ff0203699480f17758c7.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nhp-nline-nl120l-surface-switch-ip66-1p-20a-b6b74bdb09). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nhp-nline-nl120l-surface-switch-ip66-1p-20a-b6b74bdb09)
 
 - NL120L-Surface-switch-IP66-1P-20A-CAD-PDF-3D-PDF-DWG-STEP-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG, PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

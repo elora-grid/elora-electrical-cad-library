@@ -32,7 +32,7 @@ Use the manufacturer configuration named OS800DS04K.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use OS800DS04K.IGS.igs to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OS800DS04K: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os800ds04k-bd38d6cf20/abb-41eca114b7caadc917dc?asset=9cfafad040a709a8875069dde32872699dd9e19669f412363e25afc8ff217c0b&view=thumb&v=9dd139651cf3efaa)
+![ABB OS800DS04K: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/14/14521c0a4a876e51ea414c8c13e0ff6af5bee5e4032415cc6c4ba27c2ca82eab.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os800ds04k-bd38d6cf20). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-os800ds04k-bd38d6cf20)
 
 - OS800DS04K.IGS.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

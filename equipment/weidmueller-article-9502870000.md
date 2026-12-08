@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Communication equipment carries measurements, status and commands between devices. The devices must support the same connection and communication method.
 
-In a microgrid, communication links let the controller receive battery status and send operating requests to an inverter.
+Use 9502870000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 9502870000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 9502870000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 9502870000.stp. 9502870000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9502870000\_back.DWG, 9502870000\_bottom.DWG, 9502870000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TBF 60/60/21 TRSP — Plastic housing / Plastic housing, TBF (polyester empty enclosure), 605 x 603 x 210 mm, Glass fibre-reinforced polyester, Light Grey, Transparent before placing it. 9502870000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9502870000\_back.DXF, 9502870000\_bottom.DXF, 9502870000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TBF 60/60/21 TRSP — Plastic housing / Plastic housing, TBF (polyester empty enclosure), 605 x 603 x 210 mm, Glass fibre-reinforced polyester, Light Grey, Transparent before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 9502870000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for TBF 60/60/21 TRSP — Plastic housing / Plastic housing, TBF (polyester empty enclosure), 605 x 603 x 210 mm, Glass fibre-reinforced polyester, Light Grey, Transparent?
+
+3 inspected originals for Weidmüller TBF 60/60/21 TRSP — Plastic housing / Plastic housing, TBF (polyester empty enclosure), 605 x 603 x 210 mm, Glass fibre-reinforced polyester, Light Grey, Transparent: 9502870000.stp (STEP); 9502870000\_DWG.zip (ZIP); 9502870000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/tbf-606021-trsp/p/9502870000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/tbf-606021-trsp/p/9502870000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 9502870000. The files above belong to Weidmüller's TBF 60/60/21 TRSP — Plastic housing / Plastic housing, TBF (polyester empty enclosure), 605 x 603 x 210 mm, Glass fibre-reinforced polyester, Light Grey, Transparent resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 9502870000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 9502870000.stp. 9502870000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9502870000\_back.DWG, 9502870000\_bottom.DWG, 9502870000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TBF 60/60/21 TRSP — Plastic housing / Plastic housing, TBF (polyester empty enclosure), 605 x 603 x 210 mm, Glass fibre-reinforced polyester, Light Grey, Transparent before placing it. 9502870000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9502870000\_back.DXF, 9502870000\_bottom.DXF, 9502870000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TBF 60/60/21 TRSP — Plastic housing / Plastic housing, TBF (polyester empty enclosure), 605 x 603 x 210 mm, Glass fibre-reinforced polyester, Light Grey, Transparent before placing it.
 
 ## Preview
 
-![Weidmüller TBF 60/60/21 TRSP — Plastic housing / Plastic housing, TBF (polyester empty enclosure), 605 x 603 x 210 mm, Glass fibre-reinforced polyester, Light Grey, Transparent: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-9502870000/native-05e5f645a41797ac9cabe7f6-zip?asset=9eac631b628feb119a658dd4ee6da521f01ab3bedc21d2142bdf43e57be1f5a1)
+![Weidmüller TBF 60/60/21 TRSP — Plastic housing / Plastic housing, TBF (polyester empty enclosure), 605 x 603 x 210 mm, Glass fibre-reinforced polyester, Light Grey, Transparent: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/94/94eb2cc5e4e9766eaf4a8e570306653c81ea8e68328033f3f6adf6027edc26a9.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-9502870000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -78,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 - 9502870000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 9502870000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 9502870000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

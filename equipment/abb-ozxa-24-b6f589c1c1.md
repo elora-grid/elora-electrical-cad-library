@@ -31,7 +31,7 @@ The supplied configuration is “OZXA-24”. Keep those frame, mounting and acce
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “OZXA-24”. Keep those frame, mounting and acce
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OZXA-24.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: OZXA\_24.stp: 15.9 × 27.9 × 37.3 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OZXA-24.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OZXA-24 reference
+## What the equipment does
 
-ABB OZXA-24: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OZXA-24.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OZXA\_24.stp revision A for the supplied solid assembly in your 3D layout. Match the OZXA-24 configuration named by ABB.
+Use OZXA\_24.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OZXA\_24.stp revision A for the supplied solid assembly in your 3D layout.
+Use OZXA\_24.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OZXA-24”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- OZXA\_24.stp has approximate model bounds of 15.9 × 27.9 × 37.3 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OZXA-24 reference for?
+- Match ABB OZXA-24 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OZXA\_24.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OZXA-24”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OZXA-24?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OZXA-24: OZXA\_24.stp (STEP).
 
-ABB reference OZXA-24.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OZXA-24.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OZXA-24.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OZXA-24.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OZXA\_24.stp revision A for the supplied solid assembly in your 3D layout.
+Use OZXA\_24.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OZXA-24: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ozxa-24-b6f589c1c1/5f51c65ccf12a4fd559a?asset=5f51c65ccf12a4fd559a48250929de858e9ae424f1b9dff64c30449200e6ce4f&view=thumb&v=1c989b9d1176ae1f)
+![ABB OZXA-24: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3f/3f75cc03172ddf468c1d83a6bfec112f1eb3e3a8ba50d62910482ce66ade22cd.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ozxa-24-b6f589c1c1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ozxa-24-b6f589c1c1)
 
 - OZXA\_24.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2d\_FB01F3N.dwg to insert the supplied editable drawing into your layout. Th
 
 ## Preview
 
-![LOVATO Electric FB01F3N — Fuse holder, 10x38 with UR and CSA approval, 3 poles + N: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-64439ea3e92ee97b600b577f/native-da07279eec1ff17f1cfe8651-dxf?asset=da07279eec1ff17f1cfe8651bbdb34f8cb83403943e3801cd9a8616dc861a301)
+![LOVATO Electric FB01F3N — Fuse holder, 10x38 with UR and CSA approval, 3 poles + N: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fe/fe61f6eeb56ff43804b2e37fda33d10cf308320200bedae85ae7d7c539c7eff3.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-64439ea3e92ee97b600b577f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 - 2d\_FB01F3N.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 3d\_FB01F3N.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2D\_PBBZ\_004A.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+1890310000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1890310000\_back.DWG, 1890310000\_bottom.DWG, 1890310000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to BLT 5.08HC/11/180LR SN OR BX — PCB connector (conductor connection) / PCB connector (wire connection) 320 V, 27 A, Pitch in mm: 5.08, 2.5 mm², Number of poles: 11, TOP connection, Box before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1890310000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1890310000\_back.DWG, 1890310000\_bottom.DWG, 1890310000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to BLT 5.08HC/11/180LR SN OR BX — PCB connector (conductor connection) / PCB connector (wire connection) 320 V, 27 A, Pitch in mm: 5.08, 2.5 mm², Number of poles: 11, TOP connection, Box before placing it. 1890310000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1890310000\_back.DXF, 1890310000\_bottom.DXF, 1890310000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to BLT 5.08HC/11/180LR SN OR BX — PCB connector (conductor connection) / PCB connector (wire connection) 320 V, 27 A, Pitch in mm: 5.08, 2.5 mm², Number of poles: 11, TOP connection, Box before placing it. Use 1890310000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1890310000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1890310000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for BLT 5.08HC/11/180LR SN OR BX — PCB connector (conductor connection) / PCB connector (wire connection) 320 V, 27 A, Pitch in mm: 5.08, 2.5 mm², Number of poles: 11, TOP connection, Box?
+
+3 inspected originals for Weidmüller BLT 5.08HC/11/180LR SN OR BX — PCB connector (conductor connection) / PCB connector (wire connection) 320 V, 27 A, Pitch in mm: 5.08, 2.5 mm², Number of poles: 11, TOP connection, Box: 1890310000\_DWG.zip (ZIP); 1890310000\_DXF.zip (ZIP); 1890310000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/blt-5-08hc11180lr-sn-or-bx/p/1890310000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/blt-5-08hc11180lr-sn-or-bx/p/1890310000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1890310000. The files above belong to Weidmüller's BLT 5.08HC/11/180LR SN OR BX — PCB connector (conductor connection) / PCB connector (wire connection) 320 V, 27 A, Pitch in mm: 5.08, 2.5 mm², Number of poles: 11, TOP connection, Box resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1890310000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1890310000\_back.DWG, 1890310000\_bottom.DWG, 1890310000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to BLT 5.08HC/11/180LR SN OR BX — PCB connector (conductor connection) / PCB connector (wire connection) 320 V, 27 A, Pitch in mm: 5.08, 2.5 mm², Number of poles: 11, TOP connection, Box before placing it. 1890310000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1890310000\_back.DXF, 1890310000\_bottom.DXF, 1890310000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to BLT 5.08HC/11/180LR SN OR BX — PCB connector (conductor connection) / PCB connector (wire connection) 320 V, 27 A, Pitch in mm: 5.08, 2.5 mm², Number of poles: 11, TOP connection, Box before placing it. Use 1890310000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1890310000.stp.
 
 ## Preview
 
-![Weidmüller BLT 5.08HC/11/180LR SN OR BX — PCB connector (conductor connection) / PCB connector (wire connection) 320 V, 27 A, Pitch in mm: 5.08, 2.5 mm², Number of poles: 11, TOP connection, Box: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1890310000/native-e31a366f7f5e6c8ee05669ce-zip?asset=1ca0d59fc978e4e78a2214d5a857a88e4d534f26c009046bc5080c8d01925864)
+![Weidmüller BLT 5.08HC/11/180LR SN OR BX — PCB connector (conductor connection) / PCB connector (wire connection) 320 V, 27 A, Pitch in mm: 5.08, 2.5 mm², Number of poles: 11, TOP connection, Box: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/72/729292ed704aced881e5da34915c85c83bb761cc2b4fdc7b3efa689b2d337b85.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1890310000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1890310000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1890310000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1890310000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,41 +30,44 @@ The supplied configuration is “OS1200L22: Fusible 1200A frame, UL98, class L f
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: D 2501 8014-028\_DWG; D 2501 8014-028\_PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208014-028_DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208014-028_DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the OS1200L22: Fusible 1200A frame, UL98, class L fuse reference
+## What the equipment does
 
-ABB OS1200L22: Fusible 1200A frame, UL98, class L fuse: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference D 2501 8014-028\_DWG; D 2501 8014-028\_PDF.
+A fuse contains a small element that melts and breaks the circuit when excessive current meets its operating characteristic.
 
-Use D\_2501\_8014\_028.dwg revision - for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use D\_2501\_8014\_028.dwg (revision -) to insert the supplied editable drawing into your layout.
 
-Use D\_2501\_8014\_028.dwg revision - for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use D 2501 8014-028\_PDF.pdf revision - to read the original manufacturer sheet and its annotations.
+Use D\_2501\_8014\_028.dwg (revision -) to insert the supplied editable drawing into your layout. Use D 2501 8014-028\_PDF.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “OS1200L22: Fusible 1200A frame, UL98, class L fuse”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OS1200L22: Fusible 1200A frame, UL98, class L fuse reference for?
+- Match ABB OS1200L22: Fusible 1200A frame, UL98, class L fuse and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: D\_2501\_8014\_028.dwg — -; D 2501 8014-028\_PDF.pdf — -. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OS1200L22: Fusible 1200A frame, UL98, class L fuse”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OS1200L22: Fusible 1200A frame, UL98, class L fuse?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB OS1200L22: Fusible 1200A frame, UL98, class L fuse: D\_2501\_8014\_028.dwg (DWG); D 2501 8014-028\_PDF.pdf (PDF).
 
-ABB reference D 2501 8014-028\_DWG; D 2501 8014-028\_PDF. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208014-028_DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208014-028\_DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=D%202501%208014-028_DWG&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use D\_2501\_8014\_028.dwg revision - for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use D 2501 8014-028\_PDF.pdf revision - to read the original manufacturer sheet and its annotations.
+Use D\_2501\_8014\_028.dwg (revision -) to insert the supplied editable drawing into your layout. Use D 2501 8014-028\_PDF.pdf (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB OS1200L22: Fusible 1200A frame, UL98, class L fuse: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-os1200l22-fusible-1200a-frame-ul98-class-l-fuse-dwg-ed55243338/3a65c42fe3178ea69070?asset=29efcf27256f4abf5b2247d1f5fd26bb6188775fe48a565b998713e634044b00)
+![ABB OS1200L22: Fusible 1200A frame, UL98, class L fuse: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/25/25f9ccb6fc9b02ff8c25847b5370be5d9ee9ab6533088cc919cf37480c251c42.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-os1200l22-fusible-1200a-frame-ul98-class-l-fuse-dwg-ed55243338). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - D\_2501\_8014\_028.dwg: public (official\_source); delivered format DWG, contained formats DWG.
 - D 2501 8014-028\_PDF.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

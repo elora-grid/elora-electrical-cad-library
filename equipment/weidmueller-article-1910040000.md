@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+1910040000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1910040000\_back.DWG, 1910040000\_bottom.DWG, 1910040000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TS15 164 KLIPPON K31 CSS — Terminal rail / Terminal rail, without slot, Klippon K, 7.5 x 7.5 x 164 mm, Steel before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1910040000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1910040000\_back.DWG, 1910040000\_bottom.DWG, 1910040000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TS15 164 KLIPPON K31 CSS — Terminal rail / Terminal rail, without slot, Klippon K, 7.5 x 7.5 x 164 mm, Steel before placing it. 1910040000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1910040000\_back.DXF, 1910040000\_bottom.DXF, 1910040000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TS15 164 KLIPPON K31 CSS — Terminal rail / Terminal rail, without slot, Klippon K, 7.5 x 7.5 x 164 mm, Steel before placing it. Use 1910040000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1910040000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1910040000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for TS15 164 KLIPPON K31 CSS — Terminal rail / Terminal rail, without slot, Klippon K, 7.5 x 7.5 x 164 mm, Steel?
+
+3 inspected originals for Weidmüller TS15 164 KLIPPON K31 CSS — Terminal rail / Terminal rail, without slot, Klippon K, 7.5 x 7.5 x 164 mm, Steel: 1910040000\_DWG.zip (ZIP); 1910040000\_DXF.zip (ZIP); 1910040000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/ts15-164-klippon-k31-css/p/1910040000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/ts15-164-klippon-k31-css/p/1910040000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1910040000. The files above belong to Weidmüller's TS15 164 KLIPPON K31 CSS — Terminal rail / Terminal rail, without slot, Klippon K, 7.5 x 7.5 x 164 mm, Steel resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1910040000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1910040000\_back.DWG, 1910040000\_bottom.DWG, 1910040000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TS15 164 KLIPPON K31 CSS — Terminal rail / Terminal rail, without slot, Klippon K, 7.5 x 7.5 x 164 mm, Steel before placing it. 1910040000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1910040000\_back.DXF, 1910040000\_bottom.DXF, 1910040000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TS15 164 KLIPPON K31 CSS — Terminal rail / Terminal rail, without slot, Klippon K, 7.5 x 7.5 x 164 mm, Steel before placing it. Use 1910040000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1910040000.stp.
 
 ## Preview
 
-![Weidmüller TS15 164 KLIPPON K31 CSS — Terminal rail / Terminal rail, without slot, Klippon K, 7.5 x 7.5 x 164 mm, Steel: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1910040000/native-10d1fcd800c9f5d7bac0ce3c-zip?asset=76a86fc0f2dbc444f832a56e0a10db3c453193c6ca20e722441e6cdd5b6d0aa4)
+![Weidmüller TS15 164 KLIPPON K31 CSS — Terminal rail / Terminal rail, without slot, Klippon K, 7.5 x 7.5 x 164 mm, Steel: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/df/df36e8384fcb4ec6352977cd48dce84106162889591a1d989d5ebe4f0f2390d7.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1910040000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1910040000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1910040000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1910040000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

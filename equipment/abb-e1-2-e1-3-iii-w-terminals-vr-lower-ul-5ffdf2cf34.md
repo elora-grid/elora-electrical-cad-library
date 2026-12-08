@@ -34,7 +34,7 @@ This reference covers the connection or accessory named in “E1.2/E1.3 III W TE
 - Available previews: 2 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,40 +46,39 @@ This reference covers the connection or accessory named in “E1.2/E1.3 III W TE
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0041&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001336R0041\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_UPPER.stp: 184 × 115.5 × 44 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0041&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the E1.2/E1.3 III W TERMINALS VR LOWER - UL reference
+## What the equipment does
 
-ABB E1.2/E1.3 III W TERMINALS VR LOWER - UL: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001336R0040.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001336R0040\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_LOWER.stp revision A for the supplied solid assembly in your 3D layout. Match the E1.2/E1.3 III W TERMINALS VR LOWER - UL configuration named by ABB.
+Use 1SDH001336R0040\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_LOWER.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001336R0040\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_LOWER.stp revision A for the supplied solid assembly in your 3D layout. Use 1SDH001336R0041\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_UPPER.stp revision A for the supplied solid assembly in your 3D layout. Match the E1.2/E1.3 III W TERMINALS VR UPPER - UL configuration named by ABB.
+Use 1SDH001336R0040\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_LOWER.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001336R0040\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_LOWER.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001336R0041\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_UPPER.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001336R0041\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_UPPER.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- This reference covers the connection or accessory named in “E1.2/E1.3 III W TERMINALS VR LOWER - UL”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E1.2/E1.3 III W TERMINALS VR LOWER - UL”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001336R0040\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_LOWER.stp has approximate model bounds of 184 × 115.5 × 44 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- This reference covers the connection or accessory named in “E1.2/E1.3 III W TERMINALS VR UPPER - UL”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E1.2/E1.3 III W TERMINALS VR UPPER - UL”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 1SDH001336R0041\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_UPPER.stp has approximate model bounds of 184 × 115.5 × 44 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- This page groups 2 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E1.2/E1.3 III W TERMINALS VR LOWER - UL reference for?
+- Match ABB E1.2/E1.3 III W TERMINALS VR LOWER - UL and the exact source filename shown above.
+- Model envelope: 1SDH001336R0040\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_LOWER.stp: 184 × 115.5 × 44 mm (approximate X × Y × Z bounds of the tessellated source model)
+- Model envelope: 1SDH001336R0041\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_UPPER.stp: 184 × 115.5 × 44 mm (approximate X × Y × Z bounds of the tessellated source model)
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001336R0040\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_LOWER.stp — A; 1SDH001336R0040\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_LOWER.dxf — A; 1SDH001336R0041\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_UPPER.stp — A; 1SDH001336R0041\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_UPPER.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “E1.2/E1.3 III W TERMINALS VR LOWER - UL”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for E1.2/E1.3 III W TERMINALS VR LOWER - UL?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for ABB E1.2/E1.3 III W TERMINALS VR LOWER - UL: 1SDH001336R0040\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_LOWER.stp (STEP); 1SDH001336R0040\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_LOWER.dxf (DXF); 1SDH001336R0041\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_UPPER.stp (STEP); 1SDH001336R0041\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_UPPER.dxf (DXF).
 
-ABB reference 1SDH001336R0040. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0040&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0040&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001336R0040&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001336R0040\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_LOWER.stp revision A for the supplied solid assembly in your 3D layout. Use 1SDH001336R0041\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_UPPER.stp revision A for the supplied solid assembly in your 3D layout. Match the E1.2/E1.3 III W TERMINALS VR UPPER - UL configuration named by ABB.
+Use 1SDH001336R0040\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_LOWER.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001336R0040\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_LOWER.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001336R0041\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_UPPER.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001336R0041\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_UPPER.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E1.2/E1.3 III W TERMINALS VR LOWER - UL: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e1-2-e1-3-iii-w-terminals-vr-lower-ul-5ffdf2cf34/4cddb7d57628c7cc4fd0?asset=4cddb7d57628c7cc4fd0337aae6c27d59d2c23f621438905345b3e568e20ebb7&view=thumb&v=8e10d47c97795bf2)
+![ABB E1.2/E1.3 III W TERMINALS VR LOWER - UL: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/05/05b6492821440b1b702a6e549857bcacd3578133bc95ef055a46a566846d41af.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e1-2-e1-3-iii-w-terminals-vr-lower-ul-5ffdf2cf34). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -99,7 +98,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SDH001336R0040\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_LOWER.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - 1SDH001336R0041\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_UPPER.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001336R0041\_1PA\_001\_00\_E1.2\_W\_III\_TERMINALS\_VR\_UL\_UPPER.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

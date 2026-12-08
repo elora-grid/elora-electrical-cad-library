@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,7 +44,7 @@ A terminal provides an identified point for joining wires to equipment or to oth
 
 Use 1065100000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1065100000.stp.
 
-Use 1065100000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1065100000.stp. 1065100000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1065100000\_back.DWG, 1065100000\_bottom.DWG, 1065100000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to WQL 2 WFF120 — Cross-connector for terminal block / Cross-connector (terminal) when screwed in, Number of poles: 2, Pitch in mm: 42.00, Insulated: No, 269 A, grey before placing it. 1065100000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1065100000\_back.DXF, 1065100000\_bottom.DXF, 1065100000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to WQL 2 WFF120 — Cross-connector for terminal block / Cross-connector (terminal) when screwed in, Number of poles: 2, Pitch in mm: 42.00, Insulated: No, 269 A, grey before placing it.
+Use 1065100000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1065100000.stp. 1065100000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1065100000\_back.DWG, 1065100000\_bottom.DWG, 1065100000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to WQL 2 WFF120 — Cross-connector for terminal block / Cross-connector (terminal) when screwed in, Number of poles: 2, Pitch in mm: 42.00, Insulated: No, 269 A, grey before placing it. 1065100000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1065100000\_back.DXF, 1065100000\_bottom.DXF, 1065100000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to WQL 2 WFF120 — Cross-connector for terminal block / Cross-connector (terminal) when screwed in, Number of poles: 2, Pitch in mm: 42.00, Insulated: No, 269 A, grey before placing it. Use 1065100000.3mf to open the manufacturer package and select its exact named drawing. Use 1065100000.iges to place the original solid geometry in your 3D assembly. Use 1065100000.stl to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -54,7 +54,7 @@ Use 1065100000.stp to place the original solid geometry in your 3D assembly. The
 
 ### Which original files are supplied for WQL 2 WFF120 — Cross-connector for terminal block / Cross-connector (terminal) when screwed in, Number of poles: 2, Pitch in mm: 42.00, Insulated: No, 269 A, grey?
 
-3 inspected originals for Weidmüller WQL 2 WFF120 — Cross-connector for terminal block / Cross-connector (terminal) when screwed in, Number of poles: 2, Pitch in mm: 42.00, Insulated: No, 269 A, grey: 1065100000.stp (STEP); 1065100000\_DWG.zip (ZIP); 1065100000\_DXF.zip (ZIP).
+6 inspected originals for Weidmüller WQL 2 WFF120 — Cross-connector for terminal block / Cross-connector (terminal) when screwed in, Number of poles: 2, Pitch in mm: 42.00, Insulated: No, 269 A, grey: 1065100000.stp (STEP); 1065100000\_DWG.zip (ZIP); 1065100000\_DXF.zip (ZIP); 1065100000.3mf (3MF); 1065100000.iges (IGES); 1065100000.stl (STL).
 
 ### Where did these Weidmüller files come from?
 
@@ -64,7 +64,7 @@ Weidmüller supplied the original files through https://eshop.weidmueller.com.cn
 
 ## Choosing a file
 
-Use 1065100000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1065100000.stp. 1065100000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1065100000\_back.DWG, 1065100000\_bottom.DWG, 1065100000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to WQL 2 WFF120 — Cross-connector for terminal block / Cross-connector (terminal) when screwed in, Number of poles: 2, Pitch in mm: 42.00, Insulated: No, 269 A, grey before placing it. 1065100000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1065100000\_back.DXF, 1065100000\_bottom.DXF, 1065100000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to WQL 2 WFF120 — Cross-connector for terminal block / Cross-connector (terminal) when screwed in, Number of poles: 2, Pitch in mm: 42.00, Insulated: No, 269 A, grey before placing it.
+Use 1065100000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1065100000.stp. 1065100000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1065100000\_back.DWG, 1065100000\_bottom.DWG, 1065100000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to WQL 2 WFF120 — Cross-connector for terminal block / Cross-connector (terminal) when screwed in, Number of poles: 2, Pitch in mm: 42.00, Insulated: No, 269 A, grey before placing it. 1065100000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1065100000\_back.DXF, 1065100000\_bottom.DXF, 1065100000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to WQL 2 WFF120 — Cross-connector for terminal block / Cross-connector (terminal) when screwed in, Number of poles: 2, Pitch in mm: 42.00, Insulated: No, 269 A, grey before placing it. Use 1065100000.3mf to open the manufacturer package and select its exact named drawing. Use 1065100000.iges to place the original solid geometry in your 3D assembly. Use 1065100000.stl to open the manufacturer package and select its exact named drawing.
 
 ## Equipment references and drawing guides
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 - 1065100000.3mf: cad_account (exclusive\_conversion); delivered format 3MF, contained formats 3MF.
 - 1065100000.iges: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
 - 1065100000.stl: cad_account (exclusive\_conversion); delivered format STL, contained formats STL.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

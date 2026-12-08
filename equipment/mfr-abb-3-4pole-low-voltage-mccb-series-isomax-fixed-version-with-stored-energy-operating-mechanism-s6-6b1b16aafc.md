@@ -29,7 +29,7 @@ Use the manufacturer configuration named 3/4Pole low voltage MCCB series Isomax 
 - Available previews: 1 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use ITSCE-601840341.dxf (revision E) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB 3/4Pole low voltage MCCB series Isomax - Fixed version with stored energy operating mechanism S6: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-3-4pole-low-voltage-mccb-series-isomax-fixed-version-with-stored-energy-operating-mechanism-s6-6b1b16aafc/abb-1e5053283c85bb783f80?asset=c5213b4232d708525200f2189ad570c6c097b8bc31c8d661158abb3e03c393d9)
+![ABB 3/4Pole low voltage MCCB series Isomax - Fixed version with stored energy operating mechanism S6: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ad/adb9fc5cfa69d22dc47671834a5091b3159bb6ae9020bba7602869156a609e1a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-3-4pole-low-voltage-mccb-series-isomax-fixed-version-with-stored-energy-operating-mechanism-s6-6b1b16aafc). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-3-4pole-low-voltage-mccb-series-isomax-fixed-version-with-stored-energy-operating-mechanism-s6-6b1b16aafc)
 
 - ITSCE-601840341.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

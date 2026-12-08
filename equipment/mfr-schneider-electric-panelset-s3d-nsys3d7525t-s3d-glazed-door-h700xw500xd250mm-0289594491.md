@@ -32,7 +32,7 @@ Use the manufacturer configuration named PanelSeT S3D - NSYS3D7525T - S3D glazed
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use NSYS3D7525T\_2D-front.dxf (revision 1.0) to insert the supplied editable dra
 
 ## Preview
 
-![Schneider Electric PanelSeT S3D - NSYS3D7525T - S3D glazed door.H700xW500xD250mm: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-s3d-nsys3d7525t-s3d-glazed-door-h700xw500xd250mm-0289594491/se-6f405e8b2f122a27f6d2?asset=15222f2a81c16493aaee969e28ac85bc575468a9ccad781c9db9e3a1b1468051&view=thumb&v=fb84956b89973bac)
+![Schneider Electric PanelSeT S3D - NSYS3D7525T - S3D glazed door.H700xW500xD250mm: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/91/912383a04219d87ce35ee916d538aa82f7431300dc6e6e017e21843d4b273ad6.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-s3d-nsys3d7525t-s3d-glazed-door-h700xw500xd250mm-0289594491). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYS3D7525T\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - NSYS3D7525T\_3D-Simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

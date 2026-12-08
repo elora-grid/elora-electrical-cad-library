@@ -31,7 +31,7 @@ Use the manufacturer configuration named TeSys Enclosed starters - LE1D09P7A95 E
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use LE1D09P7A95\_2D-front.dxf (revision 1.0) to insert the supplied editable dra
 
 ## Preview
 
-![Schneider Electric TeSys Enclosed starters - LE1D09P7A95 ENCLOS 1S 09A 230V 50/60: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-enclosed-starters-le1d09p7a95-enclos-1s-09a-230v-50-60-3c52523841/se-76ac2f90676a8656d3b5?asset=f1ad1d53de8f7d4286b452c8b4318cb2c7052885fcf9a1f1667cb39f3358a6d4&view=thumb&v=ceccac93891eb0c0)
+![Schneider Electric TeSys Enclosed starters - LE1D09P7A95 ENCLOS 1S 09A 230V 50/60: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/91/91af9a8f3509aad5461ddcb2cc7664b8ee00487e0dc325e1235f6b7f8554c211.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-enclosed-starters-le1d09p7a95-enclos-1s-09a-230v-50-60-3c52523841). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LE1D09P7A95\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - LE1D09P7A95\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -29,40 +29,39 @@ Original DXF drawing for OTDC250...400US11; ABB document 1SCC307289F0201
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: B
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-When coordinating OTDC250...400US11 in microgrids, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use OTDC400US11.dxf (revision B) to insert the supplied editable drawing into your layout.
 
-Use OTDC400US11.dxf for OTDC250...400US11. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SCC307289F0201 revision B when checking a replacement.
+Use OTDC400US11.dxf (revision B) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “OTDC250...400US11”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SCC307289F0201, revision B, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in OTDC400US11.dxf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB OTDC250...400US11 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: OTDC400US11.dxf — B. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies OTDC250...400US11?
+### Which original files are supplied for OTDC250...400US11?
 
-The acquired file is OTDC400US11.dxf, document 1SCC307289F0201, revision B. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB OTDC250...400US11: OTDC400US11.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for OTDC250...400US11 and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SCC307289F0201&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC307289F0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use OTDC400US11.dxf for OTDC250...400US11. DXF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 1SCC307289F0201 revision B when checking a replacement.
+Use OTDC400US11.dxf (revision B) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB OTDC250...400US11: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-otdc250-400us11-1b0c7df7/original?asset=efe8e87334bc413ef847922fed77f25b28dd7b2a39c11bde266c180099b75f02&view=thumb&v=f165572b92f43269)
+![ABB OTDC250...400US11: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8c/8ce5bb9d8ceb5cf900afdae440b3008b00ce52486a57a87f35745df05152198d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-otdc250-400us11-1b0c7df7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-otdc250-400us11-1b0c7df7)
 
 - OTDC400US11.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

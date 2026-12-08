@@ -26,25 +26,35 @@ Each archive may cover several variants. Match original drawing title and model 
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-In a substation, the feeder breaker opens when the protection system detects a fault on the outgoing circuit.
+BW50RBGU-2P.zip is the original Fuji Electric Corp. of America archive. Open BW50RBGU-2P.STEP inside it to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+BW50RBGU-2P.zip is the original Fuji Electric Corp. of America archive. Open BW50RBGU-2P.STEP inside it to place the original solid geometry in your 3D assembly. BW50RBGU-3P.zip is the original Fuji Electric Corp. of America archive. Open BW50RBGU-3P.STEP inside it to place the original solid geometry in your 3D assembly. BW9N0BA.zip is the original Fuji Electric Corp. of America archive. Open BW9N0BA.STEP inside it to place the original solid geometry in your 3D assembly. BW9V0BA.zip is the original Fuji Electric Corp. of America archive. Open BW9V0BA.STEP inside it to place the original solid geometry in your 3D assembly. EW50RBGU-2P.zip is the original Fuji Electric Corp. of America archive. Open EW50RBGU-2P.STEP inside it to place the original solid geometry in your 3D assembly. EW50RBGU-3P.zip is the original Fuji Electric Corp. of America archive. Open EW50RBGU-3P.STEP inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Fuji Electric G-Twin Lambda Series Circuit Breakers CAD collection and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for G-Twin Lambda Series Circuit Breakers CAD collection?
+
+6 inspected originals for Fuji Electric G-Twin Lambda Series Circuit Breakers CAD collection: BW50RBGU-2P.zip (ZIP); BW50RBGU-3P.zip (ZIP); BW9N0BA.zip (ZIP); BW9V0BA.zip (ZIP); EW50RBGU-2P.zip (ZIP); EW50RBGU-3P.zip (ZIP).
+
+### Where did these Fuji Electric files come from?
+
+Fuji Electric Corp. of America supplied the original files through https://americas.fujielectric.com/products/power-distribution-control/distribution-control-support/cad-data/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Fuji Electric official source](https://americas.fujielectric.com/products/power-distribution-control/distribution-control-support/cad-data/)
 
 ## Choosing a file
 
-This is Fuji Electric's G-Twin Lambda Series Circuit Breakers CAD collection collection. Select the model or accessory named in each file, rather than choosing solely by format.
-Available here: ZIP. The individual filenames above distinguish the supplied variants.
+BW50RBGU-2P.zip is the original Fuji Electric Corp. of America archive. Open BW50RBGU-2P.STEP inside it to place the original solid geometry in your 3D assembly. BW50RBGU-3P.zip is the original Fuji Electric Corp. of America archive. Open BW50RBGU-3P.STEP inside it to place the original solid geometry in your 3D assembly. BW9N0BA.zip is the original Fuji Electric Corp. of America archive. Open BW9N0BA.STEP inside it to place the original solid geometry in your 3D assembly. BW9V0BA.zip is the original Fuji Electric Corp. of America archive. Open BW9V0BA.STEP inside it to place the original solid geometry in your 3D assembly. EW50RBGU-2P.zip is the original Fuji Electric Corp. of America archive. Open EW50RBGU-2P.STEP inside it to place the original solid geometry in your 3D assembly. EW50RBGU-3P.zip is the original Fuji Electric Corp. of America archive. Open EW50RBGU-3P.STEP inside it to place the original solid geometry in your 3D assembly.
 
 ## Equipment references and drawing guides
 
@@ -65,7 +75,7 @@ Related GA references provide equipment context; a related category does not est
 - BW9V0BA.zip: public (official\_source); delivered format ZIP, contained formats STEP.
 - EW50RBGU-2P.zip: public (official\_source); delivered format ZIP, contained formats STEP.
 - EW50RBGU-3P.zip: public (official\_source); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

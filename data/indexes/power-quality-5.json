@@ -4,6 +4,966 @@
   "page": 5,
   "entries": [
     {
+      "id": "eaton-article-e161f75a1c67133430b6ec39",
+      "name": "DG1-32114FN-C21C — Variable frequency drive, 240 V AC, 3-phase, 105.5 A, IP21, NEMA 1, FS5, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e161f75a1c67133430b6ec39",
+      "recordPath": "equipment/eaton-article-e161f75a1c67133430b6ec39.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-e161f75a1c67133430b6ec39.json"
+    },
+    {
+      "id": "eaton-article-98d588d3a17dbc5046e66c09",
+      "name": "DG1-34105FN-C21C — Variable frequency drive, 500 V AC, 3-phase, 97 A, IP21, NEMA 1, FS5, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-98d588d3a17dbc5046e66c09",
+      "recordPath": "equipment/eaton-article-98d588d3a17dbc5046e66c09.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-98d588d3a17dbc5046e66c09.json"
+    },
+    {
+      "id": "eaton-article-8c7113f9737aec5fd70aa542",
+      "name": "DG1-34038FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 35.2 A, NEMA 1, IP21, FS3, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-8c7113f9737aec5fd70aa542",
+      "recordPath": "equipment/eaton-article-8c7113f9737aec5fd70aa542.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-8c7113f9737aec5fd70aa542.json"
+    },
+    {
+      "id": "eaton-article-d7ed55451f0004f3e91e040c",
+      "name": "DG1-32211FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 195.2 A, IP54, NEMA 12, FS6, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d7ed55451f0004f3e91e040c",
+      "recordPath": "equipment/eaton-article-d7ed55451f0004f3e91e040c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-d7ed55451f0004f3e91e040c.json"
+    },
+    {
+      "id": "eaton-article-00ccea5f459fdb8ec95a12e9",
+      "name": "DG1-345D6FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 5.2 A, NEMA 1, IP21, FS1, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-00ccea5f459fdb8ec95a12e9",
+      "recordPath": "equipment/eaton-article-00ccea5f459fdb8ec95a12e9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-00ccea5f459fdb8ec95a12e9.json"
+    },
+    {
+      "id": "eaton-article-4778f3c64a80cb897387eeee",
+      "name": "DG1-34061FN-C21C — Variable frequency drive, 500 V AC, 3-phase, 55.7 A, NEMA 1, IP21, FS4, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-4778f3c64a80cb897387eeee",
+      "recordPath": "equipment/eaton-article-4778f3c64a80cb897387eeee.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-4778f3c64a80cb897387eeee.json"
+    },
+    {
+      "id": "eaton-article-0ffa1b25ff8ae0f31f9c35aa",
+      "name": "DG1-32211FN-C21C — Variable frequency drive, 240 V AC, 3-phase, 195.2 A, IP21, NEMA 1, FS6, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-0ffa1b25ff8ae0f31f9c35aa",
+      "recordPath": "equipment/eaton-article-0ffa1b25ff8ae0f31f9c35aa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-0ffa1b25ff8ae0f31f9c35aa.json"
+    },
+    {
+      "id": "eaton-article-bf90f68255803f0171bbd728",
+      "name": "DG1-342D2EB-C20C — Variable frequency drive, 500 V AC, 3-phase, 2.7 A, NEMA Other, IP20, FS0, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-bf90f68255803f0171bbd728",
+      "recordPath": "equipment/eaton-article-bf90f68255803f0171bbd728.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-bf90f68255803f0171bbd728.json"
+    },
+    {
+      "id": "eaton-article-41427a72a3a85dc16dd44c47",
+      "name": "DG1-34170FN-C21C — Variable frequency drive, 500 V AC, 3-phase, 157 A, IP21, NEMA 1, FS5, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-41427a72a3a85dc16dd44c47",
+      "recordPath": "equipment/eaton-article-41427a72a3a85dc16dd44c47.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-41427a72a3a85dc16dd44c47.json"
+    },
+    {
+      "id": "eaton-article-ed83b306f282ab4b0210892b",
+      "name": "DG1-34105FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 97 A, NEMA 1, IP21, FS5, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-ed83b306f282ab4b0210892b",
+      "recordPath": "equipment/eaton-article-ed83b306f282ab4b0210892b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-ed83b306f282ab4b0210892b.json"
+    },
+    {
+      "id": "eaton-article-10fcef2ca120e592665d53f5",
+      "name": "DG1-349D0FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 8.4 A, NEMA 12, IP54, FS1, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-10fcef2ca120e592665d53f5",
+      "recordPath": "equipment/eaton-article-10fcef2ca120e592665d53f5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-10fcef2ca120e592665d53f5.json"
+    },
+    {
+      "id": "eaton-article-3f376d100b7baea4e0ca6b19",
+      "name": "DG1-327D8FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 7.2 A, NEMA 12, IP54, FS1, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3f376d100b7baea4e0ca6b19",
+      "recordPath": "equipment/eaton-article-3f376d100b7baea4e0ca6b19.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-3f376d100b7baea4e0ca6b19.json"
+    },
+    {
+      "id": "eaton-article-8ec6a5525fa2e43fdca9cb00",
+      "name": "DG1-32075FN-C21C — Variable frequency drive, 240 V AC, 3-phase, 69.4 A, IP21, NEMA 1, FS4, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-8ec6a5525fa2e43fdca9cb00",
+      "recordPath": "equipment/eaton-article-8ec6a5525fa2e43fdca9cb00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-8ec6a5525fa2e43fdca9cb00.json"
+    },
+    {
+      "id": "eaton-article-b5edd55a50a8cb0ca472698f",
+      "name": "DG1-32011FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 10.2 A, IP54, NEMA 12, FS1, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-b5edd55a50a8cb0ca472698f",
+      "recordPath": "equipment/eaton-article-b5edd55a50a8cb0ca472698f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-b5edd55a50a8cb0ca472698f.json"
+    },
+    {
+      "id": "eaton-article-9b5543269b21da4ee763d4d2",
+      "name": "DG1-32088FB-C21C — Variable frequency drive, 240 V AC, 3-phase, 81.4 A, IP21, NEMA 1, FS4, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-9b5543269b21da4ee763d4d2",
+      "recordPath": "equipment/eaton-article-9b5543269b21da4ee763d4d2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-9b5543269b21da4ee763d4d2.json"
+    },
+    {
+      "id": "eaton-article-ee1dbc0867e7b4f84925d4ab",
+      "name": "DG1-32143FB-C21C — Variable frequency drive, 240 V AC, 3-phase, 132.2 A, NEMA 1, IP21, FS5, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-ee1dbc0867e7b4f84925d4ab",
+      "recordPath": "equipment/eaton-article-ee1dbc0867e7b4f84925d4ab.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-ee1dbc0867e7b4f84925d4ab.json"
+    },
+    {
+      "id": "eaton-article-517ee472ae17b81a538de84c",
+      "name": "DG1-34031FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 29 A, NEMA 12, IP54, FS3, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-517ee472ae17b81a538de84c",
+      "recordPath": "equipment/eaton-article-517ee472ae17b81a538de84c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-517ee472ae17b81a538de84c.json"
+    },
+    {
+      "id": "eaton-article-451efacba472125bfb718c1c",
+      "name": "DG1-32017FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 16.2 A, NEMA 12, IP54, FS2, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-451efacba472125bfb718c1c",
+      "recordPath": "equipment/eaton-article-451efacba472125bfb718c1c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-451efacba472125bfb718c1c.json"
+    },
+    {
+      "id": "eaton-article-a025b8cc443971eac9a86224",
+      "name": "DG1-34038FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 35.2 A, NEMA 12, IP54, FS3, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a025b8cc443971eac9a86224",
+      "recordPath": "equipment/eaton-article-a025b8cc443971eac9a86224.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a025b8cc443971eac9a86224.json"
+    },
+    {
+      "id": "eaton-article-df45bbdc1580932484e07a51",
+      "name": "DG1-34016FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 15 A, NEMA 1, IP21, FS2, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-df45bbdc1580932484e07a51",
+      "recordPath": "equipment/eaton-article-df45bbdc1580932484e07a51.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-df45bbdc1580932484e07a51.json"
+    },
+    {
+      "id": "eaton-article-a05275ae5eab5d0a0a5c0291",
+      "name": "DG1-32061FN-C21C — Variable frequency drive, 240 V AC, 3-phase, 56.4 A, IP21, NEMA 1, FS4, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a05275ae5eab5d0a0a5c0291",
+      "recordPath": "equipment/eaton-article-a05275ae5eab5d0a0a5c0291.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a05275ae5eab5d0a0a5c0291.json"
+    },
+    {
+      "id": "eaton-article-150ea6b99a0ddc2731448cc0",
+      "name": "DG1-327D8FB-C21C — Variable frequency drive, 240 V AC, 3-phase, 7.2 A, IP21, NEMA 1, FS1, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-150ea6b99a0ddc2731448cc0",
+      "recordPath": "equipment/eaton-article-150ea6b99a0ddc2731448cc0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-150ea6b99a0ddc2731448cc0.json"
+    },
+    {
+      "id": "eaton-article-8d8259c6b990f404b0d3dc95",
+      "name": "DG1-344D3FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 4 A, IP21, NEMA 1, FS1, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-8d8259c6b990f404b0d3dc95",
+      "recordPath": "equipment/eaton-article-8d8259c6b990f404b0d3dc95.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-8d8259c6b990f404b0d3dc95.json"
+    },
+    {
+      "id": "eaton-article-e845ff665d4427b8f2b330e6",
+      "name": "DG1-34087FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 79.4 A, NEMA 12, IP54, FS4, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e845ff665d4427b8f2b330e6",
+      "recordPath": "equipment/eaton-article-e845ff665d4427b8f2b330e6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-e845ff665d4427b8f2b330e6.json"
+    },
+    {
+      "id": "eaton-article-5fee6c9532cffb6e45a3f3e6",
+      "name": "DG1-326D6FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 6.1 A, IP54, NEMA 12, FS1, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-5fee6c9532cffb6e45a3f3e6",
+      "recordPath": "equipment/eaton-article-5fee6c9532cffb6e45a3f3e6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-5fee6c9532cffb6e45a3f3e6.json"
+    },
+    {
+      "id": "eaton-article-9ff326a6b5c2fb52053aaa2d",
+      "name": "DG1-32031FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 28.7 A, NEMA 12, IP54, FS3, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-9ff326a6b5c2fb52053aaa2d",
+      "recordPath": "equipment/eaton-article-9ff326a6b5c2fb52053aaa2d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-9ff326a6b5c2fb52053aaa2d.json"
+    },
+    {
+      "id": "eaton-article-3722d242f858b19e2f27910a",
+      "name": "DG1-32048FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 44.4 A, IP54, NEMA 12, FS3, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3722d242f858b19e2f27910a",
+      "recordPath": "equipment/eaton-article-3722d242f858b19e2f27910a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-3722d242f858b19e2f27910a.json"
+    },
+    {
+      "id": "eaton-article-bb10c8ca04863dbc78e9f09f",
+      "name": "DG1-32088FN-C21C — Variable frequency drive, 240 V AC, 3-phase, 81.4 A, NEMA 1, IP21, FS4, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-bb10c8ca04863dbc78e9f09f",
+      "recordPath": "equipment/eaton-article-bb10c8ca04863dbc78e9f09f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-bb10c8ca04863dbc78e9f09f.json"
+    },
+    {
+      "id": "eaton-article-59061371a68bf94418667155",
+      "name": "DG1-345D6FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 5.2 A, IP54, NEMA 12, FS1, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-59061371a68bf94418667155",
+      "recordPath": "equipment/eaton-article-59061371a68bf94418667155.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-59061371a68bf94418667155.json"
+    },
+    {
+      "id": "eaton-article-32b94e9f5c13483f79908db1",
+      "name": "DG1-32061FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 54.4 A, IP54, NEMA 12, FS4, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-32b94e9f5c13483f79908db1",
+      "recordPath": "equipment/eaton-article-32b94e9f5c13483f79908db1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-32b94e9f5c13483f79908db1.json"
+    },
+    {
+      "id": "eaton-article-8925b2a4201bd9181b78fb8b",
+      "name": "DG1-32075FN-C54C — Variable frequency drive, 240 V AC, 3-phase, 69.4 A, IP54, NEMA 12, FS4, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-8925b2a4201bd9181b78fb8b",
+      "recordPath": "equipment/eaton-article-8925b2a4201bd9181b78fb8b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-8925b2a4201bd9181b78fb8b.json"
+    },
+    {
+      "id": "eaton-article-7b0735ca727bcd009ae961f0",
+      "name": "DG1-32170FN-C21C — Variable frequency drive, 240 V AC, 3-phase, 157.3 A, NEMA 1, IP21, FS5, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-7b0735ca727bcd009ae961f0",
+      "recordPath": "equipment/eaton-article-7b0735ca727bcd009ae961f0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-7b0735ca727bcd009ae961f0.json"
+    },
+    {
+      "id": "eaton-article-26b771014cd116267dca11fa",
+      "name": "DG1-32143FN-C21C — Variable frequency drive, 240 V AC, 3-phase, 132.2 A, IP21, NEMA 1, FS5, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-26b771014cd116267dca11fa",
+      "recordPath": "equipment/eaton-article-26b771014cd116267dca11fa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-26b771014cd116267dca11fa.json"
+    },
+    {
+      "id": "eaton-article-8004a7548a1dc166ecbd9668",
+      "name": "DG1-343D3FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 3.1 A, IP54, NEMA 12, FS1, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-8004a7548a1dc166ecbd9668",
+      "recordPath": "equipment/eaton-article-8004a7548a1dc166ecbd9668.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-8004a7548a1dc166ecbd9668.json"
+    },
+    {
+      "id": "eaton-article-ac4d9e78ed7bbea1b5f454e2",
+      "name": "DG1-34061FN-C54C — Variable frequency drive, 500 V AC, 3-phase, 55.7 A, IP54, NEMA 12, FS4, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-ac4d9e78ed7bbea1b5f454e2",
+      "recordPath": "equipment/eaton-article-ac4d9e78ed7bbea1b5f454e2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-ac4d9e78ed7bbea1b5f454e2.json"
+    },
+    {
+      "id": "eaton-article-3e99fd8adc6c5447e374d871",
+      "name": "DG1-342D2FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 2 A, IP54, NEMA 12, FS1, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3e99fd8adc6c5447e374d871",
+      "recordPath": "equipment/eaton-article-3e99fd8adc6c5447e374d871.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-3e99fd8adc6c5447e374d871.json"
+    },
+    {
+      "id": "eaton-article-a823a22155f598b2dbe3b2fc",
+      "name": "DG1-344D3FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 4 A, NEMA 12, IP54, FS1, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a823a22155f598b2dbe3b2fc",
+      "recordPath": "equipment/eaton-article-a823a22155f598b2dbe3b2fc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a823a22155f598b2dbe3b2fc.json"
+    },
+    {
+      "id": "eaton-article-4091c78cec655e4256e88d05",
+      "name": "DG1-32088FN-C54C — Variable frequency drive, 240 V AC, 3-phase, 81.4 A, NEMA 12, IP54, FS4, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-4091c78cec655e4256e88d05",
+      "recordPath": "equipment/eaton-article-4091c78cec655e4256e88d05.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-4091c78cec655e4256e88d05.json"
+    },
+    {
+      "id": "eaton-article-4d101c0da2eace57e6d557c5",
+      "name": "DG1-32017FB-C21C — Variable frequency drive, 240 V AC, 3-phase, 16.2 A, NEMA 1, IP21, FS2, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-4d101c0da2eace57e6d557c5",
+      "recordPath": "equipment/eaton-article-4d101c0da2eace57e6d557c5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-4d101c0da2eace57e6d557c5.json"
+    },
+    {
+      "id": "eaton-article-7ed47414d2f7acf31a81151f",
+      "name": "DG1-32170FN-C54C — Variable frequency drive, 240 V AC, 3-phase, 157.3 A, NEMA 12, IP54, FS5, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-7ed47414d2f7acf31a81151f",
+      "recordPath": "equipment/eaton-article-7ed47414d2f7acf31a81151f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-7ed47414d2f7acf31a81151f.json"
+    },
+    {
+      "id": "eaton-article-7c871b7f5099f791d564972d",
+      "name": "DG1-34023FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 21.5 A, NEMA 1, IP21, FS2, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-7c871b7f5099f791d564972d",
+      "recordPath": "equipment/eaton-article-7c871b7f5099f791d564972d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-7c871b7f5099f791d564972d.json"
+    },
+    {
+      "id": "eaton-article-44d7fbb5034c7925383381d2",
+      "name": "DG1-32031FB-C21C — Variable frequency drive, 240 V AC, 3-phase, 28.7 A, IP21, NEMA 1, FS3, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-44d7fbb5034c7925383381d2",
+      "recordPath": "equipment/eaton-article-44d7fbb5034c7925383381d2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-44d7fbb5034c7925383381d2.json"
+    },
+    {
+      "id": "eaton-article-2136d747bc5c0f5240b22d25",
+      "name": "DG1-32075FB-C21C — Variable frequency drive, 240 V AC, 3-phase, 69.4 A, NEMA 1, IP21, FS4, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-2136d747bc5c0f5240b22d25",
+      "recordPath": "equipment/eaton-article-2136d747bc5c0f5240b22d25.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-2136d747bc5c0f5240b22d25.json"
+    },
+    {
+      "id": "eaton-article-28c3ad1f9886632f0ac625ee",
+      "name": "DG1-32170FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 157.3 A, NEMA 12, IP54, FS5, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-28c3ad1f9886632f0ac625ee",
+      "recordPath": "equipment/eaton-article-28c3ad1f9886632f0ac625ee.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-28c3ad1f9886632f0ac625ee.json"
+    },
+    {
+      "id": "eaton-article-813437a25e41c5499142ce52",
+      "name": "DG1-34105FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 97 A, IP54, NEMA 12, FS5, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-813437a25e41c5499142ce52",
+      "recordPath": "equipment/eaton-article-813437a25e41c5499142ce52.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-813437a25e41c5499142ce52.json"
+    },
+    {
+      "id": "eaton-article-5cdf9a00e201a4ab1168067c",
+      "name": "DG1-34140FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 129 A, IP54, NEMA 12, FS5, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-5cdf9a00e201a4ab1168067c",
+      "recordPath": "equipment/eaton-article-5cdf9a00e201a4ab1168067c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-5cdf9a00e201a4ab1168067c.json"
+    },
+    {
+      "id": "eaton-article-4c22b8df09e3b2374fc46177",
+      "name": "DG1-34140FN-C54C — Variable frequency drive, 500 V AC, 3-phase, 129 A, NEMA 12, IP54, FS5, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-4c22b8df09e3b2374fc46177",
+      "recordPath": "equipment/eaton-article-4c22b8df09e3b2374fc46177.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-4c22b8df09e3b2374fc46177.json"
+    },
+    {
+      "id": "eaton-article-0ac6a36360243d77db364ae3",
+      "name": "DG1-32170FB-C21C — Variable frequency drive, 240 V AC, 3-phase, 157.3 A, NEMA 1, IP21, FS5, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-0ac6a36360243d77db364ae3",
+      "recordPath": "equipment/eaton-article-0ac6a36360243d77db364ae3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-0ac6a36360243d77db364ae3.json"
+    },
+    {
+      "id": "eaton-article-753d8b8605da10aa8d87cfd7",
+      "name": "DG1-32012FB-C21C — Variable frequency drive, 240 V AC, 3-phase, 10.2 A, IP21, NEMA 1, FS2, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-753d8b8605da10aa8d87cfd7",
+      "recordPath": "equipment/eaton-article-753d8b8605da10aa8d87cfd7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-753d8b8605da10aa8d87cfd7.json"
+    },
+    {
+      "id": "eaton-article-066af3525488bab079969be4",
+      "name": "DG1-32143FN-C54C — Variable frequency drive, 240 V AC, 3-phase, 132.2 A, IP54, NEMA 12, FS5, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-066af3525488bab079969be4",
+      "recordPath": "equipment/eaton-article-066af3525488bab079969be4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-066af3525488bab079969be4.json"
+    },
+    {
+      "id": "eaton-article-e5f9a94aac8f7dffca357d74",
+      "name": "DG1-345D6EB-C20C — Variable frequency drive, 500 V AC, 3-phase, 7.1 A, IP20, NEMA Other, FS0, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-e5f9a94aac8f7dffca357d74",
+      "recordPath": "equipment/eaton-article-e5f9a94aac8f7dffca357d74.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-e5f9a94aac8f7dffca357d74.json"
+    },
+    {
+      "id": "eaton-article-222e546c6cff5b08e4b41014",
+      "name": "DG1-34170FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 157 A, NEMA 1, IP21, FS5, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-222e546c6cff5b08e4b41014",
+      "recordPath": "equipment/eaton-article-222e546c6cff5b08e4b41014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-222e546c6cff5b08e4b41014.json"
+    },
+    {
+      "id": "eaton-article-9b44226db0b2feb18cf45b5d",
+      "name": "DG1-32248FN-C54C — Variable frequency drive, 240 V AC, 3-phase, 241.4 A, IP54, NEMA 12, FS6, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-9b44226db0b2feb18cf45b5d",
+      "recordPath": "equipment/eaton-article-9b44226db0b2feb18cf45b5d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-9b44226db0b2feb18cf45b5d.json"
+    },
+    {
+      "id": "eaton-article-9d725412d53ae3e1ec904864",
+      "name": "DG1-32248FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 241.4 A, IP54, NEMA 12, FS6, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-9d725412d53ae3e1ec904864",
+      "recordPath": "equipment/eaton-article-9d725412d53ae3e1ec904864.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-9d725412d53ae3e1ec904864.json"
+    },
+    {
+      "id": "eaton-article-7e3655eb3c7be32154c6e476",
+      "name": "DG1-34087FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 79.4 A, IP21, NEMA 1, FS4, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-7e3655eb3c7be32154c6e476",
+      "recordPath": "equipment/eaton-article-7e3655eb3c7be32154c6e476.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-7e3655eb3c7be32154c6e476.json"
+    },
+    {
+      "id": "eaton-article-266670b93d2feeba4debd16f",
+      "name": "DG1-343D3EB-C20C — Variable frequency drive, 500 V AC, 3-phase, 4.3 A, NEMA Other, IP20, FS0, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-266670b93d2feeba4debd16f",
+      "recordPath": "equipment/eaton-article-266670b93d2feeba4debd16f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-266670b93d2feeba4debd16f.json"
+    },
+    {
+      "id": "eaton-article-d1f273aa892fdfc5ea02f16c",
+      "name": "DG1-34012FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 11.2 A, NEMA 1, IP21, FS2, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d1f273aa892fdfc5ea02f16c",
+      "recordPath": "equipment/eaton-article-d1f273aa892fdfc5ea02f16c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-d1f273aa892fdfc5ea02f16c.json"
+    },
+    {
+      "id": "eaton-article-24115ad242df72143ae4286b",
+      "name": "DG1-34061FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 55.7 A, NEMA 12, IP54, FS4, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-24115ad242df72143ae4286b",
+      "recordPath": "equipment/eaton-article-24115ad242df72143ae4286b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-24115ad242df72143ae4286b.json"
+    },
+    {
+      "id": "eaton-article-a02edf54d6af58ee0173246b",
+      "name": "DG1-34061FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 55.7 A, NEMA 1, IP21, FS4, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a02edf54d6af58ee0173246b",
+      "recordPath": "equipment/eaton-article-a02edf54d6af58ee0173246b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a02edf54d6af58ee0173246b.json"
+    },
+    {
+      "id": "eaton-article-3b15a19baff7dbd3674d87a5",
+      "name": "DG1-347D6FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 7.1 A, IP21, NEMA 1, FS1, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-3b15a19baff7dbd3674d87a5",
+      "recordPath": "equipment/eaton-article-3b15a19baff7dbd3674d87a5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-3b15a19baff7dbd3674d87a5.json"
+    },
+    {
+      "id": "eaton-article-6c800a58328b8fe7d4993ffb",
+      "name": "DG1-34087FN-C21C — Variable frequency drive, 500 V AC, 3-phase, 79.4 A, NEMA 1, IP21, FS4, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-6c800a58328b8fe7d4993ffb",
+      "recordPath": "equipment/eaton-article-6c800a58328b8fe7d4993ffb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-6c800a58328b8fe7d4993ffb.json"
+    },
+    {
+      "id": "eaton-article-da0359d77d1b4bba5e279b41",
+      "name": "DG1-32012FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 10.2 A, NEMA 12, IP54, FS2, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-da0359d77d1b4bba5e279b41",
+      "recordPath": "equipment/eaton-article-da0359d77d1b4bba5e279b41.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-da0359d77d1b4bba5e279b41.json"
+    },
+    {
+      "id": "eaton-article-2880eddd3b7d0a6e941d3f59",
+      "name": "DG1-34140FN-C21C — Variable frequency drive, 500 V AC, 3-phase, 129 A, IP21, NEMA 1, FS5, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-2880eddd3b7d0a6e941d3f59",
+      "recordPath": "equipment/eaton-article-2880eddd3b7d0a6e941d3f59.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-2880eddd3b7d0a6e941d3f59.json"
+    },
+    {
+      "id": "eaton-article-97b7259defba920fade04690",
+      "name": "DG1-32061FB-C21C — Variable frequency drive, 240 V AC, 3-phase, 54.4 A, IP21, NEMA 1, FS4, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-97b7259defba920fade04690",
+      "recordPath": "equipment/eaton-article-97b7259defba920fade04690.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-97b7259defba920fade04690.json"
+    },
+    {
+      "id": "eaton-article-87f93192bc54feeb031b738f",
+      "name": "DG1-342D2FB-C21C — Variable frequency drive, 500 V AC, 3-phase, 2 A, NEMA 1, IP21, FS1, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-87f93192bc54feeb031b738f",
+      "recordPath": "equipment/eaton-article-87f93192bc54feeb031b738f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-87f93192bc54feeb031b738f.json"
+    },
+    {
+      "id": "eaton-article-febbb40aca20d23e0e95e533",
+      "name": "DG1-32061FN-C54C — Variable frequency drive, 240 V AC, 3-phase, 54.4 A, NEMA 12, IP54, FS4, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-febbb40aca20d23e0e95e533",
+      "recordPath": "equipment/eaton-article-febbb40aca20d23e0e95e533.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-febbb40aca20d23e0e95e533.json"
+    },
+    {
+      "id": "eaton-article-449a2331b5f5e13a296147fd",
+      "name": "DG1-32114FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 105.5 A, NEMA 12, IP54, FS5, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-449a2331b5f5e13a296147fd",
+      "recordPath": "equipment/eaton-article-449a2331b5f5e13a296147fd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-449a2331b5f5e13a296147fd.json"
+    },
+    {
+      "id": "eaton-article-7b35bb5d79181bcb9b5c8df0",
+      "name": "DG1-32075FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 69.4 A, IP54, NEMA 12, FS4, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-7b35bb5d79181bcb9b5c8df0",
+      "recordPath": "equipment/eaton-article-7b35bb5d79181bcb9b5c8df0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-7b35bb5d79181bcb9b5c8df0.json"
+    },
+    {
+      "id": "eaton-article-816e2416b91b4f3d5c35368c",
+      "name": "DG1-323D7FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 3.2 A, IP54, NEMA 12, FS1, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-816e2416b91b4f3d5c35368c",
+      "recordPath": "equipment/eaton-article-816e2416b91b4f3d5c35368c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-816e2416b91b4f3d5c35368c.json"
+    },
+    {
+      "id": "eaton-article-de633132628992e1b8d49f67",
+      "name": "DG1-32114FN-C54C — Variable frequency drive, 240 V AC, 3-phase, 105.5 A, IP54, NEMA 12, FS5, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-de633132628992e1b8d49f67",
+      "recordPath": "equipment/eaton-article-de633132628992e1b8d49f67.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-de633132628992e1b8d49f67.json"
+    },
+    {
+      "id": "eaton-article-a4cd02faafabc2c91540e70c",
+      "name": "DG1-32025FB-C21C — Variable frequency drive, 240 V AC, 3-phase, 23.1 A, IP21, NEMA 1, FS2, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-a4cd02faafabc2c91540e70c",
+      "recordPath": "equipment/eaton-article-a4cd02faafabc2c91540e70c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-a4cd02faafabc2c91540e70c.json"
+    },
+    {
+      "id": "eaton-article-18d46b382036bbd99cb35e68",
+      "name": "DG1-34087FN-C54C — Variable frequency drive, 500 V AC, 3-phase, 79.4 A, NEMA 12, IP54, FS4, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-18d46b382036bbd99cb35e68",
+      "recordPath": "equipment/eaton-article-18d46b382036bbd99cb35e68.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-18d46b382036bbd99cb35e68.json"
+    },
+    {
+      "id": "eaton-article-23a205d405aeb6234c9cd978",
+      "name": "DG1-34105FN-C54C — Variable frequency drive, 500 V AC, 3-phase, 97 A, IP54, NEMA 12, FS5, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-23a205d405aeb6234c9cd978",
+      "recordPath": "equipment/eaton-article-23a205d405aeb6234c9cd978.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-23a205d405aeb6234c9cd978.json"
+    },
+    {
+      "id": "eaton-article-0d3e0c2cbc40c62dee4bd1c3",
+      "name": "DG1-347D6FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 7.1 A, NEMA 12, IP54, FS1, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-0d3e0c2cbc40c62dee4bd1c3",
+      "recordPath": "equipment/eaton-article-0d3e0c2cbc40c62dee4bd1c3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-0d3e0c2cbc40c62dee4bd1c3.json"
+    },
+    {
+      "id": "eaton-article-b69099327ede21bacf5dd7f6",
+      "name": "DG1-34046FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 42.6 A, IP54, NEMA 12, FS3, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-b69099327ede21bacf5dd7f6",
+      "recordPath": "equipment/eaton-article-b69099327ede21bacf5dd7f6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-b69099327ede21bacf5dd7f6.json"
+    },
+    {
+      "id": "eaton-article-4ac3fe07355d9a4485ca9a77",
+      "name": "DG1-34072FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 65.7 A, NEMA 12, IP54, FS4, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-4ac3fe07355d9a4485ca9a77",
+      "recordPath": "equipment/eaton-article-4ac3fe07355d9a4485ca9a77.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-4ac3fe07355d9a4485ca9a77.json"
+    },
+    {
+      "id": "eaton-article-0453c0df4bb9e66ea6963dc6",
+      "name": "DG1-34072FN-C54C — Variable frequency drive, 500 V AC, 3-phase, 65.7 A, NEMA 12, IP54, FS4, Radio interference",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-0453c0df4bb9e66ea6963dc6",
+      "recordPath": "equipment/eaton-article-0453c0df4bb9e66ea6963dc6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-0453c0df4bb9e66ea6963dc6.json"
+    },
+    {
+      "id": "eaton-article-d3e788e461ecdec711f673df",
+      "name": "DG1-324D8FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 4.4 A, NEMA 12, IP54, FS1, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-d3e788e461ecdec711f673df",
+      "recordPath": "equipment/eaton-article-d3e788e461ecdec711f673df.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-d3e788e461ecdec711f673df.json"
+    },
+    {
+      "id": "eaton-article-86fff869593c7fc66897035c",
+      "name": "DG1-326D6FB-C21C — Variable frequency drive, 240 V AC, 3-phase, 6.1 A, IP21, NEMA 1, FS1, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-86fff869593c7fc66897035c",
+      "recordPath": "equipment/eaton-article-86fff869593c7fc66897035c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-86fff869593c7fc66897035c.json"
+    },
+    {
+      "id": "eaton-article-25e003d0718b6401d5b0b697",
+      "name": "DG1-32088FB-C54C — Variable frequency drive, 240 V AC, 3-phase, 81.4 A, IP54, NEMA 12, FS4, Radio interference, Brake chopper",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-25e003d0718b6401d5b0b697",
+      "recordPath": "equipment/eaton-article-25e003d0718b6401d5b0b697.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-25e003d0718b6401d5b0b697.json"
+    },
+    {
       "id": "eaton-article-14327b2bcab339459fae4770",
       "name": "DG1-34205FB-C54C — Variable frequency drive, 500 V AC, 3-phase, 189 A, NEMA 12, IP54, FS6, Radio interference, Brake chopper",
       "manufacturer": "Eaton",
@@ -1334,895 +2294,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-b48058c8ced1e371675236e6",
       "recordPath": "equipment/eaton-article-b48058c8ced1e371675236e6.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-b48058c8ced1e371675236e6.json"
-    },
-    {
-      "id": "danfoss-article-130b2406",
-      "name": "130B2406 — MCC101A4K5T3E00A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b2406",
-      "recordPath": "equipment/danfoss-article-130b2406.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b2406.json"
-    },
-    {
-      "id": "danfoss-article-130b2819",
-      "name": "130B2819 — AHF-DA-304-380-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "DWG",
-        "PDF",
-        "STEP",
-        "ZIP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b2819",
-      "recordPath": "equipment/danfoss-article-130b2819.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b2819.json"
-    },
-    {
-      "id": "danfoss-article-130b2855",
-      "name": "130B2855 — AHF-DA-381-380-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "DWG",
-        "PDF",
-        "STEP",
-        "ZIP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b2855",
-      "recordPath": "equipment/danfoss-article-130b2855.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b2855.json"
-    },
-    {
-      "id": "danfoss-article-130b1111",
-      "name": "130B1111 — AHF-DA-040-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1111",
-      "recordPath": "equipment/danfoss-article-130b1111.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1111.json"
-    },
-    {
-      "id": "danfoss-article-130b1176",
-      "name": "130B1176 — AHF-DA-055-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1176",
-      "recordPath": "equipment/danfoss-article-130b1176.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1176.json"
-    },
-    {
-      "id": "danfoss-article-130b1180",
-      "name": "130B1180 — AHF-DA-066-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1180",
-      "recordPath": "equipment/danfoss-article-130b1180.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1180.json"
-    },
-    {
-      "id": "danfoss-article-130b1201",
-      "name": "130B1201 — AHF-DA-082-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1201",
-      "recordPath": "equipment/danfoss-article-130b1201.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1201.json"
-    },
-    {
-      "id": "danfoss-article-130b1204",
-      "name": "130B1204 — AHF-DA-096-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1204",
-      "recordPath": "equipment/danfoss-article-130b1204.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1204.json"
-    },
-    {
-      "id": "danfoss-article-130b1207",
-      "name": "130B1207 — AHF-DA-133-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1207",
-      "recordPath": "equipment/danfoss-article-130b1207.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1207.json"
-    },
-    {
-      "id": "danfoss-article-130b1213",
-      "name": "130B1213 — AHF-DA-171-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1213",
-      "recordPath": "equipment/danfoss-article-130b1213.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1213.json"
-    },
-    {
-      "id": "danfoss-article-130b1214",
-      "name": "130B1214 — AHF-DA-204-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1214",
-      "recordPath": "equipment/danfoss-article-130b1214.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1214.json"
-    },
-    {
-      "id": "danfoss-article-130b1228",
-      "name": "130B1228 — AHF-DA-480-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1228",
-      "recordPath": "equipment/danfoss-article-130b1228.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1228.json"
-    },
-    {
-      "id": "danfoss-article-130b1239",
-      "name": "130B1239 — AHF-DB-040-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1239",
-      "recordPath": "equipment/danfoss-article-130b1239.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1239.json"
-    },
-    {
-      "id": "danfoss-article-130b1241",
-      "name": "130B1241 — AHF-DB-066-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1241",
-      "recordPath": "equipment/danfoss-article-130b1241.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1241.json"
-    },
-    {
-      "id": "danfoss-article-130b1247",
-      "name": "130B1247 — AHF-DB-082-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1247",
-      "recordPath": "equipment/danfoss-article-130b1247.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1247.json"
-    },
-    {
-      "id": "danfoss-article-130b1248",
-      "name": "130B1248 — AHF-DB-096-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1248",
-      "recordPath": "equipment/danfoss-article-130b1248.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1248.json"
-    },
-    {
-      "id": "danfoss-article-130b1249",
-      "name": "130B1249 — AHF-DB-133-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1249",
-      "recordPath": "equipment/danfoss-article-130b1249.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1249.json"
-    },
-    {
-      "id": "danfoss-article-130b1484",
-      "name": "130B1484 — AHF-DA-019-460-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1484",
-      "recordPath": "equipment/danfoss-article-130b1484.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1484.json"
-    },
-    {
-      "id": "danfoss-article-130b1753",
-      "name": "130B1753 — AHF-DB-014-460-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1753",
-      "recordPath": "equipment/danfoss-article-130b1753.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1753.json"
-    },
-    {
-      "id": "danfoss-article-130b1756",
-      "name": "130B1756 — AHF-DB-031-460-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1756",
-      "recordPath": "equipment/danfoss-article-130b1756.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1756.json"
-    },
-    {
-      "id": "danfoss-article-130b1757",
-      "name": "130B1757 — AHF-DB-036-460-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1757",
-      "recordPath": "equipment/danfoss-article-130b1757.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1757.json"
-    },
-    {
-      "id": "danfoss-article-130b1758",
-      "name": "130B1758 — AHF-DB-048-460-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1758",
-      "recordPath": "equipment/danfoss-article-130b1758.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1758.json"
-    },
-    {
-      "id": "danfoss-article-130b1759",
-      "name": "130B1759 — AHF-DB-060-460-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1759",
-      "recordPath": "equipment/danfoss-article-130b1759.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1759.json"
-    },
-    {
-      "id": "danfoss-article-130b1760",
-      "name": "130B1760 — AHF-DB-073-460-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1760",
-      "recordPath": "equipment/danfoss-article-130b1760.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1760.json"
-    },
-    {
-      "id": "danfoss-article-130b1761",
-      "name": "130B1761 — AHF-DB-095-460-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1761",
-      "recordPath": "equipment/danfoss-article-130b1761.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1761.json"
-    },
-    {
-      "id": "danfoss-article-130b1762",
-      "name": "130B1762 — AHF-DB-118-460-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1762",
-      "recordPath": "equipment/danfoss-article-130b1762.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1762.json"
-    },
-    {
-      "id": "danfoss-article-130b2445",
-      "name": "130B2445 — AHF-DA-055-380-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF",
-        "ZIP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b2445",
-      "recordPath": "equipment/danfoss-article-130b2445.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b2445.json"
-    },
-    {
-      "id": "danfoss-article-130b2873",
-      "name": "130B2873 — AHF-DB-480-380-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b2873",
-      "recordPath": "equipment/danfoss-article-130b2873.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b2873.json"
-    },
-    {
-      "id": "danfoss-article-130b3152",
-      "name": "130B3152 — AHF-DB-325-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b3152",
-      "recordPath": "equipment/danfoss-article-130b3152.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b3152.json"
-    },
-    {
-      "id": "danfoss-article-130b3156",
-      "name": "130B3156 — AHF-DB-325-380-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b3156",
-      "recordPath": "equipment/danfoss-article-130b3156.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b3156.json"
-    },
-    {
-      "id": "danfoss-article-130b5088",
-      "name": "130B5088 — AHF-DB-015-690-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5088",
-      "recordPath": "equipment/danfoss-article-130b5088.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5088.json"
-    },
-    {
-      "id": "danfoss-article-130b5089",
-      "name": "130B5089 — AHF-DB-020-690-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5089",
-      "recordPath": "equipment/danfoss-article-130b5089.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5089.json"
-    },
-    {
-      "id": "danfoss-article-130b5090",
-      "name": "130B5090 — AHF-DB-024-690-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5090",
-      "recordPath": "equipment/danfoss-article-130b5090.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5090.json"
-    },
-    {
-      "id": "danfoss-article-130b5125",
-      "name": "130B5125 — AHF-DB-036-690-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5125",
-      "recordPath": "equipment/danfoss-article-130b5125.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5125.json"
-    },
-    {
-      "id": "danfoss-article-130b5144",
-      "name": "130B5144 — AHF-DB-050-690-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5144",
-      "recordPath": "equipment/danfoss-article-130b5144.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5144.json"
-    },
-    {
-      "id": "danfoss-article-130b5169",
-      "name": "130B5169 — AHF-DB-077-690-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5169",
-      "recordPath": "equipment/danfoss-article-130b5169.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5169.json"
-    },
-    {
-      "id": "danfoss-article-130b5246",
-      "name": "130B5246 — AHF-DB-015-600-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5246",
-      "recordPath": "equipment/danfoss-article-130b5246.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5246.json"
-    },
-    {
-      "id": "danfoss-article-130b5247",
-      "name": "130B5247 — AHF-DB-020-600-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5247",
-      "recordPath": "equipment/danfoss-article-130b5247.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5247.json"
-    },
-    {
-      "id": "danfoss-article-130b5248",
-      "name": "130B5248 — AHF-DB-024-600-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5248",
-      "recordPath": "equipment/danfoss-article-130b5248.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5248.json"
-    },
-    {
-      "id": "danfoss-article-130b5249",
-      "name": "130B5249 — AHF-DB-029-600-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5249",
-      "recordPath": "equipment/danfoss-article-130b5249.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5249.json"
-    },
-    {
-      "id": "danfoss-article-130b5250",
-      "name": "130B5250 — AHF-DB-036-600-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5250",
-      "recordPath": "equipment/danfoss-article-130b5250.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5250.json"
-    },
-    {
-      "id": "danfoss-article-130b5255",
-      "name": "130B5255 — AHF-DB-109-600-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5255",
-      "recordPath": "equipment/danfoss-article-130b5255.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5255.json"
-    },
-    {
-      "id": "danfoss-article-130b2488",
-      "name": "130B2488 — AHF-DA-082-380-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF",
-        "ZIP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b2488",
-      "recordPath": "equipment/danfoss-article-130b2488.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b2488.json"
-    },
-    {
-      "id": "abb-article-acs580-04-505a-4",
-      "name": "ACS580-04-505A-4 — ABB variable frequency drive module",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-04-505a-4",
-      "recordPath": "equipment/abb-article-acs580-04-505a-4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-04-505a-4.json"
-    },
-    {
-      "id": "abb-article-acs580-04-585a-4",
-      "name": "ACS580-04-585A-4 — ABB variable frequency drive module",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-04-585a-4",
-      "recordPath": "equipment/abb-article-acs580-04-585a-4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-04-585a-4.json"
-    },
-    {
-      "id": "abb-article-acs580-04-650a-4",
-      "name": "ACS580-04-650A-4 — ABB variable frequency drive module",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-04-650a-4",
-      "recordPath": "equipment/abb-article-acs580-04-650a-4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-04-650a-4.json"
-    },
-    {
-      "id": "abb-article-acs580-04-725a-4",
-      "name": "ACS580-04-725A-4 — ABB variable frequency drive module",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-04-725a-4",
-      "recordPath": "equipment/abb-article-acs580-04-725a-4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-04-725a-4.json"
-    },
-    {
-      "id": "abb-article-acs580-04-820a-4",
-      "name": "ACS580-04-820A-4 — ABB variable frequency drive module",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-04-820a-4",
-      "recordPath": "equipment/abb-article-acs580-04-820a-4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-04-820a-4.json"
-    },
-    {
-      "id": "abb-article-acs580-04-880a-4",
-      "name": "ACS580-04-880A-4 — ABB variable frequency drive module",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-04-880a-4",
-      "recordPath": "equipment/abb-article-acs580-04-880a-4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-04-880a-4.json"
-    },
-    {
-      "id": "abb-article-acs580-07-0145a-4",
-      "name": "ACS580-07-0145A-4 — ABB cabinet-built variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-07-0145a-4",
-      "recordPath": "equipment/abb-article-acs580-07-0145a-4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-07-0145a-4.json"
-    },
-    {
-      "id": "abb-article-acs580-07-0169a-4",
-      "name": "ACS580-07-0169A-4 — ABB cabinet-built variable frequency drive",
-      "manufacturer": "ABB",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-07-0169a-4",
-      "recordPath": "equipment/abb-article-acs580-07-0169a-4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/abb-article-acs580-07-0169a-4.json"
-    },
-    {
-      "id": "mennekes-article-18626",
-      "name": "18626 — Zähler (Modbus RTU) für Lastmanagement",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-18626",
-      "recordPath": "equipment/mennekes-article-18626.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-18626.json"
-    },
-    {
-      "id": "danfoss-article-175u3000",
-      "name": "175U3000 — MCE101A1K20P100RE54CAW",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-175u3000",
-      "recordPath": "equipment/danfoss-article-175u3000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-175u3000.json"
-    },
-    {
-      "id": "danfoss-article-130b1027",
-      "name": "130B1027 — AHF-DA-010-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1027",
-      "recordPath": "equipment/danfoss-article-130b1027.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1027.json"
-    },
-    {
-      "id": "danfoss-article-130b1058",
-      "name": "130B1058 — AHF-DA-014-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1058",
-      "recordPath": "equipment/danfoss-article-130b1058.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1058.json"
-    },
-    {
-      "id": "danfoss-article-130b1059",
-      "name": "130B1059 — AHF-DA-022-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1059",
-      "recordPath": "equipment/danfoss-article-130b1059.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1059.json"
-    },
-    {
-      "id": "danfoss-article-130b1089",
-      "name": "130B1089 — AHF-DA-029-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1089",
-      "recordPath": "equipment/danfoss-article-130b1089.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1089.json"
-    },
-    {
-      "id": "danfoss-article-130b1094",
-      "name": "130B1094 — AHF-DA-034-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1094",
-      "recordPath": "equipment/danfoss-article-130b1094.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1094.json"
-    },
-    {
-      "id": "danfoss-article-130b5196",
-      "name": "130B5196 — AHF-DB-155-690-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5196",
-      "recordPath": "equipment/danfoss-article-130b5196.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5196.json"
-    },
-    {
-      "id": "danfoss-article-130b5199",
-      "name": "130B5199 — AHF-DB-296-690-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5199",
-      "recordPath": "equipment/danfoss-article-130b5199.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5199.json"
-    },
-    {
-      "id": "danfoss-article-130b5212",
-      "name": "130B5212 — AHF-DA-015-600-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5212",
-      "recordPath": "equipment/danfoss-article-130b5212.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5212.json"
-    },
-    {
-      "id": "danfoss-article-130b5213",
-      "name": "130B5213 — AHF-DA-020-600-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5213",
-      "recordPath": "equipment/danfoss-article-130b5213.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5213.json"
-    },
-    {
-      "id": "danfoss-article-130b5221",
-      "name": "130B5221 — AHF-DA-109-600-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5221",
-      "recordPath": "equipment/danfoss-article-130b5221.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5221.json"
-    },
-    {
-      "id": "danfoss-article-130b5223",
-      "name": "130B5223 — AHF-DA-155-600-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5223",
-      "recordPath": "equipment/danfoss-article-130b5223.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5223.json"
-    },
-    {
-      "id": "danfoss-article-130b5227",
-      "name": "130B5227 — AHF-DA-366-600-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5227",
-      "recordPath": "equipment/danfoss-article-130b5227.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5227.json"
-    },
-    {
-      "id": "danfoss-article-130b5228",
-      "name": "130B5228 — AHF-DA-395-600-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5228",
-      "recordPath": "equipment/danfoss-article-130b5228.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5228.json"
-    },
-    {
-      "id": "danfoss-article-130b5259",
-      "name": "130B5259 — AHF-DB-240-600-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5259",
-      "recordPath": "equipment/danfoss-article-130b5259.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5259.json"
-    },
-    {
-      "id": "danfoss-article-130b5260",
-      "name": "130B5260 — AHF-DB-296-600-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5260",
-      "recordPath": "equipment/danfoss-article-130b5260.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5260.json"
-    },
-    {
-      "id": "danfoss-article-130b5281",
-      "name": "130B5281 — AHF-DA-020-690-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5281",
-      "recordPath": "equipment/danfoss-article-130b5281.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5281.json"
-    },
-    {
-      "id": "danfoss-article-130b5283",
-      "name": "130B5283 — AHF-DA-029-690-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5283",
-      "recordPath": "equipment/danfoss-article-130b5283.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5283.json"
-    },
-    {
-      "id": "danfoss-article-130b5284",
-      "name": "130B5284 — AHF-DA-036-690-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5284",
-      "recordPath": "equipment/danfoss-article-130b5284.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5284.json"
-    },
-    {
-      "id": "danfoss-article-130b1215",
-      "name": "130B1215 — AHF-DA-251-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1215",
-      "recordPath": "equipment/danfoss-article-130b1215.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1215.json"
-    },
-    {
-      "id": "danfoss-article-130b1216",
-      "name": "130B1216 — AHF-DA-304-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1216",
-      "recordPath": "equipment/danfoss-article-130b1216.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1216.json"
-    },
-    {
-      "id": "danfoss-article-130b1260",
-      "name": "130B1260 — AHF-DB-381-400-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1260",
-      "recordPath": "equipment/danfoss-article-130b1260.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1260.json"
-    },
-    {
-      "id": "danfoss-article-130b1493",
-      "name": "130B1493 — AHF-DA-095-460-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1493",
-      "recordPath": "equipment/danfoss-article-130b1493.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1493.json"
-    },
-    {
-      "id": "danfoss-article-130b1495",
-      "name": "130B1495 — AHF-DA-154-460-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1495",
-      "recordPath": "equipment/danfoss-article-130b1495.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1495.json"
-    },
-    {
-      "id": "danfoss-article-130b1497",
-      "name": "130B1497 — AHF-DA-231-460-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1497",
-      "recordPath": "equipment/danfoss-article-130b1497.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1497.json"
-    },
-    {
-      "id": "danfoss-article-130b1498",
-      "name": "130B1498 — AHF-DA-291-460-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1498",
-      "recordPath": "equipment/danfoss-article-130b1498.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1498.json"
-    },
-    {
-      "id": "danfoss-article-130b1752",
-      "name": "130B1752 — AHF-DB-010-460-60-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1752",
-      "recordPath": "equipment/danfoss-article-130b1752.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1752.json"
-    },
-    {
-      "id": "danfoss-article-130b5172",
-      "name": "130B5172 — AHF-DB-109-690-50-20-A",
-      "manufacturer": "Danfoss",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5172",
-      "recordPath": "equipment/danfoss-article-130b5172.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5172.json"
     }
   ]
 }

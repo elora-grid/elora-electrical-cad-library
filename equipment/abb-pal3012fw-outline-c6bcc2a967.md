@@ -30,40 +30,44 @@ Manufacturer reference 1TQC163300E0732 identifies this switchboard or switchgear
 - Available previews: 1 drawing previews
 - Recorded revisions: D
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1TQC163300E0732 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0732&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0732&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 
-## Using the PAL3012FW Outline reference
+## What the equipment does
 
-ABB PAL3012FW Outline: switchboard or switchgear reference for panel arrangement and interfaces to adjacent equipment. Manufacturer reference 1TQC163300E0732.
+Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-Use 1TQC163300E0732.pdf revision D to read the original manufacturer sheet and its annotations.
+Use 1TQC163300E0732.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1TQC163300E0732.pdf revision D to read the original manufacturer sheet and its annotations.
+Use 1TQC163300E0732.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check enclosure arrangement, incoming connection position and the view used for the adjoining section. A single module drawing does not establish the dimensions or fault rating of an assembled board.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the PAL3012FW Outline reference for?
+- Match ABB PAL3012FW Outline and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1TQC163300E0732.pdf — D. Use Documentation & sources to check for a newer issue.
 
-Use this switchboard or switchgear reference for panel arrangement and interfaces to adjacent equipment. Check enclosure arrangement, incoming connection position and the view used for the adjoining section. A single module drawing does not establish the dimensions or fault rating of an assembled board.
+### Which original files are supplied for PAL3012FW Outline?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB PAL3012FW Outline: 1TQC163300E0732.pdf (PDF).
 
-ABB reference 1TQC163300E0732. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0732&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0732&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1TQC163300E0732&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
 
 ## Choosing a file
 
-Use 1TQC163300E0732.pdf revision D to read the original manufacturer sheet and its annotations.
+Use 1TQC163300E0732.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB PAL3012FW Outline: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-pal3012fw-outline-c6bcc2a967/abcf9d85431af703d3b1?asset=3f804bce9f9eb1ce7b739600d2076c6cd6e39fcd764e407108442a287b3cd20d)
+![ABB PAL3012FW Outline: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/45/45d8c6c0db67846c491283549cdf7d86c00ef8324ac3fc531f7876b8d402d977.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-pal3012fw-outline-c6bcc2a967). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-pal3012fw-outline-c6bcc2a967)
 
 - 1TQC163300E0732.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

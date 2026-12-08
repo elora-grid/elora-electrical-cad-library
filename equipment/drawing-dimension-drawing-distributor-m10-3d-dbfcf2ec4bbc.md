@@ -26,33 +26,35 @@ Use the M10-labelled STEP file for the matching module arrangement. In Victronâ€
 - Available previews: 1 interactive model variants
 - Recorded revisions: 00
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A busbar is a common electrical connection that distributes power to several circuits. Its supports and enclosure keep the conductors in their intended positions.
 
-A layout can place the distributor beside compatible Lynx equipment, then check how the selected modules join and where cables must enter.
+Use Dimension-Drawing-Distributor-(M10)-3D.STEP to place the original solid geometry in your 3D assembly.
 
-Use the M10-labelled STEP file for the matching module arrangement. In Victronâ€™s documentation, M10 identifies the inter-module busbar joints; it should not be taken to mean every fuse or cable connection is M10. Confirm the exact model and installation documents.
+Use Dimension-Drawing-Distributor-(M10)-3D.STEP to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the M10 module and adjoining equipment.
-- Distinguish module joints from cable/fuse connections.
-- Check service space and the selected fuse/cable arrangement.
+- Match Victron Energy Victron Lynx Distributor M10 STEP model and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### Does M10 describe every terminal on the distributor?
+### Which original files are supplied for Victron Lynx Distributor M10 STEP model?
 
-No. Victron distinguishes the module-to-module busbar joints from the fuse and cable connections. Use the actual manual and drawing for each interface.
+1 inspected original for Victron Energy Victron Lynx Distributor M10 STEP model: Dimension-Drawing-Distributor-(M10)-3D.STEP (STEP).
+
+### Where did these Victron Energy files come from?
+
+Victron Energy supplied the original files through https://www.victronenergy.com/dc-distribution-systems/lynx-distributor. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Victron Energy official source](https://www.victronenergy.com/dc-distribution-systems/lynx-distributor)
-- [Lynx Distributor interface explanation](https://www.victronenergy.com/media/pg/Lynx_Distributor/en/introduction.html)
 
 ## Choosing a file
 
-Use the M10-labelled STEP file for the matching module arrangement. In Victronâ€™s documentation, M10 identifies the inter-module busbar joints; it should not be taken to mean every fuse or cable connection is M10. Confirm the exact model and installation documents.
+Use Dimension-Drawing-Distributor-(M10)-3D.STEP to place the original solid geometry in your 3D assembly.
 
 ## Drawing family
 
@@ -62,7 +64,7 @@ Use the M10-labelled STEP file for the matching module arrangement. In Victronâ€
 
 ## Preview
 
-![Victron Energy Victron Lynx Distributor M10 STEP model: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/drawing-dimension-drawing-distributor-m10-3d-dbfcf2ec4bbc/cad-dimension-drawing-distributor-m10-3d-step-be6dd96859a0eb?asset=40597c9e7da8bad6e51e8608a3dc8b838b637f5046f1bc12fddfe0ba275eef51&view=thumb&v=7652c6d756700337)
+![Victron Energy Victron Lynx Distributor M10 STEP model: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/81/811d4f886d56686bdb7a07baac99daa07a5d91cb79ff25010e67a3c1c702e378.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/drawing-dimension-drawing-distributor-m10-3d-dbfcf2ec4bbc). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-dimension-drawing-distributor-m10-3d-dbfcf2ec4bbc)
 
 - Dimension-Drawing-Distributor-(M10)-3D.STEP: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

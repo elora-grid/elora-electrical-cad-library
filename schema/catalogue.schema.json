@@ -1126,7 +1126,7 @@
           },
           "previewImage": {
             "type": "string",
-            "pattern": "^/tools/cad-library/(preview|drawing-preview)/"
+            "pattern": "^(?:/tools/cad-library/(preview|drawing-preview)/|https://storage\\.googleapis\\.com/elora-site-cad-library-public-previews/v1/[a-f0-9]{2}/[a-f0-9]{64}\\.(?:svg|webp|png)$)"
           },
           "relatedReferences": {
             "type": "array",
@@ -1356,7 +1356,6 @@
   "required": [
     "schemaVersion",
     "canonical",
-    "scope",
     "total",
     "page",
     "limit",

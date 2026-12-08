@@ -26,41 +26,35 @@ The exact supplied files are Zag 9-9.STEP. Use the STEP assembly to coordinate t
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-For a layout that specifies ZAG 9-9, place its STEP model beside the other equipment and check cover access before committing the mounting position.
+Zag 9-9.zip is the original Abtech archive. Open Zag 9-9.STEP inside it to place the original solid geometry in your 3D assembly.
 
-The exact supplied files are Zag 9-9.STEP. Use the STEP assembly to coordinate the enclosure body, cover and mounting space. Keep the manufacturer model suffix when comparing it with another size in the same range.
+Zag 9-9.zip is the original Abtech archive. Open Zag 9-9.STEP inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the ZAG 9-9 size and suffix to the selected Abtech enclosure or accessory.
-- Find Zag 9-9.STEP in the archive path shown above.
-- Check cable-entry locations, mounting features and cover access against the selected product documentation.
-- Confirm material and any hazardous-area approval from the selected product documentation; the CAD filename does not establish these.
+- Match Abtech Abtech ZAG 9-9 enclosure CAD files and the exact source filename shown above.
+- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
 
-### Which CAD formats are available for ZAG 9-9?
+### Which original files are supplied for Abtech ZAG 9-9 enclosure CAD files?
 
-This page lists STEP geometry. The exact native filenames are Zag 9-9.STEP. Downloads retain the original manufacturer ZIPs.
+1 inspected original for Abtech Abtech ZAG 9-9 enclosure CAD files: Zag 9-9.zip (ZIP).
 
-### Does the ZAG 9-9 CAD file establish an enclosure approval?
+### Where did these Abtech files come from?
 
-The geometry helps with placement and mounting coordination. Material, environmental rating and any hazardous-area certification belong to the selected product documentation and configuration.
-
-### How do I find the ZAG 9-9 drawing inside the download?
-
-Use the exact archive path printed under each download. A 2D range archive can include other enclosure sizes; a 3D archive can contain the selected assembly. This page keeps the matching model filenames together.
+Abtech supplied the original files through https://www.abtech-inc.com/resources/cad-2d-3d. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Abtech official source](https://www.abtech-inc.com/resources/cad-2d-3d)
 
 ## Choosing a file
 
-The exact supplied files are Zag 9-9.STEP. Use the STEP assembly to coordinate the enclosure body, cover and mounting space. Keep the manufacturer model suffix when comparing it with another size in the same range.
+Zag 9-9.zip is the original Abtech archive. Open Zag 9-9.STEP inside it to place the original solid geometry in your 3D assembly.
 
 ## Drawing family
 
@@ -70,7 +64,7 @@ The exact supplied files are Zag 9-9.STEP. Use the STEP assembly to coordinate t
 
 ## Preview
 
-![Abtech Abtech ZAG 9-9 enclosure CAD files: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/drawing-zag-9-9-c8793fa2641a/reviewed-41360b92b13997f66285?asset=61167a0b67932933d420b6fa1ad9d1b920911884faee5f4b1d000c323d7a91e0-dd5d6536ba10425d&view=thumb&v=a4e41bbf465d37b0)
+![Abtech Abtech ZAG 9-9 enclosure CAD files: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/89/89f18e2c9bd97c1248946839c777d2251da77c875496ea19295d2dd09ecfccd2.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/drawing-zag-9-9-c8793fa2641a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,22 +78,12 @@ The exact supplied files are Zag 9-9.STEP. Use the STEP assembly to coordinate t
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Zag 9-9.STEP
-
-- Format: STEP
-- Original bytes: 1835680
-- Original SHA-256: a9bd6f656f347aa2b18984edf0252a35a800b00bece3edbf76d8099ea77295d0
-- Containing archive SHA-256: 61167a0b67932933d420b6fa1ad9d1b920911884faee5f4b1d000c323d7a91e0
-- [Original publisher source](https://www.abtech-inc.com/downloads/255/Zag%209-9.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-zag-9-9-c8793fa2641a)
 
 - Zag 9-9.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

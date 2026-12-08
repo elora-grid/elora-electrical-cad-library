@@ -30,7 +30,7 @@ OTM630E4C8D\_, OTM630E4C8D230C, OTM800E4C8D\_, OTM800E4C8D230C, dxf-file, transf
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use 1SCC303126F0001.dxf (revision A) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB OTM630-800E4C8D: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-otm630-800e4c8d-5ecc41ed88/abb-7d8e92bd011ae73dc4ae?asset=715da4ea6e3d7e7b51334bf809646d654c9969d7315543605660d598d4c6be92)
+![ABB OTM630-800E4C8D: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0f/0f40c4be7bea98ae166c1a979d82a189c7699389abd49db0f219d52d553237e1.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otm630-800e4c8d-5ecc41ed88). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-otm630-800e4c8d-5ecc41ed88)
 
 - 1SCC303126F0001.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

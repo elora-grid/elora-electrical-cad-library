@@ -35,7 +35,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -52,23 +52,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 An electric-vehicle charging interface manages the connection and exchange of information or power between a vehicle and charging equipment. The named interface identifies which part of that job it performs.
 
-In a microgrid serving an industrial site, charging equipment can coordinate vehicle charging with the site's available power.
+Use Schneider Charge T2S simplified model to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use Schneider Charge T2S simplified model to place the original solid geometry in your 3D assembly. Use Schneider Charge T2S dimension drawing to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Schneider Electric EVH5A22N2S and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for EVH5A22N2S — Schneider Charge?
+
+2 inspected originals for Schneider Electric EVH5A22N2S — Schneider Charge: Schneider Charge T2S simplified model (STEP); Schneider Charge T2S dimension drawing (PDF).
+
+### Where did these Schneider Electric files come from?
+
+Schneider Electric supplied the original files through https://www.clipsal.com/products/electric-vehicle-chargers/schneider-charge/charging-station-1p-n-3p-n-1xt2s-74-11-22kw-16-32a-evh5a22n2s?itemno=EVH5A22N2S. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Schneider Electric official source](https://www.clipsal.com/products/electric-vehicle-chargers/schneider-charge/charging-station-1p-n-3p-n-1xt2s-74-11-22kw-16-32a-evh5a22n2s?itemno=EVH5A22N2S)
 
 ## Choosing a file
 
-Start with EVH5A22N2S. The files above belong to Schneider Electric's EVH5A22N2S — Schneider Charge resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, PDF. The individual filenames above distinguish the supplied variants.
+Use Schneider Charge T2S simplified model to place the original solid geometry in your 3D assembly. Use Schneider Charge T2S dimension drawing to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![Schneider Electric EVH5A22N2S — Schneider Charge: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/schneider-electric-article-evh5a22n2s/native-87f724e0b3ee437b59188ac6-step?asset=87f724e0b3ee437b59188ac6699628373f44d2f2022af5f844e0d8d98241c1ed&view=thumb&v=d5e2aa7db5671754)
+![Schneider Electric EVH5A22N2S — Schneider Charge: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/28/287367ae6b14e04e66c90b979f2e1b0a7c49018ce9ace0daffde3d8e9a46f37b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evh5a22n2s). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Schneider Charge T2S simplified model: public (public\_original); delivered format STEP, contained formats STEP.
 - Schneider Charge T2S dimension drawing: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

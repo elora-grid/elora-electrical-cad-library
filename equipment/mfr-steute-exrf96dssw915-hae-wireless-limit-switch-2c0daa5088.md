@@ -31,7 +31,7 @@ Use the manufacturer configuration named EXRF96DSSW915 HAE Wireless Limit Switch
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Steute-EXRF96DSSW915-HAE-Wireless-Limit-Switch-STEP-3D-CAD-Block.zip is the orig
 
 ## Preview
 
-![Steute EXRF96DSSW915 HAE Wireless Limit Switch: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-exrf96dssw915-hae-wireless-limit-switch-2c0daa5088/nhp-185998?asset=627f79dd3c9a12d44e2b9cb9e0764bcaf840ae6219f9da58b45deabac15b361d&view=thumb&v=38ea10f4f0faf820)
+![Steute EXRF96DSSW915 HAE Wireless Limit Switch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/89/89922789dd8a7df7ee6d47b988be9e7eaeba02417e4c0976bf8d3d2463602108.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-exrf96dssw915-hae-wireless-limit-switch-2c0daa5088). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-exrf96dssw915-hae-wireless-limit-switch-2c0daa5088)
 
 - Steute-EXRF96DSSW915-HAE-Wireless-Limit-Switch-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

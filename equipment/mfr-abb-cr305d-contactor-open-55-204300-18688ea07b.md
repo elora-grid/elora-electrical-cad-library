@@ -29,7 +29,7 @@ Use the manufacturer configuration named CR305D CONTACTOR OPEN (55-204300).
 - Available previews: 2 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: D
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -43,17 +43,17 @@ A contactor is an electrically operated switch. A small control signal operates 
 
 Use 1SQC912407D0201.dwg (revision D) to insert the supplied editable drawing into your layout.
 
-Use 1SQC912407D0201.dwg (revision D) to insert the supplied editable drawing into your layout. Use 1SQC912407D0201.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use 1SQC912407D0201.dwg (revision D) to insert the supplied editable drawing into your layout. Use 1SQC912407D0201.dxf (revision D) to insert the supplied editable drawing into your layout. Use 1SQC912407D0201.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
 - Match ABB CR305D CONTACTOR OPEN (55-204300) and the exact source filename shown above.
-- The source was checked on 2026-11-11; recorded file revisions: 1SQC912407D0201.dwg — D; 1SQC912407D0201.pdf — D. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 1SQC912407D0201.dwg — D; 1SQC912407D0201.dxf — D; 1SQC912407D0201.pdf — D. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for CR305D CONTACTOR OPEN (55-204300)?
 
-2 inspected originals for ABB CR305D CONTACTOR OPEN (55-204300): 1SQC912407D0201.dwg (DWG); 1SQC912407D0201.pdf (PDF).
+3 inspected originals for ABB CR305D CONTACTOR OPEN (55-204300): 1SQC912407D0201.dwg (DWG); 1SQC912407D0201.dxf (DXF); 1SQC912407D0201.pdf (PDF).
 
 ### Where did these ABB files come from?
 
@@ -63,11 +63,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 1SQC912407D0201.dwg (revision D) to insert the supplied editable drawing into your layout. Use 1SQC912407D0201.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
+Use 1SQC912407D0201.dwg (revision D) to insert the supplied editable drawing into your layout. Use 1SQC912407D0201.dxf (revision D) to insert the supplied editable drawing into your layout. Use 1SQC912407D0201.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![ABB CR305D CONTACTOR OPEN (55-204300): drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-cr305d-contactor-open-55-204300-18688ea07b/abb-651b69bf37948ec18ee6?asset=b8f1783e3a31c8de3db283aac83233e91bbb8d0083c6e78602f00111ddcd8bbd&view=thumb&v=2de42f7e60739c35)
+![ABB CR305D CONTACTOR OPEN (55-204300): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9d/9deb4293275453366aefcafdf07e42f374f3f5d77716f26b50b5faf69b4327a0.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-cr305d-contactor-open-55-204300-18688ea07b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SQC912407D0201.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 1SQC912407D0201.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - 1SQC912407D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

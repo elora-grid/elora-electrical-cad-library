@@ -28,29 +28,39 @@ Confirm exact catalogue number, dimensional units, accessories, clearances, volt
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A soft starter controls the electrical supply during motor starting to reduce the abrupt change associated with a direct start. It does not provide the same continuous speed control as a variable-speed drive.
 
-In a switchroom services system, a soft starter can bring a large ventilation fan up to speed more gradually.
+Use 2d\_ADXL0060600.dwg to insert the supplied editable drawing into your layout.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 2d\_ADXL0060600.dwg to insert the supplied editable drawing into your layout. Use 2d\_ADXL0060600.dxf to insert the supplied editable drawing into your layout. Use 3d\_ADXL0060600.stp to place the original solid geometry in your 3D assembly. Use 3d\_ADXL0060600.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 3d\_ADXL0060600.stp. Use 2D\_SOST\_015.dxf to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2D\_SOST\_015.dxf. This is a CAD-library source view. Hide application setup dimensions and unfilled attribute templates when placing it; the original file retains these helpers.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match LOVATO Electric ADXL0060600 and the exact source filename shown above.
+- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for ADXL0060600 60 A soft starter?
+
+5 inspected originals for LOVATO Electric ADXL0060600 60 A soft starter: 2d\_ADXL0060600.dwg (DWG); 2d\_ADXL0060600.dxf (DXF); 3d\_ADXL0060600.stp (STP); 3d\_ADXL0060600.stp (STEP); 2D\_SOST\_015.dxf (DXF).
+
+### Where did these LOVATO Electric files come from?
+
+LOVATO Electric supplied the original files through https://catalogue.lovatoelectric.com/ca\_en/Soft-starter-ADXL-type-with-integrated-by-pass-relay-Auxiliary-supply-100-240VAC-Rated-operational-voltage-208-600VAC-60A/ADXL0060600/snp. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [LOVATO Electric official source](https://catalogue.lovatoelectric.com/ca_en/Soft-starter-ADXL-type-with-integrated-by-pass-relay-Auxiliary-supply-100-240VAC-Rated-operational-voltage-208-600VAC-60A/ADXL0060600/snp)
 
 ## Choosing a file
 
-Start with ADXL0060600. The files above belong to LOVATO Electric's ADXL0060600 60 A soft starter resource; match any model or option suffix in the filename to your selected unit.
-Available here: DWG, DXF, STP, STEP. The individual filenames above distinguish the supplied variants.
+Use 2d\_ADXL0060600.dwg to insert the supplied editable drawing into your layout. Use 2d\_ADXL0060600.dxf to insert the supplied editable drawing into your layout. Use 3d\_ADXL0060600.stp to place the original solid geometry in your 3D assembly. Use 3d\_ADXL0060600.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 3d\_ADXL0060600.stp. Use 2D\_SOST\_015.dxf to insert the supplied editable drawing into your layout. The ZIP contains the unmodified 2D\_SOST\_015.dxf. This is a CAD-library source view. Hide application setup dimensions and unfilled attribute templates when placing it; the original file retains these helpers.
 
 ## Preview
 
-![LOVATO Electric ADXL0060600 60 A soft starter: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/europe-lovato-adxl0060600/europe-lovato-adxl0060600-1b7b2c5e291d?asset=aa776bbecf0ea7fd1556e639d64772280475b09da688f112a96afab1e64520f0&view=thumb&v=48e4e22643820c83)
+![LOVATO Electric ADXL0060600 60 A soft starter: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5d/5d12676595d7d07e96fcc96764b8200af238e0aa6c00955f99fb176ca520c401.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/europe-lovato-adxl0060600). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -72,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 - 3d\_ADXL0060600.stp: public (public\_original); delivered format STP, contained formats STEP.
 - 3d\_ADXL0060600.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2D\_SOST\_015.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

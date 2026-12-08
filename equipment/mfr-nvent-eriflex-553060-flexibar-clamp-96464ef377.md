@@ -31,7 +31,7 @@ Use the manufacturer configuration named 553060 Flexibar Clamp.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -45,7 +45,7 @@ A terminal provides an identified point for joining wires to equipment or to oth
 
 Use 553060-Flexibar-Clamp-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use 553060-Flexibar-Clamp-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use 553060-Flexibar-Clamp-STEP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 553060-Flexibar-Clamp-STEP-3D-CAD-Block.step.
+Use 553060-Flexibar-Clamp-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use 553060-Flexibar-Clamp-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use 553060-Flexibar-Clamp-STEP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 553060-Flexibar-Clamp-STEP-3D-CAD-Block.step.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -57,7 +57,7 @@ Use 553060-Flexibar-Clamp-DWG-2D-CAD-Block.dwg to insert the supplied editable d
 
 ### Which original files are supplied for 553060 Flexibar Clamp?
 
-2 inspected originals for nVent ERIFLEX 553060 Flexibar Clamp: 553060-Flexibar-Clamp-DWG-2D-CAD-Block.dwg (DWG); 553060-Flexibar-Clamp-STEP-3D-CAD-Block.step (STEP).
+3 inspected originals for nVent ERIFLEX 553060 Flexibar Clamp: 553060-Flexibar-Clamp-DWG-2D-CAD-Block.dwg (DWG); 553060-Flexibar-Clamp-DWG-2D-CAD-Block.dxf (DXF); 553060-Flexibar-Clamp-STEP-3D-CAD-Block.step (STEP).
 
 ### Where did these nVent ERIFLEX files come from?
 
@@ -67,11 +67,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use 553060-Flexibar-Clamp-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use 553060-Flexibar-Clamp-STEP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 553060-Flexibar-Clamp-STEP-3D-CAD-Block.step.
+Use 553060-Flexibar-Clamp-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use 553060-Flexibar-Clamp-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use 553060-Flexibar-Clamp-STEP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 553060-Flexibar-Clamp-STEP-3D-CAD-Block.step.
 
 ## Preview
 
-![nVent ERIFLEX 553060 Flexibar Clamp: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-eriflex-553060-flexibar-clamp-96464ef377/nhp-199197?asset=b2aa7762228fa2daaf957f8a12b5909758e5a5536295320a42cef790b66e3105&view=thumb&v=bfe17f34b66bb0cc)
+![nVent ERIFLEX 553060 Flexibar Clamp: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/aa/aa04a22a385a77a74bcd2e4d0d188b47eba8ab98881c58ce2aa259e701d86a58.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-eriflex-553060-flexibar-clamp-96464ef377). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 - 553060-Flexibar-Clamp-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 553060-Flexibar-Clamp-DWG-2D-CAD-Block.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - 553060-Flexibar-Clamp-STEP-3D-CAD-Block.step: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

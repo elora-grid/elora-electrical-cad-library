@@ -30,41 +30,44 @@ The supplied configuration is “STEP OVR T1-T2-T3 3N 100-255 P TS”. Keep thos
 - Available previews: 1 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK108467A4032 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A4032&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A4032&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the STEP OVR T1-T2-T3 3N 100-255 P TS reference
+## What the equipment does
 
-ABB STEP OVR T1-T2-T3 3N 100-255 P TS: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 9AKK108467A4032.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 9AKK108467A4032\_en\_B\_3D\_STEP\_OVR\_T1\_T2\_T3\_3N\_100\_255\_P\_TS.stp revision B for the supplied solid assembly in your 3D layout. Match the 3D STEP OVR T1-T2-T3 3N 100-255 P TS configuration named by ABB.
+Use 9AKK108467A4032\_en\_B\_3D\_STEP\_OVR\_T1\_T2\_T3\_3N\_100\_255\_P\_TS.stp (revision B) to place the original solid geometry in your 3D assembly.
 
-Use 9AKK108467A4032\_en\_B\_3D\_STEP\_OVR\_T1\_T2\_T3\_3N\_100\_255\_P\_TS.stp revision B for the supplied solid assembly in your 3D layout.
+Use 9AKK108467A4032\_en\_B\_3D\_STEP\_OVR\_T1\_T2\_T3\_3N\_100\_255\_P\_TS.stp (revision B) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “STEP OVR T1-T2-T3 3N 100-255 P TS”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the STEP OVR T1-T2-T3 3N 100-255 P TS reference for?
+- Match ABB STEP OVR T1-T2-T3 3N 100-255 P TS and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK108467A4032\_en\_B\_3D\_STEP\_OVR\_T1\_T2\_T3\_3N\_100\_255\_P\_TS.stp — B. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “STEP OVR T1-T2-T3 3N 100-255 P TS”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for STEP OVR T1-T2-T3 3N 100-255 P TS?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB STEP OVR T1-T2-T3 3N 100-255 P TS: 9AKK108467A4032\_en\_B\_3D\_STEP\_OVR\_T1\_T2\_T3\_3N\_100\_255\_P\_TS.stp (STEP).
 
-ABB reference 9AKK108467A4032. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A4032&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A4032&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A4032&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 9AKK108467A4032\_en\_B\_3D\_STEP\_OVR\_T1\_T2\_T3\_3N\_100\_255\_P\_TS.stp revision B for the supplied solid assembly in your 3D layout.
+Use 9AKK108467A4032\_en\_B\_3D\_STEP\_OVR\_T1\_T2\_T3\_3N\_100\_255\_P\_TS.stp (revision B) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB STEP OVR T1-T2-T3 3N 100-255 P TS: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-3d-step-ovr-t1-t2-t3-3n-100-255-p-ts-b98db3b2bf/d86fa46c96a5fefd96ee?asset=d86fa46c96a5fefd96eec278a837574d44e08fae434fce2566c627d61a046190&view=thumb&v=0505e2be349dada9)
+![ABB STEP OVR T1-T2-T3 3N 100-255 P TS: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4d/4d889ed191efcffdab9b2d1f948d1d2deb9da92a8818d743eaf7176295c07796.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-3d-step-ovr-t1-t2-t3-3n-100-255-p-ts-b98db3b2bf). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-3d-step-ovr-t1-t2-t3-3n-100-255-p-ts-b98db3b2bf)
 
 - 9AKK108467A4032\_en\_B\_3D\_STEP\_OVR\_T1\_T2\_T3\_3N\_100\_255\_P\_TS.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

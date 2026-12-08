@@ -29,7 +29,7 @@ Use the manufacturer configuration named SMISSLINE TP ZLSP921 socket end addtion
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use SMISSLINE TP\_ZLSP921\_2D.dxf (revision A) to insert the supplied editable d
 
 ## Preview
 
-![ABB SMISSLINE TP ZLSP921 socket end addtional socket 250A: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-smissline-tp-zlsp921-socket-end-addtional-socket-250a-3f9e0ca354/abb-f51e8ff2c8259a741adb?asset=b51260e4df7eaa677b334bf7bd7873bcfc79208bee2741cdcb39f0d9e8b00a96)
+![ABB SMISSLINE TP ZLSP921 socket end addtional socket 250A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bd/bd87753622f2647647ff3cc7200ae135d617badd6f12002efbea29ef057ecaca.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-smissline-tp-zlsp921-socket-end-addtional-socket-250a-3f9e0ca354). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-smissline-tp-zlsp921-socket-end-addtional-socket-250a-3f9e0ca354)
 
 - SMISSLINE TP\_ZLSP921\_2D.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

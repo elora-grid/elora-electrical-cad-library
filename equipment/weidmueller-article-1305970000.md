@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Communication equipment carries measurements, status and commands between devices. The devices must support the same connection and communication method.
 
-In a microgrid, communication links let the controller receive battery status and send operating requests to an inverter.
+1305970000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1305970000\_back.DWG, 1305970000\_bottom.DWG, 1305970000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to KLIPPON POK 404012 — Plastic housing / Plastic housing, Klippon POK (polyester empty enclosure), 400 x 405 x 120 mm, Glass fibre-reinforced polyester, untreated, polished, Silver grey before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1305970000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1305970000\_back.DWG, 1305970000\_bottom.DWG, 1305970000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to KLIPPON POK 404012 — Plastic housing / Plastic housing, Klippon POK (polyester empty enclosure), 400 x 405 x 120 mm, Glass fibre-reinforced polyester, untreated, polished, Silver grey before placing it. Use 1305970000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1305970000.stp. 1305970000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1305970000\_back.DXF, 1305970000\_bottom.DXF, 1305970000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to KLIPPON POK 404012 — Plastic housing / Plastic housing, Klippon POK (polyester empty enclosure), 400 x 405 x 120 mm, Glass fibre-reinforced polyester, untreated, polished, Silver grey before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1305970000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for KLIPPON POK 404012 — Plastic housing / Plastic housing, Klippon POK (polyester empty enclosure), 400 x 405 x 120 mm, Glass fibre-reinforced polyester, untreated, polished, Silver grey?
+
+3 inspected originals for Weidmüller KLIPPON POK 404012 — Plastic housing / Plastic housing, Klippon POK (polyester empty enclosure), 400 x 405 x 120 mm, Glass fibre-reinforced polyester, untreated, polished, Silver grey: 1305970000\_DWG.zip (ZIP); 1305970000.stp (STEP); 1305970000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/klippon-pok-404012/p/1305970000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/klippon-pok-404012/p/1305970000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1305970000. The files above belong to Weidmüller's KLIPPON POK 404012 — Plastic housing / Plastic housing, Klippon POK (polyester empty enclosure), 400 x 405 x 120 mm, Glass fibre-reinforced polyester, untreated, polished, Silver grey resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1305970000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1305970000\_back.DWG, 1305970000\_bottom.DWG, 1305970000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to KLIPPON POK 404012 — Plastic housing / Plastic housing, Klippon POK (polyester empty enclosure), 400 x 405 x 120 mm, Glass fibre-reinforced polyester, untreated, polished, Silver grey before placing it. Use 1305970000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1305970000.stp. 1305970000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1305970000\_back.DXF, 1305970000\_bottom.DXF, 1305970000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to KLIPPON POK 404012 — Plastic housing / Plastic housing, Klippon POK (polyester empty enclosure), 400 x 405 x 120 mm, Glass fibre-reinforced polyester, untreated, polished, Silver grey before placing it.
 
 ## Preview
 
-![Weidmüller KLIPPON POK 404012 — Plastic housing / Plastic housing, Klippon POK (polyester empty enclosure), 400 x 405 x 120 mm, Glass fibre-reinforced polyester, untreated, polished, Silver grey: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1305970000/native-8b5d44f8c12fb0f5ccd4f4bb-zip?asset=f77f212e33975fd591f682920cc0fc89bba5098e6b99b35372bfac74ca28b82a)
+![Weidmüller KLIPPON POK 404012 — Plastic housing / Plastic housing, Klippon POK (polyester empty enclosure), 400 x 405 x 120 mm, Glass fibre-reinforced polyester, untreated, polished, Silver grey: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b0/b0e805007827027a0cc2e65d8a33e0033a343d1ca02df0558eb579c2cd6b4b24.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1305970000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -78,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 - 1305970000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1305970000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1305970000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Use the manufacturer configuration named 4P IEC standard busbar support - size 1
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use MCADPE0009236\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric 4P IEC standard busbar support - size 12 / 15 /20 /25 / 30 x 5/10 mm²: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-4p-iec-standard-busbar-support-size-12-15-20-25-30-x-5-10-mm-c1f5cf04c6/se-72cbae5d75a1283042f9?asset=31917d0ee2bdf2e61539b1d77f6df9d7693da75bd254a4d28b2088c2fd4cf15b&view=thumb&v=a2647d731c8ff35f)
+![Schneider Electric 4P IEC standard busbar support - size 12 / 15 /20 /25 / 30 x 5/10 mm²: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bc/bc21fc250a793458707ad8793201a953597e83dfcbaa772a886ff6d051338d60.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-4p-iec-standard-busbar-support-size-12-15-20-25-30-x-5-10-mm-c1f5cf04c6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0009236\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0009236\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

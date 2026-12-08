@@ -31,7 +31,7 @@ Use the manufacturer configuration named iEM3310\_Energy Meter\_3D CAD\_Zip File
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADDE0000098\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric iEM3310\_Energy Meter\_3D CAD\_Zip File: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-iem3310-energy-meter-3d-cad-zip-file-15a6c2c71a/se-4f452b7a9792c04ff11b?asset=b01f934420c53ff08e165ade3a73d0da21d861eecc87e4bd19cd68ab133c4fd0&view=thumb&v=b3b0ac8cb8d593c8)
+![Schneider Electric iEM3310\_Energy Meter\_3D CAD\_Zip File: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a8/a870a45be217d5649d27faf2b80e3d5b8fcd5e9e5091a1031f75772af2d88d95.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-iem3310-energy-meter-3d-cad-zip-file-15a6c2c71a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADDE0000098\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADDE0000098\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

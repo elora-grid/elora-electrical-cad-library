@@ -30,7 +30,7 @@ Use the manufacturer configuration named Mechanical Interlocked Contactors, A210
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use 53540923-10.DXF.dxf to insert the supplied editable drawing into your layout
 
 ## Preview
 
-![ABB Mechanical Interlocked Contactors, A210, A260, A300 - AF400, AF460: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-mechanical-interlocked-contactors-a210-a260-a300-af400-af460-07eb2cdafa/abb-40193ff0edb6429b2fe5?asset=86e11cf1af3dd9d6d7a3fa758b1cc899f72b3f628fbdb686cd65b90d6e7e9140)
+![ABB Mechanical Interlocked Contactors, A210, A260, A300 - AF400, AF460: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cc/cc8540c5e03289e43b862d4c1a10f6e76c70c153a5565588fd765bc884a54a1a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-mechanical-interlocked-contactors-a210-a260-a300-af400-af460-07eb2cdafa). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 53540923-10.DXF.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - 53540923-10.PDF.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

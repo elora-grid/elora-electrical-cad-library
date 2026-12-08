@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use Sprecher-Schuh-D7X10-Contact-Block-STP-3D-CAD-Block.stp to place the origina
 
 ## Preview
 
-![Sprecher + Schuh D7X10 Contact Block: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-sprecher-schuh-d7x10-contact-block-8e9c17f916/native-9fe6bb486135bc7ee6713873-step?asset=9fe6bb486135bc7ee67138731616665125b87d1983af0c53c0e4d67018dcb5db&view=thumb&v=3b99a83999a093d5)
+![Sprecher + Schuh D7X10 Contact Block: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/54/546feb9ff8efcf670d96fbbb38a8c7a1fb9811745a5b0c725fa42eab825ed163.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-sprecher-schuh-d7x10-contact-block-8e9c17f916). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +80,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-sprecher-schuh-d7x10-contact-block-8e9c17f916)
 
 - Sprecher-Schuh-D7X10-Contact-Block-STP-3D-CAD-Block.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ OS400B22URN1, OS400B22URN1P, dxf-file
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -69,7 +69,7 @@ Use 1SCC311948F0001.dxf to insert the supplied editable drawing into your layout
 
 ## Preview
 
-![ABB OS400B22URN1: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os400b22urn1-43d6936d4d/abb-54e532ca65c52e4f1263?asset=246fa3e111c4a41d50a01f557010997b1f758bdaf014a205b0e85a024b814e20&view=thumb&v=3dbb7cce774f0868)
+![ABB OS400B22URN1: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c5/c5b8156b1136ab4b8724c59494cecd3a894aab08e16df86a930e99e5cc77d3aa.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os400b22urn1-43d6936d4d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-os400b22urn1-43d6936d4d)
 
 - 1SCC311948F0001.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

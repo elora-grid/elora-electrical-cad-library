@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A conductor mark tells the reader something about the physical or electrical connection, such as a paired cable arrangement or an overhead route.
 
-On a substation communication drawing, a twisted-pair mark identifies a pair of conductors that must be treated as the specified cable pair.
+Use 1567480000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1567480000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 1567480000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1567480000.stp. 1567480000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1567480000\_back.DXF, 1567480000\_bottom.DXF, 1567480000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to FKSC M4X6 D8/SW2 — Terminal (not overhead line, accessories) / Mounting screw (Terminal) Depth: 7 mm before placing it. 1567480000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1567480000\_back.DWG, 1567480000\_bottom.DWG, 1567480000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to FKSC M4X6 D8/SW2 — Terminal (not overhead line, accessories) / Mounting screw (Terminal) Depth: 7 mm before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1567480000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for FKSC M4X6 D8/SW2 — Terminal (not overhead line, accessories) / Mounting screw (Terminal) Depth: 7 mm?
+
+3 inspected originals for Weidmüller FKSC M4X6 D8/SW2 — Terminal (not overhead line, accessories) / Mounting screw (Terminal) Depth: 7 mm: 1567480000.stp (STEP); 1567480000\_DXF.zip (ZIP); 1567480000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/fksc-m4x6-d8sw2/p/1567480000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/fksc-m4x6-d8sw2/p/1567480000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1567480000. The files above belong to Weidmüller's FKSC M4X6 D8/SW2 — Terminal (not overhead line, accessories) / Mounting screw (Terminal) Depth: 7 mm resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 1567480000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1567480000.stp. 1567480000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1567480000\_back.DXF, 1567480000\_bottom.DXF, 1567480000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to FKSC M4X6 D8/SW2 — Terminal (not overhead line, accessories) / Mounting screw (Terminal) Depth: 7 mm before placing it. 1567480000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1567480000\_back.DWG, 1567480000\_bottom.DWG, 1567480000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to FKSC M4X6 D8/SW2 — Terminal (not overhead line, accessories) / Mounting screw (Terminal) Depth: 7 mm before placing it.
 
 ## Preview
 
-![Weidmüller FKSC M4X6 D8/SW2 — Terminal (not overhead line, accessories) / Mounting screw (Terminal) Depth: 7 mm: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1567480000/native-941d8668300be41e22f171b8-zip?asset=2585729b0483667c433b7ad0d3eb422baa8645e475c58de38f89e7135e205ea4)
+![Weidmüller FKSC M4X6 D8/SW2 — Terminal (not overhead line, accessories) / Mounting screw (Terminal) Depth: 7 mm: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5a/5af400265041573c8c964770f98254aeada211ee92a5c812d6440fecc941f4bb.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1567480000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1567480000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1567480000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1567480000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

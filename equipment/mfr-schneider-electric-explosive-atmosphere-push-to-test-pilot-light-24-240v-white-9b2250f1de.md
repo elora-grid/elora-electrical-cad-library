@@ -31,7 +31,7 @@ Use the manufacturer configuration named Explosive atmosphere - Push-to-test pil
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0002133\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Explosive atmosphere - Push-to-test pilot light 24 240V White: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-explosive-atmosphere-push-to-test-pilot-light-24-240v-white-9b2250f1de/se-39dca5cbe3fe6449e82f?asset=f67fd2cfac16eed236d181fcfe6be92f3af89d26e56f4ba9ee42a8113d4d6bf3&view=thumb&v=701e6be9747e31b9)
+![Schneider Electric Explosive atmosphere - Push-to-test pilot light 24 240V White: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/60/60dd3c8c3321d821023a1b4473dbd443d34ee556b98b47ed89a2d7d2a9cdf462.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-explosive-atmosphere-push-to-test-pilot-light-24-240v-white-9b2250f1de). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002133\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0002133\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

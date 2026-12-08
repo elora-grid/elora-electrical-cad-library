@@ -29,40 +29,39 @@ Original PDF drawing for M2BAX 225-250 IE2 200-250 IE3 terminal box drawing; ABB
 - Available previews: 2 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-When coordinating M2BAX 225-250 IE2 200-250 IE3 terminal box drawing in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 9AKK108466A8928.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 9AKK108466A8928.pdf for M2BAX 225-250 IE2 200-250 IE3 terminal box drawing. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 9AKK108466A8928 revision A when checking a replacement.
+Use 9AKK108466A8928.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “M2BAX 225-250 IE2 200-250 IE3 terminal box drawing”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 9AKK108466A8928, revision A, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in 9AKK108466A8928.pdf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB M2BAX 225-250 IE2 200-250 IE3 terminal box drawing and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 9AKK108466A8928.pdf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies M2BAX 225-250 IE2 200-250 IE3 terminal box drawing?
+### Which original files are supplied for M2BAX 225-250 IE2 200-250 IE3 terminal box drawing?
 
-The acquired file is 9AKK108466A8928.pdf, document 9AKK108466A8928, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB M2BAX 225-250 IE2 200-250 IE3 terminal box drawing: 9AKK108466A8928.pdf (PDF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for M2BAX 225-250 IE2 200-250 IE3 terminal box drawing and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A8928&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108466A8928&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK108466A8928.pdf for M2BAX 225-250 IE2 200-250 IE3 terminal box drawing. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 9AKK108466A8928 revision A when checking a replacement.
+Use 9AKK108466A8928.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB M2BAX 225-250 IE2 200-250 IE3 terminal box drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-m2bax-225-250-ie2-200-250-ie3-terminal-box-drawing-d7ef7e71/original?asset=0f54d018c0d3818f08a24449f59701fe1732b5fca83d127c4ef9061fb81bfe96)
+![ABB M2BAX 225-250 IE2 200-250 IE3 terminal box drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0f/0f73cd606fc6dda1e13350787fd7840d39dd010d7298db059067ded4998396cb.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-m2bax-225-250-ie2-200-250-ie3-terminal-box-drawing-d7ef7e71). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -79,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-m2bax-225-250-ie2-200-250-ie3-terminal-box-drawing-d7ef7e71)
 
 - 9AKK108466A8928.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

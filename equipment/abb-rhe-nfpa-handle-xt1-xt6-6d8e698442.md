@@ -31,7 +31,7 @@ The supplied configuration is “RHE NFPA handle XT1...XT6”. Keep those frame,
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “RHE NFPA handle XT1...XT6”. Keep those frame,
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDR002030A1801&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDR002030A1801.stp: 148.2 × 58 × 55.7 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDR002030A1801&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the RHE NFPA handle XT1...XT6 reference
+## What the equipment does
 
-ABB RHE NFPA handle XT1...XT6: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDR002030A1801.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDR002030A1801.stp revision A for the supplied solid assembly in your 3D layout. Match the RHE NFPA handle XT1...XT6 configuration named by ABB.
+Use 1SDR002030A1801.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDR002030A1801.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDR002030A1801.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “RHE NFPA handle XT1...XT6”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDR002030A1801.stp has approximate model bounds of 148.2 × 58 × 55.7 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the RHE NFPA handle XT1...XT6 reference for?
+- Match ABB RHE NFPA handle XT1...XT6 and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDR002030A1801.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “RHE NFPA handle XT1...XT6”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for RHE NFPA handle XT1...XT6?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB RHE NFPA handle XT1...XT6: 1SDR002030A1801.stp (STEP).
 
-ABB reference 1SDR002030A1801. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDR002030A1801&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDR002030A1801&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDR002030A1801&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDR002030A1801.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDR002030A1801.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB RHE NFPA handle XT1...XT6: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-rhe-nfpa-handle-xt1-xt6-6d8e698442/d7a4649e9d5c1bf299d3?asset=d7a4649e9d5c1bf299d37315fa22bc23e591d4d9bc872f795403bab2c9e78e96&view=thumb&v=a382b424f48433bb)
+![ABB RHE NFPA handle XT1...XT6: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e4/e40a8366f547fada08c7df132303e54eb1c708b927838787f13b0bd0782b5fee.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-rhe-nfpa-handle-xt1-xt6-6d8e698442). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-rhe-nfpa-handle-xt1-xt6-6d8e698442)
 
 - 1SDR002030A1801.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

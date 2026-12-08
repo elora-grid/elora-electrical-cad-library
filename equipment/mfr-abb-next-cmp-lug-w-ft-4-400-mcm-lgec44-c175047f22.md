@@ -32,7 +32,7 @@ CAD model
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB NEXT CMP LUG W FT 4 - 400 mcm - LGEC44: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-next-cmp-lug-w-ft-4-400-mcm-lgec44-c175047f22/abb-d5646d52294da155be74?asset=64e98086ca0195913c8ba463c7bf79b3e3b83b7edaa37c1603ea29b39e26234b&view=thumb&v=9dfdb8b0e42199b0)
+![ABB NEXT CMP LUG W FT 4 - 400 mcm - LGEC44: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/93/93afaa4786a092f42665231fbfd5b8c49741ceb9c610ace8a14f678311e8f493.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-cmp-lug-w-ft-4-400-mcm-lgec44-c175047f22). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-next-cmp-lug-w-ft-4-400-mcm-lgec44-c175047f22)
 
 - 1SQC900508D0201.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

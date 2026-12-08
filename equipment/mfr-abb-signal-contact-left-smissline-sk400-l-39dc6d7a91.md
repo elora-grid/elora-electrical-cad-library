@@ -31,7 +31,7 @@ Use the manufacturer configuration named signal contact left SMISSLINE SK400 L.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use SMISSLINE SIGNAL CONTACT LEFT SK400L.step to place the original solid geomet
 
 ## Preview
 
-![ABB signal contact left SMISSLINE SK400 L: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-signal-contact-left-smissline-sk400-l-39dc6d7a91/abb-3ee8c06a30e03e862e0a?asset=280cb27294e0c2848787ea4c0c5412b151e0bd57b8b6dc8cc0e969ba3f88ab34&view=thumb&v=df0ea6bb639ebb03)
+![ABB signal contact left SMISSLINE SK400 L: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/96/96068d4f2addece271a794a4c2781aadf6936d55e3c327c09ae6b2866fad18a1.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-signal-contact-left-smissline-sk400-l-39dc6d7a91). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-signal-contact-left-smissline-sk400-l-39dc6d7a91)
 
 - SMISSLINE SIGNAL CONTACT LEFT SK400L.step: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

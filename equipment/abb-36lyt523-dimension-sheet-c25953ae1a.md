@@ -32,7 +32,7 @@ The supplied configuration is “36LYT523: Dimension Sheet”. Keep those frame,
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,36 +46,37 @@ The supplied configuration is “36LYT523: Dimension Sheet”. Keep those frame,
 - Manufacturer reference: 36LYT523\_18.08; 36LYT523 ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT523_18.08&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT523_18.08&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=A))
 
-## Using the 36LYT523 motor dimension drawing reference
+## What the equipment does
 
-ABB 36LYT523 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 36LYT523.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 36LYT523.pdf revision A to read the original manufacturer sheet and its annotations.
+Use 36LYT523.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 36LYT523.pdf revision A to read the original manufacturer sheet and its annotations. 36LYT523\_18.08.sat is the manufacturer’s ACIS SAT solid file for “36LYT523\_18.08”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. Use 36LYT523\_18.08.step revision A for the supplied solid assembly in your 3D layout. Match the 36LYT523\_18.08.sat: 3D ACIS configuration named by ABB. 36LYT523\_18.08.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. Use 36LYT523\_18.08.step revision A for the supplied solid assembly in your 3D layout. Match the 36LYT523\_18.08.sldprt: 3D SOLIDWORKS 2016 configuration named by ABB. Use 36LYT523\_18.08.step revision A for the supplied solid assembly in your 3D layout. Match the 36LYT523\_18.08.STEP: 3D STEP configuration named by ABB.
+Use 36LYT523.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. Use 36LYT523\_18.08.sat (revision A) to open the manufacturer package and select its exact named drawing. Use 36LYT523\_18.08.step (revision A) to place the original solid geometry in your 3D assembly. Use 36LYT523\_18.08.sldprt (revision A) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “36LYT523: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “36LYT523\_18.08”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 4 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 36LYT523 motor dimension drawing reference for?
+- Match ABB 36LYT523 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 36LYT523.pdf — A; 36LYT523\_18.08.sat — A; 36LYT523\_18.08.step — A; 36LYT523\_18.08.sldprt — A. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “36LYT523: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 36LYT523 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for ABB 36LYT523 motor dimension drawing: 36LYT523.pdf (PDF); 36LYT523\_18.08.sat (SAT); 36LYT523\_18.08.step (STEP); 36LYT523\_18.08.sldprt (SLDPRT).
 
-ABB reference 36LYT523. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT523&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=36LYT523&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=36LYT523&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 36LYT523.pdf revision A to read the original manufacturer sheet and its annotations. 36LYT523\_18.08.sat is the manufacturer’s ACIS SAT solid file for “36LYT523\_18.08”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. Use 36LYT523\_18.08.step revision A for the supplied solid assembly in your 3D layout. Match the 36LYT523\_18.08.sat: 3D ACIS configuration named by ABB. 36LYT523\_18.08.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. Use 36LYT523\_18.08.step revision A for the supplied solid assembly in your 3D layout. Match the 36LYT523\_18.08.sldprt: 3D SOLIDWORKS 2016 configuration named by ABB. Use 36LYT523\_18.08.step revision A for the supplied solid assembly in your 3D layout. Match the 36LYT523\_18.08.STEP: 3D STEP configuration named by ABB.
+Use 36LYT523.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. Use 36LYT523\_18.08.sat (revision A) to open the manufacturer package and select its exact named drawing. Use 36LYT523\_18.08.step (revision A) to place the original solid geometry in your 3D assembly. Use 36LYT523\_18.08.sldprt (revision A) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 36LYT523 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-36lyt523-dimension-sheet-c25953ae1a/bb6d5af6d450201f9bc2?asset=e3d864d3ce70675b64f7984ae02682398d14b38267b181d28947854ca093f375)
+![ABB 36LYT523 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2f/2f973b51ae43074190d5434096b2f4b5121bea3888bc436a5c303dfa64ea49e9.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-36lyt523-dimension-sheet-c25953ae1a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +96,7 @@ Related GA references provide equipment context; a related category does not est
 - 36LYT523\_18.08.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 36LYT523\_18.08.step: public (public\_original); delivered format STEP, contained formats STEP.
 - 36LYT523\_18.08.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

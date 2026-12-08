@@ -32,7 +32,7 @@ The supplied configuration is “Type QB Frame 15 Outline Drawing”. Keep those
 - Available previews: 1 drawing previews
 - Recorded revisions: N
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -41,36 +41,37 @@ The supplied configuration is “Type QB Frame 15 Outline Drawing”. Keep those
 - Drawing units (303B920AAP015.pdf, page 1): inches ([source](https://search.abb.com/library/Download.aspx?DocumentID=303B920AAP015&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=N))
 - Drawing views (303B920AAP015.pdf, page 1): bottom view, front view, isometric view, side view ([source](https://search.abb.com/library/Download.aspx?DocumentID=303B920AAP015&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=N))
 
-## Using the Type QB Frame 15 Outline Drawing reference
+## What the equipment does
 
-ABB Type QB Frame 15 Outline Drawing: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 303B920AAP015.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 303B920AAP015.pdf revision N to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 303B920AAP015.pdf (revision N) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 303B920AAP015.pdf revision N to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 303B920AAP015.pdf (revision N) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “Type QB Frame 15 Outline Drawing”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 303B920AAP015.pdf, page 1, includes bottom view, front view, isometric view, side view. Select the view matching your GA orientation.
-- The unit note on 303B920AAP015.pdf, page 1, states inches. Use that unit setting when inserting or scaling the source.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Type QB Frame 15 Outline Drawing reference for?
+- Match ABB Type QB Frame 15 Outline Drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 303B920AAP015.pdf — N. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “Type QB Frame 15 Outline Drawing”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Type QB Frame 15 Outline Drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Type QB Frame 15 Outline Drawing: 303B920AAP015.pdf (PDF).
 
-ABB reference 303B920AAP015. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=303B920AAP015&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=N)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=303B920AAP015&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=N. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=303B920AAP015&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=N)
 
 ## Choosing a file
 
-Use 303B920AAP015.pdf revision N to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 303B920AAP015.pdf (revision N) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Type QB Frame 15 Outline Drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-type-qb-frame-15-outline-drawing-214e6dd09f/7dc621109d717e3d2f7c?asset=c5aa9dbfd1982998ae4cbea80281aa978ddb165e97806e05e730907b05a6eec1)
+![ABB Type QB Frame 15 Outline Drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/14/1479b6ae3ccd364659fdece1fb3f4a829afb0b0c9b86009b6ffb8685d4a07c56.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-type-qb-frame-15-outline-drawing-214e6dd09f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-type-qb-frame-15-outline-drawing-214e6dd09f)
 
 - 303B920AAP015.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ IEC contactor 40-65A 25HP 480V 24VAC EN
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 01
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use DPE40B7\_3D-simplified.stp (revision 01) to place the original solid geometr
 
 ## Preview
 
-![Schneider Electric IEC contactor 40-65A 25HP 480V 24VAC: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-iec-contactor-40-65a-25hp-480v-24vac-15ac98c133/se-22a7b6d927b8ec78b9de?asset=b9b9a0adb1e89aba4198d2b2861127399d225515d824bb5a8f454830d5f0b633&view=thumb&v=84432afc31d6b358)
+![Schneider Electric IEC contactor 40-65A 25HP 480V 24VAC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5e/5ea17d050bc55e72a5926c55de4e75d354c45e3a14b85490ef54170dffa46c26.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-iec-contactor-40-65a-25hp-480v-24vac-15ac98c133). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-iec-contactor-40-65a-25hp-480v-24vac-15ac98c133)
 
 - DPE40B7\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Use the manufacturer configuration named RFISM30NBST2M Wireless Proximity Sensor
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Steute-RFISM30NBST2M-Wireless-Proximity-Sensor-Inductive-STEP-3D-CAD-Block.zip i
 
 ## Preview
 
-![Steute RFISM30NBST2M Wireless Proximity Sensor Inductive: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-rfism30nbst2m-wireless-proximity-sensor-inductive-0e6796c453/nhp-186067?asset=f8f320c2349491196fe7cc72725486c1ce9a163d79855fb3c7950161e688dc22&view=thumb&v=2fbf5b5a024d2f61)
+![Steute RFISM30NBST2M Wireless Proximity Sensor Inductive: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2d/2ddb849c0bdd498d83edbd7536bd39db76afd4d2db240983d13421e5b0c58709.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-rfism30nbst2m-wireless-proximity-sensor-inductive-0e6796c453). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-rfism30nbst2m-wireless-proximity-sensor-inductive-0e6796c453)
 
 - Steute-RFISM30NBST2M-Wireless-Proximity-Sensor-Inductive-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

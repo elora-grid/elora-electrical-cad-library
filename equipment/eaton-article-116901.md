@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A busbar is a common electrical connection that distributes power to several circuits. Its supports and enclosure keep the conductors in their intended positions.
 
-Inside a switchgear lineup, the incoming breaker can feed busbars that supply the outgoing feeder breakers.
+Use bba2\_80\_2ts\_s.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified bba2\_80\_2ts\_s.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use bba2\_80\_2ts\_s.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified bba2\_80\_2ts\_s.stp. Use eaton-busbar-adapters-mcad-drawings-bba2-80-2ts-s.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-busbar-adapters-mcad-drawings-bba2-80-2ts-s.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 116901 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for BBA2-80/2TS-S — Busbar adapter, 72 mm, 80 A, DIN rail: 2?
+
+2 inspected originals for Eaton BBA2-80/2TS-S — Busbar adapter, 72 mm, 80 A, DIN rail: 2: bba2\_80\_2ts\_s.stp (STEP); eaton-busbar-adapters-mcad-drawings-bba2-80-2ts-s.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/8c287450-9c17-4c65-b26e-40584602b711/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/8c287450-9c17-4c65-b26e-40584602b711/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 116901. The files above belong to Eaton's BBA2-80/2TS-S — Busbar adapter, 72 mm, 80 A, DIN rail: 2 resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use bba2\_80\_2ts\_s.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified bba2\_80\_2ts\_s.stp. Use eaton-busbar-adapters-mcad-drawings-bba2-80-2ts-s.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-busbar-adapters-mcad-drawings-bba2-80-2ts-s.dwg.
 
 ## Preview
 
-![Eaton BBA2-80/2TS-S — Busbar adapter, 72 mm, 80 A, DIN rail: 2: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-116901/native-20c93529fcbc584f66f0a11d-dwg?asset=20c93529fcbc584f66f0a11d97804065cd3aa2ca601fea0da089ed89357c6fc9)
+![Eaton BBA2-80/2TS-S — Busbar adapter, 72 mm, 80 A, DIN rail: 2: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0c/0c812395d61afeb04458eb1d754714c3711125aabc0ec65faf7a02dba37f3fbf.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-116901). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - bba2\_80\_2ts\_s.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-busbar-adapters-mcad-drawings-bba2-80-2ts-s.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

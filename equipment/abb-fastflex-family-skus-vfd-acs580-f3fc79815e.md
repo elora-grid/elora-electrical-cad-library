@@ -48,7 +48,7 @@ Confirm the exact regional configuration against the selected manufacturer drawi
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,30 +73,33 @@ Confirm the exact regional configuration against the selected manufacturer drawi
 - Drawing views (9AKK108471A6935.pdf, page 45): front view, rear view ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A6935&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Drawing views (9AKK108471A6935.pdf, page 46): front view ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A6935&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the FastFlex Family SKUs-VFD ACS580 reference
+## What the equipment does
 
-ABB FastFlex Family SKUs-VFD ACS580: drive or power-quality reference for drive and power-quality equipment arrangement. Manufacturer reference 9AKK108471A6935.
+A variable-speed drive changes the electrical supply to a motor so its speed can be controlled.
 
-Use 9AKK108471A6935.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 11, 14, 16 for the dimension or mounting references identified in the document.
+Use 9AKK108471A6935.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 9AKK108471A6935.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 11, 14, 16 for the dimension or mounting references identified in the document.
+Use 9AKK108471A6935.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-- 9AKK108471A6935.pdf, page 3, includes front view, rear view. Select the view matching your GA orientation.
-- Check the named frame and cooling arrangement. The equipment envelope does not include project-specific ventilation space or the dimensions of a surrounding drive panel.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the FastFlex Family SKUs-VFD ACS580 reference for?
+- Match ABB FastFlex Family SKUs-VFD ACS580 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK108471A6935.pdf — A. Use Documentation & sources to check for a newer issue.
 
-Use this drive or power-quality reference for drive and power-quality equipment arrangement. 9AKK108471A6935.pdf, page 3, includes front view, rear view. Select the view matching your GA orientation.
+### Which original files are supplied for FastFlex Family SKUs-VFD ACS580?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB FastFlex Family SKUs-VFD ACS580: 9AKK108471A6935.pdf (PDF).
 
-ABB reference 9AKK108471A6935. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A6935&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A6935&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A6935&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK108471A6935.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 11, 14, 16 for the dimension or mounting references identified in the document.
+Use 9AKK108471A6935.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -111,7 +114,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-fastflex-family-skus-vfd-acs580-f3fc79815e)
 
 - 9AKK108471A6935.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

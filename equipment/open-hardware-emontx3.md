@@ -26,29 +26,39 @@ Native project CAD can depend on symbols and footprints in the official reposito
 - Available previews: 8 drawing previews
 - Recorded revisions: 411de9618790
 - Source checked: 2026-10-14
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An energy meter adds up electrical energy over time, rather than showing only the power being used at one moment. The units identify the type of energy recorded.
 
-In a microgrid, a feeder energy meter can record how much energy a process used during a shift.
+Use fascia.brd (revision 411de9618790) to open the manufacturer package and select its exact named drawing.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use fascia.brd (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.2.brd (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.2.sch (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.brd (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.sch (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.1.brd (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.1.sch (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.2.brd (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.2.sch (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.3.brd (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.3.sch (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.4.brd (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.4.sch (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.5.brd (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.5.sch (revision 411de9618790) to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match OpenEnergyMonitor emonTx3 energy-monitor hardware revisions and the exact source filename shown above.
+- The source was checked on 2026-10-14; recorded file revisions: fascia.brd — 411de9618790; emonTx V3.2.brd — 411de9618790; emonTx V3.2.sch — 411de9618790; emonTx V3.4.brd — 411de9618790; emonTx V3.4.sch — 411de9618790; emonTx V3.4.1.brd — 411de9618790; emonTx V3.4.1.sch — 411de9618790; emonTx V3.4.2.brd — 411de9618790; emonTx V3.4.2.sch — 411de9618790; emonTx V3.4.3.brd — 411de9618790; emonTx V3.4.3.sch — 411de9618790; emonTx V3.4.4.brd — 411de9618790; emonTx V3.4.4.sch — 411de9618790; emonTx V3.4.5.brd — 411de9618790; emonTx V3.4.5.sch — 411de9618790. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for emonTx3 energy-monitor hardware revisions?
+
+15 inspected originals for OpenEnergyMonitor emonTx3 energy-monitor hardware revisions: fascia.brd (BRD); emonTx V3.2.brd (BRD); emonTx V3.2.sch (SCH); emonTx V3.4.brd (BRD); emonTx V3.4.sch (SCH); emonTx V3.4.1.brd (BRD); emonTx V3.4.1.sch (SCH); emonTx V3.4.2.brd (BRD); emonTx V3.4.2.sch (SCH); emonTx V3.4.3.brd (BRD); emonTx V3.4.3.sch (SCH); emonTx V3.4.4.brd (BRD); emonTx V3.4.4.sch (SCH); emonTx V3.4.5.brd (BRD); emonTx V3.4.5.sch (SCH).
+
+### Where did these OpenEnergyMonitor files come from?
+
+OpenEnergyMonitor supplied the original files through https://github.com/openenergymonitor/emontx3. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [OpenEnergyMonitor official source](https://github.com/openenergymonitor/emontx3)
 
 ## Choosing a file
 
-This is OpenEnergyMonitor's emonTx3 energy-monitor hardware revisions collection. Select the model or accessory named in each file, rather than choosing solely by format.
-Available here: BRD, SCH. The individual filenames above distinguish the supplied variants.
+Use fascia.brd (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.2.brd (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.2.sch (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.brd (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.sch (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.1.brd (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.1.sch (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.2.brd (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.2.sch (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.3.brd (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.3.sch (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.4.brd (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.4.sch (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.5.brd (revision 411de9618790) to open the manufacturer package and select its exact named drawing. Use emonTx V3.4.5.sch (revision 411de9618790) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![OpenEnergyMonitor emonTx3 energy-monitor hardware revisions: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/open-hardware-emontx3/open-hardware-emontx3-40e077174c9d?asset=bb9ac2cccb2e49cd44e78d41eaff2fb0125453f331824998c5351150dbdf797b)
+![OpenEnergyMonitor emonTx3 energy-monitor hardware revisions: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/95/9519a6fdc0ef1041189a5cc10ac37866dcfd78a79f560db36f8b66d817df190f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/open-hardware-emontx3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 - emonTx V3.4.4.sch: public (public\_original); delivered format ZIP, contained formats SCH.
 - emonTx V3.4.5.brd: public (public\_original); delivered format ZIP, contained formats BRD.
 - emonTx V3.4.5.sch: public (public\_original); delivered format ZIP, contained formats SCH.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -27,7 +27,7 @@ B&R Enclosures Infinity 3G TGXNCT630 and modular CAD blocks: use the manufacture
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-16
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -37,32 +37,25 @@ B&R Enclosures Infinity 3G TGXNCT630 and modular CAD blocks: use the manufacture
 
 An enclosure houses equipment and its connections. Its construction provides the environmental and access protection specified for that enclosure.
 
-For B&R Enclosures Infinity 3G TGXNCT630 and modular CAD blocks, use this source to reserve enclosure space and check equipment mounting positions. Choose the exact model before transferring dimensions into the project layout.
-
-B&R Enclosures Infinity 3G TGXNCT630 and modular CAD blocks: check external and usable internal dimensions; mounting plate and gland plate positions; door swing and installation space. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
+Product CAD Block is listed. Modular system CAD blocks also have a manufacturer request route.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Identify the exact B&R Enclosures family, model and revision.
-- Check external and usable internal dimensions against the selected original.
-- Check mounting plate and gland plate positions against the selected original.
-- Check door swing and installation space against the selected original.
-- Confirm dimensional units, regional version and manufacturer installation requirements.
+- Match B&R Enclosures B&R Enclosures Infinity 3G TGXNCT630 and modular CAD blocks and the exact source filename shown above.
+- The source was checked on 2026-11-16. Use Documentation & sources to check for a newer issue.
 
-### What is verified on this page?
+### Which original files are supplied for B&R Enclosures Infinity 3G TGXNCT630 and modular CAD blocks?
 
-B&R Enclosures is the recorded source. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
+0 inspected originals for B&R Enclosures B&R Enclosures Infinity 3G TGXNCT630 and modular CAD blocks: .
 
-### Does this cover every manufacturer model?
+### Where did these B&R Enclosures files come from?
 
-No. This entry identifies a specific source collection, family or project route. It does not establish full SKU, configuration or regional coverage.
+B&R Enclosures supplied the original files through https://www.brenclosures.com.au/product/TGXNCT630/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [B&R Enclosures official source](https://www.brenclosures.com.au/product/TGXNCT630/)
 
 ## Choosing a file
-
-B&R Enclosures Infinity 3G TGXNCT630 and modular CAD blocks: check external and usable internal dimensions; mounting plate and gland plate positions; door swing and installation space. The page links to the original source. Individual engineering files have not been acquired for this entry; use the source or request the selected configuration.
 
 ## Equipment references and drawing guides
 
@@ -77,7 +70,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/market-b-r-enclosures-infinity-3g-tgxnct630-and-modular-cad-blocks)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

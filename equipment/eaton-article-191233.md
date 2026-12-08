@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,7 +44,7 @@ A circuit breaker opens and closes a power circuit and can interrupt it when its
 
 Use eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp.
 
-Use eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp. Use eaton-molded-case-switches-mcad-drawings-nzm2-3p.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-molded-case-switches-mcad-drawings-nzm2-3p.dwg.
+Use eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp. Use eaton-molded-case-switches-mcad-drawings-nzm2-3p.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-molded-case-switches-mcad-drawings-nzm2-3p.dwg. Use eaton-molded-case-switches-mcad-3d-models-nzm2-3p.3mf to open the manufacturer package and select its exact named drawing. Use eaton-molded-case-switches-mcad-3d-models-nzm2-3p.igs to place the original solid geometry in your 3D assembly. Use eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stl to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -54,7 +54,7 @@ Use eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp to place the original 
 
 ### Which original files are supplied for NZMN2-A200-S07-DC — DC-Circuitbreaker, 3p, 200A, Ii = fixed?
 
-2 inspected originals for Eaton NZMN2-A200-S07-DC — DC-Circuitbreaker, 3p, 200A, Ii = fixed: eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp (STEP); eaton-molded-case-switches-mcad-drawings-nzm2-3p.dwg (DWG).
+5 inspected originals for Eaton NZMN2-A200-S07-DC — DC-Circuitbreaker, 3p, 200A, Ii = fixed: eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp (STEP); eaton-molded-case-switches-mcad-drawings-nzm2-3p.dwg (DWG); eaton-molded-case-switches-mcad-3d-models-nzm2-3p.3mf (3MF); eaton-molded-case-switches-mcad-3d-models-nzm2-3p.igs (IGES); eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stl (STL).
 
 ### Where did these Eaton files come from?
 
@@ -64,11 +64,11 @@ Eaton supplied the original files through https://ecat.eaton.com/downloads/6d271
 
 ## Choosing a file
 
-Use eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp. Use eaton-molded-case-switches-mcad-drawings-nzm2-3p.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-molded-case-switches-mcad-drawings-nzm2-3p.dwg.
+Use eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stp. Use eaton-molded-case-switches-mcad-drawings-nzm2-3p.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-molded-case-switches-mcad-drawings-nzm2-3p.dwg. Use eaton-molded-case-switches-mcad-3d-models-nzm2-3p.3mf to open the manufacturer package and select its exact named drawing. Use eaton-molded-case-switches-mcad-3d-models-nzm2-3p.igs to place the original solid geometry in your 3D assembly. Use eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stl to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![Eaton NZMN2-A200-S07-DC — DC-Circuitbreaker, 3p, 200A, Ii = fixed: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-191233/native-8246ef88eb7214247f436f2d-dwg?asset=8246ef88eb7214247f436f2dee4b2e5e71289456dee18752a55ee324fe9a0fff)
+![Eaton NZMN2-A200-S07-DC — DC-Circuitbreaker, 3p, 200A, Ii = fixed: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/94/94091470240053ce275996b1679ed7ad94a4332bcdf8ce7fb35fe6e656ca3c95.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-191233). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 - eaton-molded-case-switches-mcad-3d-models-nzm2-3p.3mf: cad_account (exclusive\_conversion); delivered format 3MF, contained formats 3MF.
 - eaton-molded-case-switches-mcad-3d-models-nzm2-3p.igs: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
 - eaton-molded-case-switches-mcad-3d-models-nzm2-3p.stl: cad_account (exclusive\_conversion); delivered format STL, contained formats STL.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

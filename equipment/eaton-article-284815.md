@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A lamp provides illumination or a visible indication. An indicator lamp shows a control state; an inspection light helps someone see equipment.
 
-In a switchroom, a panel lamp can show that a feeder is running while a separate panel light illuminates the wiring compartment.
+Use doppeldrucktaste\_flach\_flach.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified doppeldrucktaste\_flach\_flach.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use doppeldrucktaste\_flach\_flach.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified doppeldrucktaste\_flach\_flach.stp. Use doppeldrucktaste\_flach\_flach.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified doppeldrucktaste\_flach\_flach.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 284815 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for M22S-DDLF-GR-X1/X0 — Double actuator pushbutton, RMQ-Titan, Actuators and indicator lights flush, momentary, White lens, green, red, inscribed, Bezel: black?
+
+2 inspected originals for Eaton M22S-DDLF-GR-X1/X0 — Double actuator pushbutton, RMQ-Titan, Actuators and indicator lights flush, momentary, White lens, green, red, inscribed, Bezel: black: doppeldrucktaste\_flach\_flach.stp (STEP); doppeldrucktaste\_flach\_flach.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/a741c305-3b68-484e-87b3-cdd9c23ff6ce/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/a741c305-3b68-484e-87b3-cdd9c23ff6ce/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 284815. The files above belong to Eaton's M22S-DDLF-GR-X1/X0 — Double actuator pushbutton, RMQ-Titan, Actuators and indicator lights flush, momentary, White lens, green, red, inscribed, Bezel: black resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use doppeldrucktaste\_flach\_flach.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified doppeldrucktaste\_flach\_flach.stp. Use doppeldrucktaste\_flach\_flach.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified doppeldrucktaste\_flach\_flach.dwg.
 
 ## Preview
 
-![Eaton M22S-DDLF-GR-X1/X0 — Double actuator pushbutton, RMQ-Titan, Actuators and indicator lights flush, momentary, White lens, green, red, inscribed, Bezel: black: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-284815/native-60758e66cf80954409345da9-dwg?asset=60758e66cf80954409345da996b11a9dbfc4d030ea3beae3f3f2512e4cd792c3)
+![Eaton M22S-DDLF-GR-X1/X0 — Double actuator pushbutton, RMQ-Titan, Actuators and indicator lights flush, momentary, White lens, green, red, inscribed, Bezel: black: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/86/86b795b0ba366e6977a6bf130a5069ee2bfaecddc0fb8b9805315e55bc4d896d.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-284815). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - doppeldrucktaste\_flach\_flach.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - doppeldrucktaste\_flach\_flach.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

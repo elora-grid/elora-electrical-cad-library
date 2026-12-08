@@ -32,7 +32,7 @@ Use the manufacturer configuration named PanelSeT S3D - NSYS3D32515 - S3D H300xW
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use NSYS3D32515\_2D-front.dxf (revision 1.0) to insert the supplied editable dra
 
 ## Preview
 
-![Schneider Electric PanelSeT S3D - NSYS3D32515 - S3D H300xW250xD150 one plain door: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-s3d-nsys3d32515-s3d-h300xw250xd150-one-plain-door-1fde92764c/se-62c57eafb204434670bd?asset=cad4a4eee4c2530bbc9875abaeadcdd6f6d0f50c80c38b73531524ac60b7b362&view=thumb&v=a8777f217c7e37af)
+![Schneider Electric PanelSeT S3D - NSYS3D32515 - S3D H300xW250xD150 one plain door: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/57/572d1319fe36c34a33b1046ea27f8f84257ec590dbc6cc3cc9dd38c49bd318a9.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-s3d-nsys3d32515-s3d-h300xw250xd150-one-plain-door-1fde92764c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYS3D32515\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - NSYS3D32515\_3D-Simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

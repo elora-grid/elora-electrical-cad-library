@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A surge protective device limits brief voltage spikes by providing a path for surge current under its designed conditions.
 
-At a substation cable interface, it can help limit a transient voltage reaching connected equipment.
+Use 2976620000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2976620000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 2976620000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2976620000.stp. 2976620000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2976620000\_back.DXF, 2976620000\_bottom.DXF, 2976620000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VPU AC I 3+1 255/12.5 LCF MB — Lightning protection (other, not specified) / Surge voltage arrester (power supply systems) low voltage, Surge protection, Surge protection I / II, Type I + II, Low voltage network: TN-S, TT, AC, 240 V before placing it. 2976620000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2976620000\_back.DWG, 2976620000\_bottom.DWG, 2976620000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VPU AC I 3+1 255/12.5 LCF MB — Lightning protection (other, not specified) / Surge voltage arrester (power supply systems) low voltage, Surge protection, Surge protection I / II, Type I + II, Low voltage network: TN-S, TT, AC, 240 V before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2976620000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for VPU AC I 3+1 255/12.5 LCF MB — Lightning protection (other, not specified) / Surge voltage arrester (power supply systems) low voltage, Surge protection, Surge protection I / II, Type I + II, Low voltage network: TN-S, TT, AC, 240 V?
+
+3 inspected originals for Weidmüller VPU AC I 3+1 255/12.5 LCF MB — Lightning protection (other, not specified) / Surge voltage arrester (power supply systems) low voltage, Surge protection, Surge protection I / II, Type I + II, Low voltage network: TN-S, TT, AC, 240 V: 2976620000.stp (STEP); 2976620000\_DXF.zip (ZIP); 2976620000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/vpu-ac-i-31-25512-5-lcf-mb/p/2976620000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/vpu-ac-i-31-25512-5-lcf-mb/p/2976620000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2976620000. The files above belong to Weidmüller's VPU AC I 3+1 255/12.5 LCF MB — Lightning protection (other, not specified) / Surge voltage arrester (power supply systems) low voltage, Surge protection, Surge protection I / II, Type I + II, Low voltage network: TN-S, TT, AC, 240 V resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 2976620000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2976620000.stp. 2976620000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2976620000\_back.DXF, 2976620000\_bottom.DXF, 2976620000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VPU AC I 3+1 255/12.5 LCF MB — Lightning protection (other, not specified) / Surge voltage arrester (power supply systems) low voltage, Surge protection, Surge protection I / II, Type I + II, Low voltage network: TN-S, TT, AC, 240 V before placing it. 2976620000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2976620000\_back.DWG, 2976620000\_bottom.DWG, 2976620000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VPU AC I 3+1 255/12.5 LCF MB — Lightning protection (other, not specified) / Surge voltage arrester (power supply systems) low voltage, Surge protection, Surge protection I / II, Type I + II, Low voltage network: TN-S, TT, AC, 240 V before placing it.
 
 ## Preview
 
-![Weidmüller VPU AC I 3+1 255/12.5 LCF MB — Lightning protection (other, not specified) / Surge voltage arrester (power supply systems) low voltage, Surge protection, Surge protection I / II, Type I + II, Low voltage network: TN-S, TT, AC, 240 V: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2976620000/native-a2a06b3c676530005fbeab01-zip?asset=463352c5cc07ae7d14ba1ed1631944b3061016550b12c343f27c1ee5e4f1effc)
+![Weidmüller VPU AC I 3+1 255/12.5 LCF MB — Lightning protection (other, not specified) / Surge voltage arrester (power supply systems) low voltage, Surge protection, Surge protection I / II, Type I + II, Low voltage network: TN-S, TT, AC, 240 V: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c2/c261acfbfe32a7134288439d80b5fccf9a9954fefff783d15f278d4aa0069e58.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2976620000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2976620000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2976620000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2976620000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

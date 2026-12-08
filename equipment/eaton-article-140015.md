@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Communication equipment carries measurements, status and commands between devices. The devices must support the same connection and communication method.
 
-In a microgrid, communication links let the controller receive battery status and send operating requests to an inverter.
+Use eaton-xv-102-35-4-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-xv-102-35-4-3d-model.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-xv-102-35-4-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-xv-102-35-4-3d-model.stp. Use eaton-xv-102-35-4-drawing.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-xv-102-35-4-drawing.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 140015 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for XV-102-B5-35MQR-10-PLC — Touch panel, 24 V DC, 3.5z, TFTmono, ethernet, RS232, CAN, PLC?
+
+2 inspected originals for Eaton XV-102-B5-35MQR-10-PLC — Touch panel, 24 V DC, 3.5z, TFTmono, ethernet, RS232, CAN, PLC: eaton-xv-102-35-4-3d-model.stp (STEP); eaton-xv-102-35-4-drawing.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/ecb5efea-86f1-4921-82c4-adb13f6464ab/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/ecb5efea-86f1-4921-82c4-adb13f6464ab/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 140015. The files above belong to Eaton's XV-102-B5-35MQR-10-PLC — Touch panel, 24 V DC, 3.5z, TFTmono, ethernet, RS232, CAN, PLC resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-xv-102-35-4-3d-model.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-xv-102-35-4-3d-model.stp. Use eaton-xv-102-35-4-drawing.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-xv-102-35-4-drawing.dwg.
 
 ## Preview
 
-![Eaton XV-102-B5-35MQR-10-PLC — Touch panel, 24 V DC, 3.5z, TFTmono, ethernet, RS232, CAN, PLC: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-140015/native-ee6cc5a24efa30c377f7d9c2-dwg?asset=ee6cc5a24efa30c377f7d9c2e743a7fc17a68aafe60c54b554dfe6daf3fe57be)
+![Eaton XV-102-B5-35MQR-10-PLC — Touch panel, 24 V DC, 3.5z, TFTmono, ethernet, RS232, CAN, PLC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/80/805ae1c8fcf2a92e3cad6837952b8ad29082bced84d3917ead7bb4784fe80ada.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-140015). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-xv-102-35-4-3d-model.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-xv-102-35-4-drawing.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Use the manufacturer configuration named D7DF Flush Push Button.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use Sprecher-Schuh-D7DF-Flush-Push-Button-STP-3D-CAD-Block.stp to place the orig
 
 ## Preview
 
-![Sprecher + Schuh D7DF Flush Push Button: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-sprecher-schuh-d7df-flush-push-button-c77f371cac/nhp-193101?asset=6c2ac52e56834ec383041fc8b7632f04bf2c5933a96a96d3caf4d62c0a782315&view=thumb&v=c7bbde8052479a3b)
+![Sprecher + Schuh D7DF Flush Push Button: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/60/60466c4ad596fe0c651b82b9378e75d8b9c396c58d94229b2ce7d9d2c38e0ec5.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-sprecher-schuh-d7df-flush-push-button-c77f371cac). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-sprecher-schuh-d7df-flush-push-button-c77f371cac)
 
 - Sprecher-Schuh-D7DF-Flush-Push-Button-STP-3D-CAD-Block.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

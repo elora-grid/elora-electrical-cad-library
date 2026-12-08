@@ -31,7 +31,7 @@ Use the manufacturer configuration named TeSys k, d, SK (auxiliary contactors) -
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0004174\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys k, d, SK (auxiliary contactors) - AUX CONTACT BLOCK: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-aux-contact-block-2c9ad63293/se-a060aaefa85059fde96f?asset=b6545c77950f8acb6270fbaec14565678648ee6e45f683a77c08bf4039ee9b75&view=thumb&v=a0a583853f990e45)
+![Schneider Electric TeSys k, d, SK (auxiliary contactors) - AUX CONTACT BLOCK: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/19/196d9aba16a855f2ef2e5453792a6ddf42bc3f256b804f23ee18ec19361d22e7.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-k-d-sk-auxiliary-contactors-aux-contact-block-2c9ad63293). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0004174\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0004174\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

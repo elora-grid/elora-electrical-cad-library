@@ -30,7 +30,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use msc\_d\_bg1.stp to place the original solid geometry in your 3D assembly. Th
 
 ## Preview
 
-![Eaton MSC-D-2,5-M7(230V50/60HZ) — DOL starter, 380 V 400 V 415 V: 0.75 kW, Ir= 1.6 - 2.5 A, 230 V 50Hz/60Hz, AC: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-115909/native-9b8e0d45d72c2a463edf0b6a-dwg?asset=9b8e0d45d72c2a463edf0b6a02bfcfbcdddc618e4eedbc4ecaec366effddc3d7)
+![Eaton MSC-D-2,5-M7(230V50/60HZ) — DOL starter, 380 V 400 V 415 V: 0.75 kW, Ir= 1.6 - 2.5 A, 230 V 50Hz/60Hz, AC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/42/42e10cd5acf75e641427bdcb5721f634e672d4e0d33f889cf5c1e672b57d9b08.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-115909). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - msc\_d\_bg1.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-motor-starter-mcad-drawings-msc-d-bg1.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

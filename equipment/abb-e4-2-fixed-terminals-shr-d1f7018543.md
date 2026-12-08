@@ -30,42 +30,44 @@ This reference covers the connection or accessory named in “E4.2 FIXED TERMINA
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH001001R0104 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001001R0104&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001001R0104&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the E4.2 FIXED TERMINALS SHR reference
+## What the equipment does
 
-ABB E4.2 FIXED TERMINALS SHR: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001001R0104.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1sdh001001r0104.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1sdh001001r0104.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-Use 1sdh001001r0104.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1sdh001001r0104.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- This reference covers the connection or accessory named in “E4.2 FIXED TERMINALS SHR”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E4.2 FIXED TERMINALS SHR”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E4.2 FIXED TERMINALS SHR reference for?
+- Match ABB E4.2 FIXED TERMINALS SHR and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1sdh001001r0104.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “E4.2 FIXED TERMINALS SHR”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for E4.2 FIXED TERMINALS SHR?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB E4.2 FIXED TERMINALS SHR: 1sdh001001r0104.dxf (DXF).
 
-ABB reference 1SDH001001R0104. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001001R0104&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001001R0104&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001001R0104&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1sdh001001r0104.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1sdh001001r0104.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E4.2 FIXED TERMINALS SHR: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-e4-2-fixed-terminals-shr-d1f7018543/367da0fc6fef1076092e?asset=367da0fc6fef1076092e43f7d7608d41b6813078b58c1951f8ba1f2865e14905)
+![ABB E4.2 FIXED TERMINALS SHR: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e7/e76410845246f5c6521da420dcb33b49213cbf2d6279a1a83559feba4cdea8a9.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e4-2-fixed-terminals-shr-d1f7018543). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-e4-2-fixed-terminals-shr-d1f7018543)
 
 - 1sdh001001r0104.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

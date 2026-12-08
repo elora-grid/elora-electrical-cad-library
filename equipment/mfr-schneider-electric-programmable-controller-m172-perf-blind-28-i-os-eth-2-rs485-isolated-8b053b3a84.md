@@ -31,7 +31,7 @@ Use the manufacturer configuration named Programmable controller M172 Perf. Blin
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0001969\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Programmable controller M172 Perf. Blind, 28 I/Os, Eth, 2 RS485, Isolated: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-programmable-controller-m172-perf-blind-28-i-os-eth-2-rs485-isolated-8b053b3a84/se-19617f851263d356a3c1?asset=4b7f5cb42eb40faae1c0afe821ab5c8a207ebdfdfe8e0270ffd63860b1cba873&view=thumb&v=c430970d76e601f1)
+![Schneider Electric Programmable controller M172 Perf. Blind, 28 I/Os, Eth, 2 RS485, Isolated: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2d/2d2ea49ef4fea065253c53c369ede1f0ba4fa5cbbe91730da5d11c700c1e8a39.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-programmable-controller-m172-perf-blind-28-i-os-eth-2-rs485-isolated-8b053b3a84). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0001969\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADID0001969\_3D-simplified.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

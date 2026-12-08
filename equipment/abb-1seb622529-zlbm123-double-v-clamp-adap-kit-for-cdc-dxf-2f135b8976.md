@@ -33,7 +33,7 @@ The supplied configuration is “1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_ki
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,35 +46,37 @@ The supplied configuration is “1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_ki
 - Manufacturer reference: 9AKK107991A3495; 9AKK107991A3432 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A3495&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A3495&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the 1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_kit\_for\_CDC reference
+## What the equipment does
 
-ABB 1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_kit\_for\_CDC: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 9AKK107991A3496; 9AKK107991A3432; 9AKK107991A3495.
+A lamp provides illumination or a visible indication. An indicator lamp shows a control state; an inspection light helps someone see equipment.
 
-Use 1seb622529\_dxf.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1seb622529\_dxf.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-Use 1seb622529\_dxf.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 9AKK107991A3432.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document. Use 1seb622529\_asm.stp revision A for the supplied solid assembly in your 3D layout. 1seb622529\_asm.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use 1seb622529\_dxf.dxf (revision A) to insert the supplied editable drawing into your layout. Use 9AKK107991A3432.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. Use 1seb622529\_asm.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1seb622529\_asm.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_kit\_for\_CDC”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- This page groups 4 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_kit\_for\_CDC reference for?
+- Match ABB 1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_kit\_for\_CDC and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1seb622529\_dxf.dxf — A; 9AKK107991A3432.pdf — A; 1seb622529\_asm.stp — A; 1seb622529\_asm.igs — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_kit\_for\_CDC”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_kit\_for\_CDC?
 
-### Which manufacturer reference identifies this drawing?
+4 inspected originals for ABB 1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_kit\_for\_CDC: 1seb622529\_dxf.dxf (DXF); 9AKK107991A3432.pdf (PDF); 1seb622529\_asm.stp (STEP); 1seb622529\_asm.igs (IGS).
 
-ABB reference 9AKK107991A3496; 9AKK107991A3432; 9AKK107991A3495. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A3496&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A3496&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107991A3496&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1seb622529\_dxf.dxf revision A for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 9AKK107991A3432.pdf revision A to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document. Use 1seb622529\_asm.stp revision A for the supplied solid assembly in your 3D layout. 1seb622529\_asm.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use 1seb622529\_dxf.dxf (revision A) to insert the supplied editable drawing into your layout. Use 9AKK107991A3432.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. Use 1seb622529\_asm.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1seb622529\_asm.igs (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB 1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_kit\_for\_CDC: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-1seb622529-zlbm123-double-v-clamp-adap-kit-for-cdc-dxf-2f135b8976/ec146788ac0f71c157d8?asset=ec146788ac0f71c157d83794171094f620eeeb4adb71752b6946efc00f86fee4&view=thumb&v=defad7196d2a0392)
+![ABB 1SEB622529\_ZLBM123\_Double\_V-clamp\_adap.\_kit\_for\_CDC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/51/51bd43813b557321f06e0a89476474db7571632f285208ab956e2fc511e7d784.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-1seb622529-zlbm123-double-v-clamp-adap-kit-for-cdc-dxf-2f135b8976). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +97,7 @@ Related GA references provide equipment context; a related category does not est
 - 9AKK107991A3432.pdf: public (official\_source); delivered format PDF, contained formats PDF.
 - 1seb622529\_asm.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1seb622529\_asm.igs: public (public\_original); delivered format IGS, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

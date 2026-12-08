@@ -26,42 +26,35 @@ The verified native member is Power Products/Gladiator CFS Series Disconnects/CF
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An auxiliary contact reports a device's state or provides a related control connection. It is separate from the main power contacts.
 
-For example, in a machine control panel reporting the selected disconnect-switch state, use the CFS-AUX reference to coordinate switch attachment, auxiliary terminals and control-wiring access. Show the neighbouring equipment and the connection route so the installer can understand the intended arrangement.
+cfsdisconnects.zip is the original AutomationDirect archive. Open Power Products/Gladiator CFS Series Disconnects/CFS-AUX.dwg inside it to insert the supplied editable drawing into your layout.
 
-The verified native member is Power Products/Gladiator CFS Series Disconnects/CFS-AUX.dwg. Its identity was checked against the acquired manufacturer archive. Coordinate the switch mounting, conductor approach and operator access with the enclosure arrangement. The drawing is a mechanical coordination reference, not a circuit design or certification record.
+cfsdisconnects.zip is the original AutomationDirect archive. Open Power Products/Gladiator CFS Series Disconnects/CFS-AUX.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that the project schedule calls for CFS-AUX or an explicitly documented associated drawing identity.
-- Coordinate the switch mounting, conductor approach and operator access with the enclosure arrangement.
-- Check the units and drawing revision before measuring or inserting geometry into a project.
-- Coordinate the mounting and connection faces with adjacent equipment, enclosure access and the cable route.
-- Verify ratings, compatible accessories and installation clearances using the manufacturer documentation for the exact device.
+- Match AutomationDirect CFS-AUX switch auxiliary contact and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the CFS-AUX reference verify?
+### Which original files are supplied for CFS-AUX switch auxiliary contact?
 
-It verifies the acquired native drawing identity and its place in the official Gladiator CFS disconnect hardware source collection. The source member and checksums identify the reviewed file; they do not establish the selected device rating or current revision.
+1 inspected original for AutomationDirect CFS-AUX switch auxiliary contact: cfsdisconnects.zip (ZIP).
 
-### How should I use the original file?
+### Where did these AutomationDirect files come from?
 
-Download the unchanged manufacturer archive from the official route and locate Power Products/Gladiator CFS Series Disconnects/CFS-AUX.dwg. Check the drawing units and revision before using its geometry in the project.
-
-### Can grouped drawing identities replace one another electrically?
-
-No. Mechanical drawing grouping only avoids separate pages for matching geometry, views or voltage aliases. Confirm exact electrical function, connection arrangement and manufacturer compatibility separately.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The verified native member is Power Products/Gladiator CFS Series Disconnects/CFS-AUX.dwg. Its identity was checked against the acquired manufacturer archive. Coordinate the switch mounting, conductor approach and operator access with the enclosure arrangement. The drawing is a mechanical coordination reference, not a circuit design or certification record.
+cfsdisconnects.zip is the original AutomationDirect archive. Open Power Products/Gladiator CFS Series Disconnects/CFS-AUX.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -80,22 +73,12 @@ The verified native member is Power Products/Gladiator CFS Series Disconnects/CF
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Power Products/Gladiator CFS Series Disconnects/CFS-AUX.dwg
-
-- Format: DWG
-- Original bytes: 142492
-- Original SHA-256: c96b550262ddef5a807ec7c355b5a22889f26a6efdfb15ce87623e58626eced5
-- Containing archive SHA-256: d4a824eec535548e1b3516b542563d17bd8c44f8d93aa4f1c097ea224442f4ae
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/cfsdisconnects.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-cfs-aux-05d56d754a93)
 
 - cfsdisconnects.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

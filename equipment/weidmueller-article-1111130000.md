@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A cable gland or entry system secures and seals the place where cables enter an enclosure, according to the selected product's design.
 
-In a substation marshalling cabinet, it provides an organised cable entry through the enclosure wall or gland plate.
+Use 1111130000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1111130000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 1111130000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1111130000.stp. 1111130000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1111130000\_back.DXF, 1111130000\_bottom.DXF, 1111130000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to HDC 64D TSBU 1M50G — Shell for rectangular connectors / Housing (industry plug-in connectors) Cable entry from side, Plug housing, Side-locking clamp on lower side, Size: 8, IP65 (in plugged condition) before placing it. 1111130000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1111130000\_back.DWG, 1111130000\_bottom.DWG, 1111130000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to HDC 64D TSBU 1M50G — Shell for rectangular connectors / Housing (industry plug-in connectors) Cable entry from side, Plug housing, Side-locking clamp on lower side, Size: 8, IP65 (in plugged condition) before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1111130000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for HDC 64D TSBU 1M50G — Shell for rectangular connectors / Housing (industry plug-in connectors) Cable entry from side, Plug housing, Side-locking clamp on lower side, Size: 8, IP65 (in plugged condition)?
+
+3 inspected originals for Weidmüller HDC 64D TSBU 1M50G — Shell for rectangular connectors / Housing (industry plug-in connectors) Cable entry from side, Plug housing, Side-locking clamp on lower side, Size: 8, IP65 (in plugged condition): 1111130000.stp (STEP); 1111130000\_DXF.zip (ZIP); 1111130000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/hdc-64d-tsbu-1m50g/p/1111130000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/hdc-64d-tsbu-1m50g/p/1111130000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1111130000. The files above belong to Weidmüller's HDC 64D TSBU 1M50G — Shell for rectangular connectors / Housing (industry plug-in connectors) Cable entry from side, Plug housing, Side-locking clamp on lower side, Size: 8, IP65 (in plugged condition) resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 1111130000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1111130000.stp. 1111130000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1111130000\_back.DXF, 1111130000\_bottom.DXF, 1111130000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to HDC 64D TSBU 1M50G — Shell for rectangular connectors / Housing (industry plug-in connectors) Cable entry from side, Plug housing, Side-locking clamp on lower side, Size: 8, IP65 (in plugged condition) before placing it. 1111130000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1111130000\_back.DWG, 1111130000\_bottom.DWG, 1111130000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to HDC 64D TSBU 1M50G — Shell for rectangular connectors / Housing (industry plug-in connectors) Cable entry from side, Plug housing, Side-locking clamp on lower side, Size: 8, IP65 (in plugged condition) before placing it.
 
 ## Preview
 
-![Weidmüller HDC 64D TSBU 1M50G — Shell for rectangular connectors / Housing (industry plug-in connectors) Cable entry from side, Plug housing, Side-locking clamp on lower side, Size: 8, IP65 (in plugged condition): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1111130000/native-49e92767065c640bd07890ac-zip?asset=e5e7b953e434f4ee46fcfaa08cf83dd0ec6590a2ac0084162e5788cfaeba82d5)
+![Weidmüller HDC 64D TSBU 1M50G — Shell for rectangular connectors / Housing (industry plug-in connectors) Cable entry from side, Plug housing, Side-locking clamp on lower side, Size: 8, IP65 (in plugged condition): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b5/b581b8aa43c65bb5dbad37a47cb7b4218cb0f990bb84ade7d1cf6b5621cb7234.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1111130000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1111130000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1111130000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1111130000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

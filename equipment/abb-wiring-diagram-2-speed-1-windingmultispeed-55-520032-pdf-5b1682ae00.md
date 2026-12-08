@@ -30,41 +30,44 @@ This is an electrical connection reference. Use a separate equipment outline for
 - Available previews: 1 drawing previews
 - Recorded revisions: M
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SQC912349D0201 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912349D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=M))
 - Document revision: M ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912349D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=M))
 
-## Using the Wiring Diagram, 2 Speed 1 WindingMultispeed (55-520032) reference
+## What the equipment does
 
-ABB Wiring Diagram, 2 Speed 1 WindingMultispeed (55-520032): electrical connection diagram for control-panel wiring and component arrangement. Use this sheet for circuit connections rather than a physical GA footprint.
+A transformer transfers electrical energy between coils of wire, commonly to change an AC supply from one voltage to another.
 
-Use 1SQC912349D0201.pdf revision M to read the original manufacturer sheet and its annotations.
+Use 1SQC912349D0201.pdf (revision M) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SQC912349D0201.pdf revision M to read the original manufacturer sheet and its annotations.
+Use 1SQC912349D0201.pdf (revision M) to read the original sheet, including its annotations and any marked dimensions.
 
-- This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
-- Keep the named starter size and control configuration with this reference. A connection diagram identifies circuit connections; it does not supply a panel cutout or a physical mounting footprint.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Wiring Diagram, 2 Speed 1 WindingMultispeed (55-520032) reference for?
+- Match ABB Wiring Diagram, 2 Speed 1 WindingMultispeed (55-520032) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SQC912349D0201.pdf — M. Use Documentation & sources to check for a newer issue.
 
-Use this electrical connection diagram for control-panel wiring and component arrangement. This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
+### Which original files are supplied for Wiring Diagram, 2 Speed 1 WindingMultispeed (55-520032)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Wiring Diagram, 2 Speed 1 WindingMultispeed (55-520032): 1SQC912349D0201.pdf (PDF).
 
-ABB reference 1SQC912349D0201. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912349D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=M)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SQC912349D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=M. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC912349D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=M)
 
 ## Choosing a file
 
-Use 1SQC912349D0201.pdf revision M to read the original manufacturer sheet and its annotations.
+Use 1SQC912349D0201.pdf (revision M) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Wiring Diagram, 2 Speed 1 WindingMultispeed (55-520032): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-wiring-diagram-2-speed-1-windingmultispeed-55-520032-pdf-5b1682ae00/5304e24ea86949de078a?asset=ecce7d7b8f7ebc2ed680b76ab1e6299a1edf51eb538ed3a4d320e318142b495e)
+![ABB Wiring Diagram, 2 Speed 1 WindingMultispeed (55-520032): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/04/04d17da1fa255d720bec1605f93316cadb1c992e793b2090ef5a4e2bc61cc9b8.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-wiring-diagram-2-speed-1-windingmultispeed-55-520032-pdf-5b1682ae00). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-wiring-diagram-2-speed-1-windingmultispeed-55-520032-pdf-5b1682ae00)
 
 - 1SQC912349D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

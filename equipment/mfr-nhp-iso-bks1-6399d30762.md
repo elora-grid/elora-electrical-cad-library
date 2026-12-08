@@ -30,7 +30,7 @@ Use the manufacturer configuration named BKS1.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -44,7 +44,7 @@ An input/output assembly connects field devices to a controller. Inputs report m
 
 Use NHP-ISO-BKS1-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use NHP-ISO-BKS1-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use NHP-ISO-BKS1-3D-CAD-Block.step to place the original solid geometry in your 3D assembly.
+Use NHP-ISO-BKS1-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use NHP-ISO-BKS1-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use NHP-ISO-BKS1-3D-CAD-Block.step to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -56,7 +56,7 @@ Use NHP-ISO-BKS1-2D-CAD-Block.dwg to insert the supplied editable drawing into y
 
 ### Which original files are supplied for ISO BKS1?
 
-2 inspected originals for NHP ISO BKS1: NHP-ISO-BKS1-2D-CAD-Block.dwg (DWG); NHP-ISO-BKS1-3D-CAD-Block.step (STEP).
+3 inspected originals for NHP ISO BKS1: NHP-ISO-BKS1-2D-CAD-Block.dwg (DWG); NHP-ISO-BKS1-2D-CAD-Block.dxf (DXF); NHP-ISO-BKS1-3D-CAD-Block.step (STEP).
 
 ### Where did these NHP files come from?
 
@@ -66,11 +66,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use NHP-ISO-BKS1-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use NHP-ISO-BKS1-3D-CAD-Block.step to place the original solid geometry in your 3D assembly.
+Use NHP-ISO-BKS1-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use NHP-ISO-BKS1-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use NHP-ISO-BKS1-3D-CAD-Block.step to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![NHP ISO BKS1: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nhp-iso-bks1-6399d30762/nhp-201845?asset=c3ec1b09949822d0fc1f01fb31db29766b2d0f93cca763b7dcc571eeea31a4d6&view=thumb&v=1debd7d34fb91681)
+![NHP ISO BKS1: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0c/0c29f0ebeddca9ffac030b69c9954e3b472537bbb1f5145243c8425321517bb5.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nhp-iso-bks1-6399d30762). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 - NHP-ISO-BKS1-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - NHP-ISO-BKS1-2D-CAD-Block.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - NHP-ISO-BKS1-3D-CAD-Block.step: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

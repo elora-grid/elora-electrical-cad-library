@@ -31,7 +31,7 @@ Use the manufacturer configuration named ACC electr. interlock for 09-32 snap-in
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.1
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use LAD9V0A\_2D-front.dxf (revision 1.1) to insert the supplied editable drawing
 
 ## Preview
 
-![Schneider Electric ACC electr. interlock for 09-32 snap-in: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-acc-electr-interlock-for-09-32-snap-in-c174a326d1/se-9716500dd44df9b2235e?asset=d6891a8076e7d6c8160afffbae450fa879190e83ebc678ae04fc59b181051340&view=thumb&v=c42684f9335f69a3)
+![Schneider Electric ACC electr. interlock for 09-32 snap-in: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/bc/bc4c1d1ae57815ce3b3d43fd88b3d805b5c5c5e225ad3e8e1b040a6eb835d930.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-acc-electr-interlock-for-09-32-snap-in-c174a326d1). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LAD9V0A\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - LAD9V0A\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use Allen-Bradley-2085-IQ16-2085-OV16-2085-OB16-2085-OW16-DXF-2D-CAD-Block.dxf t
 
 ## Preview
 
-![Allen-Bradley 2085 IQ16 2085 OV16 2085 OB16 2085 OW16: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-allen-bradley-2085-iq16-2085-ov16-2085-ob16-2085-ow16-a06b1fdbb3/native-4d52f2b2b90690cc916b82e0-dxf?asset=4d52f2b2b90690cc916b82e01a3a3b2ebbb026be98baf4c7d31719847a4fa482)
+![Allen-Bradley 2085 IQ16 2085 OV16 2085 OB16 2085 OW16: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d6/d6566ab68687900cb7c30b69354289bfe4ffeed4a9eaf2aa5acdb10a179d2f7c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-2085-iq16-2085-ov16-2085-ob16-2085-ow16-a06b1fdbb3). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Allen-Bradley-2085-IQ16-2085-OV16-2085-OB16-2085-OW16-DXF-2D-CAD-Block.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - Allen-Bradley-2085-IQ16-2085-OV16-2085-OB16-2085-OW16-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DXF, STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -29,7 +29,7 @@ Use the manufacturer configuration named Diris Digiware I 43.
 - Available previews: 7 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Socomec-Diris-Digiware-I-43-2D-CAD-Block.zip is the original NHP Electrical Engi
 
 ## Preview
 
-![Socomec Diris Digiware I 43: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-socomec-diris-digiware-i-43-d2e2f8496f/nhp-173057?asset=2e64dabe2a7c9d626d3e329a4d403b230327f30790ed548b57021afb4bb8994a)
+![Socomec Diris Digiware I 43: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0f/0f5d1ec779e485dc08b2b9e1f8a3ecff8ba97cd6f3bd2eb43a52d10a39e14ab8.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-socomec-diris-digiware-i-43-d2e2f8496f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Socomec-Diris-Digiware-I-43-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - Socomec-Diris-Digiware-I-43-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

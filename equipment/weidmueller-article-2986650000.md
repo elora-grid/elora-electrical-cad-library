@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+2986650000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2986650000\_back.DXF, 2986650000\_bottom.DXF, 2986650000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to S4C 1.5 PE — Ground terminal block / PE terminal, SNAP IN, Green/yellow, 1.5 mm², Number of connections: 4, Number of levels: 1, TS 35, V-0, Wemid before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2986650000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2986650000\_back.DXF, 2986650000\_bottom.DXF, 2986650000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to S4C 1.5 PE — Ground terminal block / PE terminal, SNAP IN, Green/yellow, 1.5 mm², Number of connections: 4, Number of levels: 1, TS 35, V-0, Wemid before placing it. 2986650000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2986650000\_back.DWG, 2986650000\_bottom.DWG, 2986650000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to S4C 1.5 PE — Ground terminal block / PE terminal, SNAP IN, Green/yellow, 1.5 mm², Number of connections: 4, Number of levels: 1, TS 35, V-0, Wemid before placing it. Use 2986650000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2986650000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2986650000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for S4C 1.5 PE — Ground terminal block / PE terminal, SNAP IN, Green/yellow, 1.5 mm², Number of connections: 4, Number of levels: 1, TS 35, V-0, Wemid?
+
+3 inspected originals for Weidmüller S4C 1.5 PE — Ground terminal block / PE terminal, SNAP IN, Green/yellow, 1.5 mm², Number of connections: 4, Number of levels: 1, TS 35, V-0, Wemid: 2986650000\_DXF.zip (ZIP); 2986650000\_DWG.zip (ZIP); 2986650000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/s4c-1-5-pe/p/2986650000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/s4c-1-5-pe/p/2986650000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2986650000. The files above belong to Weidmüller's S4C 1.5 PE — Ground terminal block / PE terminal, SNAP IN, Green/yellow, 1.5 mm², Number of connections: 4, Number of levels: 1, TS 35, V-0, Wemid resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2986650000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2986650000\_back.DXF, 2986650000\_bottom.DXF, 2986650000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to S4C 1.5 PE — Ground terminal block / PE terminal, SNAP IN, Green/yellow, 1.5 mm², Number of connections: 4, Number of levels: 1, TS 35, V-0, Wemid before placing it. 2986650000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2986650000\_back.DWG, 2986650000\_bottom.DWG, 2986650000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to S4C 1.5 PE — Ground terminal block / PE terminal, SNAP IN, Green/yellow, 1.5 mm², Number of connections: 4, Number of levels: 1, TS 35, V-0, Wemid before placing it. Use 2986650000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2986650000.stp.
 
 ## Preview
 
-![Weidmüller S4C 1.5 PE — Ground terminal block / PE terminal, SNAP IN, Green/yellow, 1.5 mm², Number of connections: 4, Number of levels: 1, TS 35, V-0, Wemid: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2986650000/native-3a90c8e21c196720ba2e7253-zip?asset=df39bfb8e363f4316ae452746b42b42899ebd0d8c9d900d35b4728c6666de761)
+![Weidmüller S4C 1.5 PE — Ground terminal block / PE terminal, SNAP IN, Green/yellow, 1.5 mm², Number of connections: 4, Number of levels: 1, TS 35, V-0, Wemid: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d1/d189cde9386407b4d6ae3e677d1d44b813586b096461dd1ba893f0a6f18af3c4.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2986650000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2986650000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2986650000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2986650000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

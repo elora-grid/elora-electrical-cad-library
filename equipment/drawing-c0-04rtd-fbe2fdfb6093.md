@@ -26,42 +26,35 @@ The verified native member is PLC Families/CLICK/C0-04RTD.dwg. Its identity was 
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An analogue input module measures changing signals, such as a sensor voltage or current, and gives the controller a numerical reading.
 
-For example, in a process-control panel receiving transmitter signals, use the C0-04RTD reference to coordinate field-signal terminals, module removal and the controller connection. Show the neighbouring equipment and the connection route so the installer can understand the intended arrangement.
+click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-04RTD.dwg inside it to insert the supplied editable drawing into your layout.
 
-The verified native member is PLC Families/CLICK/C0-04RTD.dwg. Its identity was checked against the acquired manufacturer archive. Plan the controller and expansion devices together, with separate space for terminal wiring and programming access. The drawing is a mechanical coordination reference, not a circuit design or certification record. Associated drawing identities with matching non-text geometry or explicit voltage/view aliases are grouped here: C0-4AD2DA-1. Grouping does not establish electrical interchangeability.
+click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-04RTD.dwg inside it to insert the supplied editable drawing into your layout. click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-4AD2DA-1.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that the project schedule calls for C0-04RTD or an explicitly documented associated drawing identity.
-- Plan the controller and expansion devices together, with separate space for terminal wiring and programming access.
-- Check the units and drawing revision before measuring or inserting geometry into a project.
-- Map the shown hardware to the intended station position, terminal approach and control drawing; reserve access to ports and removable terminals.
-- Verify ratings, compatible accessories and installation clearances using the manufacturer documentation for the exact device.
+- Match AutomationDirect C0-04RTD analogue input module and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the C0-04RTD reference verify?
+### Which original files are supplied for C0-04RTD analogue input module?
 
-It verifies the acquired native drawing identity and its place in the official CLICK PLC and I/O hardware source collection. The source member and checksums identify the reviewed file; they do not establish the selected device rating or current revision.
+2 inspected originals for AutomationDirect C0-04RTD analogue input module: click.zip (ZIP); click.zip (ZIP).
 
-### How should I use the original file?
+### Where did these AutomationDirect files come from?
 
-Download the unchanged manufacturer archive from the official route and locate PLC Families/CLICK/C0-04RTD.dwg. Check the drawing units and revision before using its geometry in the project.
-
-### Can grouped drawing identities replace one another electrically?
-
-No. Mechanical drawing grouping only avoids separate pages for matching geometry, views or voltage aliases. Confirm exact electrical function, connection arrangement and manufacturer compatibility separately.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The verified native member is PLC Families/CLICK/C0-04RTD.dwg. Its identity was checked against the acquired manufacturer archive. Plan the controller and expansion devices together, with separate space for terminal wiring and programming access. The drawing is a mechanical coordination reference, not a circuit design or certification record. Associated drawing identities with matching non-text geometry or explicit voltage/view aliases are grouped here: C0-4AD2DA-1. Grouping does not establish electrical interchangeability.
+click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-04RTD.dwg inside it to insert the supplied editable drawing into your layout. click.zip is the original AutomationDirect archive. Open PLC Families/CLICK/C0-4AD2DA-1.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -80,31 +73,13 @@ The verified native member is PLC Families/CLICK/C0-04RTD.dwg. Its identity was 
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### PLC Families/CLICK/C0-04RTD.dwg
-
-- Format: DWG
-- Original bytes: 479645
-- Original SHA-256: 879bfc341ea7acceb0bac558d0d4533a15822ba1b09fc915cbd5aa48c6ed4624
-- Containing archive SHA-256: 71f1c0a03d3b29f0dd574829cadceb608666611411f54ce8f9b16694f7017ce1
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/click.zip)
-
-### PLC Families/CLICK/C0-4AD2DA-1.dwg
-
-- Format: DWG
-- Original bytes: 479298
-- Original SHA-256: 13f69b6f6a97bdb404a190c6683817f32ced30260d348c3a2754cb945035de40
-- Containing archive SHA-256: 71f1c0a03d3b29f0dd574829cadceb608666611411f54ce8f9b16694f7017ce1
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/click.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-c0-04rtd-fbe2fdfb6093)
 
 - click.zip: public (official\_source); delivered format ZIP, contained formats DWG.
 - click.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

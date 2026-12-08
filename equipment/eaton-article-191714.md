@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+Use dil\_m40\_65\_22.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified dil\_m40\_65\_22.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use dil\_m40\_65\_22.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified dil\_m40\_65\_22.stp. Use eaton-iec-contactors-mcad-drawings-dil-m40-65-22.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-iec-contactors-mcad-drawings-dil-m40-65-22.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 191714 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for DILMS50-22(RDC24) — Safety contactor, 380 V 400 V: 22 kW, 2 N/O, 2 NC, RDC 24: 24 - 27 V DC, DC operation, Screw terminals, integrated suppressor circuit in actuating electronics?
+
+2 inspected originals for Eaton DILMS50-22(RDC24) — Safety contactor, 380 V 400 V: 22 kW, 2 N/O, 2 NC, RDC 24: 24 - 27 V DC, DC operation, Screw terminals, integrated suppressor circuit in actuating electronics: dil\_m40\_65\_22.stp (STEP); eaton-iec-contactors-mcad-drawings-dil-m40-65-22.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/7a86b27b-3684-4a27-b2f1-5d9499a38c30/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/7a86b27b-3684-4a27-b2f1-5d9499a38c30/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 191714. The files above belong to Eaton's DILMS50-22(RDC24) — Safety contactor, 380 V 400 V: 22 kW, 2 N/O, 2 NC, RDC 24: 24 - 27 V DC, DC operation, Screw terminals, integrated suppressor circuit in actuating electronics resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use dil\_m40\_65\_22.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified dil\_m40\_65\_22.stp. Use eaton-iec-contactors-mcad-drawings-dil-m40-65-22.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-iec-contactors-mcad-drawings-dil-m40-65-22.dwg.
 
 ## Preview
 
-![Eaton DILMS50-22(RDC24) — Safety contactor, 380 V 400 V: 22 kW, 2 N/O, 2 NC, RDC 24: 24 - 27 V DC, DC operation, Screw terminals, integrated suppressor circuit in actuating electronics: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-191714/native-ae2ffe1921527e44e34ca32d-dwg?asset=ae2ffe1921527e44e34ca32ddcf92f542c960fc4c8aa02c0d6098a79f5824e92)
+![Eaton DILMS50-22(RDC24) — Safety contactor, 380 V 400 V: 22 kW, 2 N/O, 2 NC, RDC 24: 24 - 27 V DC, DC operation, Screw terminals, integrated suppressor circuit in actuating electronics: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/09/09093b62f4b9388b9e2d3263d189ab08f57ac5946f83a2257416a094a941b91d.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-191714). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - dil\_m40\_65\_22.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-iec-contactors-mcad-drawings-dil-m40-65-22.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

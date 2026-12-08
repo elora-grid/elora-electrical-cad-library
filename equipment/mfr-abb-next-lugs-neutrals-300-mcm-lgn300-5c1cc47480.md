@@ -32,7 +32,7 @@ CAD model
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB NEXT LUGS NEUTRALS 300 MCM - LGN300: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-next-lugs-neutrals-300-mcm-lgn300-5c1cc47480/abb-88f30891688b05cff3bf?asset=ca60bc6921a4d8947d866ddd8683a481bd26f1038c0ebc1acf2d7d9bff142de7&view=thumb&v=77b51b8dff1aad03)
+![ABB NEXT LUGS NEUTRALS 300 MCM - LGN300: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7b/7b8a86db3be35128a1193f129ebc4b53b8a73f4c2f3a7453813fc322d7f145a6.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-lugs-neutrals-300-mcm-lgn300-5c1cc47480). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-next-lugs-neutrals-300-mcm-lgn300-5c1cc47480)
 
 - 1SQC900526D0201.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

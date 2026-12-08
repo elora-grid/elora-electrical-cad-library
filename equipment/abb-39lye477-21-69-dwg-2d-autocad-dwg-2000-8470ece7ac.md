@@ -34,7 +34,7 @@ The supplied configuration is “39LYE477\_21.69”. Keep those frame, mounting 
 - Available previews: 3 drawing previews; 1 interactive model variants
 - Recorded revisions: E
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -59,38 +59,37 @@ The supplied configuration is “39LYE477\_21.69”. Keep those frame, mounting 
 - Manufacturer reference: 39LYE477\_23.19; 39LYE477 ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_23.19&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_23.19&LanguageCode=en&DocumentPartId=STEP&Action=Launch&DocumentRevisionId=E))
 
-## Using the 39LYE477\_21.69 reference
+## What the equipment does
 
-ABB 39LYE477\_21.69: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 39LYE477\_21.69; 39LYE477.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 39LYE477\_21.69.dwg revision E for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 39LYE477\_21.69.dwg (revision E) to insert the supplied editable drawing into your layout.
 
-Use 39LYE477\_21.69.dwg revision E for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 39LYE477.pdf revision E to read the original manufacturer sheet and its annotations. Use 39LYE477\_21.69.step revision E for the supplied solid assembly in your 3D layout. Use 39LYE477\_23.19.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 39LYE477\_23.19.step revision E for the supplied solid assembly in your 3D layout. Match the 39LYE477\_23.19.DXF: 2D AutoCAD DXF \>=2000 configuration named by ABB. 39LYE477\_21.69.sat is the manufacturer’s ACIS SAT solid file for “39LYE477\_21.69”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 39LYE477\_21.69.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. 39LYE477\_23.19.sat is the manufacturer’s ACIS SAT solid file for “39LYE477\_23.19”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. Use 39LYE477\_23.19.step revision E for the supplied solid assembly in your 3D layout. Match the 39LYE477\_23.19.sat: 3D ACIS configuration named by ABB. 39LYE477\_23.19.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. Use 39LYE477\_23.19.step revision E for the supplied solid assembly in your 3D layout. Match the 39LYE477\_23.19.SLDPRT: 3D SolidWorks Part configuration named by ABB. Use 39LYE477\_23.19.step revision E for the supplied solid assembly in your 3D layout. Match the 39LYE477\_23.19.STEP: 3D STEP configuration named by ABB.
+Use 39LYE477\_21.69.dwg (revision E) to insert the supplied editable drawing into your layout. Use 39LYE477.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions. Use 39LYE477\_21.69.step (revision E) to place the original solid geometry in your 3D assembly. Use 39LYE477\_23.19.dxf (revision E) to insert the supplied editable drawing into your layout. Use 39LYE477\_23.19.step (revision E) to place the original solid geometry in your 3D assembly. Use 39LYE477\_21.69.sat (revision E) to open the manufacturer package and select its exact named drawing. Use 39LYE477\_21.69.sldprt (revision E) to open the manufacturer package and select its exact named drawing. Use 39LYE477\_23.19.sat (revision E) to open the manufacturer package and select its exact named drawing. Use 39LYE477\_23.19.sldprt (revision E) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “39LYE477\_21.69”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- 39LYE477.pdf, page 1, includes drive end detail. Select the view matching your GA orientation.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “39LYE477\_23.19”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The supplied configuration is “39LYE477: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 9 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 39LYE477\_21.69 reference for?
+- Match ABB 39LYE477\_21.69 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 39LYE477\_21.69.dwg — E; 39LYE477.pdf — E; 39LYE477\_21.69.step — E; 39LYE477\_23.19.dxf — E; 39LYE477\_23.19.step — E; 39LYE477\_21.69.sat — E; 39LYE477\_21.69.sldprt — E; 39LYE477\_23.19.sat — E; 39LYE477\_23.19.sldprt — E. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “39LYE477\_21.69”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 39LYE477\_21.69?
 
-### Which manufacturer reference identifies this drawing?
+9 inspected originals for ABB 39LYE477\_21.69: 39LYE477\_21.69.dwg (DWG); 39LYE477.pdf (PDF); 39LYE477\_21.69.step (STEP); 39LYE477\_23.19.dxf (DXF); 39LYE477\_23.19.step (STEP); 39LYE477\_21.69.sat (SAT); 39LYE477\_21.69.sldprt (SLDPRT); 39LYE477\_23.19.sat (SAT); 39LYE477\_23.19.sldprt (SLDPRT).
 
-ABB reference 39LYE477\_21.69; 39LYE477. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_21.69&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=39LYE477\_21.69&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=39LYE477_21.69&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use 39LYE477\_21.69.dwg revision E for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 39LYE477.pdf revision E to read the original manufacturer sheet and its annotations. Use 39LYE477\_21.69.step revision E for the supplied solid assembly in your 3D layout. Use 39LYE477\_23.19.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 39LYE477\_23.19.step revision E for the supplied solid assembly in your 3D layout. Match the 39LYE477\_23.19.DXF: 2D AutoCAD DXF \>=2000 configuration named by ABB. 39LYE477\_21.69.sat is the manufacturer’s ACIS SAT solid file for “39LYE477\_21.69”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 39LYE477\_21.69.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. 39LYE477\_23.19.sat is the manufacturer’s ACIS SAT solid file for “39LYE477\_23.19”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. Use 39LYE477\_23.19.step revision E for the supplied solid assembly in your 3D layout. Match the 39LYE477\_23.19.sat: 3D ACIS configuration named by ABB. 39LYE477\_23.19.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered. Use 39LYE477\_23.19.step revision E for the supplied solid assembly in your 3D layout. Match the 39LYE477\_23.19.SLDPRT: 3D SolidWorks Part configuration named by ABB. Use 39LYE477\_23.19.step revision E for the supplied solid assembly in your 3D layout. Match the 39LYE477\_23.19.STEP: 3D STEP configuration named by ABB.
+Use 39LYE477\_21.69.dwg (revision E) to insert the supplied editable drawing into your layout. Use 39LYE477.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions. Use 39LYE477\_21.69.step (revision E) to place the original solid geometry in your 3D assembly. Use 39LYE477\_23.19.dxf (revision E) to insert the supplied editable drawing into your layout. Use 39LYE477\_23.19.step (revision E) to place the original solid geometry in your 3D assembly. Use 39LYE477\_21.69.sat (revision E) to open the manufacturer package and select its exact named drawing. Use 39LYE477\_21.69.sldprt (revision E) to open the manufacturer package and select its exact named drawing. Use 39LYE477\_23.19.sat (revision E) to open the manufacturer package and select its exact named drawing. Use 39LYE477\_23.19.sldprt (revision E) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 39LYE477\_21.69: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac/52d385c4f36bb12ee817?asset=52d385c4f36bb12ee817be947922b2c957bd0a7cf47775a6ae1ce9964e247e8b&view=thumb&v=a4dc9a2c6cbb0a61)
+![ABB 39LYE477\_21.69: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/98/987e5021607b4e8cc12ef47f9ebc7bb716aee7966372d039b6d893a280f413a8.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-39lye477-21-69-dwg-2d-autocad-dwg-2000-8470ece7ac). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -115,7 +114,7 @@ Related GA references provide equipment context; a related category does not est
 - 39LYE477\_21.69.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 39LYE477\_23.19.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 39LYE477\_23.19.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

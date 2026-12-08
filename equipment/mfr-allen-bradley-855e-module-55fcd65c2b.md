@@ -31,7 +31,7 @@ Use the manufacturer configuration named 855E MODULE.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Allen-Bradley-855E-MODULE-STEP-3D-CAD-Block.zip is the original NHP Electrical E
 
 ## Preview
 
-![Allen-Bradley 855E MODULE: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-855e-module-55fcd65c2b/nhp-205188?asset=1541d159002a7845170fb8cf02bd062251703c605e2fd4dc41e163c624a287fd&view=thumb&v=477b739df79ef8be)
+![Allen-Bradley 855E MODULE: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a2/a20fa65879866962fb7d5ddfb45b1e54dd3f709e06663a0875997ddf4b991bcb.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-855e-module-55fcd65c2b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-855e-module-55fcd65c2b)
 
 - Allen-Bradley-855E-MODULE-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

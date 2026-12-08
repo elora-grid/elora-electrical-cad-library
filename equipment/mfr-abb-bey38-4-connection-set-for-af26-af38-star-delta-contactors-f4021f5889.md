@@ -30,7 +30,7 @@ Dimension Drawing BEY38-4
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use 1SBB505071D3501.pdf (revision A) to read the original sheet, including its a
 
 ## Preview
 
-![ABB BEY38-4 connection set for AF26...AF38 star-delta contactors: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-bey38-4-connection-set-for-af26-af38-star-delta-contactors-f4021f5889/abb-62c0d581eddf60c63521?asset=0a71c0ac115878ea70930e9937f0493050214a1de42a9ba3b2c52a5b7ff942e7)
+![ABB BEY38-4 connection set for AF26...AF38 star-delta contactors: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1e/1e6292efdaa39c6f8e82dfe8d73c9914dbaa37a35980629ae24e4454f92b586a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-bey38-4-connection-set-for-af26-af38-star-delta-contactors-f4021f5889). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-bey38-4-connection-set-for-af26-af38-star-delta-contactors-f4021f5889)
 
 - 1SBB505071D3501.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,41 +32,44 @@ The supplied configuration is “OT400U04”. Keep those frame, mounting and acc
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: OT400U04.IGS ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT400U04.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT400U04.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OT400U04 reference
+## What the equipment does
 
-ABB OT400U04: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OT400U04.IGS.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-OT400U04.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OT400U04.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-OT400U04.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OT400U04.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OT400U04”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OT400U04 reference for?
+- Match ABB 1SCA022719R1900, 1SCA022809R8810, 1SCA022809R8900, 1SCA022809R9030, 1SCA162978R1001, 1SCA162979R1001, 1SCA162984R1001, 1SCA162985R1001 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OT400U04.igs — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OT400U04”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OT400U04?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OT400U04: OT400U04.igs (IGS).
 
-ABB reference OT400U04.IGS. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OT400U04.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OT400U04.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OT400U04.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-OT400U04.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OT400U04.igs (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OT400U04: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ot400u04-igs-file-2ebaf0765b/8a6f7084987a76470b9e?asset=8a6f7084987a76470b9ed21fc58e67cf1b6d60df97ef428f7aa7262c48a6b039&view=thumb&v=17ae75a1abb08bc3)
+![ABB OT400U04: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/84/84d643d22ea791ed8eedd513c6514158c7c77ebb257d7366a7fbf721b39f2213.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ot400u04-igs-file-2ebaf0765b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ot400u04-igs-file-2ebaf0765b)
 
 - OT400U04.igs: public (public\_original); delivered format IGS, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

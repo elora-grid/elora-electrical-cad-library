@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A surge protective device limits brief voltage spikes by providing a path for surge current under its designed conditions.
 
-At a substation cable interface, it can help limit a transient voltage reaching connected equipment.
+Use 2591480000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2591480000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 2591480000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2591480000.stp. 2726680000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2726680000\_back.DWG, 2726680000\_bottom.DWG, 2726680000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VPU AC I 1+1 275/25 LCF S — Lightning current arrester power engineering AC (type 1) / Surge voltage arrester (power supply systems) without telecomm. contact, Leakage-current-free, Surge protection, Type I + II, Low voltage network: Single-phase, TN, TT, IT with N, IT without N, III, IV, I, II, AC, 230 V before placing it. 2726680000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2726680000\_back.DXF, 2726680000\_bottom.DXF, 2726680000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VPU AC I 1+1 275/25 LCF S — Lightning current arrester power engineering AC (type 1) / Surge voltage arrester (power supply systems) without telecomm. contact, Leakage-current-free, Surge protection, Type I + II, Low voltage network: Single-phase, TN, TT, IT with N, IT without N, III, IV, I, II, AC, 230 V before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2726680000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for VPU AC I 1+1 275/25 LCF S — Lightning current arrester power engineering AC (type 1) / Surge voltage arrester (power supply systems) without telecomm. contact, Leakage-current-free, Surge protection, Type I + II, Low voltage network: Single-phase, TN, TT, IT with N, IT without N, III, IV, I, II, AC, 230 V?
+
+3 inspected originals for Weidmüller VPU AC I 1+1 275/25 LCF S — Lightning current arrester power engineering AC (type 1) / Surge voltage arrester (power supply systems) without telecomm. contact, Leakage-current-free, Surge protection, Type I + II, Low voltage network: Single-phase, TN, TT, IT with N, IT without N, III, IV, I, II, AC, 230 V: 2591480000.stp (STEP); 2726680000\_DWG.zip (ZIP); 2726680000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/vpu-ac-i-11-27525-lcf-s/p/2726680000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/vpu-ac-i-11-27525-lcf-s/p/2726680000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2726680000. The files above belong to Weidmüller's VPU AC I 1+1 275/25 LCF S — Lightning current arrester power engineering AC (type 1) / Surge voltage arrester (power supply systems) without telecomm. contact, Leakage-current-free, Surge protection, Type I + II, Low voltage network: Single-phase, TN, TT, IT with N, IT without N, III, IV, I, II, AC, 230 V resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 2591480000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2591480000.stp. 2726680000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2726680000\_back.DWG, 2726680000\_bottom.DWG, 2726680000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VPU AC I 1+1 275/25 LCF S — Lightning current arrester power engineering AC (type 1) / Surge voltage arrester (power supply systems) without telecomm. contact, Leakage-current-free, Surge protection, Type I + II, Low voltage network: Single-phase, TN, TT, IT with N, IT without N, III, IV, I, II, AC, 230 V before placing it. 2726680000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2726680000\_back.DXF, 2726680000\_bottom.DXF, 2726680000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VPU AC I 1+1 275/25 LCF S — Lightning current arrester power engineering AC (type 1) / Surge voltage arrester (power supply systems) without telecomm. contact, Leakage-current-free, Surge protection, Type I + II, Low voltage network: Single-phase, TN, TT, IT with N, IT without N, III, IV, I, II, AC, 230 V before placing it.
 
 ## Preview
 
-![Weidmüller VPU AC I 1+1 275/25 LCF S — Lightning current arrester power engineering AC (type 1) / Surge voltage arrester (power supply systems) without telecomm. contact, Leakage-current-free, Surge protection, Type I + II, Low voltage network: Single-phase, TN, TT, IT with N, IT without N, III, IV, I, II, AC, 230 V: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2726680000/native-e2d84cc794ab0aca74f4b80a-zip?asset=1d459133a1df3cd52a4466354b8aa6b74aba096b0d42f5ebc1c6af099a88f7d5)
+![Weidmüller VPU AC I 1+1 275/25 LCF S — Lightning current arrester power engineering AC (type 1) / Surge voltage arrester (power supply systems) without telecomm. contact, Leakage-current-free, Surge protection, Type I + II, Low voltage network: Single-phase, TN, TT, IT with N, IT without N, III, IV, I, II, AC, 230 V: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/20/20877313d9de3e39552e620d826598045375bf99ae46ddcc2e18dab53e4231ed.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2726680000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2591480000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2726680000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2726680000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

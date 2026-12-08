@@ -27,32 +27,35 @@ Open BX-04AD-3.dwg and check the selected terminal block and channel configurati
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An analogue input module measures changing signals, such as a sensor voltage or current, and gives the controller a numerical reading.
 
-A panel can receive different supported analogue signal types while the designer uses the matching module drawing for physical coordination.
+brx.zip is the original AutomationDirect archive. Open PLC Families/BRX/BX-04AD-3.dwg inside it to insert the supplied editable drawing into your layout.
 
-Open BX-04AD-3.dwg and check the selected terminal block and channel configuration in the manufacturer documentation. A universal-input label does not mean arbitrary signals can be connected without configuration or that the adjacent module’s wiring applies unchanged.
+brx.zip is the original AutomationDirect archive. Open PLC Families/BRX/BX-04AD-3.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Identify each channel’s selected signal type.
-- Reference the correct terminal block and connections.
-- Check scaling and configuration for the actual field devices.
+- Match AutomationDirect BX-04AD-3 and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### Does universal input mean no channel configuration is needed?
+### Which original files are supplied for BRX BX-04AD-3 universal-input module DWG?
 
-No. The supported signal type and its configuration must match the selected field device. Use the actual module instructions to establish each channel’s connections and scaling.
+1 inspected original for AutomationDirect BRX BX-04AD-3 universal-input module DWG: brx.zip (ZIP).
+
+### Where did these AutomationDirect files come from?
+
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-Open BX-04AD-3.dwg and check the selected terminal block and channel configuration in the manufacturer documentation. A universal-input label does not mean arbitrary signals can be connected without configuration or that the adjacent module’s wiring applies unchanged.
+brx.zip is the original AutomationDirect archive. Open PLC Families/BRX/BX-04AD-3.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -74,7 +77,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-bx-04ad-3-d44d5459b66f)
 
 - brx.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

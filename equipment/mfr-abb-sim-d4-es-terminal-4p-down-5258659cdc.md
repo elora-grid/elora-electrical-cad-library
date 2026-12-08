@@ -32,7 +32,7 @@ Use the manufacturer configuration named Sim D4 ES terminal 4P DOWN.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use 2TFH001307A1001.stp (revision A) to place the original solid geometry in you
 
 ## Preview
 
-![ABB Sim D4 ES terminal 4P DOWN: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-sim-d4-es-terminal-4p-down-5258659cdc/abb-6fa0c49201d7823142d3?asset=9a3faf5c907f214d6fd1f9525218b9309cf66f4550267e85107d49eaea0e1b5c&view=thumb&v=d3b954fd905bd35a)
+![ABB Sim D4 ES terminal 4P DOWN: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/05/056f276f5603d960136b88a55d058fa078e85e8a6fd7bd682ca807eba884b238.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-sim-d4-es-terminal-4p-down-5258659cdc). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-sim-d4-es-terminal-4p-down-5258659cdc)
 
 - 2TFH001307A1001.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

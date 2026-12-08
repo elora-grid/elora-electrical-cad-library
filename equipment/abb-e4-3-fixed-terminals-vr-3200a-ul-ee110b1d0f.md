@@ -30,42 +30,44 @@ This reference covers the connection or accessory named in “E4.3 FIXED TERMINA
 - Available previews: 1 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH002310A1304 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1304&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1304&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
 
-## Using the E4.3 FIXED TERMINALS VR 3200A UL reference
+## What the equipment does
 
-ABB E4.3 FIXED TERMINALS VR 3200A UL: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH002310A1304.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1sdh002310a1304.dxf revision C for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1sdh002310a1304.dxf (revision C) to insert the supplied editable drawing into your layout.
 
-Use 1sdh002310a1304.dxf revision C for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 1SDH002310A1304.pdf revision C to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1sdh002310a1304.dxf (revision C) to insert the supplied editable drawing into your layout. Use 1SDH002310A1304.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-- This reference covers the connection or accessory named in “E4.3 FIXED TERMINALS VR 3200A UL”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E4.3 FIXED TERMINALS VR 3200A UL”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E4.3 FIXED TERMINALS VR 3200A UL reference for?
+- Match ABB E4.3 FIXED TERMINALS VR 3200A UL and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1sdh002310a1304.dxf — C; 1SDH002310A1304.pdf — C. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “E4.3 FIXED TERMINALS VR 3200A UL”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for E4.3 FIXED TERMINALS VR 3200A UL?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB E4.3 FIXED TERMINALS VR 3200A UL: 1sdh002310a1304.dxf (DXF); 1SDH002310A1304.pdf (PDF).
 
-ABB reference 1SDH002310A1304. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1304&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1304&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1304&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 1sdh002310a1304.dxf revision C for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 1SDH002310A1304.pdf revision C to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1sdh002310a1304.dxf (revision C) to insert the supplied editable drawing into your layout. Use 1SDH002310A1304.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB E4.3 FIXED TERMINALS VR 3200A UL: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-e4-3-fixed-terminals-vr-3200a-ul-ee110b1d0f/8dbe26ab62a05bc998bc?asset=51f395c82c851da9698c6a2c082b75b7c7ba675ca627953582a33d5b04358236)
+![ABB E4.3 FIXED TERMINALS VR 3200A UL: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e5/e5e1803b6e3698593a22d002c3e4bc42830186f2803360b6cb1e05c9e9f0c43e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e4-3-fixed-terminals-vr-3200a-ul-ee110b1d0f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1sdh002310a1304.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - 1SDH002310A1304.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

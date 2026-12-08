@@ -33,7 +33,7 @@ The supplied configuration is “10LYJ470\_27.81”. Keep those frame, mounting 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: D
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -50,37 +50,37 @@ The supplied configuration is “10LYJ470\_27.81”. Keep those frame, mounting 
 - Manufacturer reference: 10LYJ470\_27.81; 10LYJ470 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=D))
 
-## Using the 10LYJ470\_27.81 reference
+## What the equipment does
 
-ABB 10LYJ470\_27.81: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 10LYJ470\_27.81; 10LYJ470.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 10LYJ470\_27.81.dwg revision D for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 10LYJ470\_27.81.dwg (revision D) to insert the supplied editable drawing into your layout.
 
-Use 10LYJ470\_27.81.dwg revision D for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 10LYJ470.pdf revision D to read the original manufacturer sheet and its annotations. 10LYJ470\_27.81.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 10LYJ470\_27.81.sat is the manufacturer’s ACIS SAT solid file for “10LYJ470\_27.81”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 10LYJ470\_27.81.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 10LYJ470\_27.81.dwg (revision D) to insert the supplied editable drawing into your layout. Use 10LYJ470\_27.81.dxf (revision D) to insert the supplied editable drawing into your layout. Use 10LYJ470.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions. Use 10LYJ470\_27.81.igs (revision D) to place the original solid geometry in your 3D assembly. Use 10LYJ470\_27.81.sat (revision D) to open the manufacturer package and select its exact named drawing. Use 10LYJ470\_27.81.sldprt (revision D) to open the manufacturer package and select its exact named drawing. Use 10LYJ470\_27.81.dxf (revision D) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “10LYJ470\_27.81”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: HORZ TEFC 284-6T W/ABB INT SH GND.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “10LYJ470: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 5 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 10LYJ470\_27.81 reference for?
+- Match ABB 10LYJ470\_27.81 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 10LYJ470\_27.81.dwg — D; 10LYJ470\_27.81.dxf — D; 10LYJ470.pdf — D; 10LYJ470\_27.81.igs — D; 10LYJ470\_27.81.sat — D; 10LYJ470\_27.81.sldprt — D; 10LYJ470\_27.81.dxf — D. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “10LYJ470\_27.81”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 10LYJ470\_27.81?
 
-### Which manufacturer reference identifies this drawing?
+7 inspected originals for ABB 10LYJ470\_27.81: 10LYJ470\_27.81.dwg (DWG); 10LYJ470\_27.81.dxf (DXF); 10LYJ470.pdf (PDF); 10LYJ470\_27.81.igs (IGS); 10LYJ470\_27.81.sat (SAT); 10LYJ470\_27.81.sldprt (SLDPRT); 10LYJ470\_27.81.dxf (DXF).
 
-ABB reference 10LYJ470\_27.81; 10LYJ470. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470\_27.81&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYJ470_27.81&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=D)
 
 ## Choosing a file
 
-Use 10LYJ470\_27.81.dwg revision D for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 10LYJ470.pdf revision D to read the original manufacturer sheet and its annotations. 10LYJ470\_27.81.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered. 10LYJ470\_27.81.sat is the manufacturer’s ACIS SAT solid file for “10LYJ470\_27.81”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 10LYJ470\_27.81.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 10LYJ470\_27.81.dwg (revision D) to insert the supplied editable drawing into your layout. Use 10LYJ470\_27.81.dxf (revision D) to insert the supplied editable drawing into your layout. Use 10LYJ470.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions. Use 10LYJ470\_27.81.igs (revision D) to place the original solid geometry in your 3D assembly. Use 10LYJ470\_27.81.sat (revision D) to open the manufacturer package and select its exact named drawing. Use 10LYJ470\_27.81.sldprt (revision D) to open the manufacturer package and select its exact named drawing. Use 10LYJ470\_27.81.dxf (revision D) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 10LYJ470\_27.81: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c/230271a6eff287dbe8b6?asset=230271a6eff287dbe8b656b33bd8d9aeba04e2e0229e85fe33394619f9ea2a42&view=thumb&v=23c407cd93ba8761)
+![ABB 10LYJ470\_27.81: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/39/39e8b61b7d92522a4cce44915ba4c8455856f9a4cdf5b1229e517f9551faf942.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-10lyj470-27-81-dwg-2d-autocad-dwg-2000-db6ece1d7c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -103,7 +103,7 @@ Related GA references provide equipment context; a related category does not est
 - 10LYJ470\_27.81.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 10LYJ470\_27.81.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 10LYJ470\_27.81.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

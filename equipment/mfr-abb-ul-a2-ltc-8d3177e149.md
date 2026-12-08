@@ -32,7 +32,7 @@ UL 3D FORMULA A2 low terminal cover drawing
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use UL\_A2\_3P\_LTC\_SUP.IGS.igs to place the original solid geometry in your 3D
 
 ## Preview
 
-![ABB UL A2 LTC: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-ul-a2-ltc-8d3177e149/abb-853a3b78d5b28ebebc8b?asset=4b9552219cd4f3a5eaa8fac9f7e02143172b9c9bb15977252b52f5398328dec2&view=thumb&v=55fef5c6c4050476)
+![ABB UL A2 LTC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e9/e965930f1fbe34da6ea3a680b630ec0dfb20fd53b6147afccf7e56c34fbd7c0e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ul-a2-ltc-8d3177e149). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-ul-a2-ltc-8d3177e149)
 
 - UL\_A2\_3P\_LTC\_SUP.IGS.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

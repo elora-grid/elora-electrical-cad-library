@@ -30,36 +30,40 @@ Manufacturer reference 9AKK108472A1558 identifies this auxiliary-power reference
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 9AKK108472A1558 ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A1558&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A1558&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the E Distribution Panel MEPcontent ABB UPS Powerwave 33 Plus 500kW IEC INT-EN reference
+## What the equipment does
 
-ABB E Distribution Panel MEPcontent ABB UPS Powerwave 33 Plus 500kW IEC INT-EN: auxiliary-power reference for auxiliary supply or transfer-system arrangement. Manufacturer reference 9AKK108472A1558.
+A UPS uses stored energy or another designed supply arrangement to keep selected loads powered when the normal supply is interrupted.
 
-Use E\_Distribution\_Panel\_MEPcontent\_ABB\_UPS\_Powerwave\_33\_Plus\_500kW\_IEC\_INT\_EN.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use E\_Distribution\_Panel\_MEPcontent\_ABB\_UPS\_Powerwave\_33\_Plus\_500kW\_IEC\_INT\_EN.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use E\_Distribution\_Panel\_MEPcontent\_ABB\_UPS\_Powerwave\_33\_Plus\_500kW\_IEC\_INT\_EN.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use E\_Distribution\_Panel\_MEPcontent\_ABB\_UPS\_Powerwave\_33\_Plus\_500kW\_IEC\_INT\_EN.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-- Distinguish the equipment outline from its electrical single-line or connection diagram. A one-line diagram does not provide cabinet dimensions, access space or cable bending clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E Distribution Panel MEPcontent ABB UPS Powerwave 33 Plus 500kW IEC INT-EN reference for?
+- Match ABB E Distribution Panel MEPcontent ABB UPS Powerwave 33 Plus 500kW IEC INT-EN and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: E\_Distribution\_Panel\_MEPcontent\_ABB\_UPS\_Powerwave\_33\_Plus\_500kW\_IEC\_INT\_EN.dwg — A. Use Documentation & sources to check for a newer issue.
 
-Use this auxiliary-power reference for auxiliary supply or transfer-system arrangement. Distinguish the equipment outline from its electrical single-line or connection diagram. A one-line diagram does not provide cabinet dimensions, access space or cable bending clearances.
+### Which original files are supplied for E Distribution Panel MEPcontent ABB UPS Powerwave 33 Plus 500kW IEC INT-EN?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB E Distribution Panel MEPcontent ABB UPS Powerwave 33 Plus 500kW IEC INT-EN: E\_Distribution\_Panel\_MEPcontent\_ABB\_UPS\_Powerwave\_33\_Plus\_500kW\_IEC\_INT\_EN.dwg (DWG).
 
-ABB reference 9AKK108472A1558. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A1558&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A1558&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A1558&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use E\_Distribution\_Panel\_MEPcontent\_ABB\_UPS\_Powerwave\_33\_Plus\_500kW\_IEC\_INT\_EN.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use E\_Distribution\_Panel\_MEPcontent\_ABB\_UPS\_Powerwave\_33\_Plus\_500kW\_IEC\_INT\_EN.dwg (revision A) to insert the supplied editable drawing into your layout.
 
 ## Equipment references and drawing guides
 
@@ -74,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-e-distribution-panel-mepcontent-abb-ups-powerwave-33-plus-500kw-iec-int-en-4b5df5ff3e)
 
 - E\_Distribution\_Panel\_MEPcontent\_ABB\_UPS\_Powerwave\_33\_Plus\_500kW\_IEC\_INT\_EN.dwg: public (public\_original); delivered format DWG, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

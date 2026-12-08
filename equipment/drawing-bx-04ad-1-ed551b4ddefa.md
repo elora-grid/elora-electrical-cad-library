@@ -27,32 +27,35 @@ Use the named DWG for the module’s physical arrangement. Follow its separate w
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An analogue input module measures changing signals, such as a sensor voltage or current, and gives the controller a numerical reading.
 
-A control-panel design can bring a current-output transmitter to this module so the controller can read its measured condition.
+brx.zip is the original AutomationDirect archive. Open PLC Families/BRX/BX-04AD-1.dwg inside it to insert the supplied editable drawing into your layout.
 
-Use the named DWG for the module’s physical arrangement. Follow its separate wiring documentation for channels, signal references and terminal-block selection. A four-channel input module is a different functional choice from the voltage-input and universal-input models nearby in the collection.
+brx.zip is the original AutomationDirect archive. Open PLC Families/BRX/BX-04AD-1.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the complete BX-04AD-1 code.
-- Check space for the specified terminal block and wiring.
-- Reference the current-input wiring and channel configuration.
+- Match AutomationDirect BX-04AD-1 and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### Can this drawing stand in for BX-04AD-2B?
+### Which original files are supplied for BRX BX-04AD-1 current-input module DWG?
 
-Do not assume interchangeability. The 2B model is a voltage-input variant; select the exact module and check both its mechanical and electrical documentation.
+1 inspected original for AutomationDirect BRX BX-04AD-1 current-input module DWG: brx.zip (ZIP).
+
+### Where did these AutomationDirect files come from?
+
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-Use the named DWG for the module’s physical arrangement. Follow its separate wiring documentation for channels, signal references and terminal-block selection. A four-channel input module is a different functional choice from the voltage-input and universal-input models nearby in the collection.
+brx.zip is the original AutomationDirect archive. Open PLC Families/BRX/BX-04AD-1.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -74,7 +77,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-bx-04ad-1-ed551b4ddefa)
 
 - brx.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

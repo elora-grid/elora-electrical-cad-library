@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,19 +42,29 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An interlock prevents a specified action unless the required conditions are satisfied. Its mechanical or electrical arrangement determines what it supervises.
 
-In switchgear, an interlock can prevent a particular switching operation while the associated equipment is in an incompatible position.
+Use eaton-safety-relays-mcad-3d-models-esr5-no-xx-24vdc.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-safety-relays-mcad-3d-models-esr5-no-xx-24vdc.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-safety-relays-mcad-3d-models-esr5-no-xx-24vdc.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-safety-relays-mcad-3d-models-esr5-no-xx-24vdc.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton 118700 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for ESR5-NO-21-24VAC-DC — Safety relay emergency stop/protective door, 24VDC/AC, 2 enabling paths?
+
+1 inspected original for Eaton ESR5-NO-21-24VAC-DC — Safety relay emergency stop/protective door, 24VDC/AC, 2 enabling paths: eaton-safety-relays-mcad-3d-models-esr5-no-xx-24vdc.stp (STEP).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/858920cf-2ca5-418d-ac6a-24e83097dcea/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with 118700. The files above belong to Eaton's ESR5-NO-21-24VAC-DC — Safety relay emergency stop/protective door, 24VDC/AC, 2 enabling paths resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP. The original filename is eaton-safety-relays-mcad-3d-models-esr5-no-xx-24vdc.stp.
+Use eaton-safety-relays-mcad-3d-models-esr5-no-xx-24vdc.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-safety-relays-mcad-3d-models-esr5-no-xx-24vdc.stp.
 
 ## Equipment references and drawing guides
 
@@ -69,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/eaton-article-118700)
 
 - eaton-safety-relays-mcad-3d-models-esr5-no-xx-24vdc.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

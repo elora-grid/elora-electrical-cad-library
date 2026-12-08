@@ -30,40 +30,44 @@ Manufacturer reference CD/2100750 identifies this instrumentation or control-con
 - Available previews: 2 drawing previews
 - Recorded revisions: AE
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: CD/2100750 ([source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F2100750&LanguageCode=en&DocumentPartId=2100750&Action=Launch&DocumentRevisionId=AE))
 - Document revision: AE ([source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F2100750&LanguageCode=en&DocumentPartId=2100750&Action=Launch&DocumentRevisionId=AE))
 
-## Using the (IECEx) Control Drawing, 2100750-CD, uFLO and XSeries XFC/XRCs, ZONE 2 reference
+## What the equipment does
 
-ABB (IECEx) Control Drawing, 2100750-CD, uFLO and XSeries XFC/XRCs, ZONE 2: instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference CD/2100750.
+Automation equipment gathers information, follows control rules and passes commands between the equipment and the people operating it.
 
-Use CD/2100750.pdf revision AE to read the original manufacturer sheet and its annotations. Start with page 2, 14 for the dimension or mounting references identified in the document.
+Use CD/2100750.pdf (revision AE) to read the original sheet, including its annotations and any marked dimensions.
 
-Use CD/2100750.pdf revision AE to read the original manufacturer sheet and its annotations. Start with page 2, 14 for the dimension or mounting references identified in the document.
+Use CD/2100750.pdf (revision AE) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the (IECEx) Control Drawing, 2100750-CD, uFLO and XSeries XFC/XRCs, ZONE 2 reference for?
+- Match ABB (IECEx) Control Drawing, 2100750-CD, uFLO and XSeries XFC/XRCs, ZONE 2 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: CD/2100750.pdf — AE. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+### Which original files are supplied for (IECEx) Control Drawing, 2100750-CD, uFLO and XSeries XFC/XRCs, ZONE 2?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB (IECEx) Control Drawing, 2100750-CD, uFLO and XSeries XFC/XRCs, ZONE 2: CD/2100750.pdf (PDF).
 
-ABB reference CD/2100750. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F2100750&LanguageCode=en&DocumentPartId=2100750&Action=Launch&DocumentRevisionId=AE)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=CD%2F2100750&LanguageCode=en&DocumentPartId=2100750&Action=Launch&DocumentRevisionId=AE. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F2100750&LanguageCode=en&DocumentPartId=2100750&Action=Launch&DocumentRevisionId=AE)
 
 ## Choosing a file
 
-Use CD/2100750.pdf revision AE to read the original manufacturer sheet and its annotations. Start with page 2, 14 for the dimension or mounting references identified in the document.
+Use CD/2100750.pdf (revision AE) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB (IECEx) Control Drawing, 2100750-CD, uFLO and XSeries XFC/XRCs, ZONE 2: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-iecex-control-drawing-2100750-cd-uflo-and-xseries-xfc-xrcs-zone-2-77c2b31dbd/05610732dcee8c96043b?asset=1ac878c4e59f4b3344e6d11c6ab28a8ba66601f8dc32395c2fb48b0a5e8c108b)
+![ABB (IECEx) Control Drawing, 2100750-CD, uFLO and XSeries XFC/XRCs, ZONE 2: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fd/fd7780fcfedf49f425d0b2fedeab6b21c9b752449b654f7c70bab54bf3d372ba.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-iecex-control-drawing-2100750-cd-uflo-and-xseries-xfc-xrcs-zone-2-77c2b31dbd). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-iecex-control-drawing-2100750-cd-uflo-and-xseries-xfc-xrcs-zone-2-77c2b31dbd)
 
 - CD/2100750.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

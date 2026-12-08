@@ -34,7 +34,7 @@ The supplied configuration is “05LYE535\_19.02”. Keep those frame, mounting 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: C
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -52,38 +52,37 @@ The supplied configuration is “05LYE535\_19.02”. Keep those frame, mounting 
 - Manufacturer reference: 05LYE535\_19.02; 05LYE535 ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=SLDPRT&Action=Launch&DocumentRevisionId=C))
 
-## Using the 05LYE535\_19.02 reference
+## What the equipment does
 
-ABB 05LYE535\_19.02: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 05LYE535\_19.02; 05LYE535.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 05LYE535\_19.02.dxf revision C for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 05LYE535\_19.02.dxf (revision C) to insert the supplied editable drawing into your layout.
 
-Use 05LYE535\_19.02.dxf revision C for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 05LYE535.pdf revision C to read the original manufacturer sheet and its annotations. Use 05LYE535\_19.02.step revision C for the supplied solid assembly in your 3D layout. 05LYE535\_19.02.sat is the manufacturer’s ACIS SAT solid file for “05LYE535\_19.02”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 05LYE535\_19.02.sldprt is the manufacturer’s SOLIDWORKS part file for “05LYE535\_19.02”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 05LYE535\_19.02.dxf (revision C) to insert the supplied editable drawing into your layout. Use 05LYE535.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. Use 05LYE535\_19.02.step (revision C) to place the original solid geometry in your 3D assembly. Use 05LYE535\_19.02.sat (revision C) to open the manufacturer package and select its exact named drawing. Use 05LYE535\_19.02.sldprt (revision C) to open the manufacturer package and select its exact named drawing.
 
-- The supplied configuration is “05LYE535\_19.02”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: STD HORZ 143-5TC TEBC 05M STD "BA" INV/VEC (THRU-SHAFT ENC).
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- 05LYE535\_19.02.step has approximate model bounds of 484.6 × 190.1 × 263.4 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “05LYE535: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 5 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 05LYE535\_19.02 reference for?
+- Match ABB 05LYE535\_19.02 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 05LYE535\_19.02.dxf — C; 05LYE535.pdf — C; 05LYE535\_19.02.step — C; 05LYE535\_19.02.sat — C; 05LYE535\_19.02.sldprt — C. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “05LYE535\_19.02”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 05LYE535\_19.02?
 
-### Which manufacturer reference identifies this drawing?
+5 inspected originals for ABB 05LYE535\_19.02: 05LYE535\_19.02.dxf (DXF); 05LYE535.pdf (PDF); 05LYE535\_19.02.step (STEP); 05LYE535\_19.02.sat (SAT); 05LYE535\_19.02.sldprt (SLDPRT).
 
-ABB reference 05LYE535\_19.02; 05LYE535. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=05LYE535\_19.02&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=05LYE535_19.02&LanguageCode=en&DocumentPartId=DXF&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use 05LYE535\_19.02.dxf revision C for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 05LYE535.pdf revision C to read the original manufacturer sheet and its annotations. Use 05LYE535\_19.02.step revision C for the supplied solid assembly in your 3D layout. 05LYE535\_19.02.sat is the manufacturer’s ACIS SAT solid file for “05LYE535\_19.02”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed. 05LYE535\_19.02.sldprt is the manufacturer’s SOLIDWORKS part file for “05LYE535\_19.02”. Open it with a compatible CAD importer. The file structure has been checked; a native-application import and interactive browser conversion have not been performed.
+Use 05LYE535\_19.02.dxf (revision C) to insert the supplied editable drawing into your layout. Use 05LYE535.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions. Use 05LYE535\_19.02.step (revision C) to place the original solid geometry in your 3D assembly. Use 05LYE535\_19.02.sat (revision C) to open the manufacturer package and select its exact named drawing. Use 05LYE535\_19.02.sldprt (revision C) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB 05LYE535\_19.02: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da/3b67234bc077ee77a737?asset=3b67234bc077ee77a737e70b604333deacb8646374048283af288a5ea3924c11&view=thumb&v=3515f7f47f1b96ae)
+![ABB 05LYE535\_19.02: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f4/f45f153add26568eae933305e742be8d232216e35a902d9b6934ffc16e6db30a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-05lye535-19-02-dxf-2d-autocad-dxf-2000-3852ca36da). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -104,7 +103,7 @@ Related GA references provide equipment context; a related category does not est
 - 05LYE535\_19.02.step: public (public\_original); delivered format STEP, contained formats STEP.
 - 05LYE535\_19.02.sat: public (public\_original); delivered format SAT, contained formats SAT.
 - 05LYE535\_19.02.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

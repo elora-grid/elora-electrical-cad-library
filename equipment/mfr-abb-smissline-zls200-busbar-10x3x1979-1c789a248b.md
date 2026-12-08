@@ -31,7 +31,7 @@ Use the manufacturer configuration named SMISSLINE ZLS200 busbar-10x3x1979.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,7 +46,7 @@ A busbar is a common electrical connection that distributes power to several cir
 
 Use SMISSLINE ZLS200\_BUSBAR-10X3X1979.step to place the original solid geometry in your 3D assembly.
 
-Use SMISSLINE ZLS200\_BUSBAR-10X3X1979.step to place the original solid geometry in your 3D assembly.
+Use SMISSLINE ZLS200\_BUSBAR-10X3X1979.step to place the original solid geometry in your 3D assembly. Use SMISSLINE ZLS200\_BUSBAR-10X3X1979.3mf to open the manufacturer package and select its exact named drawing. Use SMISSLINE ZLS200\_BUSBAR-10X3X1979.igs to place the original solid geometry in your 3D assembly. Use SMISSLINE ZLS200\_BUSBAR-10X3X1979.stl to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -58,7 +58,7 @@ Use SMISSLINE ZLS200\_BUSBAR-10X3X1979.step to place the original solid geometry
 
 ### Which original files are supplied for SMISSLINE ZLS200 busbar-10x3x1979?
 
-1 inspected original for ABB SMISSLINE ZLS200 busbar-10x3x1979: SMISSLINE ZLS200\_BUSBAR-10X3X1979.step (STEP).
+4 inspected originals for ABB SMISSLINE ZLS200 busbar-10x3x1979: SMISSLINE ZLS200\_BUSBAR-10X3X1979.step (STEP); SMISSLINE ZLS200\_BUSBAR-10X3X1979.3mf (3MF); SMISSLINE ZLS200\_BUSBAR-10X3X1979.igs (IGES); SMISSLINE ZLS200\_BUSBAR-10X3X1979.stl (STL).
 
 ### Where did these ABB files come from?
 
@@ -68,11 +68,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use SMISSLINE ZLS200\_BUSBAR-10X3X1979.step to place the original solid geometry in your 3D assembly.
+Use SMISSLINE ZLS200\_BUSBAR-10X3X1979.step to place the original solid geometry in your 3D assembly. Use SMISSLINE ZLS200\_BUSBAR-10X3X1979.3mf to open the manufacturer package and select its exact named drawing. Use SMISSLINE ZLS200\_BUSBAR-10X3X1979.igs to place the original solid geometry in your 3D assembly. Use SMISSLINE ZLS200\_BUSBAR-10X3X1979.stl to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB SMISSLINE ZLS200 busbar-10x3x1979: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-smissline-zls200-busbar-10x3x1979-1c789a248b/abb-63337685d7a35a3139e6?asset=502203a97733cec577b3b7ebd1d8b2f79950dbbf893fca3e600f85aab9902cf0&view=thumb&v=fa7ff3019d53f3ff)
+![ABB SMISSLINE ZLS200 busbar-10x3x1979: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1b/1b188d49fbf7a562af2bdedb19bc3dada683740a79ad844653c33f9f0a98c9ef.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-smissline-zls200-busbar-10x3x1979-1c789a248b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 - SMISSLINE ZLS200\_BUSBAR-10X3X1979.3mf: cad_account (exclusive\_conversion); delivered format 3MF, contained formats 3MF.
 - SMISSLINE ZLS200\_BUSBAR-10X3X1979.igs: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
 - SMISSLINE ZLS200\_BUSBAR-10X3X1979.stl: cad_account (exclusive\_conversion); delivered format STL, contained formats STL.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -33,7 +33,7 @@ Manual change-over switch OT200U22C
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use 1SCC307593F0201.dxf (revision A) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB OT200U22C: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-ot200u22c-68692cea40/abb-c71e94a78601bb151d36?asset=67acff112289713abca9dff9a9d9b2e7eb6c81393bab90bfd9985d674a618496&view=thumb&v=a97d97de1c4aa2a1)
+![ABB OT200U22C: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/af/af985a8dcaade623b9d03dff36d1e5612a7ae7ed16d5f6cc58d18cc6f92a2525.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ot200u22c-68692cea40). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SCC307593F0201.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - OT200U22C.IGS.igs: public (public\_original); delivered format ZIP, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An electrical isolator passes information or energy between circuits without a direct conducting connection across its isolation barrier.
 
-Inside a substation relay, an isolation interface can pass a measurement or command between separate electronic circuits.
+1127490000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1127490000\_back.DWG, 1127490000\_bottom.DWG, 1127490000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TOS 230VAC RC 230VAC1A — Optocoupler (relay) / Solid-state relay, 230 V AC +5 % / -10 %, RC element 24...240 V AC, 1 A, Screw connection before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1127490000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1127490000\_back.DWG, 1127490000\_bottom.DWG, 1127490000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TOS 230VAC RC 230VAC1A — Optocoupler (relay) / Solid-state relay, 230 V AC +5 % / -10 %, RC element 24...240 V AC, 1 A, Screw connection before placing it. 1127490000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1127490000\_back.DXF, 1127490000\_bottom.DXF, 1127490000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TOS 230VAC RC 230VAC1A — Optocoupler (relay) / Solid-state relay, 230 V AC +5 % / -10 %, RC element 24...240 V AC, 1 A, Screw connection before placing it. Use 1127490000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1127490000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1127490000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for TOS 230VAC RC 230VAC1A — Optocoupler (relay) / Solid-state relay, 230 V AC +5 % / -10 %, RC element 24...240 V AC, 1 A, Screw connection?
+
+3 inspected originals for Weidmüller TOS 230VAC RC 230VAC1A — Optocoupler (relay) / Solid-state relay, 230 V AC +5 % / -10 %, RC element 24...240 V AC, 1 A, Screw connection: 1127490000\_DWG.zip (ZIP); 1127490000\_DXF.zip (ZIP); 1127490000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/tos-230vac-rc-230vac1a/p/1127490000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/tos-230vac-rc-230vac1a/p/1127490000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1127490000. The files above belong to Weidmüller's TOS 230VAC RC 230VAC1A — Optocoupler (relay) / Solid-state relay, 230 V AC +5 % / -10 %, RC element 24...240 V AC, 1 A, Screw connection resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1127490000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1127490000\_back.DWG, 1127490000\_bottom.DWG, 1127490000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to TOS 230VAC RC 230VAC1A — Optocoupler (relay) / Solid-state relay, 230 V AC +5 % / -10 %, RC element 24...240 V AC, 1 A, Screw connection before placing it. 1127490000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1127490000\_back.DXF, 1127490000\_bottom.DXF, 1127490000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to TOS 230VAC RC 230VAC1A — Optocoupler (relay) / Solid-state relay, 230 V AC +5 % / -10 %, RC element 24...240 V AC, 1 A, Screw connection before placing it. Use 1127490000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1127490000.stp.
 
 ## Preview
 
-![Weidmüller TOS 230VAC RC 230VAC1A — Optocoupler (relay) / Solid-state relay, 230 V AC +5 % / -10 %, RC element 24...240 V AC, 1 A, Screw connection: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1127490000/native-85a3ea0c06810d2713412f54-zip?asset=91b151a6b7f9c0a020a07625c3fe1ff054efb1dcbc3a80820eaac4864182434d)
+![Weidmüller TOS 230VAC RC 230VAC1A — Optocoupler (relay) / Solid-state relay, 230 V AC +5 % / -10 %, RC element 24...240 V AC, 1 A, Screw connection: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/34/343765c0ffd62495d603858b7f0de812fc82162633b9c996dc54c78c6215a1d3.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1127490000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1127490000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1127490000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1127490000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

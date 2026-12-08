@@ -32,7 +32,7 @@ Use the manufacturer configuration named Electronic VAR control - 300 A 380..480
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use EVCP300D5IP00\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Electronic VAR control - 300 A 380..480 V AC - IP00 enclosure: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-electronic-var-control-300-a-380-480-v-ac-ip00-enclosure-2173733c00/se-6f0eef1182772c3700e7?asset=419f8165919a17055905e830be79e16d9df20a811e5d08a3da083ccc3d08ed4e&view=thumb&v=c1b1e8899c0fc061)
+![Schneider Electric Electronic VAR control - 300 A 380..480 V AC - IP00 enclosure: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1c/1c06ae85d6d72d5a3c0557160577260a27b8332d49d9fcd8b0197f2d9edd9b14.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-electronic-var-control-300-a-380-480-v-ac-ip00-enclosure-2173733c00). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - EVCP300D5IP00\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - EVCP300D5IP00\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

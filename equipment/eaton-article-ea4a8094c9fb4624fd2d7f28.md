@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A soft starter controls the electrical supply during motor starting to reduce the abrupt change associated with a direct start. It does not provide the same continuous speed control as a variable-speed drive.
 
-In a switchroom services system, a soft starter can bring a large ventilation fan up to speed more gradually.
+Use eaton-low-voltage-soft-starters-mcad-3d-models-s711-b.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-low-voltage-soft-starters-mcad-3d-models-s711-b.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use eaton-low-voltage-soft-starters-mcad-3d-models-s711-b.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-low-voltage-soft-starters-mcad-3d-models-s711-b.stp. Use eaton-low-voltage-soft-starters-mcad-drawings-s711-b.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-low-voltage-soft-starters-mcad-drawings-s711-b.dwg.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Eaton EP-401521 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for S711-34075AC — Soft starter, 75 A, 200 - 575 V AC, Us= 110-240 V AC, with control unit, Frame size 2, IP20?
+
+2 inspected originals for Eaton S711-34075AC — Soft starter, 75 A, 200 - 575 V AC, Us= 110-240 V AC, with control unit, Frame size 2, IP20: eaton-low-voltage-soft-starters-mcad-3d-models-s711-b.stp (STEP); eaton-low-voltage-soft-starters-mcad-drawings-s711-b.dwg (DWG).
+
+### Where did these Eaton files come from?
+
+Eaton supplied the original files through https://ecat.eaton.com/downloads/3da5eb5d-0f6a-44f8-93ec-aad636933c3a/cad\_files\_001.zip. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Eaton official source](https://ecat.eaton.com/downloads/3da5eb5d-0f6a-44f8-93ec-aad636933c3a/cad_files_001.zip)
 
 ## Choosing a file
 
-Start with EP-401521. The files above belong to Eaton's S711-34075AC — Soft starter, 75 A, 200 - 575 V AC, Us= 110-240 V AC, with control unit, Frame size 2, IP20 resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use eaton-low-voltage-soft-starters-mcad-3d-models-s711-b.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified eaton-low-voltage-soft-starters-mcad-3d-models-s711-b.stp. Use eaton-low-voltage-soft-starters-mcad-drawings-s711-b.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified eaton-low-voltage-soft-starters-mcad-drawings-s711-b.dwg.
 
 ## Preview
 
-![Eaton S711-34075AC — Soft starter, 75 A, 200 - 575 V AC, Us= 110-240 V AC, with control unit, Frame size 2, IP20: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/eaton-article-ea4a8094c9fb4624fd2d7f28/native-14a8b9097b16244a86027b13-dwg?asset=14a8b9097b16244a86027b138837091a096b8c446eb0553c83c49b75e657e7bc)
+![Eaton S711-34075AC — Soft starter, 75 A, 200 - 575 V AC, Us= 110-240 V AC, with control unit, Frame size 2, IP20: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/55/5555a62202458cec203cde01553c0d05cee5ea28e76e20ec33a9064ff00091d9.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/eaton-article-ea4a8094c9fb4624fd2d7f28). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - eaton-low-voltage-soft-starters-mcad-3d-models-s711-b.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - eaton-low-voltage-soft-starters-mcad-drawings-s711-b.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

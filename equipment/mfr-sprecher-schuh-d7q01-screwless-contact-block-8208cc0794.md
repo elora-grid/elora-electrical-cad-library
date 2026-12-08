@@ -32,7 +32,7 @@ Use the manufacturer configuration named D7Q01 Screwless Contact Block.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use Sprecher-Schuh-D7Q01-Screwless-Contact-Block-STP-3D-CAD-Block.stp to place t
 
 ## Preview
 
-![Sprecher + Schuh D7Q01 Screwless Contact Block: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-sprecher-schuh-d7q01-screwless-contact-block-8208cc0794/nhp-193162?asset=c89414a10f9263c5a811fcc998a7a211d0ea35a7a2adf2eeb54be8d48d27bdbe&view=thumb&v=3dd08e9585e8c80f)
+![Sprecher + Schuh D7Q01 Screwless Contact Block: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2b/2bd159fd91bc3fbb9b006529038e731f6bc84aa55068883fdddbf760ebdc1c8d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-sprecher-schuh-d7q01-screwless-contact-block-8208cc0794). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-sprecher-schuh-d7q01-screwless-contact-block-8208cc0794)
 
 - Sprecher-Schuh-D7Q01-Screwless-Contact-Block-STP-3D-CAD-Block.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Use the manufacturer configuration named EEXZS712OWVD HAE Cable Pull Switch.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Steute-EEXZS712OWVD-HAE-Cable-Pull-Switch-STEP-3D-CAD-Block.zip is the original 
 
 ## Preview
 
-![Steute EEXZS712OWVD HAE Cable Pull Switch: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-eexzs712owvd-hae-cable-pull-switch-7d6b66b90e/nhp-185853?asset=4e9e9640da8d8e9395d3d6377ca6542cd71fe6c97d3ceeb9b99f5f5de9707c61&view=thumb&v=4cea1bc0e22a5b90)
+![Steute EEXZS712OWVD HAE Cable Pull Switch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/32/3257f83bd210cf6951c44a5bba870a27aff3a9d29c1ec5dfbf34ba9f8c82ec29.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-eexzs712owvd-hae-cable-pull-switch-7d6b66b90e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-eexzs712owvd-hae-cable-pull-switch-7d6b66b90e)
 
 - Steute-EEXZS712OWVD-HAE-Cable-Pull-Switch-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -29,7 +29,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,19 +40,29 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A manual motor starter lets a person switch a motor locally and provides the protection functions included in the selected device.
 
-In a switchroom ventilation circuit, it can provide a local switching and protection point for a fan motor.
+Use SB115317\_3D-simplified.stp to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use SB115317\_3D-simplified.stp to place the original solid geometry in your 3D assembly. Use SB115317\_2D-front.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Schneider Electric GV2ME01A and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for GV2ME01A — TeSys GV2ME - Snap In - disj. moteur - 0,1 à 0,16A - 3P 3d - magnéto-thermique?
+
+2 inspected originals for Schneider Electric GV2ME01A — TeSys GV2ME - Snap In - disj. moteur - 0,1 à 0,16A - 3P 3d - magnéto-thermique: SB115317\_3D-simplified.stp (STEP); SB115317\_2D-front.dxf (DXF).
+
+### Where did these Schneider Electric files come from?
+
+Schneider Electric supplied the original files through https://www.se.com/fr/fr/product/GV2ME01A/tesys-gv2me-snap-in-disj-moteur-01-%C3%A0-016a-3p-3d-magn%C3%A9tothermique/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Schneider Electric official source](https://www.se.com/fr/fr/product/GV2ME01A/tesys-gv2me-snap-in-disj-moteur-01-%C3%A0-016a-3p-3d-magn%C3%A9tothermique/)
 
 ## Choosing a file
 
-Start with GV2ME01A. The files above belong to Schneider Electric's GV2ME01A — TeSys GV2ME - Snap In - disj. moteur - 0,1 à 0,16A - 3P 3d - magnéto-thermique resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DXF. The individual filenames above distinguish the supplied variants.
+Use SB115317\_3D-simplified.stp to place the original solid geometry in your 3D assembly. Use SB115317\_2D-front.dxf to insert the supplied editable drawing into your layout.
 
 ## Equipment references and drawing guides
 
@@ -68,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 
 - SB115317\_3D-simplified.stp: public (official\_source); delivered format STEP, contained formats STEP.
 - SB115317\_2D-front.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

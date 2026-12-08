@@ -31,7 +31,7 @@ Use the manufacturer configuration named BATTERY TABLE CHARGER 5V.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use ZARC703\_3DCAD.stp (revision 1.0) to place the original solid geometry in yo
 
 ## Preview
 
-![Schneider Electric BATTERY TABLE CHARGER 5V: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-battery-table-charger-5v-f068eb0346/se-f17a46db624041b17316?asset=6d5d8783deb0e8fe3fa70527ee582ddb0d305b07c1357fd2268b4cecb0cc8e44&view=thumb&v=805bd5334d28e607)
+![Schneider Electric BATTERY TABLE CHARGER 5V: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f9/f9e4ad63ec6758d660eed04d408cb055646586b6ee83e3abf843b8ff92403af2.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-battery-table-charger-5v-f068eb0346). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-battery-table-charger-5v-f068eb0346)
 
 - ZARC703\_3DCAD.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

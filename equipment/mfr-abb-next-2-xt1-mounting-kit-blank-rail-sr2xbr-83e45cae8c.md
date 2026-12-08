@@ -32,7 +32,7 @@ CAD model
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Preview
 
-![ABB NEXT 2 XT1 Mounting Kit Blank Rail - SR2XBR: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-next-2-xt1-mounting-kit-blank-rail-sr2xbr-83e45cae8c/abb-779e2ce5c82728be1bfa?asset=047a76ae230780a40bc8431e0a2d5cecb043258319d83a0077831e9ef2ea873d&view=thumb&v=81157d01b6300330)
+![ABB NEXT 2 XT1 Mounting Kit Blank Rail - SR2XBR: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8d/8d4584a8ac21b6f3b94914c4dbd7cabad4f2d3cb7147410e2d7bb093e2493fce.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-next-2-xt1-mounting-kit-blank-rail-sr2xbr-83e45cae8c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-next-2-xt1-mounting-kit-blank-rail-sr2xbr-83e45cae8c)
 
 - 1SQC900780D0201.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

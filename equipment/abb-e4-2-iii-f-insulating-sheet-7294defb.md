@@ -30,7 +30,7 @@ Original STEP 3D geometry for E4.2 III F INSULATING SHEET; ABB document 1SDH0012
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for E4.2 III F INSULATING SHEET; ABB document 1SDH0012
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-When coordinating E4.2 III F INSULATING SHEET in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 494.0 × 2.0 × 455.0 mm along its own X, Y and Z axes.
+Use 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.stp for E4.2 III F INSULATING SHEET. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001252R0364 revision A when checking a replacement.
+Use 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.3mf (revision A) to open the manufacturer package and select its exact named drawing. Use 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.igs (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.stl (revision A) to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “E4.2 III F INSULATING SHEET”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 1SDH001252R0364, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 494.0 × 2.0 × 455.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB E4.2 III F INSULATING SHEET and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.stp — A; 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.dxf — A; 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.3mf — A; 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.igs — A; 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.stl — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies E4.2 III F INSULATING SHEET?
+### Which original files are supplied for E4.2 III F INSULATING SHEET?
 
-The acquired file is 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.stp, document 1SDH001252R0364, revision A. The manufacturer source and pinned original link appear below.
+5 inspected originals for ABB E4.2 III F INSULATING SHEET: 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.stp (STEP); 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.dxf (DXF); 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.3mf (3MF); 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.igs (IGES); 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.stl (STL).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 494.0 × 2.0 × 455.0 mm along its own X, Y and Z axes. Use the installation requirements for E4.2 III F INSULATING SHEET and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0364&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0364&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.stp for E4.2 III F INSULATING SHEET. STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 1SDH001252R0364 revision A when checking a replacement.
+Use 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.3mf (revision A) to open the manufacturer package and select its exact named drawing. Use 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.igs (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.stl (revision A) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB E4.2 III F INSULATING SHEET: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e4-2-iii-f-insulating-sheet-7294defb/original?asset=23e3c147e70d38fa3eb1438ddac9aaa3dcab164f8198419e9ffece48ed047670&view=thumb&v=a5262ed7dfc7b742)
+![ABB E4.2 III F INSULATING SHEET: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c5/c55e2de898ea7a3054a2115eea40a6fa79c5fa586c85f02f9497993a4fe32706.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e4-2-iii-f-insulating-sheet-7294defb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.3mf: cad_account (exclusive\_conversion); delivered format 3MF, contained formats 3MF.
 - 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.igs: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
 - 1SDH001252R0364\_E4.2\_III\_F\_INSULATING\_SHEET.stl: cad_account (exclusive\_conversion); delivered format STL, contained formats STL.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

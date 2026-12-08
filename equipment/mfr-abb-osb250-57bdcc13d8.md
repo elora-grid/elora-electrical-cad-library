@@ -32,7 +32,7 @@ OSB250/4, OSB250/6, stp-file, OSB250\_.stp
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use OSB250\_.STP.stp (revision A) to place the original solid geometry in your 3
 
 ## Preview
 
-![ABB OSB250: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-osb250-57bdcc13d8/abb-227e182d781d97ea2d53?asset=4ecfe10a6c1c1ed223c8700965b99ed9561bce9d9d424d3ef9bf59ffb1b5edcb&view=thumb&v=7e5fd143d41fecdf)
+![ABB OSB250: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/69/69643d8c25e19bc60d06eb36760ef65d452fd9052dc5adf65edcc16ab7fddb55.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-osb250-57bdcc13d8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-osb250-57bdcc13d8)
 
 - OSB250\_.STP.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

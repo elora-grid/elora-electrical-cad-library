@@ -39,255 +39,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-afl-501-louvers.json"
     },
     {
-      "id": "greenheck-aph-fans",
-      "name": "APH fans",
-      "manufacturer": "Greenheck",
-      "formats": [
-        "DWG",
-        "RFA",
-        "ZIP",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-aph-fans",
-      "recordPath": "equipment/greenheck-aph-fans.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-aph-fans.json"
-    },
-    {
-      "id": "greenheck-esd-435-louvers",
-      "name": "ESD-435 louvers",
-      "manufacturer": "Greenheck",
-      "formats": [
-        "DWG",
-        "RFA",
-        "ZIP",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-esd-435-louvers",
-      "recordPath": "equipment/greenheck-esd-435-louvers.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-esd-435-louvers.json"
-    },
-    {
-      "id": "greenheck-esd-635-louvers",
-      "name": "ESD-635 louvers",
-      "manufacturer": "Greenheck",
-      "formats": [
-        "DWG",
-        "RFA",
-        "ZIP",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-esd-635-louvers",
-      "recordPath": "equipment/greenheck-esd-635-louvers.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-esd-635-louvers.json"
-    },
-    {
-      "id": "greenheck-fd-150-dampers",
-      "name": "FD-150 dampers",
-      "manufacturer": "Greenheck",
-      "formats": [
-        "DWG",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-fd-150-dampers",
-      "recordPath": "equipment/greenheck-fd-150-dampers.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-fd-150-dampers.json"
-    },
-    {
-      "id": "greenheck-fsd-211-dampers",
-      "name": "FSD-211 dampers",
-      "manufacturer": "Greenheck",
-      "formats": [
-        "DWG",
-        "RFA",
-        "ZIP",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-fsd-211-dampers",
-      "recordPath": "equipment/greenheck-fsd-211-dampers.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-fsd-211-dampers.json"
-    },
-    {
-      "id": "greenheck-fsd-311-dampers",
-      "name": "FSD-311 dampers",
-      "manufacturer": "Greenheck",
-      "formats": [
-        "DWG",
-        "RFA",
-        "ZIP",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-fsd-311-dampers",
-      "recordPath": "equipment/greenheck-fsd-311-dampers.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-fsd-311-dampers.json"
-    },
-    {
-      "id": "greenheck-ip-fans",
-      "name": "IP fans",
-      "manufacturer": "Greenheck",
-      "formats": [
-        "DWG",
-        "RFA",
-        "ZIP",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-ip-fans",
-      "recordPath": "equipment/greenheck-ip-fans.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-ip-fans.json"
-    },
-    {
-      "id": "greenheck-qei-fans",
-      "name": "QEI fans",
-      "manufacturer": "Greenheck",
-      "formats": [
-        "DWG",
-        "RFA",
-        "ZIP",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-qei-fans",
-      "recordPath": "equipment/greenheck-qei-fans.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-qei-fans.json"
-    },
-    {
-      "id": "greenheck-qeid-fans",
-      "name": "QEID fans",
-      "manufacturer": "Greenheck",
-      "formats": [
-        "DWG",
-        "RFA",
-        "ZIP",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-qeid-fans",
-      "recordPath": "equipment/greenheck-qeid-fans.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-qeid-fans.json"
-    },
-    {
-      "id": "greenheck-sbe-fans",
-      "name": "SBE fans",
-      "manufacturer": "Greenheck",
-      "formats": [
-        "DWG",
-        "RFA",
-        "ZIP",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-sbe-fans",
-      "recordPath": "equipment/greenheck-sbe-fans.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-sbe-fans.json"
-    },
-    {
-      "id": "greenheck-sbs-fans",
-      "name": "SBS fans",
-      "manufacturer": "Greenheck",
-      "formats": [
-        "DWG",
-        "RFA",
-        "ZIP",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-sbs-fans",
-      "recordPath": "equipment/greenheck-sbs-fans.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-sbs-fans.json"
-    },
-    {
-      "id": "greenheck-se-fans",
-      "name": "SE fans",
-      "manufacturer": "Greenheck",
-      "formats": [
-        "DWG",
-        "RFA",
-        "ZIP",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-se-fans",
-      "recordPath": "equipment/greenheck-se-fans.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-se-fans.json"
-    },
-    {
-      "id": "greenheck-tbi-fs-fans",
-      "name": "TBI-FS fans",
-      "manufacturer": "Greenheck",
-      "formats": [
-        "DWG",
-        "RFA",
-        "ZIP",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-tbi-fs-fans",
-      "recordPath": "equipment/greenheck-tbi-fs-fans.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-tbi-fs-fans.json"
-    },
-    {
-      "id": "greenheck-usf-fans",
-      "name": "USF fans",
-      "manufacturer": "Greenheck",
-      "formats": [
-        "DWG",
-        "RFA",
-        "ZIP",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-usf-fans",
-      "recordPath": "equipment/greenheck-usf-fans.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-usf-fans.json"
-    },
-    {
-      "id": "greenheck-vab-fans",
-      "name": "VAB fans",
-      "manufacturer": "Greenheck",
-      "formats": [
-        "DWG",
-        "RFA",
-        "ZIP",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-vab-fans",
-      "recordPath": "equipment/greenheck-vab-fans.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-vab-fans.json"
-    },
-    {
-      "id": "greenheck-vad-fans",
-      "name": "VAD fans",
-      "manufacturer": "Greenheck",
-      "formats": [
-        "DWG",
-        "RFA",
-        "ZIP",
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-vad-fans",
-      "recordPath": "equipment/greenheck-vad-fans.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-vad-fans.json"
-    },
-    {
-      "id": "eaton-power-center",
-      "name": "Switchgear power centre project drawings",
-      "manufacturer": "Eaton",
-      "formats": [
-        "DWG",
-        "DGN"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-power-center",
-      "recordPath": "equipment/eaton-power-center.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-power-center.json"
-    },
-    {
-      "id": "greenheck-ventilation-configured-models-and-specialty-drawing-requests",
-      "name": "Ventilation configured models and specialty drawing requests",
-      "manufacturer": "Greenheck",
-      "formats": [
-        "DGN",
-        "DWG",
-        "RFA",
-        "SAT",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-ventilation-configured-models-and-specialty-drawing-requests",
-      "recordPath": "equipment/greenheck-ventilation-configured-models-and-specialty-drawing-requests.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-ventilation-configured-models-and-specialty-drawing-requests.json"
-    },
-    {
       "id": "honeywell-notifier-notifier-fire-system-bim-cad-portal",
       "name": "NOTIFIER fire-system BIM/CAD portal",
       "manufacturer": "Honeywell NOTIFIER",
@@ -324,15 +75,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/audit-power-lithonia-lighting-acuity-brands-elm2l-emergency-unit-usa-bim-source.json"
     },
     {
-      "id": "audit-pfan-signalling",
-      "name": "Pfannenberg signalling Multi-CAD and BIM sources",
-      "manufacturer": "Pfannenberg",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/audit-pfan-signalling",
-      "recordPath": "equipment/audit-pfan-signalling.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/audit-pfan-signalling.json"
-    },
-    {
       "id": "audit-power-xtralis-vesda-vesda-e-detector-cad-and-imperial-metric-revit-families",
       "name": "VESDA/VESDA-E detector CAD and imperial/metric Revit families",
       "manufacturer": "Xtralis",
@@ -344,6 +86,497 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/audit-power-xtralis-vesda-vesda-e-detector-cad-and-imperial-metric-revit-families",
       "recordPath": "equipment/audit-power-xtralis-vesda-vesda-e-detector-cad-and-imperial-metric-revit-families.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/audit-power-xtralis-vesda-vesda-e-detector-cad-and-imperial-metric-revit-families.json"
+    },
+    {
+      "id": "signify-lighting-bim-data",
+      "name": "Signify luminaire Revit and photometric-file guide",
+      "manufacturer": "Signify",
+      "formats": [
+        "Revit",
+        "IES",
+        "LDT"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/signify-lighting-bim-data",
+      "recordPath": "equipment/signify-lighting-bim-data.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/signify-lighting-bim-data.json"
+    },
+    {
+      "id": "mfr-moflash-bc125-75dbc81044",
+      "name": "BC125",
+      "manufacturer": "Moflash",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-moflash-bc125-75dbc81044",
+      "recordPath": "equipment/mfr-moflash-bc125-75dbc81044.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-moflash-bc125-75dbc81044.json"
+    },
+    {
+      "id": "mfr-remlive-indication-0eea6f1bda",
+      "name": "Indication",
+      "manufacturer": "REMLIVE",
+      "formats": [
+        "DWG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-remlive-indication-0eea6f1bda",
+      "recordPath": "equipment/mfr-remlive-indication-0eea6f1bda.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-remlive-indication-0eea6f1bda.json"
+    },
+    {
+      "id": "market-ampcontrol-engineering-sources",
+      "name": "Ampcontrol switchroom and building services catalogue and drawing sources",
+      "manufacturer": "Ampcontrol",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-ampcontrol-engineering-sources",
+      "recordPath": "equipment/market-ampcontrol-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-ampcontrol-engineering-sources.json"
+    },
+    {
+      "id": "market-tgood-engineering-sources",
+      "name": "TGOOD switchroom and building services catalogue and drawing sources",
+      "manufacturer": "TGOOD",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-tgood-engineering-sources",
+      "recordPath": "equipment/market-tgood-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-tgood-engineering-sources.json"
+    },
+    {
+      "id": "market-atelje-lyktan-engineering-sources",
+      "name": "ateljé Lyktan switchroom and building services catalogue and drawing sources",
+      "manufacturer": "ateljé Lyktan",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-atelje-lyktan-engineering-sources",
+      "recordPath": "equipment/market-atelje-lyktan-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-atelje-lyktan-engineering-sources.json"
+    },
+    {
+      "id": "market-bjb-engineering-sources",
+      "name": "BJB switchroom and building services catalogue and drawing sources",
+      "manufacturer": "BJB",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-bjb-engineering-sources",
+      "recordPath": "equipment/market-bjb-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-bjb-engineering-sources.json"
+    },
+    {
+      "id": "market-co-e-m-engineering-sources",
+      "name": "Co.E.M. switchroom and building services catalogue and drawing sources",
+      "manufacturer": "Co.E.M.",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-co-e-m-engineering-sources",
+      "recordPath": "equipment/market-co-e-m-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-co-e-m-engineering-sources.json"
+    },
+    {
+      "id": "market-decrolux-engineering-sources",
+      "name": "Decrolux switchroom and building services catalogue and drawing sources",
+      "manufacturer": "Decrolux",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-decrolux-engineering-sources",
+      "recordPath": "equipment/market-decrolux-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-decrolux-engineering-sources.json"
+    },
+    {
+      "id": "market-dialight-plc-engineering-sources",
+      "name": "Dialight plc switchroom and building services catalogue and drawing sources",
+      "manufacturer": "Dialight plc",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-dialight-plc-engineering-sources",
+      "recordPath": "equipment/market-dialight-plc-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-dialight-plc-engineering-sources.json"
+    },
+    {
+      "id": "market-es-system-engineering-sources",
+      "name": "ES-SYSTEM switchroom and building services catalogue and drawing sources",
+      "manufacturer": "ES-SYSTEM",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-es-system-engineering-sources",
+      "recordPath": "equipment/market-es-system-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-es-system-engineering-sources.json"
+    },
+    {
+      "id": "market-glamox-engineering-sources",
+      "name": "GLAMOX switchroom and building services catalogue and drawing sources",
+      "manufacturer": "GLAMOX",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-glamox-engineering-sources",
+      "recordPath": "equipment/market-glamox-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-glamox-engineering-sources.json"
+    },
+    {
+      "id": "market-halla-engineering-sources",
+      "name": "Halla switchroom and building services catalogue and drawing sources",
+      "manufacturer": "Halla",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-halla-engineering-sources",
+      "recordPath": "equipment/market-halla-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-halla-engineering-sources.json"
+    },
+    {
+      "id": "market-heper-engineering-sources",
+      "name": "HEPER switchroom and building services catalogue and drawing sources",
+      "manufacturer": "HEPER",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-heper-engineering-sources",
+      "recordPath": "equipment/market-heper-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-heper-engineering-sources.json"
+    },
+    {
+      "id": "market-ledvance-engineering-sources",
+      "name": "LEDVANCE switchroom and building services catalogue and drawing sources",
+      "manufacturer": "LEDVANCE",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-ledvance-engineering-sources",
+      "recordPath": "equipment/market-ledvance-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-ledvance-engineering-sources.json"
+    },
+    {
+      "id": "market-oskar-engineering-sources",
+      "name": "OSKAR switchroom and building services catalogue and drawing sources",
+      "manufacturer": "OSKAR",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-oskar-engineering-sources",
+      "recordPath": "equipment/market-oskar-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-oskar-engineering-sources.json"
+    },
+    {
+      "id": "market-performance-in-lighting-engineering-sources",
+      "name": "PERFORMANCE IN LIGHTING switchroom and building services catalogue and drawing sources",
+      "manufacturer": "PERFORMANCE IN LIGHTING",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-performance-in-lighting-engineering-sources",
+      "recordPath": "equipment/market-performance-in-lighting-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-performance-in-lighting-engineering-sources.json"
+    },
+    {
+      "id": "market-philips-lighting-engineering-sources",
+      "name": "Philips Lighting switchroom and building services catalogue and drawing sources",
+      "manufacturer": "Philips Lighting",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-philips-lighting-engineering-sources",
+      "recordPath": "equipment/market-philips-lighting-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-philips-lighting-engineering-sources.json"
+    },
+    {
+      "id": "market-pinet-engineering-sources",
+      "name": "PINET switchroom and building services catalogue and drawing sources",
+      "manufacturer": "PINET",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-pinet-engineering-sources",
+      "recordPath": "equipment/market-pinet-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-pinet-engineering-sources.json"
+    },
+    {
+      "id": "market-radian-engineering-sources",
+      "name": "RADIAN switchroom and building services catalogue and drawing sources",
+      "manufacturer": "RADIAN",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-radian-engineering-sources",
+      "recordPath": "equipment/market-radian-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-radian-engineering-sources.json"
+    },
+    {
+      "id": "market-rohde-ag-industriegriffe-engineering-sources",
+      "name": "Rohde AG Industriegriffe switchroom and building services catalogue and drawing sources",
+      "manufacturer": "Rohde AG Industriegriffe",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-rohde-ag-industriegriffe-engineering-sources",
+      "recordPath": "equipment/market-rohde-ag-industriegriffe-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-rohde-ag-industriegriffe-engineering-sources.json"
+    },
+    {
+      "id": "market-sternberg-lighting-engineering-sources",
+      "name": "Sternberg Lighting switchroom and building services catalogue and drawing sources",
+      "manufacturer": "Sternberg Lighting",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-sternberg-lighting-engineering-sources",
+      "recordPath": "equipment/market-sternberg-lighting-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-sternberg-lighting-engineering-sources.json"
+    },
+    {
+      "id": "market-zumtobel-engineering-sources",
+      "name": "ZUMTOBEL switchroom and building services catalogue and drawing sources",
+      "manufacturer": "ZUMTOBEL",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-zumtobel-engineering-sources",
+      "recordPath": "equipment/market-zumtobel-engineering-sources.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-zumtobel-engineering-sources.json"
+    },
+    {
+      "id": "mfr-stanilite-nexus-pro-emergency-exit-edgelit-quickfit-surface-mount-revit-2022-2026-36a482bf33",
+      "name": "Nexus Pro Emergency Exit Edgelit Quickfit Surface Mount Revit 2022-2026",
+      "manufacturer": "Stanilite",
+      "formats": [
+        "RFA"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-emergency-exit-edgelit-quickfit-surface-mount-revit-2022-2026-36a482bf33",
+      "recordPath": "equipment/mfr-stanilite-nexus-pro-emergency-exit-edgelit-quickfit-surface-mount-revit-2022-2026-36a482bf33.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-emergency-exit-edgelit-quickfit-surface-mount-revit-2022-2026-36a482bf33.json"
+    },
+    {
+      "id": "greenheck-aph-fans",
+      "name": "APH fans",
+      "manufacturer": "Greenheck",
+      "formats": [
+        "DWG",
+        "RFA",
+        "ZIP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-aph-fans",
+      "recordPath": "equipment/greenheck-aph-fans.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-aph-fans.json"
+    },
+    {
+      "id": "mfr-moflash-bc150-a5dffb7859",
+      "name": "BC150",
+      "manufacturer": "Moflash",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-moflash-bc150-a5dffb7859",
+      "recordPath": "equipment/mfr-moflash-bc150-a5dffb7859.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-moflash-bc150-a5dffb7859.json"
+    },
+    {
+      "id": "market-ampcontrol-modular-containerised-and-transportable-switchrooms",
+      "name": "Ampcontrol Modular, containerised and transportable switchrooms",
+      "manufacturer": "Ampcontrol",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-ampcontrol-modular-containerised-and-transportable-switchrooms",
+      "recordPath": "equipment/market-ampcontrol-modular-containerised-and-transportable-switchrooms.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-ampcontrol-modular-containerised-and-transportable-switchrooms.json"
+    },
+    {
+      "id": "market-tgood-integrated-steel-e-houses",
+      "name": "TGOOD Integrated steel E-Houses",
+      "manufacturer": "TGOOD",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-tgood-integrated-steel-e-houses",
+      "recordPath": "equipment/market-tgood-integrated-steel-e-houses.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-tgood-integrated-steel-e-houses.json"
+    },
+    {
+      "id": "mfr-stanilite-nexus-pro-emergency-exit-led-edgelit-recessed-revit-2022-2026-9c2bba20d3",
+      "name": "Nexus Pro Emergency Exit LED Edgelit Recessed Revit 2022-2026",
+      "manufacturer": "Stanilite",
+      "formats": [
+        "RFA"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-emergency-exit-led-edgelit-recessed-revit-2022-2026-9c2bba20d3",
+      "recordPath": "equipment/mfr-stanilite-nexus-pro-emergency-exit-led-edgelit-recessed-revit-2022-2026-9c2bba20d3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-emergency-exit-led-edgelit-recessed-revit-2022-2026-9c2bba20d3.json"
+    },
+    {
+      "id": "greenheck-esd-435-louvers",
+      "name": "ESD-435 louvers",
+      "manufacturer": "Greenheck",
+      "formats": [
+        "DWG",
+        "RFA",
+        "ZIP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-esd-435-louvers",
+      "recordPath": "equipment/greenheck-esd-435-louvers.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-esd-435-louvers.json"
+    },
+    {
+      "id": "audit-pfan-signalling",
+      "name": "Pfannenberg signalling Multi-CAD and BIM sources",
+      "manufacturer": "Pfannenberg",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/audit-pfan-signalling",
+      "recordPath": "equipment/audit-pfan-signalling.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/audit-pfan-signalling.json"
+    },
+    {
+      "id": "mfr-moflash-is-series-f00843fc85",
+      "name": "IS Series",
+      "manufacturer": "Moflash",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-moflash-is-series-f00843fc85",
+      "recordPath": "equipment/mfr-moflash-is-series-f00843fc85.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-moflash-is-series-f00843fc85.json"
+    },
+    {
+      "id": "market-powell-industries-power-control-rooms-and-e-houses",
+      "name": "Powell Industries Power Control Rooms and E-Houses",
+      "manufacturer": "Powell Industries",
+      "formats": [],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-powell-industries-power-control-rooms-and-e-houses",
+      "recordPath": "equipment/market-powell-industries-power-control-rooms-and-e-houses.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-powell-industries-power-control-rooms-and-e-houses.json"
+    },
+    {
+      "id": "mfr-stanilite-nexus-pro-emergency-exit-led-evago-surface-mount-revit-2022-2026-9d7ffda263",
+      "name": "Nexus Pro Emergency Exit LED Evago Surface Mount Revit 2022-2026",
+      "manufacturer": "Stanilite",
+      "formats": [
+        "RFA"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-emergency-exit-led-evago-surface-mount-revit-2022-2026-9d7ffda263",
+      "recordPath": "equipment/mfr-stanilite-nexus-pro-emergency-exit-led-evago-surface-mount-revit-2022-2026-9d7ffda263.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-emergency-exit-led-evago-surface-mount-revit-2022-2026-9d7ffda263.json"
+    },
+    {
+      "id": "greenheck-esd-635-louvers",
+      "name": "ESD-635 louvers",
+      "manufacturer": "Greenheck",
+      "formats": [
+        "DWG",
+        "RFA",
+        "ZIP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-esd-635-louvers",
+      "recordPath": "equipment/greenheck-esd-635-louvers.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-esd-635-louvers.json"
+    },
+    {
+      "id": "mfr-moflash-isb-c0ebace789",
+      "name": "ISB",
+      "manufacturer": "Moflash",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-moflash-isb-c0ebace789",
+      "recordPath": "equipment/mfr-moflash-isb-c0ebace789.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-moflash-isb-c0ebace789.json"
+    },
+    {
+      "id": "mfr-stanilite-nexus-pro-emergency-exit-led-evago-wall-mount-revit-2022-2026-02556d675f",
+      "name": "Nexus Pro Emergency Exit LED Evago Wall Mount Revit 2022-2026",
+      "manufacturer": "Stanilite",
+      "formats": [
+        "RFA"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-emergency-exit-led-evago-wall-mount-revit-2022-2026-02556d675f",
+      "recordPath": "equipment/mfr-stanilite-nexus-pro-emergency-exit-led-evago-wall-mount-revit-2022-2026-02556d675f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-emergency-exit-led-evago-wall-mount-revit-2022-2026-02556d675f.json"
+    },
+    {
+      "id": "greenheck-fd-150-dampers",
+      "name": "FD-150 dampers",
+      "manufacturer": "Greenheck",
+      "formats": [
+        "DWG",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-fd-150-dampers",
+      "recordPath": "equipment/greenheck-fd-150-dampers.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-fd-150-dampers.json"
+    },
+    {
+      "id": "mfr-moflash-sb125-series-0972a693de",
+      "name": "SB125 Series",
+      "manufacturer": "Moflash",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-moflash-sb125-series-0972a693de",
+      "recordPath": "equipment/mfr-moflash-sb125-series-0972a693de.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-moflash-sb125-series-0972a693de.json"
+    },
+    {
+      "id": "mfr-stanilite-nexus-pro-emergency-exit-led-jumbo-surface-mount-revit-2022-2026-2c4dd65c52",
+      "name": "Nexus Pro Emergency Exit LED Jumbo Surface Mount Revit 2022-2026",
+      "manufacturer": "Stanilite",
+      "formats": [
+        "RFA"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-emergency-exit-led-jumbo-surface-mount-revit-2022-2026-2c4dd65c52",
+      "recordPath": "equipment/mfr-stanilite-nexus-pro-emergency-exit-led-jumbo-surface-mount-revit-2022-2026-2c4dd65c52.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-emergency-exit-led-jumbo-surface-mount-revit-2022-2026-2c4dd65c52.json"
+    },
+    {
+      "id": "greenheck-fsd-211-dampers",
+      "name": "FSD-211 dampers",
+      "manufacturer": "Greenheck",
+      "formats": [
+        "DWG",
+        "RFA",
+        "ZIP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-fsd-211-dampers",
+      "recordPath": "equipment/greenheck-fsd-211-dampers.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-fsd-211-dampers.json"
+    },
+    {
+      "id": "mfr-moflash-sb150-series-546d73cb85",
+      "name": "SB150 Series",
+      "manufacturer": "Moflash",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-moflash-sb150-series-546d73cb85",
+      "recordPath": "equipment/mfr-moflash-sb150-series-546d73cb85.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-moflash-sb150-series-546d73cb85.json"
+    },
+    {
+      "id": "mfr-stanilite-nexus-pro-emergency-exit-led-powerpack-revit-2022-2026-8be2420220",
+      "name": "Nexus Pro Emergency Exit LED Powerpack Revit 2022-2026",
+      "manufacturer": "Stanilite",
+      "formats": [
+        "RFA"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-emergency-exit-led-powerpack-revit-2022-2026-8be2420220",
+      "recordPath": "equipment/mfr-stanilite-nexus-pro-emergency-exit-led-powerpack-revit-2022-2026-8be2420220.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-emergency-exit-led-powerpack-revit-2022-2026-8be2420220.json"
+    },
+    {
+      "id": "greenheck-fsd-311-dampers",
+      "name": "FSD-311 dampers",
+      "manufacturer": "Greenheck",
+      "formats": [
+        "DWG",
+        "RFA",
+        "ZIP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-fsd-311-dampers",
+      "recordPath": "equipment/greenheck-fsd-311-dampers.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-fsd-311-dampers.json"
+    },
+    {
+      "id": "mfr-stanilite-nexus-pro-emergency-exit-quickfit-surface-mount-revit-2022-2026-511aba1332",
+      "name": "Nexus Pro Emergency Exit Quickfit Surface Mount Revit 2022-2026",
+      "manufacturer": "Stanilite",
+      "formats": [
+        "RFA"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-emergency-exit-quickfit-surface-mount-revit-2022-2026-511aba1332",
+      "recordPath": "equipment/mfr-stanilite-nexus-pro-emergency-exit-quickfit-surface-mount-revit-2022-2026-511aba1332.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-emergency-exit-quickfit-surface-mount-revit-2022-2026-511aba1332.json"
+    },
+    {
+      "id": "greenheck-ip-fans",
+      "name": "IP fans",
+      "manufacturer": "Greenheck",
+      "formats": [
+        "DWG",
+        "RFA",
+        "ZIP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-ip-fans",
+      "recordPath": "equipment/greenheck-ip-fans.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-ip-fans.json"
+    },
+    {
+      "id": "eaton-power-center",
+      "name": "Switchgear power centre project drawings",
+      "manufacturer": "Eaton",
+      "formats": [
+        "DWG",
+        "DGN"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-power-center",
+      "recordPath": "equipment/eaton-power-center.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-power-center.json"
     },
     {
       "id": "europe-lovato-ffl700dp",
@@ -360,6 +593,235 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/europe-lovato-ffl700dp",
       "recordPath": "equipment/europe-lovato-ffl700dp.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/europe-lovato-ffl700dp.json"
+    },
+    {
+      "id": "mfr-stanilite-nexus-pro-led-quickfit-vandal-resistant-surface-mount-revit-2022-2026-1b178261e0",
+      "name": "Nexus Pro LED Quickfit Vandal Resistant Surface Mount Revit 2022-2026",
+      "manufacturer": "Stanilite",
+      "formats": [
+        "RFA"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-led-quickfit-vandal-resistant-surface-mount-revit-2022-2026-1b178261e0",
+      "recordPath": "equipment/mfr-stanilite-nexus-pro-led-quickfit-vandal-resistant-surface-mount-revit-2022-2026-1b178261e0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-led-quickfit-vandal-resistant-surface-mount-revit-2022-2026-1b178261e0.json"
+    },
+    {
+      "id": "greenheck-qei-fans",
+      "name": "QEI fans",
+      "manufacturer": "Greenheck",
+      "formats": [
+        "DWG",
+        "RFA",
+        "ZIP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-qei-fans",
+      "recordPath": "equipment/greenheck-qei-fans.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-qei-fans.json"
+    },
+    {
+      "id": "mfr-stanilite-nexus-pro-led-waterproof-ip67-surface-mount-revit-2022-2026-6313207fb7",
+      "name": "Nexus Pro LED Waterproof IP67 Surface Mount Revit 2022-2026",
+      "manufacturer": "Stanilite",
+      "formats": [
+        "RFA"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-led-waterproof-ip67-surface-mount-revit-2022-2026-6313207fb7",
+      "recordPath": "equipment/mfr-stanilite-nexus-pro-led-waterproof-ip67-surface-mount-revit-2022-2026-6313207fb7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-led-waterproof-ip67-surface-mount-revit-2022-2026-6313207fb7.json"
+    },
+    {
+      "id": "greenheck-qeid-fans",
+      "name": "QEID fans",
+      "manufacturer": "Greenheck",
+      "formats": [
+        "DWG",
+        "RFA",
+        "ZIP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-qeid-fans",
+      "recordPath": "equipment/greenheck-qeid-fans.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-qeid-fans.json"
+    },
+    {
+      "id": "mfr-stanilite-nexus-pro-singlepoint-ip44-batten-maintained-pro-revit-2022-2026-59d873f97d",
+      "name": "Nexus Pro SinglePoint IP44 Batten Maintained Pro Revit 2022-2026",
+      "manufacturer": "Stanilite",
+      "formats": [
+        "RFA"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-singlepoint-ip44-batten-maintained-pro-revit-2022-2026-59d873f97d",
+      "recordPath": "equipment/mfr-stanilite-nexus-pro-singlepoint-ip44-batten-maintained-pro-revit-2022-2026-59d873f97d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-singlepoint-ip44-batten-maintained-pro-revit-2022-2026-59d873f97d.json"
+    },
+    {
+      "id": "greenheck-sbe-fans",
+      "name": "SBE fans",
+      "manufacturer": "Greenheck",
+      "formats": [
+        "DWG",
+        "RFA",
+        "ZIP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-sbe-fans",
+      "recordPath": "equipment/greenheck-sbe-fans.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-sbe-fans.json"
+    },
+    {
+      "id": "mfr-stanilite-nexus-pro-spitfire-recessed-revit-2022-2026-363b49b02d",
+      "name": "Nexus Pro Spitfire Recessed Revit 2022-2026",
+      "manufacturer": "Stanilite",
+      "formats": [
+        "RFA"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-spitfire-recessed-revit-2022-2026-363b49b02d",
+      "recordPath": "equipment/mfr-stanilite-nexus-pro-spitfire-recessed-revit-2022-2026-363b49b02d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-spitfire-recessed-revit-2022-2026-363b49b02d.json"
+    },
+    {
+      "id": "greenheck-sbs-fans",
+      "name": "SBS fans",
+      "manufacturer": "Greenheck",
+      "formats": [
+        "DWG",
+        "RFA",
+        "ZIP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-sbs-fans",
+      "recordPath": "equipment/greenheck-sbs-fans.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-sbs-fans.json"
+    },
+    {
+      "id": "mfr-stanilite-nexus-pro-spitfire-surface-mounted-revit-2022-2026-24067cef8e",
+      "name": "Nexus Pro Spitfire Surface Mounted Revit 2022-2026",
+      "manufacturer": "Stanilite",
+      "formats": [
+        "RFA"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-spitfire-surface-mounted-revit-2022-2026-24067cef8e",
+      "recordPath": "equipment/mfr-stanilite-nexus-pro-spitfire-surface-mounted-revit-2022-2026-24067cef8e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-spitfire-surface-mounted-revit-2022-2026-24067cef8e.json"
+    },
+    {
+      "id": "greenheck-se-fans",
+      "name": "SE fans",
+      "manufacturer": "Greenheck",
+      "formats": [
+        "DWG",
+        "RFA",
+        "ZIP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-se-fans",
+      "recordPath": "equipment/greenheck-se-fans.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-se-fans.json"
+    },
+    {
+      "id": "mfr-stanilite-nexus-pro-spitfire-waterproof-surface-mounted-revit-2022-2026-3b0ed6c0f1",
+      "name": "Nexus Pro Spitfire Waterproof Surface Mounted Revit 2022-2026",
+      "manufacturer": "Stanilite",
+      "formats": [
+        "RFA"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-spitfire-waterproof-surface-mounted-revit-2022-2026-3b0ed6c0f1",
+      "recordPath": "equipment/mfr-stanilite-nexus-pro-spitfire-waterproof-surface-mounted-revit-2022-2026-3b0ed6c0f1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-spitfire-waterproof-surface-mounted-revit-2022-2026-3b0ed6c0f1.json"
+    },
+    {
+      "id": "greenheck-tbi-fs-fans",
+      "name": "TBI-FS fans",
+      "manufacturer": "Greenheck",
+      "formats": [
+        "DWG",
+        "RFA",
+        "ZIP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-tbi-fs-fans",
+      "recordPath": "equipment/greenheck-tbi-fs-fans.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-tbi-fs-fans.json"
+    },
+    {
+      "id": "mfr-stanilite-nexus-pro-waterproof-ip65-led-batten-revit-2022-2026-d06fbd8698",
+      "name": "Nexus Pro Waterproof IP65 LED Batten Revit 2022-2026",
+      "manufacturer": "Stanilite",
+      "formats": [
+        "RFA"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-waterproof-ip65-led-batten-revit-2022-2026-d06fbd8698",
+      "recordPath": "equipment/mfr-stanilite-nexus-pro-waterproof-ip65-led-batten-revit-2022-2026-d06fbd8698.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-waterproof-ip65-led-batten-revit-2022-2026-d06fbd8698.json"
+    },
+    {
+      "id": "greenheck-usf-fans",
+      "name": "USF fans",
+      "manufacturer": "Greenheck",
+      "formats": [
+        "DWG",
+        "RFA",
+        "ZIP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-usf-fans",
+      "recordPath": "equipment/greenheck-usf-fans.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-usf-fans.json"
+    },
+    {
+      "id": "mfr-stanilite-nexus-pro-waterproof-ip65-led-floodlight-revit-2022-2026-815006ee96",
+      "name": "Nexus Pro Waterproof IP65 LED Floodlight Revit 2022-2026",
+      "manufacturer": "Stanilite",
+      "formats": [
+        "RFA"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-waterproof-ip65-led-floodlight-revit-2022-2026-815006ee96",
+      "recordPath": "equipment/mfr-stanilite-nexus-pro-waterproof-ip65-led-floodlight-revit-2022-2026-815006ee96.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-waterproof-ip65-led-floodlight-revit-2022-2026-815006ee96.json"
+    },
+    {
+      "id": "greenheck-vab-fans",
+      "name": "VAB fans",
+      "manufacturer": "Greenheck",
+      "formats": [
+        "DWG",
+        "RFA",
+        "ZIP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-vab-fans",
+      "recordPath": "equipment/greenheck-vab-fans.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-vab-fans.json"
+    },
+    {
+      "id": "greenheck-vad-fans",
+      "name": "VAD fans",
+      "manufacturer": "Greenheck",
+      "formats": [
+        "DWG",
+        "RFA",
+        "ZIP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-vad-fans",
+      "recordPath": "equipment/greenheck-vad-fans.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-vad-fans.json"
+    },
+    {
+      "id": "greenheck-ventilation-configured-models-and-specialty-drawing-requests",
+      "name": "Ventilation configured models and specialty drawing requests",
+      "manufacturer": "Greenheck",
+      "formats": [
+        "DGN",
+        "DWG",
+        "RFA",
+        "SAT",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-ventilation-configured-models-and-specialty-drawing-requests",
+      "recordPath": "equipment/greenheck-ventilation-configured-models-and-specialty-drawing-requests.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-ventilation-configured-models-and-specialty-drawing-requests.json"
     },
     {
       "id": "greenheck-cue-fans",
@@ -482,6 +944,18 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-ehh-401-louvers.json"
     },
     {
+      "id": "mfr-schneider-electric-40mm-24v-ryg-buzzer-wall-mount-7786816b18",
+      "name": "40mm, 24V, RYG, Buzzer, Wall mount",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-40mm-24v-ryg-buzzer-wall-mount-7786816b18",
+      "recordPath": "equipment/mfr-schneider-electric-40mm-24v-ryg-buzzer-wall-mount-7786816b18.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-40mm-24v-ryg-buzzer-wall-mount-7786816b18.json"
+    },
+    {
       "id": "greenheck-ehh-501-louvers",
       "name": "EHH-501 wind-driven-rain louvre",
       "manufacturer": "Greenheck",
@@ -493,108 +967,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/greenheck-ehh-501-louvers",
       "recordPath": "equipment/greenheck-ehh-501-louvers.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/greenheck-ehh-501-louvers.json"
-    },
-    {
-      "id": "signify-lighting-bim-data",
-      "name": "Signify luminaire Revit and photometric-file guide",
-      "manufacturer": "Signify",
-      "formats": [
-        "Revit",
-        "IES",
-        "LDT"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/signify-lighting-bim-data",
-      "recordPath": "equipment/signify-lighting-bim-data.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/signify-lighting-bim-data.json"
-    },
-    {
-      "id": "mfr-moflash-bc125-75dbc81044",
-      "name": "BC125",
-      "manufacturer": "Moflash",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-moflash-bc125-75dbc81044",
-      "recordPath": "equipment/mfr-moflash-bc125-75dbc81044.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-moflash-bc125-75dbc81044.json"
-    },
-    {
-      "id": "mfr-remlive-indication-0eea6f1bda",
-      "name": "Indication",
-      "manufacturer": "REMLIVE",
-      "formats": [
-        "DWG"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-remlive-indication-0eea6f1bda",
-      "recordPath": "equipment/mfr-remlive-indication-0eea6f1bda.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-remlive-indication-0eea6f1bda.json"
-    },
-    {
-      "id": "mfr-moflash-bc150-a5dffb7859",
-      "name": "BC150",
-      "manufacturer": "Moflash",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-moflash-bc150-a5dffb7859",
-      "recordPath": "equipment/mfr-moflash-bc150-a5dffb7859.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-moflash-bc150-a5dffb7859.json"
-    },
-    {
-      "id": "mfr-moflash-is-series-f00843fc85",
-      "name": "IS Series",
-      "manufacturer": "Moflash",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-moflash-is-series-f00843fc85",
-      "recordPath": "equipment/mfr-moflash-is-series-f00843fc85.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-moflash-is-series-f00843fc85.json"
-    },
-    {
-      "id": "mfr-moflash-isb-c0ebace789",
-      "name": "ISB",
-      "manufacturer": "Moflash",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-moflash-isb-c0ebace789",
-      "recordPath": "equipment/mfr-moflash-isb-c0ebace789.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-moflash-isb-c0ebace789.json"
-    },
-    {
-      "id": "mfr-moflash-sb125-series-0972a693de",
-      "name": "SB125 Series",
-      "manufacturer": "Moflash",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-moflash-sb125-series-0972a693de",
-      "recordPath": "equipment/mfr-moflash-sb125-series-0972a693de.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-moflash-sb125-series-0972a693de.json"
-    },
-    {
-      "id": "mfr-moflash-sb150-series-546d73cb85",
-      "name": "SB150 Series",
-      "manufacturer": "Moflash",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-moflash-sb150-series-546d73cb85",
-      "recordPath": "equipment/mfr-moflash-sb150-series-546d73cb85.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-moflash-sb150-series-546d73cb85.json"
-    },
-    {
-      "id": "mfr-schneider-electric-40mm-24v-ryg-buzzer-wall-mount-7786816b18",
-      "name": "40mm, 24V, RYG, Buzzer, Wall mount",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "DXF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-40mm-24v-ryg-buzzer-wall-mount-7786816b18",
-      "recordPath": "equipment/mfr-schneider-electric-40mm-24v-ryg-buzzer-wall-mount-7786816b18.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-40mm-24v-ryg-buzzer-wall-mount-7786816b18.json"
     },
     {
       "id": "mfr-schneider-electric-40mm-24v-rygb-no-buzzer-wall-mount-00bf3dfc6c",
@@ -1245,6 +1617,61 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-continuous-or-intermittent-illuminated-buzzer-411dc37dd2.json"
     },
     {
+      "id": "mennekes-article-320011",
+      "name": "320011 — Prüfbox Typ F für Ladesysteme",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-320011",
+      "recordPath": "equipment/mennekes-article-320011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-320011.json"
+    },
+    {
+      "id": "mennekes-article-320014",
+      "name": "320014 — Testbox TwInlet Universal",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-320014",
+      "recordPath": "equipment/mennekes-article-320014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-320014.json"
+    },
+    {
+      "id": "mennekes-article-86004000",
+      "name": "86004000 — Fertigfundament Version 1",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-86004000",
+      "recordPath": "equipment/mennekes-article-86004000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-86004000.json"
+    },
+    {
+      "id": "mennekes-article-86005000",
+      "name": "86005000 — Fertigfundament Version 2",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-86005000",
+      "recordPath": "equipment/mennekes-article-86005000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-86005000.json"
+    },
+    {
+      "id": "mennekes-article-320013",
+      "name": "320013 — Testbox TwInlet type F",
+      "manufacturer": "MENNEKES",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-320013",
+      "recordPath": "equipment/mennekes-article-320013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-320013.json"
+    },
+    {
       "id": "mfr-schneider-electric-signalling-solutions-rotating-mirror-beacons-harmony-type-xvr-c3d1908e86",
       "name": "Signalling solutions - Rotating mirror beacons Harmony type XVR",
       "manufacturer": "Schneider Electric",
@@ -1329,223 +1756,169 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-external-lens-for-multi-functional-led-beacon-b1fbf75dc8.json"
     },
     {
-      "id": "mfr-abb-sld-intelligent-distribution-for-emergency-lightings-in-passenger-stations-def2493ae4",
-      "name": "SLD - Intelligent Distribution for Emergency Lightings in Passenger Stations",
-      "manufacturer": "ABB",
+      "id": "lovato-order-b375acc641467b0215b69d56",
+      "name": "8LB6EL1 — Signal beacon module, steady light, BA15d fixing, direct supply, bulb not included, orange",
+      "manufacturer": "LOVATO Electric",
       "formats": [
-        "DWG",
         "DXF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-sld-intelligent-distribution-for-emergency-lightings-in-passenger-stations-def2493ae4",
-      "recordPath": "equipment/mfr-abb-sld-intelligent-distribution-for-emergency-lightings-in-passenger-stations-def2493ae4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-sld-intelligent-distribution-for-emergency-lightings-in-passenger-stations-def2493ae4.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-b375acc641467b0215b69d56",
+      "recordPath": "equipment/lovato-order-b375acc641467b0215b69d56.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-b375acc641467b0215b69d56.json"
     },
     {
-      "id": "market-ampcontrol-engineering-sources",
-      "name": "Ampcontrol switchroom and building services catalogue and drawing sources",
-      "manufacturer": "Ampcontrol",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-ampcontrol-engineering-sources",
-      "recordPath": "equipment/market-ampcontrol-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-ampcontrol-engineering-sources.json"
+      "id": "lovato-order-f0a5f70ef9ecb21e0cddeaae",
+      "name": "8LB6EL3 — Signal beacon module, steady light, BA15d fixing, direct supply, bulb not included, green",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f0a5f70ef9ecb21e0cddeaae",
+      "recordPath": "equipment/lovato-order-f0a5f70ef9ecb21e0cddeaae.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f0a5f70ef9ecb21e0cddeaae.json"
     },
     {
-      "id": "market-tgood-engineering-sources",
-      "name": "TGOOD switchroom and building services catalogue and drawing sources",
-      "manufacturer": "TGOOD",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-tgood-engineering-sources",
-      "recordPath": "equipment/market-tgood-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-tgood-engineering-sources.json"
+      "id": "lovato-order-3a965f96f0cb6af447f42e66",
+      "name": "8LB6EL4 — Signal beacon module, steady light, BA15d fixing, direct supply, bulb not included, red",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-3a965f96f0cb6af447f42e66",
+      "recordPath": "equipment/lovato-order-3a965f96f0cb6af447f42e66.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-3a965f96f0cb6af447f42e66.json"
     },
     {
-      "id": "market-powell-industries-power-control-rooms-and-e-houses",
-      "name": "Powell Industries Power Control Rooms and E-Houses",
-      "manufacturer": "Powell Industries",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-powell-industries-power-control-rooms-and-e-houses",
-      "recordPath": "equipment/market-powell-industries-power-control-rooms-and-e-houses.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-powell-industries-power-control-rooms-and-e-houses.json"
+      "id": "lovato-order-f97006d13ef404bb060d3638",
+      "name": "8LB6EL5 — Signal beacon module, steady light, BA15d fixing, direct supply, bulb not included, yellow",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f97006d13ef404bb060d3638",
+      "recordPath": "equipment/lovato-order-f97006d13ef404bb060d3638.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f97006d13ef404bb060d3638.json"
     },
     {
-      "id": "market-ampcontrol-modular-containerised-and-transportable-switchrooms",
-      "name": "Ampcontrol Modular, containerised and transportable switchrooms",
-      "manufacturer": "Ampcontrol",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-ampcontrol-modular-containerised-and-transportable-switchrooms",
-      "recordPath": "equipment/market-ampcontrol-modular-containerised-and-transportable-switchrooms.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-ampcontrol-modular-containerised-and-transportable-switchrooms.json"
+      "id": "lovato-order-81988545555d401979c99a86",
+      "name": "8LB6EL6 — Signal beacon module, steady light, BA15d fixing, direct supply, bulb not included, blue",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-81988545555d401979c99a86",
+      "recordPath": "equipment/lovato-order-81988545555d401979c99a86.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-81988545555d401979c99a86.json"
     },
     {
-      "id": "market-tgood-integrated-steel-e-houses",
-      "name": "TGOOD Integrated steel E-Houses",
-      "manufacturer": "TGOOD",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-tgood-integrated-steel-e-houses",
-      "recordPath": "equipment/market-tgood-integrated-steel-e-houses.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-tgood-integrated-steel-e-houses.json"
+      "id": "lovato-order-bfddc836ddef5f2e9caaff46",
+      "name": "8LB6EL8 — Signal beacon module, steady light, BA15d fixing, direct supply, bulb not included, white",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-bfddc836ddef5f2e9caaff46",
+      "recordPath": "equipment/lovato-order-bfddc836ddef5f2e9caaff46.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-bfddc836ddef5f2e9caaff46.json"
     },
     {
-      "id": "market-atelje-lyktan-engineering-sources",
-      "name": "ateljé Lyktan switchroom and building services catalogue and drawing sources",
-      "manufacturer": "ateljé Lyktan",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-atelje-lyktan-engineering-sources",
-      "recordPath": "equipment/market-atelje-lyktan-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-atelje-lyktan-engineering-sources.json"
+      "id": "lovato-order-e694396c9b68eb393dc0e584",
+      "name": "8LB6S2B1 — Signal beacon module, light and sound, bulb included, orange, 24VAC/DC, pulsed or continuous (80dB), IP65",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-e694396c9b68eb393dc0e584",
+      "recordPath": "equipment/lovato-order-e694396c9b68eb393dc0e584.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-e694396c9b68eb393dc0e584.json"
     },
     {
-      "id": "market-bjb-engineering-sources",
-      "name": "BJB switchroom and building services catalogue and drawing sources",
-      "manufacturer": "BJB",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-bjb-engineering-sources",
-      "recordPath": "equipment/market-bjb-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-bjb-engineering-sources.json"
+      "id": "lovato-order-4526b316f508a6bfe4fde1cf",
+      "name": "8LB6S2B3 — Signal beacon module, light and sound, bulb included, green, 24VAC/DC, pulsed or continuous (80dB), IP65",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-4526b316f508a6bfe4fde1cf",
+      "recordPath": "equipment/lovato-order-4526b316f508a6bfe4fde1cf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-4526b316f508a6bfe4fde1cf.json"
     },
     {
-      "id": "market-co-e-m-engineering-sources",
-      "name": "Co.E.M. switchroom and building services catalogue and drawing sources",
-      "manufacturer": "Co.E.M.",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-co-e-m-engineering-sources",
-      "recordPath": "equipment/market-co-e-m-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-co-e-m-engineering-sources.json"
+      "id": "lovato-order-02911f400980810e241314ec",
+      "name": "8LB6S2B4 — Signal beacon module, light and sound, bulb included, red, 24VAC/DC, pulsed or continuous (80dB), IP65",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-02911f400980810e241314ec",
+      "recordPath": "equipment/lovato-order-02911f400980810e241314ec.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-02911f400980810e241314ec.json"
     },
     {
-      "id": "market-decrolux-engineering-sources",
-      "name": "Decrolux switchroom and building services catalogue and drawing sources",
-      "manufacturer": "Decrolux",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-decrolux-engineering-sources",
-      "recordPath": "equipment/market-decrolux-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-decrolux-engineering-sources.json"
+      "id": "lovato-order-33f199ff3f172f0de9a769af",
+      "name": "8LB6S2B5 — Signal beacon module, light and sound, bulb included, yellow, 24VAC/DC, pulsed or continuous (80dB), IP65",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-33f199ff3f172f0de9a769af",
+      "recordPath": "equipment/lovato-order-33f199ff3f172f0de9a769af.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-33f199ff3f172f0de9a769af.json"
     },
     {
-      "id": "market-dialight-plc-engineering-sources",
-      "name": "Dialight plc switchroom and building services catalogue and drawing sources",
-      "manufacturer": "Dialight plc",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-dialight-plc-engineering-sources",
-      "recordPath": "equipment/market-dialight-plc-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-dialight-plc-engineering-sources.json"
+      "id": "lovato-order-179bd1751a901ff7998ee11c",
+      "name": "8LB6S2B6 — Signal beacon module, light and sound, bulb included, blue, 24VAC/DC, pulsed or continuous (80dB), IP65",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-179bd1751a901ff7998ee11c",
+      "recordPath": "equipment/lovato-order-179bd1751a901ff7998ee11c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-179bd1751a901ff7998ee11c.json"
     },
     {
-      "id": "market-es-system-engineering-sources",
-      "name": "ES-SYSTEM switchroom and building services catalogue and drawing sources",
-      "manufacturer": "ES-SYSTEM",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-es-system-engineering-sources",
-      "recordPath": "equipment/market-es-system-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-es-system-engineering-sources.json"
+      "id": "lovato-order-31893006d99e5fff3dc25e27",
+      "name": "8LB6S2B8 — Signal beacon module, light and sound, bulb included, white, 24VAC/DC, pulsed or continuous (80dB), IP65",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-31893006d99e5fff3dc25e27",
+      "recordPath": "equipment/lovato-order-31893006d99e5fff3dc25e27.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-31893006d99e5fff3dc25e27.json"
     },
     {
-      "id": "market-glamox-engineering-sources",
-      "name": "GLAMOX switchroom and building services catalogue and drawing sources",
-      "manufacturer": "GLAMOX",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-glamox-engineering-sources",
-      "recordPath": "equipment/market-glamox-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-glamox-engineering-sources.json"
+      "id": "lovato-order-f640b0131253199031a0f057",
+      "name": "8LP2TZGB — Monoblock buzzer, 24VAC/DC, 80dB",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f640b0131253199031a0f057",
+      "recordPath": "equipment/lovato-order-f640b0131253199031a0f057.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f640b0131253199031a0f057.json"
     },
     {
-      "id": "market-halla-engineering-sources",
-      "name": "Halla switchroom and building services catalogue and drawing sources",
-      "manufacturer": "Halla",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-halla-engineering-sources",
-      "recordPath": "equipment/market-halla-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-halla-engineering-sources.json"
+      "id": "lovato-order-94161989c3da5c10082e25ae",
+      "name": "8LP2TZGE — Monoblock buzzer, 110VAC/DC, 80dB",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-94161989c3da5c10082e25ae",
+      "recordPath": "equipment/lovato-order-94161989c3da5c10082e25ae.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-94161989c3da5c10082e25ae.json"
     },
     {
-      "id": "market-heper-engineering-sources",
-      "name": "HEPER switchroom and building services catalogue and drawing sources",
-      "manufacturer": "HEPER",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-heper-engineering-sources",
-      "recordPath": "equipment/market-heper-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-heper-engineering-sources.json"
-    },
-    {
-      "id": "market-ledvance-engineering-sources",
-      "name": "LEDVANCE switchroom and building services catalogue and drawing sources",
-      "manufacturer": "LEDVANCE",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-ledvance-engineering-sources",
-      "recordPath": "equipment/market-ledvance-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-ledvance-engineering-sources.json"
-    },
-    {
-      "id": "market-oskar-engineering-sources",
-      "name": "OSKAR switchroom and building services catalogue and drawing sources",
-      "manufacturer": "OSKAR",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-oskar-engineering-sources",
-      "recordPath": "equipment/market-oskar-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-oskar-engineering-sources.json"
-    },
-    {
-      "id": "market-performance-in-lighting-engineering-sources",
-      "name": "PERFORMANCE IN LIGHTING switchroom and building services catalogue and drawing sources",
-      "manufacturer": "PERFORMANCE IN LIGHTING",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-performance-in-lighting-engineering-sources",
-      "recordPath": "equipment/market-performance-in-lighting-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-performance-in-lighting-engineering-sources.json"
-    },
-    {
-      "id": "market-philips-lighting-engineering-sources",
-      "name": "Philips Lighting switchroom and building services catalogue and drawing sources",
-      "manufacturer": "Philips Lighting",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-philips-lighting-engineering-sources",
-      "recordPath": "equipment/market-philips-lighting-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-philips-lighting-engineering-sources.json"
-    },
-    {
-      "id": "market-pinet-engineering-sources",
-      "name": "PINET switchroom and building services catalogue and drawing sources",
-      "manufacturer": "PINET",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-pinet-engineering-sources",
-      "recordPath": "equipment/market-pinet-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-pinet-engineering-sources.json"
-    },
-    {
-      "id": "market-radian-engineering-sources",
-      "name": "RADIAN switchroom and building services catalogue and drawing sources",
-      "manufacturer": "RADIAN",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-radian-engineering-sources",
-      "recordPath": "equipment/market-radian-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-radian-engineering-sources.json"
-    },
-    {
-      "id": "market-rohde-ag-industriegriffe-engineering-sources",
-      "name": "Rohde AG Industriegriffe switchroom and building services catalogue and drawing sources",
-      "manufacturer": "Rohde AG Industriegriffe",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-rohde-ag-industriegriffe-engineering-sources",
-      "recordPath": "equipment/market-rohde-ag-industriegriffe-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-rohde-ag-industriegriffe-engineering-sources.json"
-    },
-    {
-      "id": "market-sternberg-lighting-engineering-sources",
-      "name": "Sternberg Lighting switchroom and building services catalogue and drawing sources",
-      "manufacturer": "Sternberg Lighting",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-sternberg-lighting-engineering-sources",
-      "recordPath": "equipment/market-sternberg-lighting-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-sternberg-lighting-engineering-sources.json"
-    },
-    {
-      "id": "market-zumtobel-engineering-sources",
-      "name": "ZUMTOBEL switchroom and building services catalogue and drawing sources",
-      "manufacturer": "ZUMTOBEL",
-      "formats": [],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/market-zumtobel-engineering-sources",
-      "recordPath": "equipment/market-zumtobel-engineering-sources.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/market-zumtobel-engineering-sources.json"
+      "id": "lovato-order-bbae6552839371c74aedb267",
+      "name": "8LP2TZGM — Monoblock buzzer, 230VAC, 80dB",
+      "manufacturer": "LOVATO Electric",
+      "formats": [
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-bbae6552839371c74aedb267",
+      "recordPath": "equipment/lovato-order-bbae6552839371c74aedb267.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-bbae6552839371c74aedb267.json"
     },
     {
       "id": "mfr-schneider-electric-60mm-110-240v-ry-buzzer-l-bracket-with-pole-blink-bb9265fc8c",
@@ -1560,17 +1933,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-60mm-110-240v-ry-buzzer-l-bracket-with-pole-blink-bb9265fc8c.json"
     },
     {
-      "id": "mfr-stanilite-nexus-pro-emergency-exit-edgelit-quickfit-surface-mount-revit-2022-2026-36a482bf33",
-      "name": "Nexus Pro Emergency Exit Edgelit Quickfit Surface Mount Revit 2022-2026",
-      "manufacturer": "Stanilite",
-      "formats": [
-        "RFA"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-emergency-exit-edgelit-quickfit-surface-mount-revit-2022-2026-36a482bf33",
-      "recordPath": "equipment/mfr-stanilite-nexus-pro-emergency-exit-edgelit-quickfit-surface-mount-revit-2022-2026-36a482bf33.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-emergency-exit-edgelit-quickfit-surface-mount-revit-2022-2026-36a482bf33.json"
-    },
-    {
       "id": "mfr-schneider-electric-60mm-110-240v-ry-no-buzzer-3-pin-4982a4219f",
       "name": "60mm,110 – 240V,RY,No Buzzer,3 pin",
       "manufacturer": "Schneider Electric",
@@ -1581,17 +1943,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-60mm-110-240v-ry-no-buzzer-3-pin-4982a4219f",
       "recordPath": "equipment/mfr-schneider-electric-60mm-110-240v-ry-no-buzzer-3-pin-4982a4219f.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-60mm-110-240v-ry-no-buzzer-3-pin-4982a4219f.json"
-    },
-    {
-      "id": "mfr-stanilite-nexus-pro-emergency-exit-led-edgelit-recessed-revit-2022-2026-9c2bba20d3",
-      "name": "Nexus Pro Emergency Exit LED Edgelit Recessed Revit 2022-2026",
-      "manufacturer": "Stanilite",
-      "formats": [
-        "RFA"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-emergency-exit-led-edgelit-recessed-revit-2022-2026-9c2bba20d3",
-      "recordPath": "equipment/mfr-stanilite-nexus-pro-emergency-exit-led-edgelit-recessed-revit-2022-2026-9c2bba20d3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-emergency-exit-led-edgelit-recessed-revit-2022-2026-9c2bba20d3.json"
     },
     {
       "id": "mfr-schneider-electric-60mm-110-240v-ry-no-buzzer-l-bracket-with-pole-cbd0de62ee",
@@ -1606,17 +1957,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-60mm-110-240v-ry-no-buzzer-l-bracket-with-pole-cbd0de62ee.json"
     },
     {
-      "id": "mfr-stanilite-nexus-pro-emergency-exit-led-evago-surface-mount-revit-2022-2026-9d7ffda263",
-      "name": "Nexus Pro Emergency Exit LED Evago Surface Mount Revit 2022-2026",
-      "manufacturer": "Stanilite",
-      "formats": [
-        "RFA"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-emergency-exit-led-evago-surface-mount-revit-2022-2026-9d7ffda263",
-      "recordPath": "equipment/mfr-stanilite-nexus-pro-emergency-exit-led-evago-surface-mount-revit-2022-2026-9d7ffda263.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-emergency-exit-led-evago-surface-mount-revit-2022-2026-9d7ffda263.json"
-    },
-    {
       "id": "mfr-schneider-electric-60mm-110-240v-ryg-no-buzzer-3-pin-d62ff4656d",
       "name": "60mm,110 – 240V,RYG,No Buzzer,3 pin",
       "manufacturer": "Schneider Electric",
@@ -1627,17 +1967,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-60mm-110-240v-ryg-no-buzzer-3-pin-d62ff4656d",
       "recordPath": "equipment/mfr-schneider-electric-60mm-110-240v-ryg-no-buzzer-3-pin-d62ff4656d.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-60mm-110-240v-ryg-no-buzzer-3-pin-d62ff4656d.json"
-    },
-    {
-      "id": "mfr-stanilite-nexus-pro-emergency-exit-led-evago-wall-mount-revit-2022-2026-02556d675f",
-      "name": "Nexus Pro Emergency Exit LED Evago Wall Mount Revit 2022-2026",
-      "manufacturer": "Stanilite",
-      "formats": [
-        "RFA"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-emergency-exit-led-evago-wall-mount-revit-2022-2026-02556d675f",
-      "recordPath": "equipment/mfr-stanilite-nexus-pro-emergency-exit-led-evago-wall-mount-revit-2022-2026-02556d675f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-emergency-exit-led-evago-wall-mount-revit-2022-2026-02556d675f.json"
     },
     {
       "id": "mfr-schneider-electric-60mm-110-240v-rygb-no-buzzer-3-pin-b0ce3e61b6",
@@ -1652,17 +1981,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-60mm-110-240v-rygb-no-buzzer-3-pin-b0ce3e61b6.json"
     },
     {
-      "id": "mfr-stanilite-nexus-pro-emergency-exit-led-jumbo-surface-mount-revit-2022-2026-2c4dd65c52",
-      "name": "Nexus Pro Emergency Exit LED Jumbo Surface Mount Revit 2022-2026",
-      "manufacturer": "Stanilite",
-      "formats": [
-        "RFA"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-emergency-exit-led-jumbo-surface-mount-revit-2022-2026-2c4dd65c52",
-      "recordPath": "equipment/mfr-stanilite-nexus-pro-emergency-exit-led-jumbo-surface-mount-revit-2022-2026-2c4dd65c52.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-emergency-exit-led-jumbo-surface-mount-revit-2022-2026-2c4dd65c52.json"
-    },
-    {
       "id": "mfr-schneider-electric-60mm-110-240v-rygb-no-buzzer-l-bracket-with-pole-c831969b97",
       "name": "60mm,110 – 240V,RYGB,No Buzzer,L bracket with Pole",
       "manufacturer": "Schneider Electric",
@@ -1673,17 +1991,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-60mm-110-240v-rygb-no-buzzer-l-bracket-with-pole-c831969b97",
       "recordPath": "equipment/mfr-schneider-electric-60mm-110-240v-rygb-no-buzzer-l-bracket-with-pole-c831969b97.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-60mm-110-240v-rygb-no-buzzer-l-bracket-with-pole-c831969b97.json"
-    },
-    {
-      "id": "mfr-stanilite-nexus-pro-emergency-exit-led-powerpack-revit-2022-2026-8be2420220",
-      "name": "Nexus Pro Emergency Exit LED Powerpack Revit 2022-2026",
-      "manufacturer": "Stanilite",
-      "formats": [
-        "RFA"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-emergency-exit-led-powerpack-revit-2022-2026-8be2420220",
-      "recordPath": "equipment/mfr-stanilite-nexus-pro-emergency-exit-led-powerpack-revit-2022-2026-8be2420220.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-emergency-exit-led-powerpack-revit-2022-2026-8be2420220.json"
     },
     {
       "id": "mfr-schneider-electric-60mm-24v-r-buzzer-body-extender-3-pin-blink-e8dded2598",
@@ -1698,17 +2005,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-60mm-24v-r-buzzer-body-extender-3-pin-blink-e8dded2598.json"
     },
     {
-      "id": "mfr-stanilite-nexus-pro-emergency-exit-quickfit-surface-mount-revit-2022-2026-511aba1332",
-      "name": "Nexus Pro Emergency Exit Quickfit Surface Mount Revit 2022-2026",
-      "manufacturer": "Stanilite",
-      "formats": [
-        "RFA"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-emergency-exit-quickfit-surface-mount-revit-2022-2026-511aba1332",
-      "recordPath": "equipment/mfr-stanilite-nexus-pro-emergency-exit-quickfit-surface-mount-revit-2022-2026-511aba1332.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-emergency-exit-quickfit-surface-mount-revit-2022-2026-511aba1332.json"
-    },
-    {
       "id": "mfr-schneider-electric-60mm-24v-r-buzzer-l-bracket-with-pole-blink-a39026dba7",
       "name": "60mm,24V,R,Buzzer,L bracket with Pole,Blink",
       "manufacturer": "Schneider Electric",
@@ -1719,17 +2015,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-60mm-24v-r-buzzer-l-bracket-with-pole-blink-a39026dba7",
       "recordPath": "equipment/mfr-schneider-electric-60mm-24v-r-buzzer-l-bracket-with-pole-blink-a39026dba7.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-60mm-24v-r-buzzer-l-bracket-with-pole-blink-a39026dba7.json"
-    },
-    {
-      "id": "mfr-stanilite-nexus-pro-led-quickfit-vandal-resistant-surface-mount-revit-2022-2026-1b178261e0",
-      "name": "Nexus Pro LED Quickfit Vandal Resistant Surface Mount Revit 2022-2026",
-      "manufacturer": "Stanilite",
-      "formats": [
-        "RFA"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-led-quickfit-vandal-resistant-surface-mount-revit-2022-2026-1b178261e0",
-      "recordPath": "equipment/mfr-stanilite-nexus-pro-led-quickfit-vandal-resistant-surface-mount-revit-2022-2026-1b178261e0.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-led-quickfit-vandal-resistant-surface-mount-revit-2022-2026-1b178261e0.json"
     },
     {
       "id": "mfr-schneider-electric-60mm-24v-r-buzzer-wall-mount-blink-f365c8b349",
@@ -1744,17 +2029,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-60mm-24v-r-buzzer-wall-mount-blink-f365c8b349.json"
     },
     {
-      "id": "mfr-stanilite-nexus-pro-led-waterproof-ip67-surface-mount-revit-2022-2026-6313207fb7",
-      "name": "Nexus Pro LED Waterproof IP67 Surface Mount Revit 2022-2026",
-      "manufacturer": "Stanilite",
-      "formats": [
-        "RFA"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-led-waterproof-ip67-surface-mount-revit-2022-2026-6313207fb7",
-      "recordPath": "equipment/mfr-stanilite-nexus-pro-led-waterproof-ip67-surface-mount-revit-2022-2026-6313207fb7.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-led-waterproof-ip67-surface-mount-revit-2022-2026-6313207fb7.json"
-    },
-    {
       "id": "mfr-schneider-electric-60mm-24v-ry-buzzer-3-pin-c1373e2b6f",
       "name": "60mm,24V,RY,Buzzer,3 pin",
       "manufacturer": "Schneider Electric",
@@ -1765,17 +2039,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-60mm-24v-ry-buzzer-3-pin-c1373e2b6f",
       "recordPath": "equipment/mfr-schneider-electric-60mm-24v-ry-buzzer-3-pin-c1373e2b6f.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-60mm-24v-ry-buzzer-3-pin-c1373e2b6f.json"
-    },
-    {
-      "id": "mfr-stanilite-nexus-pro-singlepoint-ip44-batten-maintained-pro-revit-2022-2026-59d873f97d",
-      "name": "Nexus Pro SinglePoint IP44 Batten Maintained Pro Revit 2022-2026",
-      "manufacturer": "Stanilite",
-      "formats": [
-        "RFA"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-singlepoint-ip44-batten-maintained-pro-revit-2022-2026-59d873f97d",
-      "recordPath": "equipment/mfr-stanilite-nexus-pro-singlepoint-ip44-batten-maintained-pro-revit-2022-2026-59d873f97d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-singlepoint-ip44-batten-maintained-pro-revit-2022-2026-59d873f97d.json"
     },
     {
       "id": "mfr-schneider-electric-60mm-24v-ry-buzzer-3-pin-blink-e373b21667",
@@ -1790,17 +2053,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-60mm-24v-ry-buzzer-3-pin-blink-e373b21667.json"
     },
     {
-      "id": "mfr-stanilite-nexus-pro-spitfire-recessed-revit-2022-2026-363b49b02d",
-      "name": "Nexus Pro Spitfire Recessed Revit 2022-2026",
-      "manufacturer": "Stanilite",
-      "formats": [
-        "RFA"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-spitfire-recessed-revit-2022-2026-363b49b02d",
-      "recordPath": "equipment/mfr-stanilite-nexus-pro-spitfire-recessed-revit-2022-2026-363b49b02d.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-spitfire-recessed-revit-2022-2026-363b49b02d.json"
-    },
-    {
       "id": "mfr-schneider-electric-60mm-24v-ry-buzzer-body-extender-3-pin-blink-b203fb7942",
       "name": "60mm,24V,RY,Buzzer,Body Extender,3 pin,Blink",
       "manufacturer": "Schneider Electric",
@@ -1811,17 +2063,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-60mm-24v-ry-buzzer-body-extender-3-pin-blink-b203fb7942",
       "recordPath": "equipment/mfr-schneider-electric-60mm-24v-ry-buzzer-body-extender-3-pin-blink-b203fb7942.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-60mm-24v-ry-buzzer-body-extender-3-pin-blink-b203fb7942.json"
-    },
-    {
-      "id": "mfr-stanilite-nexus-pro-spitfire-surface-mounted-revit-2022-2026-24067cef8e",
-      "name": "Nexus Pro Spitfire Surface Mounted Revit 2022-2026",
-      "manufacturer": "Stanilite",
-      "formats": [
-        "RFA"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-spitfire-surface-mounted-revit-2022-2026-24067cef8e",
-      "recordPath": "equipment/mfr-stanilite-nexus-pro-spitfire-surface-mounted-revit-2022-2026-24067cef8e.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-spitfire-surface-mounted-revit-2022-2026-24067cef8e.json"
     },
     {
       "id": "mfr-schneider-electric-60mm-24v-ry-buzzer-l-bracket-with-pole-6409d4ce55",
@@ -1836,17 +2077,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-60mm-24v-ry-buzzer-l-bracket-with-pole-6409d4ce55.json"
     },
     {
-      "id": "mfr-stanilite-nexus-pro-spitfire-waterproof-surface-mounted-revit-2022-2026-3b0ed6c0f1",
-      "name": "Nexus Pro Spitfire Waterproof Surface Mounted Revit 2022-2026",
-      "manufacturer": "Stanilite",
-      "formats": [
-        "RFA"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-spitfire-waterproof-surface-mounted-revit-2022-2026-3b0ed6c0f1",
-      "recordPath": "equipment/mfr-stanilite-nexus-pro-spitfire-waterproof-surface-mounted-revit-2022-2026-3b0ed6c0f1.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-spitfire-waterproof-surface-mounted-revit-2022-2026-3b0ed6c0f1.json"
-    },
-    {
       "id": "mfr-schneider-electric-60mm-24v-ry-buzzer-l-bracket-with-pole-blink-533427e202",
       "name": "60mm,24V,RY,Buzzer,L bracket with Pole,Blink",
       "manufacturer": "Schneider Electric",
@@ -1859,17 +2089,6 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-60mm-24v-ry-buzzer-l-bracket-with-pole-blink-533427e202.json"
     },
     {
-      "id": "mfr-stanilite-nexus-pro-waterproof-ip65-led-batten-revit-2022-2026-d06fbd8698",
-      "name": "Nexus Pro Waterproof IP65 LED Batten Revit 2022-2026",
-      "manufacturer": "Stanilite",
-      "formats": [
-        "RFA"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-waterproof-ip65-led-batten-revit-2022-2026-d06fbd8698",
-      "recordPath": "equipment/mfr-stanilite-nexus-pro-waterproof-ip65-led-batten-revit-2022-2026-d06fbd8698.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-waterproof-ip65-led-batten-revit-2022-2026-d06fbd8698.json"
-    },
-    {
       "id": "mfr-schneider-electric-60mm-24v-ry-buzzer-wall-mount-98bf059816",
       "name": "60mm,24V,RY,Buzzer,Wall mount",
       "manufacturer": "Schneider Electric",
@@ -1880,17 +2099,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-60mm-24v-ry-buzzer-wall-mount-98bf059816",
       "recordPath": "equipment/mfr-schneider-electric-60mm-24v-ry-buzzer-wall-mount-98bf059816.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-60mm-24v-ry-buzzer-wall-mount-98bf059816.json"
-    },
-    {
-      "id": "mfr-stanilite-nexus-pro-waterproof-ip65-led-floodlight-revit-2022-2026-815006ee96",
-      "name": "Nexus Pro Waterproof IP65 LED Floodlight Revit 2022-2026",
-      "manufacturer": "Stanilite",
-      "formats": [
-        "RFA"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-stanilite-nexus-pro-waterproof-ip65-led-floodlight-revit-2022-2026-815006ee96",
-      "recordPath": "equipment/mfr-stanilite-nexus-pro-waterproof-ip65-led-floodlight-revit-2022-2026-815006ee96.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-stanilite-nexus-pro-waterproof-ip65-led-floodlight-revit-2022-2026-815006ee96.json"
     },
     {
       "id": "mfr-schneider-electric-60mm-24v-ry-buzzer-wall-mount-blink-166188c8a1",
@@ -2133,224 +2341,16 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-schneider-electric-60mm-24v-rygbw-no-buzzer-l-bracket-with-pole-8bc11ebc93.json"
     },
     {
-      "id": "lovato-order-b375acc641467b0215b69d56",
-      "name": "8LB6EL1 — Signal beacon module, steady light, BA15d fixing, direct supply, bulb not included, orange",
-      "manufacturer": "LOVATO Electric",
+      "id": "mfr-abb-sld-intelligent-distribution-for-emergency-lightings-in-passenger-stations-def2493ae4",
+      "name": "SLD - Intelligent Distribution for Emergency Lightings in Passenger Stations",
+      "manufacturer": "ABB",
       "formats": [
+        "DWG",
         "DXF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-b375acc641467b0215b69d56",
-      "recordPath": "equipment/lovato-order-b375acc641467b0215b69d56.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-b375acc641467b0215b69d56.json"
-    },
-    {
-      "id": "lovato-order-f0a5f70ef9ecb21e0cddeaae",
-      "name": "8LB6EL3 — Signal beacon module, steady light, BA15d fixing, direct supply, bulb not included, green",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f0a5f70ef9ecb21e0cddeaae",
-      "recordPath": "equipment/lovato-order-f0a5f70ef9ecb21e0cddeaae.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f0a5f70ef9ecb21e0cddeaae.json"
-    },
-    {
-      "id": "lovato-order-3a965f96f0cb6af447f42e66",
-      "name": "8LB6EL4 — Signal beacon module, steady light, BA15d fixing, direct supply, bulb not included, red",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-3a965f96f0cb6af447f42e66",
-      "recordPath": "equipment/lovato-order-3a965f96f0cb6af447f42e66.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-3a965f96f0cb6af447f42e66.json"
-    },
-    {
-      "id": "lovato-order-f97006d13ef404bb060d3638",
-      "name": "8LB6EL5 — Signal beacon module, steady light, BA15d fixing, direct supply, bulb not included, yellow",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f97006d13ef404bb060d3638",
-      "recordPath": "equipment/lovato-order-f97006d13ef404bb060d3638.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f97006d13ef404bb060d3638.json"
-    },
-    {
-      "id": "lovato-order-81988545555d401979c99a86",
-      "name": "8LB6EL6 — Signal beacon module, steady light, BA15d fixing, direct supply, bulb not included, blue",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-81988545555d401979c99a86",
-      "recordPath": "equipment/lovato-order-81988545555d401979c99a86.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-81988545555d401979c99a86.json"
-    },
-    {
-      "id": "lovato-order-bfddc836ddef5f2e9caaff46",
-      "name": "8LB6EL8 — Signal beacon module, steady light, BA15d fixing, direct supply, bulb not included, white",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-bfddc836ddef5f2e9caaff46",
-      "recordPath": "equipment/lovato-order-bfddc836ddef5f2e9caaff46.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-bfddc836ddef5f2e9caaff46.json"
-    },
-    {
-      "id": "lovato-order-e694396c9b68eb393dc0e584",
-      "name": "8LB6S2B1 — Signal beacon module, light and sound, bulb included, orange, 24VAC/DC, pulsed or continuous (80dB), IP65",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-e694396c9b68eb393dc0e584",
-      "recordPath": "equipment/lovato-order-e694396c9b68eb393dc0e584.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-e694396c9b68eb393dc0e584.json"
-    },
-    {
-      "id": "lovato-order-4526b316f508a6bfe4fde1cf",
-      "name": "8LB6S2B3 — Signal beacon module, light and sound, bulb included, green, 24VAC/DC, pulsed or continuous (80dB), IP65",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-4526b316f508a6bfe4fde1cf",
-      "recordPath": "equipment/lovato-order-4526b316f508a6bfe4fde1cf.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-4526b316f508a6bfe4fde1cf.json"
-    },
-    {
-      "id": "lovato-order-02911f400980810e241314ec",
-      "name": "8LB6S2B4 — Signal beacon module, light and sound, bulb included, red, 24VAC/DC, pulsed or continuous (80dB), IP65",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-02911f400980810e241314ec",
-      "recordPath": "equipment/lovato-order-02911f400980810e241314ec.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-02911f400980810e241314ec.json"
-    },
-    {
-      "id": "lovato-order-33f199ff3f172f0de9a769af",
-      "name": "8LB6S2B5 — Signal beacon module, light and sound, bulb included, yellow, 24VAC/DC, pulsed or continuous (80dB), IP65",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-33f199ff3f172f0de9a769af",
-      "recordPath": "equipment/lovato-order-33f199ff3f172f0de9a769af.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-33f199ff3f172f0de9a769af.json"
-    },
-    {
-      "id": "lovato-order-179bd1751a901ff7998ee11c",
-      "name": "8LB6S2B6 — Signal beacon module, light and sound, bulb included, blue, 24VAC/DC, pulsed or continuous (80dB), IP65",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-179bd1751a901ff7998ee11c",
-      "recordPath": "equipment/lovato-order-179bd1751a901ff7998ee11c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-179bd1751a901ff7998ee11c.json"
-    },
-    {
-      "id": "lovato-order-31893006d99e5fff3dc25e27",
-      "name": "8LB6S2B8 — Signal beacon module, light and sound, bulb included, white, 24VAC/DC, pulsed or continuous (80dB), IP65",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-31893006d99e5fff3dc25e27",
-      "recordPath": "equipment/lovato-order-31893006d99e5fff3dc25e27.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-31893006d99e5fff3dc25e27.json"
-    },
-    {
-      "id": "lovato-order-f640b0131253199031a0f057",
-      "name": "8LP2TZGB — Monoblock buzzer, 24VAC/DC, 80dB",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-f640b0131253199031a0f057",
-      "recordPath": "equipment/lovato-order-f640b0131253199031a0f057.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-f640b0131253199031a0f057.json"
-    },
-    {
-      "id": "lovato-order-94161989c3da5c10082e25ae",
-      "name": "8LP2TZGE — Monoblock buzzer, 110VAC/DC, 80dB",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-94161989c3da5c10082e25ae",
-      "recordPath": "equipment/lovato-order-94161989c3da5c10082e25ae.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-94161989c3da5c10082e25ae.json"
-    },
-    {
-      "id": "lovato-order-bbae6552839371c74aedb267",
-      "name": "8LP2TZGM — Monoblock buzzer, 230VAC, 80dB",
-      "manufacturer": "LOVATO Electric",
-      "formats": [
-        "DXF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/lovato-order-bbae6552839371c74aedb267",
-      "recordPath": "equipment/lovato-order-bbae6552839371c74aedb267.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/lovato-order-bbae6552839371c74aedb267.json"
-    },
-    {
-      "id": "mennekes-article-320011",
-      "name": "320011 — Prüfbox Typ F für Ladesysteme",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-320011",
-      "recordPath": "equipment/mennekes-article-320011.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-320011.json"
-    },
-    {
-      "id": "mennekes-article-320014",
-      "name": "320014 — Testbox TwInlet Universal",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-320014",
-      "recordPath": "equipment/mennekes-article-320014.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-320014.json"
-    },
-    {
-      "id": "mennekes-article-86004000",
-      "name": "86004000 — Fertigfundament Version 1",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-86004000",
-      "recordPath": "equipment/mennekes-article-86004000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-86004000.json"
-    },
-    {
-      "id": "mennekes-article-86005000",
-      "name": "86005000 — Fertigfundament Version 2",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-86005000",
-      "recordPath": "equipment/mennekes-article-86005000.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-86005000.json"
-    },
-    {
-      "id": "mennekes-article-320013",
-      "name": "320013 — Testbox TwInlet type F",
-      "manufacturer": "MENNEKES",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mennekes-article-320013",
-      "recordPath": "equipment/mennekes-article-320013.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mennekes-article-320013.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-sld-intelligent-distribution-for-emergency-lightings-in-passenger-stations-def2493ae4",
+      "recordPath": "equipment/mfr-abb-sld-intelligent-distribution-for-emergency-lightings-in-passenger-stations-def2493ae4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-sld-intelligent-distribution-for-emergency-lightings-in-passenger-stations-def2493ae4.json"
     }
   ]
 }

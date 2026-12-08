@@ -32,7 +32,7 @@ Use the manufacturer configuration named EEX14DL1O1S1M HAE Limit Switch.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Steute-EEX14DL1O1S1M-HAE-Limit-Switch-STEP-3D-CAD-Block.zip is the original NHP 
 
 ## Preview
 
-![Steute EEX14DL1O1S1M HAE Limit Switch: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-eex14dl1o1s1m-hae-limit-switch-bfc6782abf/nhp-185756?asset=7b41ea848376e10e4958b1a5c8468b6664b958196d3746a49aa74f1c8b31f22a&view=thumb&v=a86e3ea47833cb02)
+![Steute EEX14DL1O1S1M HAE Limit Switch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/78/7803ded1707706e45d4e5cce66c2ce7105a0045b78706970f1fdbb02ed34df7a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-eex14dl1o1s1m-hae-limit-switch-bfc6782abf). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-eex14dl1o1s1m-hae-limit-switch-bfc6782abf)
 
 - Steute-EEX14DL1O1S1M-HAE-Limit-Switch-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -15,7 +15,10 @@ Start at [CAD discovery](https://eloragrid.ai/.well-known/cad-library.json). It 
 | GET | `/api/cad/v1/items/{id}` | Exact item and its first artifact manifests. |
 | GET | `/api/cad/v1/items/{id}/related` | Evidence-labelled relationships; similar or family items do not establish compatibility. |
 | GET | `/api/cad/v1/items/{id}/artifacts` | Paginated prepared files and their individual access policies. |
+| GET | `/api/cad/v1/items/{id}/documents?view=agent` | Paginated datasheets and manuals, with sources and download links. |
+| GET | `/api/cad/v1/documents/{id}/download` | Deliver an admitted document PDF through Elora. |
 | GET | `/api/cad/v1/allowance` | Current caller allowance and recovery actions. |
+| POST | `/api/cad/v1/agent-keys` | With user permission and their email, create a scoped free download credential. |
 | POST | `/api/cad/v1/deliveries` | Plan independent download links for 1–50 distinct `artifact_ids`. |
 | GET | `/api/cad/v1/artifacts/{artifact_id}/download` | Current file delivery, subject to its access policy. |
 
@@ -31,12 +34,14 @@ POST selection bodies contain only `{"artifact_ids":["record-id:file-id"]}`. Thi
 
 Selection results distinguish file availability from caller eligibility. Download only results with `status=ready` and `eligibility.allowed=true`; follow each blocked result's `next_action`. Planning reserves no quota, and actual downloads recheck access and allowances.
 
-The v1 access policy makes public manufacturer originals and reviewed public equivalents anonymous. Reviewed exclusive conversions require a free verified CAD account and separate scoped agent consent. Read the artifact’s current access result rather than inferring availability from this snapshot. Stable links renew short-lived attachments; verify delivered bytes against the artifact/delivery SHA-256, and source bytes against the original SHA-256.
+The v1 access policy allows a limited anonymous trial for standard manufacturer originals, reviewed public equivalents, datasheets and manuals. Website downloads require email registration. Reviewed exclusive conversions require a verified CAD account and separate scoped agent consent. Read the artifact’s current access result rather than inferring availability from this snapshot. Stable links renew short-lived attachments; verify delivered bytes against the artifact/delivery SHA-256, and source bytes against the original SHA-256.
+
+Hosted file bytes are delivered through `eloragrid.ai`, with Google Cloud Storage behind the service. A CAD API download may redirect to a short-lived Elora attachment URL; follow it without forwarding Authorization. PDF downloads normally stream directly. `?response=json` returns a readable download note and an Elora attachment link for the same admission. Manufacturer-source links and capacity fallbacks can leave Elora. Preview images are separate and can use public Google Cloud URLs. Save the stable API URL, not the temporary attachment.
 
 Public artifact access remains subject to delivery allowances. Once the
 anonymous allowance is used, `401 registration_required` directs the caller to
 reusable email registration. Follow current capabilities and allowance responses
-for monthly file limits, daily byte safeguards and verified existing paid-plan
+for registered file windows, daily byte safeguards and verified existing paid-plan
 access. Metadata and public MCP discovery do not require registration.
 
 After registering on the website, **Connect an API client** can create a scoped,
@@ -44,7 +49,7 @@ revocable public-download token. Store it in the client's secret store and send
 `Authorization: Bearer <token>` only to the fixed Elora API origin. Tokens expire
 with registration within 30 days and share its existing allowance; they do not
 grant paid access, app login or exclusive conversions. Never commit tokens or
-forward Authorization to signed storage or manufacturer redirects. The official
+forward Authorization to attachment or manufacturer redirects. The official
 SDKs support safe authenticated file streaming. Read live capabilities for limits.
 
 Official standalone clients are linked from the workflow guide: [Python](https://eloragrid.ai/cad-library/sdk/cad_library.py) and [TypeScript](https://eloragrid.ai/cad-library/sdk/cad-library.ts). These are official HTTP clients for the live API.

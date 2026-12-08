@@ -29,7 +29,7 @@ Use the manufacturer configuration named ReliaMod , Meter Module, RMS18312HRGR.
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 1TQC1333E0261.pdf (revision B) to read the original sheet, including its ann
 
 ## Preview
 
-![ABB ReliaMod , Meter Module, RMS18312HRGR: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-reliamod-meter-module-rms18312hrgr-9fd0dce84c/abb-123c975ddb1d22d1f2fa?asset=78a8e0838c9144472d590714daeddb2300430591e4ca41ad31c50bb05b57048f)
+![ABB ReliaMod , Meter Module, RMS18312HRGR: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e4/e485d9a755e1ca67fe56366265312a51e3da42a29e630552995d97d075b9fa45.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-reliamod-meter-module-rms18312hrgr-9fd0dce84c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-reliamod-meter-module-rms18312hrgr-9fd0dce84c)
 
 - 1TQC1333E0261.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

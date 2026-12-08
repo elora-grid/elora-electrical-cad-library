@@ -40,7 +40,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -62,23 +62,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A harmonic filter reduces unwanted current or voltage components at multiples of the normal supply frequency. An active filter uses controlled electronics to compensate for selected components.
 
-In a microgrid switchroom, a filter can help manage the waveform distortion associated with several electronic power converters.
+Use X7-V3 IP20 ef enclosure model to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use X7-V3 IP20 ef enclosure model to place the original solid geometry in your 3D assembly. Use X7-V3 IP20 ef enclosure drawing to insert the supplied editable drawing into your layout. 130B2855 EPLAN package is the original Danfoss archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to 130B2855 — AHF-DA-381-380-60-20-A before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Danfoss 130B2855 and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for 130B2855 — AHF-DA-381-380-60-20-A?
+
+3 inspected originals for Danfoss 130B2855 — AHF-DA-381-380-60-20-A: X7-V3 IP20 ef enclosure model (STEP); X7-V3 IP20 ef enclosure drawing (DWG); 130B2855 EPLAN package (ZIP).
+
+### Where did these Danfoss files come from?
+
+Danfoss supplied the original files through https://store.danfoss.com/en/p/130B2855. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Danfoss official source](https://store.danfoss.com/en/p/130B2855)
 
 ## Choosing a file
 
-Start with 130B2855. The files above belong to Danfoss's 130B2855 — AHF-DA-381-380-60-20-A resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG, ZIP. The individual filenames above distinguish the supplied variants.
+Use X7-V3 IP20 ef enclosure model to place the original solid geometry in your 3D assembly. Use X7-V3 IP20 ef enclosure drawing to insert the supplied editable drawing into your layout. 130B2855 EPLAN package is the original Danfoss archive. Its 0 indexed drawing/model members include . Open the unmodified archive for its complete contents. Match the member to 130B2855 — AHF-DA-381-380-60-20-A before placing it.
 
 ## Preview
 
-![Danfoss 130B2855 — AHF-DA-381-380-60-20-A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/danfoss-article-130b2855/native-e6e27647e197a5cd76bedcb1-step?asset=e6e27647e197a5cd76bedcb1626de03dc3e552e0f0b0c8808535fb67c6ce3243&view=thumb&v=4840d160899ebac9)
+![Danfoss 130B2855 — AHF-DA-381-380-60-20-A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/11/1150b3d8be889d3eee6a81499504318afb04a403d72657fa2f77e444dc2dc6ac.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b2855). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -97,7 +107,7 @@ Related GA references provide equipment context; a related category does not est
 - X7-V3 IP20 ef enclosure model: public (public\_original); delivered format STEP, contained formats STEP.
 - X7-V3 IP20 ef enclosure drawing: public (public\_original); delivered format DWG, contained formats DWG.
 - 130B2855 EPLAN package: public (public\_original); delivered format ZIP, contained formats not recorded.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

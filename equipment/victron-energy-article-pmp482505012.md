@@ -36,7 +36,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 02
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -54,23 +54,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 An inverter-charger can turn battery electricity into AC power for loads and use an AC supply to recharge the battery.
 
-In a microgrid, it can supply AC loads from stored energy, then recharge the battery when the generator is running.
+Use PMP482505012 STEP model to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use PMP482505012 STEP model to place the original solid geometry in your 3D assembly. Use PMP482505012 dimension drawing, Rev02 to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Victron Energy PMP482505012 and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for PMP482505012 — MultiPlus-II 48/5000/70-50 230V?
+
+2 inspected originals for Victron Energy PMP482505012 — MultiPlus-II 48/5000/70-50 230V: PMP482505012 STEP model (STEP); PMP482505012 dimension drawing, Rev02 (PDF).
+
+### Where did these Victron Energy files come from?
+
+Victron Energy supplied the original files through https://www.victronenergy.com/inverters-chargers/multiplus-ii. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Victron Energy official source](https://www.victronenergy.com/inverters-chargers/multiplus-ii)
 
 ## Choosing a file
 
-Start with PMP482505012. The files above belong to Victron Energy's PMP482505012 — MultiPlus-II 48/5000/70-50 230V resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, PDF. The individual filenames above distinguish the supplied variants.
+Use PMP482505012 STEP model to place the original solid geometry in your 3D assembly. Use PMP482505012 dimension drawing, Rev02 to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![Victron Energy PMP482505012 — MultiPlus-II 48/5000/70-50 230V: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/victron-energy-article-pmp482505012/native-95d98ec3bbb537f84810a92f-step?asset=95d98ec3bbb537f84810a92ff9585c4fa7e1c691de049d26180fcaf96d9e1623&view=thumb&v=dc69143ce153bf71)
+![Victron Energy PMP482505012 — MultiPlus-II 48/5000/70-50 230V: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4a/4ac97f7c1f27128173fd9cefee939ee81f6a61dcf23d1962312b8cecc23b8121.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/victron-energy-article-pmp482505012). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +98,7 @@ Related GA references provide equipment context; a related category does not est
 
 - PMP482505012 STEP model: public (public\_original); delivered format STEP, contained formats STEP.
 - PMP482505012 dimension drawing, Rev02: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

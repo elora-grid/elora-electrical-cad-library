@@ -30,7 +30,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 An electric-vehicle charging interface manages the connection and exchange of information or power between a vehicle and charging equipment. The named interface identifies which part of that job it performs.
 
-In a microgrid serving an industrial site, charging equipment can coordinate vehicle charging with the site's available power.
+STEP CAD data, 18663 is the original MENNEKES archive. Open 4y\_standfuss.stp inside it to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+STEP CAD data, 18663 is the original MENNEKES archive. Open 4y\_standfuss.stp inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match MENNEKES 18663 and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for 18663 — Pedestal for AMTRON 4Y/4B?
+
+1 inspected original for MENNEKES 18663 — Pedestal for AMTRON 4Y/4B: STEP CAD data, 18663 (ZIP).
+
+### Where did these MENNEKES files come from?
+
+MENNEKES supplied the original files through https://www.mennekes.org/emobility/product-details/18663/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [MENNEKES official source](https://www.mennekes.org/emobility/product-details/18663/)
 
 ## Choosing a file
 
-Start with 18663. The files above belong to MENNEKES's 18663 — Pedestal for AMTRON 4Y/4B resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP. The original filename is STEP CAD data, 18663.
+STEP CAD data, 18663 is the original MENNEKES archive. Open 4y\_standfuss.stp inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![MENNEKES 18663 — Pedestal for AMTRON 4Y/4B: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mennekes-article-18663/native-74221974d117489bda0eb588-zip?asset=e6a61218e7c977354b2d4c8f385e3615dd95baf5bef1c03775735780993ad006&view=thumb&v=2ea8b2bbae8b38fa)
+![MENNEKES 18663 — Pedestal for AMTRON 4Y/4B: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/db/db532f84df515705a69a7e4eca9118903d5e077c5248655355973a44c59ec29f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/mennekes-article-18663). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -76,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mennekes-article-18663)
 
 - STEP CAD data, 18663: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

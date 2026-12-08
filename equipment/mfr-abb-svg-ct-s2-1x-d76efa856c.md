@@ -29,7 +29,7 @@ Use the manufacturer configuration named (.SVG) CT S2.1x.
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2CKA000097E4182.svg (revision A) to view the supplied vector drawing.
 
 ## Preview
 
-![ABB (.SVG) CT S2.1x: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-svg-ct-s2-1x-d76efa856c/abb-3c51cf4b647d5844eccf?asset=7d5dfc8a5292d2bb4a05c2e5a011f76b606146659cb425ab540ada7ce00a921d)
+![ABB (.SVG) CT S2.1x: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7d/7d5dfc8a5292d2bb4a05c2e5a011f76b606146659cb425ab540ada7ce00a921d.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-svg-ct-s2-1x-d76efa856c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-svg-ct-s2-1x-d76efa856c)
 
 - 2CKA000097E4182.svg: public (public\_original); delivered format SVG, contained formats SVG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

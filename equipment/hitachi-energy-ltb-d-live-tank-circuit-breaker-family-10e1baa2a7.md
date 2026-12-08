@@ -28,32 +28,31 @@ The supplied configuration is “LTB D live tank circuit breaker family”. Keep
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
-## Using the LTB D live tank circuit breaker family reference
+## What the equipment does
+
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
 Hitachi Energy LTB D live tank circuit breaker family: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference LTB D live tank circuit breaker family.
 
-The official source identifies Hitachi Energy LTB D live tank circuit breaker family. No exact downloadable file has been acquired for this record. Use that source to select the drawing configuration.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-The official source identifies Hitachi Energy LTB D live tank circuit breaker family. No exact downloadable file has been acquired for this record. Use that source to select the drawing configuration.
+- Match Hitachi Energy LTB D live tank circuit breaker family and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-- The supplied configuration is “LTB D live tank circuit breaker family”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+### Which original files are supplied for LTB D live tank circuit breaker family?
 
-### What can I use the LTB D live tank circuit breaker family reference for?
+0 inspected originals for Hitachi Energy LTB D live tank circuit breaker family: .
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “LTB D live tank circuit breaker family”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Where did these Hitachi Energy files come from?
 
-### Which manufacturer reference identifies this drawing?
+Hitachi Energy supplied the original files through https://www.hitachienergy.com/ca/en/products-and-solutions/high-voltage-switchgear-and-breakers/air-insulated-switchgear/live-tank-circuit-breaker-ltb-d-72-5-170-kv. The source reference, revision, original bytes and checksum are retained with each download.
 
-Hitachi Energy reference LTB D live tank circuit breaker family. The file list retains the original source and recorded revision.
-
-- [Hitachi Energy source](https://www.hitachienergy.com/ca/en/products-and-solutions/high-voltage-switchgear-and-breakers/air-insulated-switchgear/live-tank-circuit-breaker-ltb-d-72-5-170-kv)
+- [Hitachi Energy official source](https://www.hitachienergy.com/ca/en/products-and-solutions/high-voltage-switchgear-and-breakers/air-insulated-switchgear/live-tank-circuit-breaker-ltb-d-72-5-170-kv)
 
 ## Choosing a file
-
-The official source identifies Hitachi Energy LTB D live tank circuit breaker family. No exact downloadable file has been acquired for this record. Use that source to select the drawing configuration.
 
 ## Equipment references and drawing guides
 
@@ -67,7 +66,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/hitachi-energy-ltb-d-live-tank-circuit-breaker-family-10e1baa2a7)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

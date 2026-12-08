@@ -30,42 +30,44 @@ This reference covers the connection or accessory named in “E2.3 2500A WITHDRA
 - Available previews: 1 drawing previews
 - Recorded revisions: D
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SDH002310A1111 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1111&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 - Document revision: D ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1111&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D))
 
-## Using the E2.3 2500A WITHDRAWABLE FLAT TERMINALS FL reference
+## What the equipment does
 
-ABB E2.3 2500A WITHDRAWABLE FLAT TERMINALS FL: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH002310A1111.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1sdh002310a1111.dxf revision D for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 1sdh002310a1111.dxf (revision D) to insert the supplied editable drawing into your layout.
 
-Use 1sdh002310a1111.dxf revision D for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 1SDH002310A1111.pdf revision D to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1sdh002310a1111.dxf (revision D) to insert the supplied editable drawing into your layout. Use 1SDH002310A1111.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
-- This reference covers the connection or accessory named in “E2.3 2500A WITHDRAWABLE FLAT TERMINALS FL”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E2.3 2500A WITHDRAWABLE FLAT TERMINALS FL”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E2.3 2500A WITHDRAWABLE FLAT TERMINALS FL reference for?
+- Match ABB E2.3 2500A WITHDRAWABLE FLAT TERMINALS FL and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1sdh002310a1111.dxf — D; 1SDH002310A1111.pdf — D. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “E2.3 2500A WITHDRAWABLE FLAT TERMINALS FL”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for E2.3 2500A WITHDRAWABLE FLAT TERMINALS FL?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB E2.3 2500A WITHDRAWABLE FLAT TERMINALS FL: 1sdh002310a1111.dxf (DXF); 1SDH002310A1111.pdf (PDF).
 
-ABB reference 1SDH002310A1111. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1111&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1111&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002310A1111&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=D)
 
 ## Choosing a file
 
-Use 1sdh002310a1111.dxf revision D for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 1SDH002310A1111.pdf revision D to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1sdh002310a1111.dxf (revision D) to insert the supplied editable drawing into your layout. Use 1SDH002310A1111.pdf (revision D) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB E2.3 2500A WITHDRAWABLE FLAT TERMINALS FL: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-e2-3-2500a-withdrawable-flat-terminals-fl-2e49a34e54/9e6fc81e358d1c8f9ed2?asset=1b3634e5c8ea6debda049f9000da9cb04e2dd34d2bfe40992d5b52224f81a98f)
+![ABB E2.3 2500A WITHDRAWABLE FLAT TERMINALS FL: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/96/9661c13140e5b3686c849c9e3551ed50964c7cdb5d3da004279fd601c8beba84.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e2-3-2500a-withdrawable-flat-terminals-fl-2e49a34e54). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1sdh002310a1111.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - 1SDH002310A1111.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

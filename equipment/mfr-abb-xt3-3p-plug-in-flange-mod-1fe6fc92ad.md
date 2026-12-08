@@ -32,7 +32,7 @@ Use the manufacturer configuration named XT3 3p PLUG-IN FLANGE MOD.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,7 +48,7 @@ A circuit breaker opens and closes a power circuit and can interrupt it when its
 
 Use 1SDH001295R0466.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001295R0466.stp (revision A) to place the original solid geometry in your 3D assembly.
+Use 1SDH001295R0466.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0466.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001295R0466.igs (revision A) to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -57,11 +57,11 @@ Use 1SDH001295R0466.stp (revision A) to place the original solid geometry in you
 - Named pole configuration: 3p
 - The supplied model has approximate X × Y × Z bounds of 91 × 7.3 × 132.6 mm. These are source-model axes; mounting holes and installation clearances must come from the matching manufacturer sheet.
 - The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions.
-- The source was checked on 2026-11-11; recorded file revisions: 1SDH001295R0466.stp — A. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 1SDH001295R0466.stp — A; 1SDH001295R0466.dxf — A; 1SDH001295R0466.igs — A. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for XT3 3p PLUG-IN FLANGE MOD?
 
-1 inspected original for ABB XT3 3p PLUG-IN FLANGE MOD: 1SDH001295R0466.stp (STEP).
+3 inspected originals for ABB XT3 3p PLUG-IN FLANGE MOD: 1SDH001295R0466.stp (STEP); 1SDH001295R0466.dxf (DXF); 1SDH001295R0466.igs (IGES).
 
 ### Where did these ABB files come from?
 
@@ -71,11 +71,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 1SDH001295R0466.stp (revision A) to place the original solid geometry in your 3D assembly.
+Use 1SDH001295R0466.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001295R0466.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001295R0466.igs (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB XT3 3p PLUG-IN FLANGE MOD: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-xt3-3p-plug-in-flange-mod-1fe6fc92ad/abb-ca000f48b9b8190c0428?asset=f4fd291576b548d7c03eb66d01ce3fdb6e425950a25a1eaeafb602b02bc131af&view=thumb&v=53f9bc91d2205482)
+![ABB XT3 3p PLUG-IN FLANGE MOD: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/90/906ce4e1a57d62732b2503b8555dfb8dcc9c0818331d581af9e2741078c8642d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-xt3-3p-plug-in-flange-mod-1fe6fc92ad). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SDH001295R0466.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001295R0466.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - 1SDH001295R0466.igs: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

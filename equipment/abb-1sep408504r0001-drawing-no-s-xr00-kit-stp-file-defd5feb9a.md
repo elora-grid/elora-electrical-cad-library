@@ -31,7 +31,7 @@ The supplied configuration is “1SEP408504R0001\_drawing\_NO-S-XR00-KIT(STP-fil
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “1SEP408504R0001\_drawing\_NO-S-XR00-KIT(STP-fil
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A7582&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 9AKK108468A7582.stp: 379.1 × 42.6 × 86.7 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A7582&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the 1SEP408504R0001\_drawing\_NO-S-XR00-KIT(STP-file) reference
+## What the equipment does
 
-ABB 1SEP408504R0001\_drawing\_NO-S-XR00-KIT(STP-file): switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 9AKK108468A7582.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use 9AKK108468A7582.stp revision A for the supplied solid assembly in your 3D layout. Match the 1SEP408504R0001\_drawing\_NO-S-XR00-KIT(STP-file) configuration named by ABB.
+Use 9AKK108468A7582.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 9AKK108468A7582.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK108468A7582.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “1SEP408504R0001\_drawing\_NO-S-XR00-KIT(STP-file)”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- 9AKK108468A7582.stp has approximate model bounds of 379.1 × 42.6 × 86.7 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 1SEP408504R0001\_drawing\_NO-S-XR00-KIT(STP-file) reference for?
+- Match ABB 1SEP408504R0001\_drawing\_NO-S-XR00-KIT(STP-file) and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK108468A7582.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “1SEP408504R0001\_drawing\_NO-S-XR00-KIT(STP-file)”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 1SEP408504R0001\_drawing\_NO-S-XR00-KIT(STP-file)?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 1SEP408504R0001\_drawing\_NO-S-XR00-KIT(STP-file): 9AKK108468A7582.stp (STEP).
 
-ABB reference 9AKK108468A7582. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A7582&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A7582&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A7582&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK108468A7582.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK108468A7582.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB 1SEP408504R0001\_drawing\_NO-S-XR00-KIT(STP-file): drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-1sep408504r0001-drawing-no-s-xr00-kit-stp-file-defd5feb9a/3059248483f3cd3f70c0?asset=3059248483f3cd3f70c07118adcfab9bb2c6e726839dee62f5f429a76d294d1b&view=thumb&v=6122c39d26096e55)
+![ABB 1SEP408504R0001\_drawing\_NO-S-XR00-KIT(STP-file): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1c/1ce57208b0b3cfb1cb7d9215cd21140ef926c2d5023c9cb83ec070ecc32e7604.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-1sep408504r0001-drawing-no-s-xr00-kit-stp-file-defd5feb9a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-1sep408504r0001-drawing-no-s-xr00-kit-stp-file-defd5feb9a)
 
 - 9AKK108468A7582.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

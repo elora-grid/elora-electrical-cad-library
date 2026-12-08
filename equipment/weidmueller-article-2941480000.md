@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A fused terminal combines a wire connection point with a fuse holder so a branch circuit can be connected and protected in one assembly.
 
-In a switchgear control panel, it can provide an identified fused supply connection to an auxiliary device.
+2941480000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2941480000\_back.DXF, 2941480000\_bottom.DXF, 2941480000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SFS 4 2C BK — Fuse terminal block / Fuse terminal, SNAP IN, black, 4 mm², 6.3 A, 250 V, Number of connections: 2, Number of levels: 1, TS 35 before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2941480000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2941480000\_back.DXF, 2941480000\_bottom.DXF, 2941480000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SFS 4 2C BK — Fuse terminal block / Fuse terminal, SNAP IN, black, 4 mm², 6.3 A, 250 V, Number of connections: 2, Number of levels: 1, TS 35 before placing it. 2941480000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2941480000\_back.DWG, 2941480000\_bottom.DWG, 2941480000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SFS 4 2C BK — Fuse terminal block / Fuse terminal, SNAP IN, black, 4 mm², 6.3 A, 250 V, Number of connections: 2, Number of levels: 1, TS 35 before placing it. Use 2941480000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2941480000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2941480000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SFS 4 2C BK — Fuse terminal block / Fuse terminal, SNAP IN, black, 4 mm², 6.3 A, 250 V, Number of connections: 2, Number of levels: 1, TS 35?
+
+3 inspected originals for Weidmüller SFS 4 2C BK — Fuse terminal block / Fuse terminal, SNAP IN, black, 4 mm², 6.3 A, 250 V, Number of connections: 2, Number of levels: 1, TS 35: 2941480000\_DXF.zip (ZIP); 2941480000\_DWG.zip (ZIP); 2941480000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/sfs-4-2c-bk/p/2941480000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/sfs-4-2c-bk/p/2941480000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2941480000. The files above belong to Weidmüller's SFS 4 2C BK — Fuse terminal block / Fuse terminal, SNAP IN, black, 4 mm², 6.3 A, 250 V, Number of connections: 2, Number of levels: 1, TS 35 resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2941480000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2941480000\_back.DXF, 2941480000\_bottom.DXF, 2941480000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SFS 4 2C BK — Fuse terminal block / Fuse terminal, SNAP IN, black, 4 mm², 6.3 A, 250 V, Number of connections: 2, Number of levels: 1, TS 35 before placing it. 2941480000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2941480000\_back.DWG, 2941480000\_bottom.DWG, 2941480000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SFS 4 2C BK — Fuse terminal block / Fuse terminal, SNAP IN, black, 4 mm², 6.3 A, 250 V, Number of connections: 2, Number of levels: 1, TS 35 before placing it. Use 2941480000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2941480000.stp.
 
 ## Preview
 
-![Weidmüller SFS 4 2C BK — Fuse terminal block / Fuse terminal, SNAP IN, black, 4 mm², 6.3 A, 250 V, Number of connections: 2, Number of levels: 1, TS 35: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2941480000/native-2290d1fb52e56d051b1379a9-zip?asset=152f68c1b906d48d5014d854c03dc6c2e94c549a27fae219b84adc6ea610fdc1)
+![Weidmüller SFS 4 2C BK — Fuse terminal block / Fuse terminal, SNAP IN, black, 4 mm², 6.3 A, 250 V, Number of connections: 2, Number of levels: 1, TS 35: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cc/ccb28215f894ab34af7a3f010a70cce802b40f1c146db99ee4390650b9ffcf47.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2941480000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2941480000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2941480000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2941480000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

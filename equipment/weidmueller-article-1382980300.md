@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+Use 1382980300.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1382980300.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 1382980300.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1382980300.stp. 1382980300\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1382980300\_back.DWG, 1382980300\_bottom.DWG, 1382980300\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAIP-M8BW-3-3.0U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M8, Number of poles: 3, Cable length: 3 m, Socket, angled before placing it. 1382980300\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1382980300\_back.DXF, 1382980300\_bottom.DXF, 1382980300\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAIP-M8BW-3-3.0U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M8, Number of poles: 3, Cable length: 3 m, Socket, angled before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1382980300 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for SAIP-M8BW-3-3.0U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M8, Number of poles: 3, Cable length: 3 m, Socket, angled?
+
+3 inspected originals for Weidmüller SAIP-M8BW-3-3.0U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M8, Number of poles: 3, Cable length: 3 m, Socket, angled: 1382980300.stp (STEP); 1382980300\_DWG.zip (ZIP); 1382980300\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/saip-m8bw-3-3-0u/p/1382980300/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/saip-m8bw-3-3-0u/p/1382980300/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1382980300. The files above belong to Weidmüller's SAIP-M8BW-3-3.0U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M8, Number of poles: 3, Cable length: 3 m, Socket, angled resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 1382980300.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1382980300.stp. 1382980300\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1382980300\_back.DWG, 1382980300\_bottom.DWG, 1382980300\_front.DWG. Open the unmodified archive for its complete contents. Match the member to SAIP-M8BW-3-3.0U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M8, Number of poles: 3, Cable length: 3 m, Socket, angled before placing it. 1382980300\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1382980300\_back.DXF, 1382980300\_bottom.DXF, 1382980300\_front.DXF. Open the unmodified archive for its complete contents. Match the member to SAIP-M8BW-3-3.0U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M8, Number of poles: 3, Cable length: 3 m, Socket, angled before placing it.
 
 ## Preview
 
-![Weidmüller SAIP-M8BW-3-3.0U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M8, Number of poles: 3, Cable length: 3 m, Socket, angled: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1382980300/native-68afe148183ba69a2a4ec87b-zip?asset=8bf01ee0722c2df4f5bf09bbade61e0309639d68051854e781ac0f7ae75da9b9)
+![Weidmüller SAIP-M8BW-3-3.0U — Sensor-actuator Cable (assembled) / Sensor-actuator Cable (assembled), One end without connector, M8, Number of poles: 3, Cable length: 3 m, Socket, angled: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5f/5f53b5e2f8e468a9fcebb6227d95546d62d158e319021d663c0789143d6ff943.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1382980300). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1382980300.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1382980300\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1382980300\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

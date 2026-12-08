@@ -31,7 +31,7 @@ Use the manufacturer configuration named Electro relay sensor CTVT 7-70A.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use LTMTCTV70L\_2D-front.dxf (revision 1.0) to insert the supplied editable draw
 
 ## Preview
 
-![Schneider Electric Electro relay sensor CTVT 7-70A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-electro-relay-sensor-ctvt-7-70a-b999255264/se-41cf7965eba69b37b4a6?asset=20356c0dbf60b56635bd63f4ee666f76cdc08c409c228d312882e56faeed2b0a&view=thumb&v=dac8eefd136644d5)
+![Schneider Electric Electro relay sensor CTVT 7-70A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/95/952cc2090adc103e8f01762fa9ffb76428b058e8daa8519179738259c8cc7f9b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-electro-relay-sensor-ctvt-7-70a-b999255264). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - LTMTCTV70L\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - LTMTCTV70L\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

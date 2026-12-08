@@ -31,7 +31,7 @@ The supplied configuration is “XT5 3p 4p P-W MOE”. Keep those frame, mountin
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,35 +39,37 @@ The supplied configuration is “XT5 3p 4p P-W MOE”. Keep those frame, mountin
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1340&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH002065A1340\_XT5\_3p\_4p\_P\_W\_MOE.stp: 140.8 × 116.1 × 136 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1340&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the XT5 3p 4p P-W MOE reference
+## What the equipment does
 
-ABB XT5 3p 4p P-W MOE: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH002065A1340.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH002065A1340\_XT5\_3p\_4p\_P\_W\_MOE.stp revision A for the supplied solid assembly in your 3D layout. Match the XT5 3p 4p P-W MOE configuration named by ABB.
+Use 1SDH002065A1340\_XT5\_3p\_4p\_P\_W\_MOE.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH002065A1340\_XT5\_3p\_4p\_P\_W\_MOE.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A1340\_XT5\_3p\_4p\_P\_W\_MOE.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1340\_XT5\_3p\_4p\_P\_W\_MOE.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “XT5 3p 4p P-W MOE”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH002065A1340\_XT5\_3p\_4p\_P\_W\_MOE.stp has approximate model bounds of 140.8 × 116.1 × 136 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XT5 3p 4p P-W MOE reference for?
+- Match ABB XT5 3p 4p P-W MOE and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH002065A1340\_XT5\_3p\_4p\_P\_W\_MOE.stp — A; 1SDH002065A1340\_XT5\_3p\_4p\_P\_W\_MOE.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “XT5 3p 4p P-W MOE”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XT5 3p 4p P-W MOE?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB XT5 3p 4p P-W MOE: 1SDH002065A1340\_XT5\_3p\_4p\_P\_W\_MOE.stp (STEP); 1SDH002065A1340\_XT5\_3p\_4p\_P\_W\_MOE.dxf (DXF).
 
-ABB reference 1SDH002065A1340. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1340&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1340&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH002065A1340&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH002065A1340\_XT5\_3p\_4p\_P\_W\_MOE.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH002065A1340\_XT5\_3p\_4p\_P\_W\_MOE.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH002065A1340\_XT5\_3p\_4p\_P\_W\_MOE.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT5 3p 4p P-W MOE: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xt5-3p-4p-p-w-moe-b6d030e7b6/c68579f45beb2c18bf7c?asset=c68579f45beb2c18bf7c9f56a2360a9d94494c8d90fbb8984f4fdbc0da121900&view=thumb&v=25c91f4c40494cba)
+![ABB XT5 3p 4p P-W MOE: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b2/b20e3ab2f2b0a1006b34a85feba5190d7dcf015de981d552bff73cfeb004361c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xt5-3p-4p-p-w-moe-b6d030e7b6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH002065A1340\_XT5\_3p\_4p\_P\_W\_MOE.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH002065A1340\_XT5\_3p\_4p\_P\_W\_MOE.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A variable-speed drive changes the electrical supply to a motor so its speed can be controlled.
 
-In a switchroom, a ventilation fan drive can increase airflow as the room's cooling demand rises.
+Use ABB IP55 frame R3 dimension drawing, 3AXD10000335424 to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use ABB IP55 frame R3 dimension drawing, 3AXD10000335424 to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match ABB ACS580-01-045A-4+B056+V992 and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for ACS580-01-045A-4+B056+V992 — ABB variable frequency drive?
+
+1 inspected original for ABB ACS580-01-045A-4+B056+V992 — ABB variable frequency drive: ABB IP55 frame R3 dimension drawing, 3AXD10000335424 (PDF).
+
+### Where did these ABB files come from?
+
+ABB supplied the original files through https://www.abb.com/global/en/products/3aua0000190598. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://www.abb.com/global/en/products/3aua0000190598)
 
 ## Choosing a file
 
-Start with ACS580-01-045A-4+B056+V992. The files above belong to ABB's ACS580-01-045A-4+B056+V992 — ABB variable frequency drive resource; match any model or option suffix in the filename to your selected unit.
-Available here: PDF. The original filename is ABB IP55 frame R3 dimension drawing, 3AXD10000335424.
+Use ABB IP55 frame R3 dimension drawing, 3AXD10000335424 to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![ABB ACS580-01-045A-4+B056+V992 — ABB variable frequency drive: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-article-acs580-01-045a-4-b056-v992/native-81ec5a7a94d4b7eb2c48e4a4-pdf?asset=81ec5a7a94d4b7eb2c48e4a4177b10b5d532982aa315e498e8c1cc038a0bcb61-0eb236e50de35c59)
+![ABB ACS580-01-045A-4+B056+V992 — ABB variable frequency drive: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/90/9022d53f0eb9d1e08d429d3fd7303a168d16fa96de1bf7b24b99989ff178b319.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/abb-article-acs580-01-045a-4-b056-v992). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -75,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-article-acs580-01-045a-4-b056-v992)
 
 - ABB IP55 frame R3 dimension drawing, 3AXD10000335424: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An arithmetic or code-conversion function processes numerical values, for example by adding them or changing how they are represented.
 
-Inside a microgrid meter, numerical processing can combine measurements into a value used by the monitoring system.
+2540540000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2540540000\_back.DWG, 2540540000\_bottom.DWG, 2540540000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to APG 4/9 — Complementary product terminal block (unspecified) / Plug (terminal) PUSH IN, 4 mm², 32 A, 800 V, Number of connections: 9, Number of poles: 9, Width: 54.9 mm before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2540540000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2540540000\_back.DWG, 2540540000\_bottom.DWG, 2540540000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to APG 4/9 — Complementary product terminal block (unspecified) / Plug (terminal) PUSH IN, 4 mm², 32 A, 800 V, Number of connections: 9, Number of poles: 9, Width: 54.9 mm before placing it. 2540540000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2540540000\_back.DXF, 2540540000\_bottom.DXF, 2540540000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to APG 4/9 — Complementary product terminal block (unspecified) / Plug (terminal) PUSH IN, 4 mm², 32 A, 800 V, Number of connections: 9, Number of poles: 9, Width: 54.9 mm before placing it. Use 2540540000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2540540000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2540540000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for APG 4/9 — Complementary product terminal block (unspecified) / Plug (terminal) PUSH IN, 4 mm², 32 A, 800 V, Number of connections: 9, Number of poles: 9, Width: 54.9 mm?
+
+3 inspected originals for Weidmüller APG 4/9 — Complementary product terminal block (unspecified) / Plug (terminal) PUSH IN, 4 mm², 32 A, 800 V, Number of connections: 9, Number of poles: 9, Width: 54.9 mm: 2540540000\_DWG.zip (ZIP); 2540540000\_DXF.zip (ZIP); 2540540000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/apg-49/p/2540540000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/apg-49/p/2540540000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2540540000. The files above belong to Weidmüller's APG 4/9 — Complementary product terminal block (unspecified) / Plug (terminal) PUSH IN, 4 mm², 32 A, 800 V, Number of connections: 9, Number of poles: 9, Width: 54.9 mm resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2540540000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2540540000\_back.DWG, 2540540000\_bottom.DWG, 2540540000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to APG 4/9 — Complementary product terminal block (unspecified) / Plug (terminal) PUSH IN, 4 mm², 32 A, 800 V, Number of connections: 9, Number of poles: 9, Width: 54.9 mm before placing it. 2540540000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2540540000\_back.DXF, 2540540000\_bottom.DXF, 2540540000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to APG 4/9 — Complementary product terminal block (unspecified) / Plug (terminal) PUSH IN, 4 mm², 32 A, 800 V, Number of connections: 9, Number of poles: 9, Width: 54.9 mm before placing it. Use 2540540000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2540540000.stp.
 
 ## Preview
 
-![Weidmüller APG 4/9 — Complementary product terminal block (unspecified) / Plug (terminal) PUSH IN, 4 mm², 32 A, 800 V, Number of connections: 9, Number of poles: 9, Width: 54.9 mm: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2540540000/native-e2b7789bf48086128f900fbd-zip?asset=5acb861125c099fe16dc6772a530a4ba7c753c51742237dc245fd3794c943eed)
+![Weidmüller APG 4/9 — Complementary product terminal block (unspecified) / Plug (terminal) PUSH IN, 4 mm², 32 A, 800 V, Number of connections: 9, Number of poles: 9, Width: 54.9 mm: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/12/12e313b868848e60f82eeb6e4c0e1b0c1ea3f24dc1c48575b1d9bdb7230525fb.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2540540000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2540540000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2540540000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2540540000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

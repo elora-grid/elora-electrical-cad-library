@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Conductors carry electrical power or signals between equipment. The drawing marks show which paths connect and which simply pass one another.
 
-In a substation control panel, the wiring diagram lets a technician trace a trip signal from a relay through terminals to the breaker circuit.
+2464200060\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2464200060\_back.DWG, 2464200060\_bottom.DWG, 2464200060\_front.DWG. Open the unmodified archive for its complete contents. Match the member to IE-C6GB8RB0060XCSXCS-E — Copper data cable (Assembled) / Copper data cable (Assembled), Number of poles: 8 before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2464200060\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2464200060\_back.DWG, 2464200060\_bottom.DWG, 2464200060\_front.DWG. Open the unmodified archive for its complete contents. Match the member to IE-C6GB8RB0060XCSXCS-E — Copper data cable (Assembled) / Copper data cable (Assembled), Number of poles: 8 before placing it. 2464200060\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2464200060\_back.DXF, 2464200060\_bottom.DXF, 2464200060\_front.DXF. Open the unmodified archive for its complete contents. Match the member to IE-C6GB8RB0060XCSXCS-E — Copper data cable (Assembled) / Copper data cable (Assembled), Number of poles: 8 before placing it. Use 2464200060.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2464200060.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2464200060 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for IE-C6GB8RB0060XCSXCS-E — Copper data cable (Assembled) / Copper data cable (Assembled), Number of poles: 8?
+
+3 inspected originals for Weidmüller IE-C6GB8RB0060XCSXCS-E — Copper data cable (Assembled) / Copper data cable (Assembled), Number of poles: 8: 2464200060\_DWG.zip (ZIP); 2464200060\_DXF.zip (ZIP); 2464200060.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/ie-c6gb8rb0060xcsxcs-e/p/2464200060/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/ie-c6gb8rb0060xcsxcs-e/p/2464200060/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2464200060. The files above belong to Weidmüller's IE-C6GB8RB0060XCSXCS-E — Copper data cable (Assembled) / Copper data cable (Assembled), Number of poles: 8 resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2464200060\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2464200060\_back.DWG, 2464200060\_bottom.DWG, 2464200060\_front.DWG. Open the unmodified archive for its complete contents. Match the member to IE-C6GB8RB0060XCSXCS-E — Copper data cable (Assembled) / Copper data cable (Assembled), Number of poles: 8 before placing it. 2464200060\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2464200060\_back.DXF, 2464200060\_bottom.DXF, 2464200060\_front.DXF. Open the unmodified archive for its complete contents. Match the member to IE-C6GB8RB0060XCSXCS-E — Copper data cable (Assembled) / Copper data cable (Assembled), Number of poles: 8 before placing it. Use 2464200060.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2464200060.stp.
 
 ## Preview
 
-![Weidmüller IE-C6GB8RB0060XCSXCS-E — Copper data cable (Assembled) / Copper data cable (Assembled), Number of poles: 8: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2464200060/native-db0c3fbfde92fe27ffef8a17-zip?asset=c1071d0a898e9bbb8a26e805d640e42d946bfb6c6d94439e88b02245fbcaf784)
+![Weidmüller IE-C6GB8RB0060XCSXCS-E — Copper data cable (Assembled) / Copper data cable (Assembled), Number of poles: 8: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/41/419c826e44d429eb62c600848d4ec1b65eee0015dadeb230e8f063cd5a0b6ff2.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2464200060). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2464200060\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2464200060\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2464200060.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

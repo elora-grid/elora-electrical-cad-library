@@ -31,7 +31,7 @@ Use the manufacturer configuration named Lexium Cobot Controller L03C simplified
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use Lexium\_Controller\_L03C\_3D-simpl.STEP (revision 1.0) to place the original
 
 ## Preview
 
-![Schneider Electric Lexium Cobot Controller L03C simplified: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-lexium-cobot-controller-l03c-simplified-d293812a13/se-bb73c47e79cd04c80d4d?asset=ebbc2aff8f1575756b9370b4ec07d8046c07df64b556ad8386782cc4e8e1ea05&view=thumb&v=d9172779d977ea42)
+![Schneider Electric Lexium Cobot Controller L03C simplified: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e4/e4c77f23a4d680ef7245bfbedfa09bb00f5c9e4e589694772dcf10134d30a28b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-lexium-cobot-controller-l03c-simplified-d293812a13). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-lexium-cobot-controller-l03c-simplified-d293812a13)
 
 - Lexium\_Controller\_L03C\_3D-simpl.STEP: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

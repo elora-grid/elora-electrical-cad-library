@@ -32,7 +32,7 @@ The supplied configuration is “OWP6D125”. Keep those frame, mounting and acc
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,35 +40,37 @@ The supplied configuration is “OWP6D125”. Keep those frame, mounting and acc
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OWP6D125.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: OWP6D125.stp: 140.3 × 45.3 × 23.9 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OWP6D125.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OWP6D125 reference
+## What the equipment does
 
-ABB OWP6D125: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OWP6D125.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OWP6D125.stp revision A for the supplied solid assembly in your 3D layout. Match the OWP6D125 configuration named by ABB.
+Use OWP6D125.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OWP6D125.stp revision A for the supplied solid assembly in your 3D layout.
+Use OWP6D125.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OWP6D125”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- OWP6D125.stp has approximate model bounds of 140.3 × 45.3 × 23.9 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OWP6D125 reference for?
+- Match ABB 1SCA022865R5100 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OWP6D125.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OWP6D125”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OWP6D125?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OWP6D125: OWP6D125.stp (STEP).
 
-ABB reference OWP6D125.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OWP6D125.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OWP6D125.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OWP6D125.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OWP6D125.stp revision A for the supplied solid assembly in your 3D layout.
+Use OWP6D125.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OWP6D125: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-owp6d125-eafedc94ce/15e5dd50896bd802b3c1?asset=15e5dd50896bd802b3c188f787b134500a34b077c6266ef1935af50e72c32a66&view=thumb&v=cd2f8b568be563af)
+![ABB OWP6D125: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/14/14b92a677e0123a3385a3b1c40934e3d889b0841a7d4bab143f7648216331ae2.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-owp6d125-eafedc94ce). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-owp6d125-eafedc94ce)
 
 - OWP6D125.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

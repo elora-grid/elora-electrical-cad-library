@@ -32,7 +32,7 @@ Use the manufacturer configuration named 561158 High Current Terminal.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,7 +46,7 @@ A terminal provides an identified point for joining wires to equipment or to oth
 
 Use 561158-High-Current-Terminal-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use 561158-High-Current-Terminal-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use 561158-High-Current-Terminal-STEP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 561158-High-Current-Terminal-STEP-3D-CAD-Block.step.
+Use 561158-High-Current-Terminal-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use 561158-High-Current-Terminal-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use 561158-High-Current-Terminal-STEP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 561158-High-Current-Terminal-STEP-3D-CAD-Block.step.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -58,7 +58,7 @@ Use 561158-High-Current-Terminal-DWG-2D-CAD-Block.dwg to insert the supplied edi
 
 ### Which original files are supplied for 561158 High Current Terminal?
 
-2 inspected originals for nVent ERIFLEX 561158 High Current Terminal: 561158-High-Current-Terminal-DWG-2D-CAD-Block.dwg (DWG); 561158-High-Current-Terminal-STEP-3D-CAD-Block.step (STEP).
+3 inspected originals for nVent ERIFLEX 561158 High Current Terminal: 561158-High-Current-Terminal-DWG-2D-CAD-Block.dwg (DWG); 561158-High-Current-Terminal-DWG-2D-CAD-Block.dxf (DXF); 561158-High-Current-Terminal-STEP-3D-CAD-Block.step (STEP).
 
 ### Where did these nVent ERIFLEX files come from?
 
@@ -68,11 +68,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use 561158-High-Current-Terminal-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use 561158-High-Current-Terminal-STEP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 561158-High-Current-Terminal-STEP-3D-CAD-Block.step.
+Use 561158-High-Current-Terminal-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use 561158-High-Current-Terminal-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use 561158-High-Current-Terminal-STEP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 561158-High-Current-Terminal-STEP-3D-CAD-Block.step.
 
 ## Preview
 
-![nVent ERIFLEX 561158 High Current Terminal: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-eriflex-561158-high-current-terminal-3cefa3720e/nhp-199203?asset=adc0b88a05d58d27ecc03939f95109fd62acfc51073df0b2355b181127764c6c&view=thumb&v=b554d0bd72909f8a)
+![nVent ERIFLEX 561158 High Current Terminal: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/81/81879ec7a8d56d83b5c533fc7833f542b259e01e9813a72a1186a8d6ad2d31bc.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-eriflex-561158-high-current-terminal-3cefa3720e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 - 561158-High-Current-Terminal-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 561158-High-Current-Terminal-DWG-2D-CAD-Block.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - 561158-High-Current-Terminal-STEP-3D-CAD-Block.step: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

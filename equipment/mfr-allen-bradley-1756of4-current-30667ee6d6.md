@@ -29,7 +29,7 @@ Use the manufacturer configuration named 1756OF4 CURRENT.
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -41,7 +41,7 @@ An enclosure houses equipment and its connections. Its construction provides the
 
 Use Allen-Bradley-1756OF4-CURRENT-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use Allen-Bradley-1756OF4-CURRENT-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use Allen-Bradley-1756OF4-CURRENT-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Allen-Bradley-1756OF4-CURRENT-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -51,7 +51,7 @@ Use Allen-Bradley-1756OF4-CURRENT-DWG-2D-CAD-Block.dwg to insert the supplied ed
 
 ### Which original files are supplied for 1756OF4 CURRENT?
 
-1 inspected original for Allen-Bradley 1756OF4 CURRENT: Allen-Bradley-1756OF4-CURRENT-DWG-2D-CAD-Block.dwg (DWG).
+2 inspected originals for Allen-Bradley 1756OF4 CURRENT: Allen-Bradley-1756OF4-CURRENT-DWG-2D-CAD-Block.dwg (DWG); Allen-Bradley-1756OF4-CURRENT-DWG-2D-CAD-Block.dxf (DXF).
 
 ### Where did these Allen-Bradley files come from?
 
@@ -61,11 +61,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use Allen-Bradley-1756OF4-CURRENT-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use Allen-Bradley-1756OF4-CURRENT-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Allen-Bradley-1756OF4-CURRENT-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![Allen-Bradley 1756OF4 CURRENT: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-allen-bradley-1756of4-current-30667ee6d6/nhp-198624?asset=fd36ab4fc7312de9f6a753afc341c286209acc3530e7da22091dff182c85b3ea)
+![Allen-Bradley 1756OF4 CURRENT: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3e/3e55543440f129f0a1ac8217b4c3eb318e30f99f9d9dcb70c0785f6601047ab9.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1756of4-current-30667ee6d6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Allen-Bradley-1756OF4-CURRENT-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - Allen-Bradley-1756OF4-CURRENT-DWG-2D-CAD-Block.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

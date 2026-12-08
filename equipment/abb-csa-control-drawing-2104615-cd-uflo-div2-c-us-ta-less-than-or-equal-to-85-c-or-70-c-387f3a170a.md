@@ -30,40 +30,44 @@ Manufacturer reference CD/2104615 identifies this instrumentation or control-con
 - Available previews: 1 drawing previews
 - Recorded revisions: AC
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: CD/2104615 ([source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F2104615&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AC))
 - Document revision: AC ([source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F2104615&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AC))
 
-## Using the (CSA) Control Drawing, 2104615-CD, UFLO, DIV2, C/US, Ta less than or equal to 85 C or 70 C reference
+## What the equipment does
 
-ABB (CSA) Control Drawing, 2104615-CD, UFLO, DIV2, C/US, Ta less than or equal to 85 C or 70 C: instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference CD/2104615.
+A comparison function checks two values or a set of states and reports whether the specified relationship is true.
 
-Use CD/2104615.pdf revision AC to read the original manufacturer sheet and its annotations. Start with page 2 for the dimension or mounting references identified in the document.
+Use CD/2104615.pdf (revision AC) to read the original sheet, including its annotations and any marked dimensions.
 
-Use CD/2104615.pdf revision AC to read the original manufacturer sheet and its annotations. Start with page 2 for the dimension or mounting references identified in the document.
+Use CD/2104615.pdf (revision AC) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the (CSA) Control Drawing, 2104615-CD, UFLO, DIV2, C/US, Ta less than or equal to 85 C or 70 C reference for?
+- Match ABB (CSA) Control Drawing, 2104615-CD, UFLO, DIV2, C/US, Ta less than or equal to 85 C or 70 C and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: CD/2104615.pdf — AC. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+### Which original files are supplied for (CSA) Control Drawing, 2104615-CD, UFLO, DIV2, C/US, Ta less than or equal to 85 C or 70 C?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB (CSA) Control Drawing, 2104615-CD, UFLO, DIV2, C/US, Ta less than or equal to 85 C or 70 C: CD/2104615.pdf (PDF).
 
-ABB reference CD/2104615. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F2104615&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AC)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=CD%2F2104615&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AC. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=CD%2F2104615&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=AC)
 
 ## Choosing a file
 
-Use CD/2104615.pdf revision AC to read the original manufacturer sheet and its annotations. Start with page 2 for the dimension or mounting references identified in the document.
+Use CD/2104615.pdf (revision AC) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB (CSA) Control Drawing, 2104615-CD, UFLO, DIV2, C/US, Ta less than or equal to 85 C or 70 C: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-csa-control-drawing-2104615-cd-uflo-div2-c-us-ta-less-than-or-equal-to-85-c-or-70-c-387f3a170a/89b4d3fdd1ca0be58278?asset=1402349ebb5ba0b793b8620caf0b5c74d57dbb09c0ff5d7951b1b2c1716c00a5)
+![ABB (CSA) Control Drawing, 2104615-CD, UFLO, DIV2, C/US, Ta less than or equal to 85 C or 70 C: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b5/b51f546af0dcd6e558392ac6d1bef13bc3f6357a73b7ffd2ac909ba8e79f0048.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-csa-control-drawing-2104615-cd-uflo-div2-c-us-ta-less-than-or-equal-to-85-c-or-70-c-387f3a170a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-csa-control-drawing-2104615-cd-uflo-div2-c-us-ta-less-than-or-equal-to-85-c-or-70-c-387f3a170a)
 
 - CD/2104615.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

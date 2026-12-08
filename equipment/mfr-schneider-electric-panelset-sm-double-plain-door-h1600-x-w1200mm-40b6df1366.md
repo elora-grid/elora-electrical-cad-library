@@ -31,7 +31,7 @@ Use the manufacturer configuration named PanelSeT SM double plain door H1600 x W
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: V0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYSMDN16122D\_2D-front.dxf (revision V0) to insert the supplied editable dr
 
 ## Preview
 
-![Schneider Electric PanelSeT SM double plain door H1600 x W1200mm: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-panelset-sm-double-plain-door-h1600-x-w1200mm-40b6df1366/se-54bdb6a6b410670af1a7?asset=3389fb809b1e530076d7c8aeea274730c4e7f35a41369c278a6255f7a4883a6e&view=thumb&v=e79a4de7b6173e4f)
+![Schneider Electric PanelSeT SM double plain door H1600 x W1200mm: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c0/c051e8d1a364cad54a3139d5d0c8fec408c5005496d8dfd3a8e25c5822026f0e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-sm-double-plain-door-h1600-x-w1200mm-40b6df1366). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYSMDN16122D\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYSMDN16122D\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

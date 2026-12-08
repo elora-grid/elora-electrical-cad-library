@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use xaca009-3dCAD\_2D-front.DXF to insert the supplied editable drawing into you
 
 ## Preview
 
-![Schneider Electric Harmony XAC, Mechanical interlock for 2 operators for pendant control station: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-harmony-xac-mechanical-interlock-for-2-operators-for-pendant-control-station-c1e2c1814f/native-f94bc38e1c1d42711116c936-dxf?asset=f94bc38e1c1d42711116c936ba0eef10499717dba78cd1ea9c79cfce0afca5a2)
+![Schneider Electric Harmony XAC, Mechanical interlock for 2 operators for pendant control station: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a2/a2aefdc3ca1a012c6056fc5ad7c9362d3c011e3e8f34b6b6ea1153f42f33832f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-harmony-xac-mechanical-interlock-for-2-operators-for-pendant-control-station-c1e2c1814f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - xaca009-3dCAD\_2D-front.DXF: public (public\_original); delivered format ZIP, contained formats DXF.
 - xaca009-3dCAD.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

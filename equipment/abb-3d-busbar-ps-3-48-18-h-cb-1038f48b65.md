@@ -31,7 +31,7 @@ Manufacturer reference 9AKK107992A7039 identifies this busbar-system reference.
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,34 +39,37 @@ Manufacturer reference 9AKK107992A7039 identifies this busbar-system reference.
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7039&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 9AKK107992A7039.stp: 21.2 × 38.5 × 982 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7039&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the Busbar PS 3/48/18 H CB reference
+## What the equipment does
 
-ABB Busbar PS 3/48/18 H CB: busbar-system reference for distribution-bar arrangement and support interfaces. Manufacturer reference 9AKK107992A7039.
+A busbar is a common electrical connection that distributes power to several circuits. Its supports and enclosure keep the conductors in their intended positions.
 
-Use 9AKK107992A7039.stp revision A for the supplied solid assembly in your 3D layout. Match the 3D\_Busbar PS 3/48/18 H CB configuration named by ABB.
+Use 9AKK107992A7039.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 9AKK107992A7039.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK107992A7039.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- Match the bar system and named support or connector. Its shape alone does not establish current capacity, temperature rise or short-circuit withstand of the assembled system.
-- 9AKK107992A7039.stp has approximate model bounds of 21.2 × 38.5 × 982 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Busbar PS 3/48/18 H CB reference for?
+- Match ABB Busbar PS 3/48/18 H CB and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 9AKK107992A7039.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this busbar-system reference for distribution-bar arrangement and support interfaces. Match the bar system and named support or connector. Its shape alone does not establish current capacity, temperature rise or short-circuit withstand of the assembled system.
+### Which original files are supplied for Busbar PS 3/48/18 H CB?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Busbar PS 3/48/18 H CB: 9AKK107992A7039.stp (STEP).
 
-ABB reference 9AKK107992A7039. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7039&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7039&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107992A7039&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK107992A7039.stp revision A for the supplied solid assembly in your 3D layout.
+Use 9AKK107992A7039.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB Busbar PS 3/48/18 H CB: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-3d-busbar-ps-3-48-18-h-cb-1038f48b65/68b30568f4c45dcffe27?asset=68b30568f4c45dcffe2782e66f4e4aae4a1b1b67e4062e01b9b70ff1df8edee0&view=thumb&v=310a9b4b38e03d82)
+![ABB Busbar PS 3/48/18 H CB: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f1/f1964942859755a91517f3eff171ecd829cac277213eb741208d5705a6b9dc4e.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-3d-busbar-ps-3-48-18-h-cb-1038f48b65). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-3d-busbar-ps-3-48-18-h-cb-1038f48b65)
 
 - 9AKK107992A7039.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

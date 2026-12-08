@@ -39,7 +39,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -60,23 +60,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A cable support carries and organises cables along a route. Trays, ladders, baskets and wiring ducts suit different cable sizes and locations.
 
-In a switchroom, a cable ladder can carry power cables above the switchgear while smaller wiring ducts organise wires inside the panels.
+Use 6042201\_KSTP1.stp to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 6042201\_KSTP1.stp to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match OBO Bettermann 6042201 and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for 6042201 — Add-on tee 35 FT?
+
+1 inspected original for OBO Bettermann 6042201 — Add-on tee 35 FT: 6042201\_KSTP1.stp (STEP).
+
+### Where did these OBO Bettermann files come from?
+
+OBO Bettermann supplied the original files through https://www.obo-bettermann.com/en-xi/products/add-on-tee-35-ft-100-zinc-6042201.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [OBO Bettermann official source](https://www.obo-bettermann.com/en-xi/products/add-on-tee-35-ft-100-zinc-6042201.html)
 
 ## Choosing a file
 
-Start with 6042201. The files above belong to OBO Bettermann's 6042201 — Add-on tee 35 FT resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP. The original filename is 6042201\_KSTP1.stp.
+Use 6042201\_KSTP1.stp to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![OBO Bettermann 6042201 — Add-on tee 35 FT: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/obo-bettermann-article-6042201/native-69603ccb80a2450cfa342a94-step?asset=69603ccb80a2450cfa342a940e7472e2b52c7e3e0ac4ad25c17365e7c03c0bba&view=thumb&v=d0500c5acd053ae7)
+![OBO Bettermann 6042201 — Add-on tee 35 FT: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9f/9f1abb77bacf81643b6b90bb0de9f9c97059dfa8775ffb31b4314a0294f5db0c.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6042201). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +103,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/obo-bettermann-article-6042201)
 
 - 6042201\_KSTP1.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

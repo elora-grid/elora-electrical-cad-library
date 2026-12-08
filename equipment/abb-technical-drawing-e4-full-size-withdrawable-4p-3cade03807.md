@@ -31,41 +31,44 @@ The supplied configuration is “Technical drawing - E4 full size Withdrawable 4
 - Available previews: 1 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: ITSCE-601933827 ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601933827&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601933827&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E))
 
-## Using the Technical drawing - E4 full size Withdrawable 4p reference
+## What the equipment does
 
-ABB Technical drawing - E4 full size Withdrawable 4p: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference ITSCE-601933827.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use ITSCE\_601933827.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use ITSCE\_601933827.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-Use ITSCE\_601933827.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use ITSCE\_601933827.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “Technical drawing - E4 full size Withdrawable 4p”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Technical drawing - E4 full size Withdrawable 4p reference for?
+- Match ABB Technical drawing - E4 full size Withdrawable 4p and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: ITSCE\_601933827.dxf — E. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “Technical drawing - E4 full size Withdrawable 4p”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Technical drawing - E4 full size Withdrawable 4p?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Technical drawing - E4 full size Withdrawable 4p: ITSCE\_601933827.dxf (DXF).
 
-ABB reference ITSCE-601933827. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601933827&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601933827&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=ITSCE-601933827&LanguageCode=en&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use ITSCE\_601933827.dxf revision E for editable DXF drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use ITSCE\_601933827.dxf (revision E) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB Technical drawing - E4 full size Withdrawable 4p: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-technical-drawing-e4-full-size-withdrawable-4p-3cade03807/275f60e500467bc3027d?asset=275f60e500467bc3027d9d9cdd85309e91067e49dd2c1e064199c91332107564)
+![ABB Technical drawing - E4 full size Withdrawable 4p: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0c/0cd54ef41bec729766d9fde7357f6272adea4174537579b5965e4bb1ea439021.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-technical-drawing-e4-full-size-withdrawable-4p-3cade03807). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-technical-drawing-e4-full-size-withdrawable-4p-3cade03807)
 
 - ITSCE\_601933827.dxf: public (public\_original); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

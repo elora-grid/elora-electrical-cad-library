@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use 9AKK108468A7536.stp to place the original solid geometry in your 3D assembly
 
 ## Preview
 
-![ABB 1SEP408512R5501 XR00-1 Multiplug 6 CT N: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-1sep408512r5501-xr00-1-multiplug-6-ct-n-48719f5183/native-0511e171f007b61d8dd545d1-step?asset=0511e171f007b61d8dd545d12984c0a5c839009c935f58d4e1d1808d8d12be31&view=thumb&v=8e337b0ed8ed8b5b)
+![ABB 1SEP408512R5501 XR00-1 Multiplug 6 CT N: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/dc/dc4cd677cf783d5a7c75f3b679ace1e9c36bfb329b37b65c2823344b7d54b441.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-1sep408512r5501-xr00-1-multiplug-6-ct-n-48719f5183). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +80,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-1sep408512r5501-xr00-1-multiplug-6-ct-n-48719f5183)
 
 - 9AKK108468A7536.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

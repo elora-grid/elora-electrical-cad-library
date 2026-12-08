@@ -32,7 +32,7 @@ Use the manufacturer configuration named XALK01\_CAD\_2023.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use xalk01\_2d-front.dxf (revision 1.0) to insert the supplied editable drawing 
 
 ## Preview
 
-![Schneider Electric XALK01\_CAD\_2023: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-xalk01-cad-2023-c3a9478b81/se-2111d9f9af13ef567e66?asset=ad954cb36cd693255f6348690c2d0ba77f6b1d44fe65b22e6b9abadfb3c72647&view=thumb&v=e44b0fa2151724fd)
+![Schneider Electric XALK01\_CAD\_2023: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fc/fc87487de623843874b4010a690c52fb979559da88414614194a1b81583d7ea1.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-xalk01-cad-2023-c3a9478b81). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - xalk01\_2d-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - XALK01.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ OEZXPE34R\_new.stp, OEZXP34R, 1SCA022277R3750, Cable entry plate OEZXPE34R, 1SCA
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use OEZXPE34R\_NEW.STP.stp (revision A) to place the original solid geometry in 
 
 ## Preview
 
-![ABB OEZXPE34R new: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-oezxpe34r-new-050dff4aad/abb-32045df9815196538632?asset=827d4ba643346774df9a52fa40f1253d0b6e0cc022bb6d7f6015eaea0291bf47&view=thumb&v=e674a844a173faa7)
+![ABB OEZXPE34R new: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a5/a51c3f5c54900c643106312a008ec41d24bd549b282ece6456598c2459cbaccc.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-oezxpe34r-new-050dff4aad). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-oezxpe34r-new-050dff4aad)
 
 - OEZXPE34R\_NEW.STP.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

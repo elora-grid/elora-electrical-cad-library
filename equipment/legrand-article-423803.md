@@ -34,7 +34,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-26
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -50,23 +50,33 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-In a substation, the feeder breaker opens when the protection system detects a fault on the outgoing circuit.
+Use DPX³ 250 HP dimensional sheet, including rotary handles 423802 and 423803 to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use DPX³ 250 HP dimensional sheet, including rotary handles 423802 and 423803 to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Legrand 423803 and the exact source filename shown above.
+- The source was checked on 2026-11-26. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for 423803 — Commande rotative déportée d'urgence pour disjoncteur magnétique seul DPX³250 HP - rouge/jaune?
+
+1 inspected original for Legrand 423803 — Commande rotative déportée d'urgence pour disjoncteur magnétique seul DPX³250 HP - rouge/jaune: DPX³ 250 HP dimensional sheet, including rotary handles 423802 and 423803 (PDF).
+
+### Where did these Legrand files come from?
+
+Legrand supplied the original files through https://www.legrand.fr/pro/catalogue/commande-rotative-deportee-durgence-pour-disjoncteur-magnetique-seul-dpx3250-hp-rougejaune. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Legrand official source](https://www.legrand.fr/pro/catalogue/commande-rotative-deportee-durgence-pour-disjoncteur-magnetique-seul-dpx3250-hp-rougejaune)
 
 ## Choosing a file
 
-Start with 423803. The files above belong to Legrand's 423803 — Commande rotative déportée d'urgence pour disjoncteur magnétique seul DPX³250 HP - rouge/jaune resource; match any model or option suffix in the filename to your selected unit.
-Available here: PDF. The original filename is DPX³ 250 HP dimensional sheet, including rotary handles 423802 and 423803.
+Use DPX³ 250 HP dimensional sheet, including rotary handles 423802 and 423803 to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![Legrand 423803 — Commande rotative déportée d'urgence pour disjoncteur magnétique seul DPX³250 HP - rouge/jaune: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/legrand-article-423803/native-d5ab03110df04ab187ac67a0-pdf?asset=d5ab03110df04ab187ac67a04c8cfeafa3393dd2665f35c928113229dec70071-0eb236e50de35c59)
+![Legrand 423803 — Commande rotative déportée d'urgence pour disjoncteur magnétique seul DPX³250 HP - rouge/jaune: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/43/439c8fe739c07bef029870b324d4544d81e5cc620324ff209aefbf5fab9851fb.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/legrand-article-423803). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/legrand-article-423803)
 
 - DPX³ 250 HP dimensional sheet, including rotary handles 423802 and 423803: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

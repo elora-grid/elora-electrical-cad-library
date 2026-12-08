@@ -30,40 +30,44 @@ Manufacturer reference WI/2103652 identifies this instrumentation or control-con
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: WI/2103652 ([source](https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2103652&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2103652&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the Drawing - 2103652 - XSeries G4 Engine Card and Motherboard replacement procedure reference
+## What the equipment does
 
-ABB Drawing - 2103652 - XSeries G4 Engine Card and Motherboard replacement procedure: instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference WI/2103652.
+Automation equipment gathers information, follows control rules and passes commands between the equipment and the people operating it.
 
-Use WI/2103652.pdf revision B to read the original manufacturer sheet and its annotations.
+Use WI/2103652.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use WI/2103652.pdf revision B to read the original manufacturer sheet and its annotations.
+Use WI/2103652.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing - 2103652 - XSeries G4 Engine Card and Motherboard replacement procedure reference for?
+- Match ABB Drawing - 2103652 - XSeries G4 Engine Card and Motherboard replacement procedure and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: WI/2103652.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+### Which original files are supplied for Drawing - 2103652 - XSeries G4 Engine Card and Motherboard replacement procedure?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Drawing - 2103652 - XSeries G4 Engine Card and Motherboard replacement procedure: WI/2103652.pdf (PDF).
 
-ABB reference WI/2103652. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2103652&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2103652&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=WI%2F2103652&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use WI/2103652.pdf revision B to read the original manufacturer sheet and its annotations.
+Use WI/2103652.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing - 2103652 - XSeries G4 Engine Card and Motherboard replacement procedure: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-drawing-2103652-xseries-g4-engine-card-and-motherboard-replacement-procedure-551f0cc7e4/b47fe807ea4619515349?asset=caf664fae443bd356ffbf8ef33dcfb0c4b34611e730b5bd689867544aa4acdce)
+![ABB Drawing - 2103652 - XSeries G4 Engine Card and Motherboard replacement procedure: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ea/eafa332ae633e6c70be54ff126dd66999a9d29f7bf38bad47922a4e7a11d2a2c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-2103652-xseries-g4-engine-card-and-motherboard-replacement-procedure-551f0cc7e4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-drawing-2103652-xseries-g4-engine-card-and-motherboard-replacement-procedure-551f0cc7e4)
 
 - WI/2103652.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

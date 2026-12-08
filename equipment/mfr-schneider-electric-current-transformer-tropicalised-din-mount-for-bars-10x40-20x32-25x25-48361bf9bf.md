@@ -31,7 +31,7 @@ Use the manufacturer configuration named Current transformer tropicalised DIN mo
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADDE0000189\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Current transformer tropicalised DIN mount for bars 10x40 20x32 25x25: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-current-transformer-tropicalised-din-mount-for-bars-10x40-20x32-25x25-48361bf9bf/se-46a524de0eac9a06ab13?asset=b06ad97b624273f9a80679cf486c9770c798d47d287ed72a673eea47febf0d10&view=thumb&v=49bb6427cc4d7e27)
+![Schneider Electric Current transformer tropicalised DIN mount for bars 10x40 20x32 25x25: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/31/318c0fa681139dc8bcc458071cc57cfb4a32fc07686d57987f359120ae349151.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-current-transformer-tropicalised-din-mount-for-bars-10x40-20x32-25x25-48361bf9bf). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADDE0000189\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADDE0000189\_3D-simplified-ec.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

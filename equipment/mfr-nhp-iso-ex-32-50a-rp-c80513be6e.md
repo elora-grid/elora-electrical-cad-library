@@ -31,7 +31,7 @@ Use the manufacturer configuration named EX 32 50A RP.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -45,7 +45,7 @@ An input/output assembly connects field devices to a controller. Inputs report m
 
 Use NHP-ISO-EX-32-50A-RP-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use NHP-ISO-EX-32-50A-RP-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use NHP-ISO-EX-32-50A-RP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly.
+Use NHP-ISO-EX-32-50A-RP-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use NHP-ISO-EX-32-50A-RP-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use NHP-ISO-EX-32-50A-RP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -57,7 +57,7 @@ Use NHP-ISO-EX-32-50A-RP-2D-CAD-Block.dwg to insert the supplied editable drawin
 
 ### Which original files are supplied for ISO EX 32 50A RP?
 
-2 inspected originals for NHP ISO EX 32 50A RP: NHP-ISO-EX-32-50A-RP-2D-CAD-Block.dwg (DWG); NHP-ISO-EX-32-50A-RP-3D-CAD-Block.step (STEP).
+3 inspected originals for NHP ISO EX 32 50A RP: NHP-ISO-EX-32-50A-RP-2D-CAD-Block.dwg (DWG); NHP-ISO-EX-32-50A-RP-2D-CAD-Block.dxf (DXF); NHP-ISO-EX-32-50A-RP-3D-CAD-Block.step (STEP).
 
 ### Where did these NHP files come from?
 
@@ -67,11 +67,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use NHP-ISO-EX-32-50A-RP-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use NHP-ISO-EX-32-50A-RP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly.
+Use NHP-ISO-EX-32-50A-RP-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use NHP-ISO-EX-32-50A-RP-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Use NHP-ISO-EX-32-50A-RP-3D-CAD-Block.step to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![NHP ISO EX 32 50A RP: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nhp-iso-ex-32-50a-rp-c80513be6e/nhp-201552?asset=787c692cc49834580b5f148efbc9296f6f339ad58532c3c3478a3023d540184f&view=thumb&v=9f5b335acff69ed3)
+![NHP ISO EX 32 50A RP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8b/8b8d5a5c736808e063278da6fa2c05384d2fd8dc732ca1ac6438ad04d13533f5.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nhp-iso-ex-32-50a-rp-c80513be6e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 - NHP-ISO-EX-32-50A-RP-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - NHP-ISO-EX-32-50A-RP-2D-CAD-Block.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - NHP-ISO-EX-32-50A-RP-3D-CAD-Block.step: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

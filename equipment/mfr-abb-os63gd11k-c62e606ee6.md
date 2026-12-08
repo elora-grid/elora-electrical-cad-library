@@ -33,7 +33,7 @@ SWITCH FUSE, OS63GD11K, 1SCA128855R1001, OS63GD11K.stp, stp-file
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use OS63GD11K.STP.stp (revision A) to place the original solid geometry in your 
 
 ## Preview
 
-![ABB OS63GD11K: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os63gd11k-c62e606ee6/abb-c438a4579f3de7e721dc?asset=0142b0b08c0716d650c645847b6ec35ef54927c3abb28f916da09e065cec17d0&view=thumb&v=5c45bf3cc8140767)
+![ABB OS63GD11K: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6d/6de88214cc5b827289285a1df4be3fd82a921106facfb4e05146651a190113fd.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os63gd11k-c62e606ee6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-os63gd11k-c62e606ee6)
 
 - OS63GD11K.STP.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

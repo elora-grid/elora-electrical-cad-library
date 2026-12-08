@@ -26,41 +26,35 @@ This set uses the exact filename stem XS125NJ-4p. Its views are stored in Tembre
 - Available previews: 3 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-When updating a panel drawing for XS125NJ-4p, insert the front DWG for the panel elevation, then compare the bottom and top views before locating the terminal connections. Retain the original filenames in the drawing register so a later revision can be matched to this set.
+Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/MCCB/XS125NJ-4p-bottom.DWG inside it to insert the supplied editable drawing into your layout.
 
-This set uses the exact filename stem XS125NJ-4p. Its views are stored in Tembreak 1/MCCB. Keep these views together when coordinating the breaker outline and its terminal orientation; a different pole or connection suffix identifies a different drawing set.
+Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/MCCB/XS125NJ-4p-bottom.DWG inside it to insert the supplied editable drawing into your layout. Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/MCCB/XS125NJ-4p-front.DWG inside it to insert the supplied editable drawing into your layout. Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/MCCB/XS125NJ-4p-top.DWG inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the XS125NJ-4p filename stem and all connection suffixes to the existing equipment.
-- Use the bottom, front, top views from this set together; do not substitute a similarly numbered frame.
-- Locate the drawings under Tembreak 1/MCCB after extracting the original ZIP.
-- Treat this as a legacy drawing resource; confirm replacement equipment and accessory compatibility separately with NHP.
+- Match Terasaki Terasaki XS125NJ-4p legacy CAD drawing set and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### Which views are provided for XS125NJ-4p?
+### Which original files are supplied for Terasaki XS125NJ-4p legacy CAD drawing set?
 
-The original archive lists 3 matching DWG files: XS125NJ-4p-bottom.DWG, XS125NJ-4p-front.DWG, XS125NJ-4p-top.DWG. They are consolidated on this page as one drawing set.
+3 inspected originals for Terasaki Terasaki XS125NJ-4p legacy CAD drawing set: Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip (ZIP); Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip (ZIP); Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip (ZIP).
 
-### Is this a current-product selection guide?
+### Where did these Terasaki files come from?
 
-This is the archived TemBreak 1 drawing collection. Use it to identify geometry for legacy equipment. The source product page is evidence for the collection, rather than a specification covering every filename in the archive.
-
-### Where do I find these XS125NJ-4p drawings after downloading?
-
-Download the original NHP ZIP and extract it. Open the Tembreak 1/MCCB folder and match the full filenames shown in the file list above.
+NHP Electrical Engineering Products supplied the original files through https://www.nhp.com.au/product/tl1250ne12503fc. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Terasaki official source](https://www.nhp.com.au/product/tl1250ne12503fc)
 
 ## Choosing a file
 
-This set uses the exact filename stem XS125NJ-4p. Its views are stored in Tembreak 1/MCCB. Keep these views together when coordinating the breaker outline and its terminal orientation; a different pole or connection suffix identifies a different drawing set.
+Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/MCCB/XS125NJ-4p-bottom.DWG inside it to insert the supplied editable drawing into your layout. Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/MCCB/XS125NJ-4p-front.DWG inside it to insert the supplied editable drawing into your layout. Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open Tembreak 1/MCCB/XS125NJ-4p-top.DWG inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -72,7 +66,7 @@ This set uses the exact filename stem XS125NJ-4p. Its views are stored in Tembre
 
 ## Preview
 
-![Terasaki Terasaki XS125NJ-4p legacy CAD drawing set: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/drawing-xs125nj-4p-bottom-19aeb6d446df/cad-xs125nj-4p-bottom-dwg-1eef4f574a3da7?asset=c1d6d92c310a4acc035662ec22b22c643f070538fe4d7bb292151d71afa21f9b)
+![Terasaki Terasaki XS125NJ-4p legacy CAD drawing set: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/96/969bfbf9d9b835beb8bf6d6a0eac2bb9f2c6f6d5be30776539a974a0f36a3e43.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/drawing-xs125nj-4p-bottom-19aeb6d446df). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,32 +79,6 @@ This set uses the exact filename stem XS125NJ-4p. Its views are stored in Tembre
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### Tembreak 1/MCCB/XS125NJ-4p-bottom.DWG
-
-- Format: DWG
-- Original bytes: 31469
-- Original SHA-256: c1d6d92c310a4acc035662ec22b22c643f070538fe4d7bb292151d71afa21f9b
-- Containing archive SHA-256: a300645966ff7c6a2f99f211e8516c11c769fdd821cf08b2835b0f59cfde8ed6
-- [Original publisher source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
-
-### Tembreak 1/MCCB/XS125NJ-4p-front.DWG
-
-- Format: DWG
-- Original bytes: 34267
-- Original SHA-256: 07d70ac194bd84aaa22ff93dad26b44e9e1c31b151176044f03ad84804e2bf67
-- Containing archive SHA-256: a300645966ff7c6a2f99f211e8516c11c769fdd821cf08b2835b0f59cfde8ed6
-- [Original publisher source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
-
-### Tembreak 1/MCCB/XS125NJ-4p-top.DWG
-
-- Format: DWG
-- Original bytes: 31469
-- Original SHA-256: 26abd5418d895113041e7dada73a50308e5de9fa5b0bf0d01291ea3d1f5f9662
-- Containing archive SHA-256: a300645966ff7c6a2f99f211e8516c11c769fdd821cf08b2835b0f59cfde8ed6
-- [Original publisher source](https://www.nhp.com.au/public/assets/pim/Original/10028/Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-xs125nj-4p-bottom-19aeb6d446df)
@@ -118,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 - Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - Terasaki-Tembreak-1-MCCB-CAD-Blocks-2D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

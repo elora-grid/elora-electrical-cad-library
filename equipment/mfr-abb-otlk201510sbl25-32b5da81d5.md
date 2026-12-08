@@ -32,7 +32,7 @@ OTLK201510SBL25.stp OT16ETMM6AE 1SCA022742R1160
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: E
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -74,7 +74,7 @@ Use OTLK201510SBL25.STP.stp (revision E) to place the original solid geometry in
 
 ## Preview
 
-![ABB OTLK201510SBL25: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-otlk201510sbl25-32b5da81d5/abb-ddb5c695b26d1c0c4f2b?asset=e6b0a6ca4509ec9536b03ca20a433705b2eb0c70c23a204305eb71abbb0ed3f7&view=thumb&v=82351af466be09f5)
+![ABB OTLK201510SBL25: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/22/220203cc1aaed01a8dfcae4aa9b3adac9c15c51de0cbc460e5c8710717001209.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otlk201510sbl25-32b5da81d5). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-otlk201510sbl25-32b5da81d5)
 
 - OTLK201510SBL25.STP.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

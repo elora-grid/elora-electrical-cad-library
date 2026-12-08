@@ -31,7 +31,7 @@ Use the manufacturer configuration named TeSys DF, LS1/GK1 - Power splitter box 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0004334\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys DF, LS1/GK1 - Power splitter box LAD323 for 3 starters, 63 A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-df-ls1-gk1-power-splitter-box-lad323-for-3-starters-63-a-aa0e7c3e08/se-ab1c5f144403332a5704?asset=1bc512038e814fb1c26c63179d7f2e35026d30ffffbf116dc12ebf1c028ff607&view=thumb&v=7479bab23aee5ae7)
+![Schneider Electric TeSys DF, LS1/GK1 - Power splitter box LAD323 for 3 starters, 63 A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/1b/1b25f46e237367e443c13963a19b80de96090b1f9ca853c7d4c7c57424e218a7.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-df-ls1-gk1-power-splitter-box-lad323-for-3-starters-63-a-aa0e7c3e08). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0004334\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0004334\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -33,7 +33,7 @@ E4.2 3D Drawing Emax 2
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -49,7 +49,7 @@ A circuit breaker opens and closes a power circuit and can interrupt it when its
 
 Use 1SDH001252R0197.stp (revision A) to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1SDH001252R0197.stp.
 
-Use 1SDH001252R0197.stp (revision A) to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1SDH001252R0197.stp.
+Use 1SDH001252R0197.stp (revision A) to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1SDH001252R0197.stp. Use 1SDH001252R0197.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -57,11 +57,11 @@ Use 1SDH001252R0197.stp (revision A) to place the original solid geometry in you
 - Match the recorded manufacturer configuration: E4.2 3D Drawing Emax 2
 - The supplied model has approximate X × Y × Z bounds of 566 × 270 × 371 mm. These are source-model axes; mounting holes and installation clearances must come from the matching manufacturer sheet.
 - The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions.
-- The source was checked on 2026-11-11; recorded file revisions: 1SDH001252R0197.stp — A. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 1SDH001252R0197.stp — A; 1SDH001252R0197.dxf — A. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for E4.2 IV F?
 
-1 inspected original for ABB E4.2 IV F: 1SDH001252R0197.stp (STEP). The manufacturer describes this configuration as E4.2 3D Drawing Emax 2.
+2 inspected originals for ABB E4.2 IV F: 1SDH001252R0197.stp (STEP); 1SDH001252R0197.dxf (DXF). The manufacturer describes this configuration as E4.2 3D Drawing Emax 2.
 
 ### Where did these ABB files come from?
 
@@ -71,11 +71,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 1SDH001252R0197.stp (revision A) to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1SDH001252R0197.stp.
+Use 1SDH001252R0197.stp (revision A) to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1SDH001252R0197.stp. Use 1SDH001252R0197.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E4.2 IV F: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-e4-2-iv-f-78bef00840/abb-cf63a7bd0ebb46110438?asset=5fa13ae21b598db3a55930bd4cfea75a5e9794db27cc35b79ab7859430a19b59&view=thumb&v=6671fa2bf9c1e7c2)
+![ABB E4.2 IV F: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e6/e60e84664bc0b095017d29dfa4294b8c9767b305ec820db0a55800d95b627fae.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-e4-2-iv-f-78bef00840). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001252R0197.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1SDH001252R0197.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

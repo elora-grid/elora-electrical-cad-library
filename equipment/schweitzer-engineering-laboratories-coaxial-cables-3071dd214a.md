@@ -28,31 +28,31 @@ Manufacturer reference Coaxial Cables identifies this connection-hardware refere
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
-## Using the Coaxial Cables reference
+## What the equipment does
+
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
 Schweitzer Engineering Laboratories Coaxial Cables: connection-hardware reference for terminal and conductor routing. Manufacturer reference Coaxial Cables.
 
-The official source identifies Schweitzer Engineering Laboratories Coaxial Cables. No exact downloadable file has been acquired for this record. Use that source to select the drawing configuration.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-The official source identifies Schweitzer Engineering Laboratories Coaxial Cables. No exact downloadable file has been acquired for this record. Use that source to select the drawing configuration.
+- Match Schweitzer Engineering Laboratories Coaxial Cables and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-- Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+### Which original files are supplied for Coaxial Cables?
 
-### What can I use the Coaxial Cables reference for?
+0 inspected originals for Schweitzer Engineering Laboratories Coaxial Cables: .
 
-Use this connection-hardware reference for terminal and conductor routing. Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+### Where did these Schweitzer Engineering Laboratories files come from?
 
-### Which manufacturer reference identifies this drawing?
+Schweitzer Engineering Laboratories supplied the original files through https://selinc.com/products/coaxial-cables/. The source reference, revision, original bytes and checksum are retained with each download.
 
-Schweitzer Engineering Laboratories reference Coaxial Cables. The file list retains the original source and recorded revision.
-
-- [Schweitzer Engineering Laboratories source](https://selinc.com/products/coaxial-cables/)
+- [Schweitzer Engineering Laboratories official source](https://selinc.com/products/coaxial-cables/)
 
 ## Choosing a file
-
-The official source identifies Schweitzer Engineering Laboratories Coaxial Cables. No exact downloadable file has been acquired for this record. Use that source to select the drawing configuration.
 
 ## Equipment references and drawing guides
 
@@ -66,7 +66,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/schweitzer-engineering-laboratories-coaxial-cables-3071dd214a)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

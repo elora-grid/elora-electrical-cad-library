@@ -33,7 +33,7 @@ stp-file, OS160GD21LR-MNS, 1SCA128898R1001, SPECIAL CONNECTED SWITCH FUSE, os160
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use OS160GD21LR-MNS.STP.stp (revision A) to place the original solid geometry in
 
 ## Preview
 
-![ABB OS160GD21LR-MNS: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-os160gd21lr-mns-963ac40f0b/abb-849b3f3d131ee7696104?asset=a54af2c20531e130bd97a0c1d20a0a5e94a3a308f47a67480d4a3490c2908d52&view=thumb&v=47295d2f817cda81)
+![ABB OS160GD21LR-MNS: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/97/971c2e14f4002282583b7a58b5c2d47ee21f1ae1c39387c62813bca48f3d9e7b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-os160gd21lr-mns-963ac40f0b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-os160gd21lr-mns-963ac40f0b)
 
 - OS160GD21LR-MNS.STP.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

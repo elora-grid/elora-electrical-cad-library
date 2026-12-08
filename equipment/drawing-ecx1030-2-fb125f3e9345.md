@@ -26,42 +26,35 @@ The verified native member is ECX1030-2.DWG. Its identity was checked against th
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 Automation equipment gathers information, follows control rules and passes commands between the equipment and the people operating it.
 
-For control-panel operator coordination, place the ECX1030-2 outline alongside the actual enclosure and adjacent hardware. Coordinate the front operator with the rear device or contact stack, conductor entry and adjacent panel hardware. Review that physical arrangement against the project connection drawing before construction issue.
+22mm\_metal\_pilot.zip is the original AutomationDirect archive. Open ECX1030-2.DWG inside it to insert the supplied editable drawing into your layout.
 
-The verified native member is ECX1030-2.DWG. Its identity was checked against the acquired manufacturer archive. Coordinate the front operator with the rear device or contact stack, conductor entry and adjacent panel hardware. The drawing is a mechanical coordination reference, not a circuit design or certification record. Associated drawing identities with matching non-text geometry or explicit voltage/view aliases are grouped here: ECX1030-5, ECX1040-2, ECX1040-5, ECX1042-2. Grouping does not establish electrical interchangeability.
+22mm\_metal\_pilot.zip is the original AutomationDirect archive. Open ECX1030-2.DWG inside it to insert the supplied editable drawing into your layout. 22mm\_metal\_pilot.zip is the original AutomationDirect archive. Open ECX1030-5.dwg inside it to insert the supplied editable drawing into your layout. 22mm\_metal\_pilot.zip is the original AutomationDirect archive. Open ECX1040-2.DWG inside it to insert the supplied editable drawing into your layout. 22mm\_metal\_pilot.zip is the original AutomationDirect archive. Open ECX1040-5.dwg inside it to insert the supplied editable drawing into your layout. 22mm\_metal\_pilot.zip is the original AutomationDirect archive. Open ECX1042-2.DWG inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Confirm that the project schedule calls for ECX1030-2 or an explicitly documented associated drawing identity.
-- Coordinate the front operator with the rear device or contact stack, conductor entry and adjacent panel hardware.
-- Check the units and drawing revision before measuring or inserting geometry into a project.
-- Check the relationship between the front operator, panel thickness, rear hardware and the conductors behind it.
-- Verify ratings, compatible accessories and installation clearances using the manufacturer documentation for the exact device.
+- Match AutomationDirect ECX1030-2 metal pilot-device hardware CAD drawing and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### What does the ECX1030-2 reference verify?
+### Which original files are supplied for ECX1030-2 metal pilot-device hardware CAD drawing?
 
-It verifies the acquired native drawing identity and its place in the official metal pilot-device hardware source collection. The source member and checksums identify the reviewed file; they do not establish the selected device rating or current revision.
+5 inspected originals for AutomationDirect ECX1030-2 metal pilot-device hardware CAD drawing: 22mm\_metal\_pilot.zip (ZIP); 22mm\_metal\_pilot.zip (ZIP); 22mm\_metal\_pilot.zip (ZIP); 22mm\_metal\_pilot.zip (ZIP); 22mm\_metal\_pilot.zip (ZIP).
 
-### How should I use the original file?
+### Where did these AutomationDirect files come from?
 
-Download the unchanged manufacturer archive from the official route and locate ECX1030-2.DWG. Check the drawing units and revision before using its geometry in the project.
-
-### Can grouped drawing identities replace one another electrically?
-
-No. Mechanical drawing grouping only avoids separate pages for matching geometry, views or voltage aliases. Confirm exact electrical function, connection arrangement and manufacturer compatibility separately.
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-The verified native member is ECX1030-2.DWG. Its identity was checked against the acquired manufacturer archive. Coordinate the front operator with the rear device or contact stack, conductor entry and adjacent panel hardware. The drawing is a mechanical coordination reference, not a circuit design or certification record. Associated drawing identities with matching non-text geometry or explicit voltage/view aliases are grouped here: ECX1030-5, ECX1040-2, ECX1040-5, ECX1042-2. Grouping does not establish electrical interchangeability.
+22mm\_metal\_pilot.zip is the original AutomationDirect archive. Open ECX1030-2.DWG inside it to insert the supplied editable drawing into your layout. 22mm\_metal\_pilot.zip is the original AutomationDirect archive. Open ECX1030-5.dwg inside it to insert the supplied editable drawing into your layout. 22mm\_metal\_pilot.zip is the original AutomationDirect archive. Open ECX1040-2.DWG inside it to insert the supplied editable drawing into your layout. 22mm\_metal\_pilot.zip is the original AutomationDirect archive. Open ECX1040-5.dwg inside it to insert the supplied editable drawing into your layout. 22mm\_metal\_pilot.zip is the original AutomationDirect archive. Open ECX1042-2.DWG inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -81,48 +74,6 @@ The verified native member is ECX1030-2.DWG. Its identity was checked against th
 
 Related GA references provide equipment context; a related category does not establish an exact product match.
 
-## Identified native files
-
-### ECX1030-2.DWG
-
-- Format: DWG
-- Original bytes: 5537148
-- Original SHA-256: 8c20345ba1336f101da77b73eeb00a6e75f9de471cd7d14536b77645a919b38f
-- Containing archive SHA-256: 79360a7308fe8766e89aee3ea7fe307f29ab8d29289db214231e81ef19975909
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/22mm_metal_pilot.zip)
-
-### ECX1030-5.dwg
-
-- Format: DWG
-- Original bytes: 5537148
-- Original SHA-256: 35364bc0d00105cb80a8329e5ec8a34b8d1bea1b36eb2f33ceacb04e6312011b
-- Containing archive SHA-256: 79360a7308fe8766e89aee3ea7fe307f29ab8d29289db214231e81ef19975909
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/22mm_metal_pilot.zip)
-
-### ECX1040-2.DWG
-
-- Format: DWG
-- Original bytes: 5537144
-- Original SHA-256: 49a3b3470f3e7e18253bd4373559a55d69aedb3a3b90fb883e91008a4b8b27a6
-- Containing archive SHA-256: 79360a7308fe8766e89aee3ea7fe307f29ab8d29289db214231e81ef19975909
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/22mm_metal_pilot.zip)
-
-### ECX1040-5.dwg
-
-- Format: DWG
-- Original bytes: 5537148
-- Original SHA-256: d51e446f949758faa69fe78b437b84578c18442752ee85ce13120155aea3018a
-- Containing archive SHA-256: 79360a7308fe8766e89aee3ea7fe307f29ab8d29289db214231e81ef19975909
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/22mm_metal_pilot.zip)
-
-### ECX1042-2.DWG
-
-- Format: DWG
-- Original bytes: 5537148
-- Original SHA-256: 1aae721247b3793657601776c0d2752f41bcc392a478e905338fdaec8ea14726
-- Containing archive SHA-256: 79360a7308fe8766e89aee3ea7fe307f29ab8d29289db214231e81ef19975909
-- [Original publisher source](https://ftp.automationdirect.com/support/drawings/22mm_metal_pilot.zip)
-
 ## Current artifact access
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-ecx1030-2-fb125f3e9345)
@@ -132,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 - 22mm\_metal\_pilot.zip: public (official\_source); delivered format ZIP, contained formats DWG.
 - 22mm\_metal\_pilot.zip: public (official\_source); delivered format ZIP, contained formats DWG.
 - 22mm\_metal\_pilot.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

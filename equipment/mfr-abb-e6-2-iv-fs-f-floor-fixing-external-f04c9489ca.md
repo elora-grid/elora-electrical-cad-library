@@ -32,7 +32,7 @@ E6.2 3D Drawing Emax 2
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,7 +48,7 @@ A circuit breaker opens and closes a power circuit and can interrupt it when its
 
 Use 1SDH001252R0252.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001252R0252.stp (revision A) to place the original solid geometry in your 3D assembly.
+Use 1SDH001252R0252.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0252.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001252R0252.3mf (revision A) to open the manufacturer package and select its exact named drawing. Use 1SDH001252R0252.igs (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0252.stl (revision A) to open the manufacturer package and select its exact named drawing.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -56,11 +56,11 @@ Use 1SDH001252R0252.stp (revision A) to place the original solid geometry in you
 - Match the recorded manufacturer configuration: E6.2 3D Drawing Emax 2
 - The supplied model has approximate X × Y × Z bounds of 1110 × 200 × 10 mm. These are source-model axes; mounting holes and installation clearances must come from the matching manufacturer sheet.
 - The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions.
-- The source was checked on 2026-11-11; recorded file revisions: 1SDH001252R0252.stp — A. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 1SDH001252R0252.stp — A; 1SDH001252R0252.dxf — A; 1SDH001252R0252.3mf — A; 1SDH001252R0252.igs — A; 1SDH001252R0252.stl — A. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for E6.2 IV FS F FLOOR FIXING EXTERNAL?
 
-1 inspected original for ABB E6.2 IV FS F FLOOR FIXING EXTERNAL: 1SDH001252R0252.stp (STEP). The manufacturer describes this configuration as E6.2 3D Drawing Emax 2.
+5 inspected originals for ABB E6.2 IV FS F FLOOR FIXING EXTERNAL: 1SDH001252R0252.stp (STEP); 1SDH001252R0252.dxf (DXF); 1SDH001252R0252.3mf (3MF); 1SDH001252R0252.igs (IGES); 1SDH001252R0252.stl (STL). The manufacturer describes this configuration as E6.2 3D Drawing Emax 2.
 
 ### Where did these ABB files come from?
 
@@ -70,11 +70,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 1SDH001252R0252.stp (revision A) to place the original solid geometry in your 3D assembly.
+Use 1SDH001252R0252.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0252.dxf (revision A) to insert the supplied editable drawing into your layout. Use 1SDH001252R0252.3mf (revision A) to open the manufacturer package and select its exact named drawing. Use 1SDH001252R0252.igs (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0252.stl (revision A) to open the manufacturer package and select its exact named drawing.
 
 ## Preview
 
-![ABB E6.2 IV FS F FLOOR FIXING EXTERNAL: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-e6-2-iv-fs-f-floor-fixing-external-f04c9489ca/abb-71af8fdf8fa40eba5732?asset=39f92a738dac8245de5537bd9a79d947a1a0080fff31e8c3bcfa69ba590539d4&view=thumb&v=14b8bb9114c06aca)
+![ABB E6.2 IV FS F FLOOR FIXING EXTERNAL: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/20/2068e5a4edbb58127133d76054bda132e6999fbabc390a2dd7a304c2c3147bba.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-e6-2-iv-fs-f-floor-fixing-external-f04c9489ca). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -95,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 - 1SDH001252R0252.3mf: cad_account (exclusive\_conversion); delivered format 3MF, contained formats 3MF.
 - 1SDH001252R0252.igs: cad_account (exclusive\_conversion); delivered format IGES, contained formats IGES.
 - 1SDH001252R0252.stl: cad_account (exclusive\_conversion); delivered format STL, contained formats STL.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named Main switch disconnector VBF5, VBF6, VC
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0005309\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Main switch disconnector VBF5, VBF6, VCF5, VCF6 for door mounting with black long handle,125A to 175A, 90x90, red or black handle: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-main-switch-disconnector-vbf5-vbf6-vcf5-vcf6-for-door-mounting-with-black-long-handle-1ca92b9aee/se-b756af392b34960668fd?asset=4a3c1c62b585eb08ee177148c85c24eceba2ab86d47cae8bbb410781b5d07482&view=thumb&v=0dcca91296ab5674)
+![Schneider Electric Main switch disconnector VBF5, VBF6, VCF5, VCF6 for door mounting with black long handle,125A to 175A, 90x90, red or black handle: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8b/8bbc94c671ff886e304bf6de98920afb88e01e7e7a3f6fc5e1a102f89d63a7ee.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-main-switch-disconnector-vbf5-vbf6-vcf5-vcf6-for-door-mounting-with-black-long-handle-1ca92b9aee). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0005309\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0005309\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

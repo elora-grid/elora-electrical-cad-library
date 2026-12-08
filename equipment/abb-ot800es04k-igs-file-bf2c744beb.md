@@ -31,41 +31,44 @@ The supplied configuration is “OT800ES04K”. Keep those frame, mounting and a
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: OT800ES04K.IGS ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT800ES04K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT800ES04K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OT800ES04K reference
+## What the equipment does
 
-ABB OT800ES04K: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OT800ES04K.IGS.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-OT800ES04K.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OT800ES04K.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-OT800ES04K.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OT800ES04K.igs (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OT800ES04K”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OT800ES04K reference for?
+- Match ABB OT800ES04K and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OT800ES04K.igs — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OT800ES04K”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OT800ES04K?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OT800ES04K: OT800ES04K.igs (IGS).
 
-ABB reference OT800ES04K.IGS. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OT800ES04K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OT800ES04K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OT800ES04K.IGS&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-OT800ES04K.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use OT800ES04K.igs (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OT800ES04K: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ot800es04k-igs-file-bf2c744beb/f179a6fdedf55d558b9e?asset=f179a6fdedf55d558b9ec103e08a362a88cd06afe139cdfa4b160c477ed78af9&view=thumb&v=a4fca98c544f99c3)
+![ABB OT800ES04K: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/db/db743d069f2635809ad40db176cfa33f22feae55650e2938a00509273136d7ab.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ot800es04k-igs-file-bf2c744beb). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ot800es04k-igs-file-bf2c744beb)
 
 - OT800ES04K.igs: public (public\_original); delivered format IGS, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

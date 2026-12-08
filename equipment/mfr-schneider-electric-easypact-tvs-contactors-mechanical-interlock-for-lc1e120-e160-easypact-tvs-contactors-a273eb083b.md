@@ -31,7 +31,7 @@ Use the manufacturer configuration named EasyPact TVS contactors - Mechanical in
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0004382\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric EasyPact TVS contactors - Mechanical interlock for LC1E120/E160 Easypact TVS contactors: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-easypact-tvs-contactors-mechanical-interlock-for-lc1e120-e160-easypact-tvs-contactors-a273eb083b/se-851a0f551421a5ea5615?asset=04c2e27d957371904c4ab4f83bf149dc646b307f011338dc71a40b58a073d158&view=thumb&v=5afc97dc5008a625)
+![Schneider Electric EasyPact TVS contactors - Mechanical interlock for LC1E120/E160 Easypact TVS contactors: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fd/fd4aec0d0957ed77e3df2d85c64b294a163b274feb544317e5b557f0866ebb7f.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-easypact-tvs-contactors-mechanical-interlock-for-lc1e120-e160-easypact-tvs-contactors-a273eb083b). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0004382\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0004382\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+1896800000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1896800000\_back.DWG, 1896800000\_bottom.DWG, 1896800000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to HDC HA 16 FT — Contact insert for industrial connectors / Contact insert (industry plug-in connectors) Female, 250 V, 16 A, Number of poles: 16, Tension-clamp connection, Size: 5 before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1896800000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1896800000\_back.DWG, 1896800000\_bottom.DWG, 1896800000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to HDC HA 16 FT — Contact insert for industrial connectors / Contact insert (industry plug-in connectors) Female, 250 V, 16 A, Number of poles: 16, Tension-clamp connection, Size: 5 before placing it. 1896800000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1896800000\_back.DXF, 1896800000\_bottom.DXF, 1896800000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to HDC HA 16 FT — Contact insert for industrial connectors / Contact insert (industry plug-in connectors) Female, 250 V, 16 A, Number of poles: 16, Tension-clamp connection, Size: 5 before placing it. Use 1896800000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1896800000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1896800000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for HDC HA 16 FT — Contact insert for industrial connectors / Contact insert (industry plug-in connectors) Female, 250 V, 16 A, Number of poles: 16, Tension-clamp connection, Size: 5?
+
+3 inspected originals for Weidmüller HDC HA 16 FT — Contact insert for industrial connectors / Contact insert (industry plug-in connectors) Female, 250 V, 16 A, Number of poles: 16, Tension-clamp connection, Size: 5: 1896800000\_DWG.zip (ZIP); 1896800000\_DXF.zip (ZIP); 1896800000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/hdc-ha-16-ft/p/1896800000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/hdc-ha-16-ft/p/1896800000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1896800000. The files above belong to Weidmüller's HDC HA 16 FT — Contact insert for industrial connectors / Contact insert (industry plug-in connectors) Female, 250 V, 16 A, Number of poles: 16, Tension-clamp connection, Size: 5 resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1896800000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1896800000\_back.DWG, 1896800000\_bottom.DWG, 1896800000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to HDC HA 16 FT — Contact insert for industrial connectors / Contact insert (industry plug-in connectors) Female, 250 V, 16 A, Number of poles: 16, Tension-clamp connection, Size: 5 before placing it. 1896800000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1896800000\_back.DXF, 1896800000\_bottom.DXF, 1896800000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to HDC HA 16 FT — Contact insert for industrial connectors / Contact insert (industry plug-in connectors) Female, 250 V, 16 A, Number of poles: 16, Tension-clamp connection, Size: 5 before placing it. Use 1896800000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1896800000.stp.
 
 ## Preview
 
-![Weidmüller HDC HA 16 FT — Contact insert for industrial connectors / Contact insert (industry plug-in connectors) Female, 250 V, 16 A, Number of poles: 16, Tension-clamp connection, Size: 5: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1896800000/native-046a7e26f7c2dcb136a56d68-zip?asset=69ce267416faa667187eebe9d42df072b2c77e1d69a472960bf3afdbe7c23de0)
+![Weidmüller HDC HA 16 FT — Contact insert for industrial connectors / Contact insert (industry plug-in connectors) Female, 250 V, 16 A, Number of poles: 16, Tension-clamp connection, Size: 5: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/2c/2cbf798b66a7ef1917cb6761f9a605ec4d491a5fcbf9238de70843d263895a58.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1896800000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1896800000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1896800000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1896800000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

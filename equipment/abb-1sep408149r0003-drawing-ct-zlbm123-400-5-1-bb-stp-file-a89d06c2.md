@@ -30,7 +30,7 @@ Original STEP 3D geometry for 1SEP408149R0003\_drawing\_CT-ZLBM123-400-5-1-BB(ST
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,34 +40,33 @@ Original STEP 3D geometry for 1SEP408149R0003\_drawing\_CT-ZLBM123-400-5-1-BB(ST
 
 A current transformer, or CT, produces a smaller measuring current related to the alternating current in a power conductor. Meters and protection relays use that signal to monitor the circuit.
 
-When coordinating 1SEP408149R0003\_drawing\_CT-ZLBM123-400-5-1-BB(STP-file) in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing. The supplied model spans 45.1 × 317.7 × 55.0 mm along its own X, Y and Z axes.
+Use 9AKK108468A7595.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 9AKK108468A7595.stp for 1SEP408149R0003\_drawing\_CT-ZLBM123-400-5-1-BB(STP-file). STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 9AKK108468A7595 revision A when checking a replacement.
+Use 9AKK108468A7595.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “1SEP408149R0003\_drawing\_CT-ZLBM123-400-5-1-BB(STP-file)”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 9AKK108468A7595, revision A, to check the mounting and connection details before placing this item in the assembly.
-- The supplied model spans 45.1 × 317.7 × 55.0 mm along its own X, Y and Z axes. These are model extents, not installation clearances.
+- Match ABB 1SEP408149R0003\_drawing\_CT-ZLBM123-400-5-1-BB(STP-file) and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 9AKK108468A7595.stp — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies 1SEP408149R0003\_drawing\_CT-ZLBM123-400-5-1-BB(STP-file)?
+### Which original files are supplied for 1SEP408149R0003\_drawing\_CT-ZLBM123-400-5-1-BB(STP-file)?
 
-The acquired file is 9AKK108468A7595.stp, document 9AKK108468A7595, revision A. The manufacturer source and pinned original link appear below.
+1 inspected original for ABB 1SEP408149R0003\_drawing\_CT-ZLBM123-400-5-1-BB(STP-file): 9AKK108468A7595.stp (STEP).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. The supplied model spans 45.1 × 317.7 × 55.0 mm along its own X, Y and Z axes. Use the installation requirements for 1SEP408149R0003\_drawing\_CT-ZLBM123-400-5-1-BB(STP-file) and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A7595&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A7595&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK108468A7595.stp for 1SEP408149R0003\_drawing\_CT-ZLBM123-400-5-1-BB(STP-file). STEP is the supplied editable 3D exchange file; the browser model is a simplified display preview. Match ABB document 9AKK108468A7595 revision A when checking a replacement.
+Use 9AKK108468A7595.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB 1SEP408149R0003\_drawing\_CT-ZLBM123-400-5-1-BB(STP-file): drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-1sep408149r0003-drawing-ct-zlbm123-400-5-1-bb-stp-file-a89d06c2/original?asset=7fd19fd41ef28c0480a15a7333c41d60ff2403a083f8b31b56c8113db2144af9&view=thumb&v=2e501e21acdfb15d)
+![ABB 1SEP408149R0003\_drawing\_CT-ZLBM123-400-5-1-BB(STP-file): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d4/d46559427c9414c10294b2673a91ade93a9f7ae8a0b44db3610017492513e6e7.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-1sep408149r0003-drawing-ct-zlbm123-400-5-1-bb-stp-file-a89d06c2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-1sep408149r0003-drawing-ct-zlbm123-400-5-1-bb-stp-file-a89d06c2)
 
 - 9AKK108468A7595.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

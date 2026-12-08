@@ -33,7 +33,7 @@ The supplied configuration is “10LYF681\_27.36”. Keep those frame, mounting 
 - Available previews: 2 drawing previews
 - Recorded revisions: E
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -46,37 +46,37 @@ The supplied configuration is “10LYF681\_27.36”. Keep those frame, mounting 
 - Manufacturer reference: 10LYF681\_27.36; 10LYF681 ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYF681_27.36&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E))
 - Document revision: E ([source](https://search.abb.com/library/Download.aspx?DocumentID=10LYF681_27.36&LanguageCode=en&DocumentPartId=sldprt&Action=Launch&DocumentRevisionId=E))
 
-## Using the 10LYF681\_27.36 reference
+## What the equipment does
 
-ABB 10LYF681\_27.36: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 10LYF681\_27.36; 10LYF681.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 10LYF681\_27.36.dwg revision E for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use 10LYF681\_27.36.dwg (revision E) to insert the supplied editable drawing into your layout.
 
-Use 10LYF681\_27.36.dwg revision E for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 10LYF681.pdf revision E to read the original manufacturer sheet and its annotations. 10LYF681\_27.36.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 10LYF681\_27.36.dwg (revision E) to insert the supplied editable drawing into your layout. Use 10LYF681\_27.36.dxf (revision E) to insert the supplied editable drawing into your layout. Use 10LYF681.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions. Use 10LYF681\_27.36.sldprt (revision E) to open the manufacturer package and select its exact named drawing. Use 10LYF681\_27.36.dxf (revision E) to insert the supplied editable drawing into your layout.
 
-- The supplied configuration is “10LYF681\_27.36”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- The manufacturer sheet identifies motor drawing designation: HORZ TENV 284-6T INV W/THRU SH ENCODER DESIGN & COVER.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
-- The supplied configuration is “10LYF681: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- This page groups 3 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 10LYF681\_27.36 reference for?
+- Match ABB 10LYF681\_27.36 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 10LYF681\_27.36.dwg — E; 10LYF681\_27.36.dxf — E; 10LYF681.pdf — E; 10LYF681\_27.36.sldprt — E; 10LYF681\_27.36.dxf — E. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “10LYF681\_27.36”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 10LYF681\_27.36?
 
-### Which manufacturer reference identifies this drawing?
+5 inspected originals for ABB 10LYF681\_27.36: 10LYF681\_27.36.dwg (DWG); 10LYF681\_27.36.dxf (DXF); 10LYF681.pdf (PDF); 10LYF681\_27.36.sldprt (SLDPRT); 10LYF681\_27.36.dxf (DXF).
 
-ABB reference 10LYF681\_27.36; 10LYF681. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=10LYF681_27.36&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=10LYF681\_27.36&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=10LYF681_27.36&LanguageCode=en&DocumentPartId=DWG&Action=Launch&DocumentRevisionId=E)
 
 ## Choosing a file
 
-Use 10LYF681\_27.36.dwg revision E for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use 10LYF681.pdf revision E to read the original manufacturer sheet and its annotations. 10LYF681\_27.36.sldprt is advertised as SLDPRT. Its native format needs separate software validation before a browser model can be offered.
+Use 10LYF681\_27.36.dwg (revision E) to insert the supplied editable drawing into your layout. Use 10LYF681\_27.36.dxf (revision E) to insert the supplied editable drawing into your layout. Use 10LYF681.pdf (revision E) to read the original sheet, including its annotations and any marked dimensions. Use 10LYF681\_27.36.sldprt (revision E) to open the manufacturer package and select its exact named drawing. Use 10LYF681\_27.36.dxf (revision E) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB 10LYF681\_27.36: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-10lyf681-27-36-dwg-2d-autocad-dwg-2000-9d847f517a/3c8df596241f2f0ede11?asset=2335f395319c45f232020aeb3c363b0a205543fa31c875b77067fbe7e748f417)
+![ABB 10LYF681\_27.36: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/0f/0fb6a1d6f4242ecf6e013c66700f01bca5534a0a0c5c580139f888277a5b782e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-10lyf681-27-36-dwg-2d-autocad-dwg-2000-9d847f517a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -97,7 +97,7 @@ Related GA references provide equipment context; a related category does not est
 - 10LYF681.pdf: public (public\_original); delivered format PDF, contained formats PDF.
 - 10LYF681\_27.36.sldprt: public (public\_original); delivered format SLDPRT, contained formats SLDPRT.
 - 10LYF681\_27.36.dxf: public (official\_source); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

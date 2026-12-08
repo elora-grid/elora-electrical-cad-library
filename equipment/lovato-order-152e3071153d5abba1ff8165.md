@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_SOST\_003.dxf to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![LOVATO Electric 51ADX0030B — Soft starter, 3-phase control, for heavy duty (5 x Ie starting current), 30A, with by-pass contactor, 208...500VAC: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-152e3071153d5abba1ff8165/native-59012c3e57037d458459bc6e-dxf?asset=59012c3e57037d458459bc6e46da38d36c9cd32cdf8c058fc3b067cc95f5329f)
+![LOVATO Electric 51ADX0030B — Soft starter, 3-phase control, for heavy duty (5 x Ie starting current), 30A, with by-pass contactor, 208...500VAC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ec/ecc8461453b6375053e6c50da516bcbdfb640cd893532ed3eac9ea71f328c209.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-152e3071153d5abba1ff8165). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/lovato-order-152e3071153d5abba1ff8165)
 
 - 2D\_SOST\_003.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

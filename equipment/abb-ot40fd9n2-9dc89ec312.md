@@ -31,41 +31,44 @@ The supplied configuration is “OT40FD9N2”. Keep those frame, mounting and ac
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SCC307715F0001; OT40FD9N2.STP ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC307715F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC307715F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OT40FD9N2 reference
+## What the equipment does
 
-ABB OT40FD9N2: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 1SCC307715F0001; OT40FD9N2.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OT40FD9N2\_1SCC307715F0001.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing.
+Use OT40FD9N2\_1SCC307715F0001.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use OT40FD9N2\_1SCC307715F0001.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use OT40FD9N2.stp revision A for the supplied solid assembly in your 3D layout.
+Use OT40FD9N2\_1SCC307715F0001.dwg (revision A) to insert the supplied editable drawing into your layout. Use OT40FD9N2\_1SCC307715F0001.dxf (revision A) to insert the supplied editable drawing into your layout. Use OT40FD9N2.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OT40FD9N2”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OT40FD9N2 reference for?
+- Match ABB OT40FD9N2 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OT40FD9N2\_1SCC307715F0001.dwg — A; OT40FD9N2\_1SCC307715F0001.dxf — A; OT40FD9N2.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OT40FD9N2”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OT40FD9N2?
 
-### Which manufacturer reference identifies this drawing?
+3 inspected originals for ABB OT40FD9N2: OT40FD9N2\_1SCC307715F0001.dwg (DWG); OT40FD9N2\_1SCC307715F0001.dxf (DXF); OT40FD9N2.stp (STEP).
 
-ABB reference 1SCC307715F0001; OT40FD9N2.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC307715F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SCC307715F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SCC307715F0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OT40FD9N2\_1SCC307715F0001.dwg revision A for editable DWG drawing geometry. Keep its original layers and dimension annotations when inserting the drawing. Use OT40FD9N2.stp revision A for the supplied solid assembly in your 3D layout.
+Use OT40FD9N2\_1SCC307715F0001.dwg (revision A) to insert the supplied editable drawing into your layout. Use OT40FD9N2\_1SCC307715F0001.dxf (revision A) to insert the supplied editable drawing into your layout. Use OT40FD9N2.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OT40FD9N2: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ot40fd9n2-9dc89ec312/81c4d9b24002d516f4c2?asset=81c4d9b24002d516f4c25921ce5d3b83a8321a923ceef34c4e3aee31d309c359&view=thumb&v=eadae0d165d81b45)
+![ABB OT40FD9N2: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6c/6c9d5a4bf789f492d64784688fc91481195ee333e789834ed73454eb49841595.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ot40fd9n2-9dc89ec312). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 - OT40FD9N2\_1SCC307715F0001.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - OT40FD9N2\_1SCC307715F0001.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - OT40FD9N2.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

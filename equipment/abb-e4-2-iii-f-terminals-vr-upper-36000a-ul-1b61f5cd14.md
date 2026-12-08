@@ -31,7 +31,7 @@ This reference covers the connection or accessory named in “E4.2 III F TERMINA
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -39,36 +39,38 @@ This reference covers the connection or accessory named in “E4.2 III F TERMINA
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0600&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: 1SDH001252R0600\_en\_A\_E4.2\_III\_F\_TERMINALS\_VR\_UPPER\_36000A.stp: 376.7 × 235.4 × 120 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0600&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the E4.2 III F TERMINALS VR UPPER 36000A UL reference
+## What the equipment does
 
-ABB E4.2 III F TERMINALS VR UPPER 36000A UL: breaker connection or accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SDH001252R0600.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SDH001252R0600\_en\_A\_E4.2\_III\_F\_TERMINALS\_VR\_UPPER\_36000A.stp revision A for the supplied solid assembly in your 3D layout. Match the E4.2 III F TERMINALS VR UPPER 36000A UL configuration named by ABB.
+Use 1SDH001252R0600\_en\_A\_E4.2\_III\_F\_TERMINALS\_VR\_UPPER\_36000A.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use 1SDH001252R0600\_en\_A\_E4.2\_III\_F\_TERMINALS\_VR\_UPPER\_36000A.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH001252R0600\_en\_A\_E4.2\_III\_F\_TERMINALS\_VR\_UPPER\_36000A.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0600\_en\_A\_E4.2\_III\_F\_TERMINALS\_VR\_UPPER\_36000A.dxf (revision A) to insert the supplied editable drawing into your layout.
 
-- This reference covers the connection or accessory named in “E4.2 III F TERMINALS VR UPPER 36000A UL”. It is not the complete breaker-and-compartment assembly.
-- The supplied configuration is “E4.2 III F TERMINALS VR UPPER 36000A UL”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
-- 1SDH001252R0600\_en\_A\_E4.2\_III\_F\_TERMINALS\_VR\_UPPER\_36000A.stp has approximate model bounds of 376.7 × 235.4 × 120 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the E4.2 III F TERMINALS VR UPPER 36000A UL reference for?
+- Match ABB E4.2 III F TERMINALS VR UPPER 36000A UL and the exact source filename shown above.
+- Model envelope: 1SDH001252R0600\_en\_A\_E4.2\_III\_F\_TERMINALS\_VR\_UPPER\_36000A.stp: 376.7 × 235.4 × 120 mm (approximate X × Y × Z bounds of the tessellated source model)
+- The source was checked on 2026-11-03; recorded file revisions: 1SDH001252R0600\_en\_A\_E4.2\_III\_F\_TERMINALS\_VR\_UPPER\_36000A.stp — A; 1SDH001252R0600\_en\_A\_E4.2\_III\_F\_TERMINALS\_VR\_UPPER\_36000A.dxf — A. Use Documentation & sources to check for a newer issue.
 
-Use this breaker connection or accessory reference for breaker compartment and mounting interfaces. This reference covers the connection or accessory named in “E4.2 III F TERMINALS VR UPPER 36000A UL”. It is not the complete breaker-and-compartment assembly.
+### Which original files are supplied for E4.2 III F TERMINALS VR UPPER 36000A UL?
 
-### Which manufacturer reference identifies this drawing?
+2 inspected originals for ABB E4.2 III F TERMINALS VR UPPER 36000A UL: 1SDH001252R0600\_en\_A\_E4.2\_III\_F\_TERMINALS\_VR\_UPPER\_36000A.stp (STEP); 1SDH001252R0600\_en\_A\_E4.2\_III\_F\_TERMINALS\_VR\_UPPER\_36000A.dxf (DXF).
 
-ABB reference 1SDH001252R0600. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0600&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0600&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SDH001252R0600&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 1SDH001252R0600\_en\_A\_E4.2\_III\_F\_TERMINALS\_VR\_UPPER\_36000A.stp revision A for the supplied solid assembly in your 3D layout.
+Use 1SDH001252R0600\_en\_A\_E4.2\_III\_F\_TERMINALS\_VR\_UPPER\_36000A.stp (revision A) to place the original solid geometry in your 3D assembly. Use 1SDH001252R0600\_en\_A\_E4.2\_III\_F\_TERMINALS\_VR\_UPPER\_36000A.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB E4.2 III F TERMINALS VR UPPER 36000A UL: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-e4-2-iii-f-terminals-vr-upper-36000a-ul-1b61f5cd14/c0f528893bf705870df3?asset=c0f528893bf705870df3368ec765ed99401af4ec02aea595b5bb6404cd5fc06b&view=thumb&v=97bb687bab052481)
+![ABB E4.2 III F TERMINALS VR UPPER 36000A UL: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/75/7512d95dc84428b1c7a738622ada1e699ab2481578ef6ef4b230ada38e571add.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-e4-2-iii-f-terminals-vr-upper-36000a-ul-1b61f5cd14). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001252R0600\_en\_A\_E4.2\_III\_F\_TERMINALS\_VR\_UPPER\_36000A.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - 1SDH001252R0600\_en\_A\_E4.2\_III\_F\_TERMINALS\_VR\_UPPER\_36000A.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

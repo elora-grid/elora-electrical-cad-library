@@ -30,7 +30,7 @@ Use the manufacturer configuration named Reversing Starter, BEM 300 / BES 300.
 - Available previews: 2 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use 53540919-29.DXF.dxf (revision A) to insert the supplied editable drawing int
 
 ## Preview
 
-![ABB Reversing Starter, BEM 300 / BES 300: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-reversing-starter-bem-300-bes-300-4359ce80b6/abb-aa4bcb8ac1da52e9c107?asset=797a49070ab7f77dd6ae148218c46f8d28613ad2bdec5db24aff6f4588764fed)
+![ABB Reversing Starter, BEM 300 / BES 300: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/cf/cf1ef89bfbd9c543742f636453685e6c679698db1f20e474e32f32d7ab98ca1d.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-reversing-starter-bem-300-bes-300-4359ce80b6). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -86,7 +86,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 53540919-29.DXF.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - 53540919-29.PDF.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

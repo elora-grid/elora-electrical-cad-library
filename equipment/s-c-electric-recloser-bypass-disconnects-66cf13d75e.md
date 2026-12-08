@@ -28,32 +28,31 @@ The supplied configuration is “Recloser Bypass Disconnects”. Keep those fram
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
-## Using the Recloser Bypass Disconnects reference
+## What the equipment does
+
+A disconnector separates equipment from its supply under its specified conditions. Whether it can also interrupt load current depends on the device's switching rating.
 
 S&C Electric Recloser Bypass Disconnects: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference Recloser Bypass Disconnects.
 
-The official source identifies S&C Electric Recloser Bypass Disconnects. No exact downloadable file has been acquired for this record. Use that source to select the drawing configuration.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-The official source identifies S&C Electric Recloser Bypass Disconnects. No exact downloadable file has been acquired for this record. Use that source to select the drawing configuration.
+- Match S&C Electric Recloser Bypass Disconnects and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-- The supplied configuration is “Recloser Bypass Disconnects”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+### Which original files are supplied for Recloser Bypass Disconnects?
 
-### What can I use the Recloser Bypass Disconnects reference for?
+0 inspected originals for S&C Electric Recloser Bypass Disconnects: .
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “Recloser Bypass Disconnects”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Where did these S&C Electric files come from?
 
-### Which manufacturer reference identifies this drawing?
+S&C Electric supplied the original files through https://www.sandc.com/en/products--services/products/recloser-bypass-disconnects/. The source reference, revision, original bytes and checksum are retained with each download.
 
-S&C Electric reference Recloser Bypass Disconnects. The file list retains the original source and recorded revision.
-
-- [S&C Electric source](https://www.sandc.com/en/products--services/products/recloser-bypass-disconnects/)
+- [S&C Electric official source](https://www.sandc.com/en/products--services/products/recloser-bypass-disconnects/)
 
 ## Choosing a file
-
-The official source identifies S&C Electric Recloser Bypass Disconnects. No exact downloadable file has been acquired for this record. Use that source to select the drawing configuration.
 
 ## Equipment references and drawing guides
 
@@ -68,7 +67,7 @@ Related GA references provide equipment context; a related category does not est
 
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/s-c-electric-recloser-bypass-disconnects-66cf13d75e)
 
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

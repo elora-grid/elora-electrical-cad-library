@@ -31,7 +31,7 @@ Use the manufacturer configuration named Harmony XAC, Push button for control ci
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use xeab25361-3dCAD.stp (revision 1.0) to place the original solid geometry in y
 
 ## Preview
 
-![Schneider Electric Harmony XAC, Push button for control circuit, plastic, black, booted, 0…15 V DC, 1 NO + 1 NC at start of travel, 1 NO at end of travel: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-harmony-xac-push-button-for-control-circuit-plastic-black-booted-0-15-v-dc-1-no-1-nc-a-6586c58f2e/se-4e913ae52e12e4f08a8e?asset=4da44c7df6b6ba52cf7383917dc7577e8b4fa297d67455796b4ea5b02ffc22be&view=thumb&v=44ec3e353671f62f)
+![Schneider Electric Harmony XAC, Push button for control circuit, plastic, black, booted, 0…15 V DC, 1 NO + 1 NC at start of travel, 1 NO at end of travel: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ac/ac4391fb16caa6b14d1392c5ff5f503ca058d4643d5775b2d91269d0fe70f5de.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-harmony-xac-push-button-for-control-circuit-plastic-black-booted-0-15-v-dc-1-no-1-nc-a-6586c58f2e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-harmony-xac-push-button-for-control-circuit-plastic-black-booted-0-15-v-dc-1-no-1-nc-a-6586c58f2e)
 
 - xeab25361-3dCAD.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

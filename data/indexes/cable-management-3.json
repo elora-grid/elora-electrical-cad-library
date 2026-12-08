@@ -4,6 +4,1357 @@
   "page": 3,
   "entries": [
     {
+      "id": "weidmueller-article-2023620000",
+      "name": "KTB GP 484820 CD S4 PE — Flange plate / Flange plate, Klippon TB (Terminal Box), 167 x 424 x 3 mm, Gland plates: left, right, electropolished, silver",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2023620000",
+      "recordPath": "equipment/weidmueller-article-2023620000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2023620000.json"
+    },
+    {
+      "id": "weidmueller-article-2731380000",
+      "name": "TS 35X7.5/1.0 2M/CU/BK — DIN rail / Terminal rail, Accessories, 35 x 7.5 x 2000 mm, Copper, untreated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2731380000",
+      "recordPath": "equipment/weidmueller-article-2731380000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2731380000.json"
+    },
+    {
+      "id": "weidmueller-article-0270100000",
+      "name": "TS 35X15/2.3 2M/CU/BK — DIN rail / Terminal rail, without slot, Accessories, 35 x 15 x 2000 mm, Copper, untreated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0270100000",
+      "recordPath": "equipment/weidmueller-article-0270100000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0270100000.json"
+    },
+    {
+      "id": "mfr-abb-a1-1p-din-rail-12495e4422",
+      "name": "A1 1p DIN Rail",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-a1-1p-din-rail-12495e4422",
+      "recordPath": "equipment/mfr-abb-a1-1p-din-rail-12495e4422.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-a1-1p-din-rail-12495e4422.json"
+    },
+    {
+      "id": "mfr-abb-a1-2p-din-rail-1eb22e3ba6",
+      "name": "A1 2p DIN Rail",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-a1-2p-din-rail-1eb22e3ba6",
+      "recordPath": "equipment/mfr-abb-a1-2p-din-rail-1eb22e3ba6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-a1-2p-din-rail-1eb22e3ba6.json"
+    },
+    {
+      "id": "mfr-abb-a1-3p-din-rail-e848185d02",
+      "name": "A1 3p DIN Rail",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-a1-3p-din-rail-e848185d02",
+      "recordPath": "equipment/mfr-abb-a1-3p-din-rail-e848185d02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-a1-3p-din-rail-e848185d02.json"
+    },
+    {
+      "id": "mfr-abb-a1-4p-din-rail-cd5e6e71f4",
+      "name": "A1 4p DIN Rail",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-a1-4p-din-rail-cd5e6e71f4",
+      "recordPath": "equipment/mfr-abb-a1-4p-din-rail-cd5e6e71f4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-a1-4p-din-rail-cd5e6e71f4.json"
+    },
+    {
+      "id": "weidmueller-article-1805980000",
+      "name": "TS 35X15/6X18 2M/ST/ZN — DIN rail / Terminal rail, with slot, Accessories, 35 x 15 x 2000 mm, Slit width: 6.30 mm, Slit length: 18.00 mm, Steel, galvanic zinc plated and passivated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1805980000",
+      "recordPath": "equipment/weidmueller-article-1805980000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1805980000.json"
+    },
+    {
+      "id": "mfr-abb-a2-2p-din-rail-d7d43f14f8",
+      "name": "A2 2p DIN Rail",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-a2-2p-din-rail-d7d43f14f8",
+      "recordPath": "equipment/mfr-abb-a2-2p-din-rail-d7d43f14f8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-a2-2p-din-rail-d7d43f14f8.json"
+    },
+    {
+      "id": "mfr-abb-a2-3p-din-rail-00ea36245e",
+      "name": "A2 3p DIN Rail",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-a2-3p-din-rail-00ea36245e",
+      "recordPath": "equipment/mfr-abb-a2-3p-din-rail-00ea36245e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-a2-3p-din-rail-00ea36245e.json"
+    },
+    {
+      "id": "mfr-abb-a2-4p-din-rail-74f38cc814",
+      "name": "A2 4p DIN Rail",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP",
+        "DXF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-a2-4p-din-rail-74f38cc814",
+      "recordPath": "equipment/mfr-abb-a2-4p-din-rail-74f38cc814.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-a2-4p-din-rail-74f38cc814.json"
+    },
+    {
+      "id": "weidmueller-article-2022930000",
+      "name": "KTB GP 262615 AB S4 PE — Flange plate / Flange plate, Klippon TB (Terminal Box), 117 x 254 x 3 mm, Gland plates: top, Bottom, electropolished, silver",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2022930000",
+      "recordPath": "equipment/weidmueller-article-2022930000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2022930000.json"
+    },
+    {
+      "id": "mfr-abb-ct1m-2-din-rail-adapter-ab50260d4f",
+      "name": "CT1M-2 DIN Rail Adapter",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ct1m-2-din-rail-adapter-ab50260d4f",
+      "recordPath": "equipment/mfr-abb-ct1m-2-din-rail-adapter-ab50260d4f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-ct1m-2-din-rail-adapter-ab50260d4f.json"
+    },
+    {
+      "id": "mfr-abb-ct1m-3-din-rail-adapter-dc896b138c",
+      "name": "CT1M-3 DIN Rail Adapter",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ct1m-3-din-rail-adapter-dc896b138c",
+      "recordPath": "equipment/mfr-abb-ct1m-3-din-rail-adapter-dc896b138c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-ct1m-3-din-rail-adapter-dc896b138c.json"
+    },
+    {
+      "id": "mfr-abb-ct1m-4-5-6-7-din-rail-adapter-9359b9ff8a",
+      "name": "CT1M-4/5/6/7 DIN Rail Adapter",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-ct1m-4-5-6-7-din-rail-adapter-9359b9ff8a",
+      "recordPath": "equipment/mfr-abb-ct1m-4-5-6-7-din-rail-adapter-9359b9ff8a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-ct1m-4-5-6-7-din-rail-adapter-9359b9ff8a.json"
+    },
+    {
+      "id": "weidmueller-article-2023090000",
+      "name": "KTB GP 262615 CD S4 PE — Flange plate / Flange plate, Klippon TB (Terminal Box), 117 x 208 x 3 mm, Gland plates: left, right, electropolished, silver",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2023090000",
+      "recordPath": "equipment/weidmueller-article-2023090000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2023090000.json"
+    },
+    {
+      "id": "weidmueller-article-1719210000",
+      "name": "SKMU PG29-MS — Locknut for cable gland (metal) / Locknut for cable gland (metal), SKMU MS (brass locknut), PG 29, 4 mm, Brass, nickel-plated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1719210000",
+      "recordPath": "equipment/weidmueller-article-1719210000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1719210000.json"
+    },
+    {
+      "id": "weidmueller-article-2024040000",
+      "name": "KTB GP 765015 AB S4 PE — Flange plate / Flange plate, Klippon TB (Terminal Box), 117 x 502 x 3 mm, Gland plates: top, Bottom, electropolished, silver",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2024040000",
+      "recordPath": "equipment/weidmueller-article-2024040000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2024040000.json"
+    },
+    {
+      "id": "weidmueller-article-1719200000",
+      "name": "SKMU PG21-MS — Locknut for cable gland (metal) / Locknut for cable gland (metal), SKMU MS (brass locknut), PG 21, 3.5 mm, Brass, nickel-plated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1719200000",
+      "recordPath": "equipment/weidmueller-article-1719200000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1719200000.json"
+    },
+    {
+      "id": "weidmueller-article-0514200000",
+      "name": "TS 15X5 2M/ST/ZN — DIN rail / Terminal rail, without slot, Accessories, 15 x 5.5 x 2000 mm, Steel, galvanic zinc plated and passivated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0514200000",
+      "recordPath": "equipment/weidmueller-article-0514200000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0514200000.json"
+    },
+    {
+      "id": "weidmueller-article-0330800000",
+      "name": "TS 35X7.5 2M/AL/BK — DIN rail / Terminal rail, without slot, Accessories, 35 x 7.5 x 2000 mm, Aluminium, untreated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0330800000",
+      "recordPath": "equipment/weidmueller-article-0330800000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0330800000.json"
+    },
+    {
+      "id": "mfr-abb-esskv-416-3cae10970a",
+      "name": "ESSKV-416",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-esskv-416-3cae10970a",
+      "recordPath": "equipment/mfr-abb-esskv-416-3cae10970a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-esskv-416-3cae10970a.json"
+    },
+    {
+      "id": "weidmueller-article-1879100000",
+      "name": "TS 35X15/5X18 2M/ST/SZ — DIN rail / Terminal rail, with slot, Accessories, 35 x 15 x 2000 mm, Slit width: 5.20 mm, Slit length: 18.00 mm, Steel, galvanic zinc plated and passivated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1879100000",
+      "recordPath": "equipment/weidmueller-article-1879100000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1879100000.json"
+    },
+    {
+      "id": "mfr-abb-esskv-432-435991fe06",
+      "name": "ESSKV-432",
+      "manufacturer": "ABB",
+      "formats": [
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-esskv-432-435991fe06",
+      "recordPath": "equipment/mfr-abb-esskv-432-435991fe06.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-esskv-432-435991fe06.json"
+    },
+    {
+      "id": "weidmueller-article-2589240000",
+      "name": "CD 80X40 4/6 GY — Wiring duct / Cable duct, Height: 80 mm, Width: 40 mm, slotted, Slit width: 4.00 mm, Slit gap: 6.00 mm",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2589240000",
+      "recordPath": "equipment/weidmueller-article-2589240000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2589240000.json"
+    },
+    {
+      "id": "weidmueller-article-1815020000",
+      "name": "TS 35X7.5 2M/ST/ZN O.SH — DIN rail / Terminal rail, Accessories, 35 x 7.5 x 2000 mm, Slit width: 0.00 mm, Slit length: 0.00 mm, Steel, galvanic zinc plated and passivated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1815020000",
+      "recordPath": "equipment/weidmueller-article-1815020000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1815020000.json"
+    },
+    {
+      "id": "weidmueller-article-2023740000",
+      "name": "KTB GP 553520 AB S4 PE — Flange plate / Flange plate, Klippon TB (Terminal Box), 167 x 340 x 3 mm, Gland plates: top, Bottom, electropolished, silver",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2023740000",
+      "recordPath": "equipment/weidmueller-article-2023740000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2023740000.json"
+    },
+    {
+      "id": "weidmueller-article-0514570000",
+      "name": "TS 35X7.5/LL/6 2M/ST/ZN — DIN rail / Terminal rail, with slot, Accessories, 35 x 7.5 x 2000 mm, Slit width: 6.20 mm, Slit length: 18.00 mm, Steel, galvanic zinc plated and passivated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0514570000",
+      "recordPath": "equipment/weidmueller-article-0514570000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0514570000.json"
+    },
+    {
+      "id": "weidmueller-article-2024470000",
+      "name": "KTB GP 916120 AB S4 PE — Flange plate / Flange plate, Klippon TB (Terminal Box), 167 x 600 x 3 mm, Gland plates: top, Bottom, electropolished, silver",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2024470000",
+      "recordPath": "equipment/weidmueller-article-2024470000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2024470000.json"
+    },
+    {
+      "id": "weidmueller-article-1071680000",
+      "name": "TS 35X15/LL 2M/ST/ZN/O — DIN rail / Terminal rail, with slot, Accessories, 35 x 15 x 2000 mm, Slit width: 5.20 mm, Slit length: 25.00 mm, Steel, galvanic zinc plated and passivated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1071680000",
+      "recordPath": "equipment/weidmueller-article-1071680000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1071680000.json"
+    },
+    {
+      "id": "weidmueller-article-1071690000",
+      "name": "TS 35X7.5/LL/6X18 2M/O — DIN rail / Terminal rail, with slot, Accessories, 35 x 7.5 x 2000 mm, Slit width: 6.20 mm, Slit length: 18.00 mm, Steel, galvanic zinc plated and passivated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1071690000",
+      "recordPath": "equipment/weidmueller-article-1071690000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1071690000.json"
+    },
+    {
+      "id": "weidmueller-article-2023790000",
+      "name": "KTB GP 553520 CD S4 PE — Flange plate / Flange plate, Klippon TB (Terminal Box), 167 x 494 x 3 mm, Gland plates: left, right, electropolished, silver",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2023790000",
+      "recordPath": "equipment/weidmueller-article-2023790000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2023790000.json"
+    },
+    {
+      "id": "weidmueller-article-1694070000",
+      "name": "SKMU PG7-MS — Locknut for cable gland (metal) / Locknut for cable gland (metal), SKMU MS (brass locknut), PG 7, 2.8 mm, Brass, nickel-plated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1694070000",
+      "recordPath": "equipment/weidmueller-article-1694070000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1694070000.json"
+    },
+    {
+      "id": "weidmueller-article-9300090000",
+      "name": "TS 35X7.5 2M/ST/SZ — DIN rail / Terminal rail, without slot, Accessories, 35 x 7.5 x 2000 mm, Steel, galvanic zinc plated and passivated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-9300090000",
+      "recordPath": "equipment/weidmueller-article-9300090000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-9300090000.json"
+    },
+    {
+      "id": "weidmueller-article-8000037603",
+      "name": "TS 35X105_MPC_12 — DIN rail / Terminal rail, without slot, Terminal rails, 35 x 7.5 x 164 mm, Steel, galvanic zinc plated and passivated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-8000037603",
+      "recordPath": "equipment/weidmueller-article-8000037603.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-8000037603.json"
+    },
+    {
+      "id": "weidmueller-article-0383400000",
+      "name": "TS 35X7.5 2M/ST/ZN — DIN rail / Terminal rail, without slot, Accessories, 35 x 7.5 x 2000 mm, Steel, galvanic zinc plated and passivated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0383400000",
+      "recordPath": "equipment/weidmueller-article-0383400000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0383400000.json"
+    },
+    {
+      "id": "weidmueller-article-0383410000",
+      "name": "TS 35X7.5 1M/ST/ZN — DIN rail / Terminal rail, without slot, Accessories, 35 x 7.5 x 1000 mm, Steel, galvanized, chromium-plated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0383410000",
+      "recordPath": "equipment/weidmueller-article-0383410000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0383410000.json"
+    },
+    {
+      "id": "weidmueller-article-0514510000",
+      "name": "TS 35X7.5/LL 1M/ST/ZN — DIN rail / Terminal rail, with slot, Accessories, 35 x 7.5 x 1000 mm, Slit width: 5.20 mm, Slit length: 25.00 mm, Steel, galvanic zinc plated and passivated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0514510000",
+      "recordPath": "equipment/weidmueller-article-0514510000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0514510000.json"
+    },
+    {
+      "id": "weidmueller-article-0514500000",
+      "name": "TS 35X7.5/LL 2M/ST/ZN — DIN rail / Terminal rail, with slot, Accessories, 35 x 7.5 x 2000 mm, Slit width: 5.20 mm, Slit length: 25.00 mm, Steel, galvanic zinc plated and passivated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0514500000",
+      "recordPath": "equipment/weidmueller-article-0514500000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0514500000.json"
+    },
+    {
+      "id": "weidmueller-article-2023500000",
+      "name": "KTB GP 453815 CD S4 PE — Flange plate / Flange plate, Klippon TB (Terminal Box), 117 x 406 x 3 mm, Gland plates: left, right, electropolished, silver",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2023500000",
+      "recordPath": "equipment/weidmueller-article-2023500000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2023500000.json"
+    },
+    {
+      "id": "weidmueller-article-2023510000",
+      "name": "KTB GP 453820 AB S4 PE — Flange plate / Flange plate, Klippon TB (Terminal Box), 167 x 372 x 3 mm, Gland plates: top, Bottom, electropolished, silver",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2023510000",
+      "recordPath": "equipment/weidmueller-article-2023510000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2023510000.json"
+    },
+    {
+      "id": "weidmueller-article-8000037602",
+      "name": "TS 35X115 MPC VER SHORT — DIN rail / Terminal rail, without slot, Terminal rails, 35 x 7.5 x 155 mm, Steel, galvanic zinc plated and passivated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-8000037602",
+      "recordPath": "equipment/weidmueller-article-8000037602.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-8000037602.json"
+    },
+    {
+      "id": "weidmueller-article-2024140000",
+      "name": "KTB GP 765020 CD S4 PE — Flange plate / Flange plate, Klippon TB (Terminal Box), 167 x 341 x 3 mm, Gland plates: left, right, electropolished, silver",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2024140000",
+      "recordPath": "equipment/weidmueller-article-2024140000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2024140000.json"
+    },
+    {
+      "id": "weidmueller-article-1837380000",
+      "name": "TS 35X15/5X18 2M/ST/ZN — DIN rail / Terminal rail, with slot, Accessories, 35 x 15 x 2000 mm, Slit width: 5.20 mm, Slit length: 18.00 mm, Steel, galvanic zinc plated and passivated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1837380000",
+      "recordPath": "equipment/weidmueller-article-1837380000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1837380000.json"
+    },
+    {
+      "id": "weidmueller-article-2023130000",
+      "name": "KTB GP 303015 CD S4 PE — Flange plate / Flange plate, Klippon TB (Terminal Box), 117 x 254 x 3 mm, Gland plates: left, right, electropolished, silver",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2023130000",
+      "recordPath": "equipment/weidmueller-article-2023130000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2023130000.json"
+    },
+    {
+      "id": "weidmueller-article-2023120000",
+      "name": "KTB GP 303015 AB S4 PE — Flange plate / Flange plate, Klippon TB (Terminal Box), 117 x 300 x 3 mm, Gland plates: top, Bottom, electropolished, silver",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2023120000",
+      "recordPath": "equipment/weidmueller-article-2023120000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2023120000.json"
+    },
+    {
+      "id": "weidmueller-article-1747350000",
+      "name": "TS 35X7.5 2M/CRN — DIN rail / Terminal rail, without slot, Accessories, 35 x 7.5 x 2000 mm, Stainless steel, rust-proof, Stainless steel 1.4301, untreated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1747350000",
+      "recordPath": "equipment/weidmueller-article-1747350000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1747350000.json"
+    },
+    {
+      "id": "weidmueller-article-1694100000",
+      "name": "SKMU PG13,5-MS — Locknut for cable gland (metal) / Locknut for cable gland (metal), SKMU MS (brass locknut), PG 13.5, 3 mm, Brass, nickel-plated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1694100000",
+      "recordPath": "equipment/weidmueller-article-1694100000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1694100000.json"
+    },
+    {
+      "id": "weidmueller-article-1694110000",
+      "name": "SKMU PG16-MS — Locknut for cable gland (metal) / Locknut for cable gland (metal), SKMU MS (brass locknut), PG 16, 3 mm, Brass, nickel-plated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1694110000",
+      "recordPath": "equipment/weidmueller-article-1694110000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1694110000.json"
+    },
+    {
+      "id": "weidmueller-article-1076790000",
+      "name": "KSP EL90 — Protective cap (cable gland) / Protective cap (cable gland), 90.00 mm, PVC",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1076790000",
+      "recordPath": "equipment/weidmueller-article-1076790000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1076790000.json"
+    },
+    {
+      "id": "weidmueller-article-1076780000",
+      "name": "KSP EL80 — Protective cap (cable gland) / Protective cap (cable gland), 80.00 mm, PVC",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1076780000",
+      "recordPath": "equipment/weidmueller-article-1076780000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1076780000.json"
+    },
+    {
+      "id": "weidmueller-article-0117500000",
+      "name": "TS 15X5/LL 2M/ST/ZN — DIN rail / Terminal rail, with slot, Accessories, 15 x 5.5 x 2000 mm, Slit width: 4.20 mm, Slit length: 12.20 mm, Steel, galvanic zinc plated and passivated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0117500000",
+      "recordPath": "equipment/weidmueller-article-0117500000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0117500000.json"
+    },
+    {
+      "id": "weidmueller-article-0117510000",
+      "name": "TS 15X5/LL 1M/ST/ZN — DIN rail / Terminal rail, with slot, Accessories, 15 x 5.5 x 1000 mm, Slit width: 4.20 mm, Slit length: 12.00 mm, Steel, galvanic zinc plated and passivated",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0117510000",
+      "recordPath": "equipment/weidmueller-article-0117510000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0117510000.json"
+    },
+    {
+      "id": "weidmueller-article-2652320000",
+      "name": "CABTITE BP 4MM PA — Additional components cable gland / Slotted cable grommet (Cable entries system) 4 mm, 4 mm, -40 °C, 120 °C, Polyamide, white",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2652320000",
+      "recordPath": "equipment/weidmueller-article-2652320000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2652320000.json"
+    },
+    {
+      "id": "weidmueller-article-2652330000",
+      "name": "CABTITE BP 5MM PA — Additional components cable gland / Slotted cable grommet (Cable entries system) 5 mm, 5 mm, -40 °C, 120 °C, Polyamide, white",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2652330000",
+      "recordPath": "equipment/weidmueller-article-2652330000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2652330000.json"
+    },
+    {
+      "id": "weidmueller-article-2584130000",
+      "name": "CABTITE CGS M50 BK — Cable gland (electrical installation) / Split cable gland (Cable entries system) Cabtite (cable entry system) Polyamide, glass fibre-reinforced, Deep black, Height: 24.7 mm, M 50, -40 °C...120 °C, IP66",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2584130000",
+      "recordPath": "equipment/weidmueller-article-2584130000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2584130000.json"
+    },
+    {
+      "id": "weidmueller-article-2584120000",
+      "name": "CABTITE CGS M63 BK — Cable gland (electrical installation) / Split cable gland (Cable entries system) Cabtite (cable entry system) Polyamide, glass fibre-reinforced, Deep black, Height: 24.7 mm, M 63, -40 °C...120 °C, IP66",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2584120000",
+      "recordPath": "equipment/weidmueller-article-2584120000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2584120000.json"
+    },
+    {
+      "id": "weidmueller-article-2066750000",
+      "name": "VP M32 EX SI 7J — Closure element cable gland / Ex sealing plugs (plastic) M 32, 15 mm, Polyamide 6, Silicone",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2066750000",
+      "recordPath": "equipment/weidmueller-article-2066750000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2066750000.json"
+    },
+    {
+      "id": "weidmueller-article-2066740000",
+      "name": "VP M25 EX SI 7J — Closure element cable gland / Ex sealing plugs (plastic) M 25, 10 mm, Polyamide 6, Silicone",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2066740000",
+      "recordPath": "equipment/weidmueller-article-2066740000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2066740000.json"
+    },
+    {
+      "id": "weidmueller-article-2017260000",
+      "name": "VG M25 EXE 12-17 CR 7J — Ex cable gland (plastic) / Ex cable gland (plastic), VG Exe 7J (Ex plastic cable gland 7J Exe), M 25, 10 mm, OD min. 12 - OD max. 17 mm, IP54, IP66, IP67, IP68 - 5 bar (30 min.), Polyamide 6",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2017260000",
+      "recordPath": "equipment/weidmueller-article-2017260000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2017260000.json"
+    },
+    {
+      "id": "weidmueller-article-1724580000",
+      "name": "FM 4.2/TS35 — Mounting foot on mounting rail / Mounting foot on mounting rail, TS 35",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1724580000",
+      "recordPath": "equipment/weidmueller-article-1724580000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1724580000.json"
+    },
+    {
+      "id": "weidmueller-article-1909850000",
+      "name": "VG PG48-K67 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, PG 48, 14 mm, OD min. 34 - OD max. 44 mm, Polyamide 6",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1909850000",
+      "recordPath": "equipment/weidmueller-article-1909850000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1909850000.json"
+    },
+    {
+      "id": "weidmueller-article-2652450000",
+      "name": "CABTITE BP 21MM PA — Additional components cable gland / Slotted cable grommet (Cable entries system) 21 mm, 21 mm, -60 °C, 100 °C, Polyamide, red",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2652450000",
+      "recordPath": "equipment/weidmueller-article-2652450000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2652450000.json"
+    },
+    {
+      "id": "weidmueller-article-1909840000",
+      "name": "VG PG42-K67 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, PG 42, 13 mm, OD min. 30 - OD max. 38 mm, Polyamide 6",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1909840000",
+      "recordPath": "equipment/weidmueller-article-1909840000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1909840000.json"
+    },
+    {
+      "id": "weidmueller-article-2652440000",
+      "name": "CABTITE BP 20MM PA — Additional components cable gland / Slotted cable grommet (Cable entries system) 20 mm, 20 mm, -60 °C, 100 °C, Polyamide, red",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2652440000",
+      "recordPath": "equipment/weidmueller-article-2652440000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2652440000.json"
+    },
+    {
+      "id": "weidmueller-article-2584180000",
+      "name": "CABTITE CGS M25 BK — Cable gland (electrical installation) / Split cable gland (Cable entries system) Cabtite (cable entry system) Polyamide, glass fibre-reinforced, Deep black, Height: 23.7 mm, M 25, -40 °C...120 °C, IP66",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2584180000",
+      "recordPath": "equipment/weidmueller-article-2584180000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2584180000.json"
+    },
+    {
+      "id": "weidmueller-article-2652380000",
+      "name": "CABTITE BP 10MM PA — Additional components cable gland / Slotted cable grommet (Cable entries system) 10 mm, 10 mm, -40 °C, 120 °C, Polyamide, white",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2652380000",
+      "recordPath": "equipment/weidmueller-article-2652380000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2652380000.json"
+    },
+    {
+      "id": "weidmueller-article-0101700000",
+      "name": "TST 2/M6 — Mounting foot for mounting rail / Mounting foot for mounting rail, M 6, Steel",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-0101700000",
+      "recordPath": "equipment/weidmueller-article-0101700000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-0101700000.json"
+    },
+    {
+      "id": "weidmueller-article-1016070000",
+      "name": "VG 16 HQ K68 9-13 — Cable gland (electrical installation) / Cable gland (plastic) Accessories, straight, PG 16, OD min. 9 - OD max. 13 mm, Polycarbonate",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1016070000",
+      "recordPath": "equipment/weidmueller-article-1016070000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1016070000.json"
+    },
+    {
+      "id": "weidmueller-article-1461170000",
+      "name": "VG M32 EXE SW — Cable gland Ex (electrical installation) / Ex cable gland (plastic) VG Exe 4J (Ex plastic cable gland 4J Exe) straight, M 32, 15 mm, OD min. 18 - OD max. 25 mm, IP54, IP66, IP67, IP68 - 5 bar (30 min.) Polyamide 6",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1461170000",
+      "recordPath": "equipment/weidmueller-article-1461170000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1461170000.json"
+    },
+    {
+      "id": "weidmueller-article-1719480000",
+      "name": "GWDR PG16-PO — Sealing ring (electric) / Sealing ring (Cable gland) PG 16, Polyethylene",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1719480000",
+      "recordPath": "equipment/weidmueller-article-1719480000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1719480000.json"
+    },
+    {
+      "id": "weidmueller-article-1719490000",
+      "name": "GWDR PG21-PO — Sealing ring (electric) / Sealing ring (Cable gland) PG 21, Polyethylene",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1719490000",
+      "recordPath": "equipment/weidmueller-article-1719490000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1719490000.json"
+    },
+    {
+      "id": "weidmueller-article-1909770000",
+      "name": "VG PG9-K67 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, PG 9, 8 mm, OD min. 4 - OD max. 8 mm, Polyamide 6",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1909770000",
+      "recordPath": "equipment/weidmueller-article-1909770000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1909770000.json"
+    },
+    {
+      "id": "weidmueller-article-2584050000",
+      "name": "CABTITE LNS M40 BK — Additional components cable gland / Plastic locknut (Cable entries system) Cabtite (cable entry system) Polyamide, glass fibre-reinforced, Deep black, Height: 48 mm, Width: 48 mm, Depth: 7 mm, -40 °C...120 °C",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2584050000",
+      "recordPath": "equipment/weidmueller-article-2584050000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2584050000.json"
+    },
+    {
+      "id": "weidmueller-article-1909760000",
+      "name": "VG PG7-K67 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, PG 7, 8 mm, OD min. 3 - OD max. 6.5 mm, Polyamide 6",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1909760000",
+      "recordPath": "equipment/weidmueller-article-1909760000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1909760000.json"
+    },
+    {
+      "id": "weidmueller-article-2017780000",
+      "name": "VG M40 EXI 23-32 CR 7J — Ex cable gland (plastic) / Ex cable gland (plastic), VG Exi 7J (Ex plastic cable gland 7J Exi), M 40, 18 mm, OD min. 23 - OD max. 32 mm, IP54, IP66, IP67, IP68 - 5 bar (30 min.), Polyamide 6",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2017780000",
+      "recordPath": "equipment/weidmueller-article-2017780000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2017780000.json"
+    },
+    {
+      "id": "weidmueller-article-2017790000",
+      "name": "VG M50 EXI 31-38 CR 7J — Ex cable gland (plastic) / Ex cable gland (plastic), VG Exi 7J (Ex plastic cable gland 7J Exi), M 50, 18 mm, OD min. 31 - OD max. 38 mm, IP54, IP66, IP67, IP68 - 5 bar (30 min.), Polyamide 6",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2017790000",
+      "recordPath": "equipment/weidmueller-article-2017790000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2017790000.json"
+    },
+    {
+      "id": "weidmueller-article-1779100000",
+      "name": "TSTW 5/M5 ZN — Mounting foot for mounting rail / Mounting foot for mounting rail, M 5, Steel",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1779100000",
+      "recordPath": "equipment/weidmueller-article-1779100000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1779100000.json"
+    },
+    {
+      "id": "weidmueller-article-1697440000",
+      "name": "SKMU PG7-K GR — Additional components cable gland / Locknut for cable gland (plastic) SKMU PA (plastic locknut) PG 7, 5 mm, Polyamid 6 (PA6 - GF30)",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1697440000",
+      "recordPath": "equipment/weidmueller-article-1697440000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1697440000.json"
+    },
+    {
+      "id": "weidmueller-article-1697450000",
+      "name": "SKMU PG9-K GR — Additional components cable gland / Locknut for cable gland (plastic) SKMU PA (plastic locknut) PG 9, 5 mm, Polyamid 6 (PA6 - GF30)",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1697450000",
+      "recordPath": "equipment/weidmueller-article-1697450000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1697450000.json"
+    },
+    {
+      "id": "weidmueller-article-1698220000",
+      "name": "SKMU PG21-K GR — Additional components cable gland / Locknut for cable gland (plastic) SKMU PA (plastic locknut) PG 21, 7 mm, Polyamid 6 (PA6 - GF30)",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1698220000",
+      "recordPath": "equipment/weidmueller-article-1698220000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1698220000.json"
+    },
+    {
+      "id": "weidmueller-article-1698230000",
+      "name": "SKMU PG29-K GR — Additional components cable gland / Locknut for cable gland (plastic) SKMU PA (plastic locknut) PG 29, 7 mm, Polyamid 6 (PA6 - GF30)",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1698230000",
+      "recordPath": "equipment/weidmueller-article-1698230000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1698230000.json"
+    },
+    {
+      "id": "weidmueller-article-1772510000",
+      "name": "SKMU M63 - K GR — Additional components cable gland / Locknut for cable gland (plastic) SKMU PA (plastic locknut) M 63, 8 mm, Polyamid 6 (PA6 - GF30)",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1772510000",
+      "recordPath": "equipment/weidmueller-article-1772510000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1772510000.json"
+    },
+    {
+      "id": "weidmueller-article-1772500000",
+      "name": "SKMU M50 - K GR — Additional components cable gland / Locknut for cable gland (plastic) SKMU PA (plastic locknut) M 50, 8 mm, Polyamid 6 (PA6 - GF30)",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1772500000",
+      "recordPath": "equipment/weidmueller-article-1772500000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1772500000.json"
+    },
+    {
+      "id": "weidmueller-article-2584030000",
+      "name": "CABTITE LNS M50 BK — Additional components cable gland / Plastic locknut (Cable entries system) Cabtite (cable entry system) Polyamide, glass fibre-reinforced, Deep black, Height: 58 mm, Width: 58 mm, Depth: 7 mm, -40 °C...120 °C",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2584030000",
+      "recordPath": "equipment/weidmueller-article-2584030000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2584030000.json"
+    },
+    {
+      "id": "weidmueller-article-1777970000",
+      "name": "GWDR M40-PO — Sealing ring (electric) / Sealing ring (Cable gland) M 40, Polyethylene",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1777970000",
+      "recordPath": "equipment/weidmueller-article-1777970000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1777970000.json"
+    },
+    {
+      "id": "weidmueller-article-1909700000",
+      "name": "VG M20-K67 10-14 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, M 20, 10 mm, OD min. 10 - OD max. 14 mm, Polyamide 6",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1909700000",
+      "recordPath": "equipment/weidmueller-article-1909700000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1909700000.json"
+    },
+    {
+      "id": "weidmueller-article-1777960000",
+      "name": "GWDR M32-PO — Sealing ring (electric) / Sealing ring (Cable gland) M 32, Polyethylene",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1777960000",
+      "recordPath": "equipment/weidmueller-article-1777960000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1777960000.json"
+    },
+    {
+      "id": "weidmueller-article-1909710000",
+      "name": "VG M25-K67 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, M 25, 10 mm, OD min. 13 - OD max. 18 mm, Polyamide 6",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1909710000",
+      "recordPath": "equipment/weidmueller-article-1909710000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1909710000.json"
+    },
+    {
+      "id": "weidmueller-article-2017750000",
+      "name": "VG M32 EXI 16-21 CR 7J — Ex cable gland (plastic) / Ex cable gland (plastic), VG Exi 7J (Ex plastic cable gland 7J Exi), M 32, 10 mm, OD min. 16 - OD max. 21 mm, IP54, IP66, IP67, IP68 - 5 bar (30 min.), Polyamide 6",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2017750000",
+      "recordPath": "equipment/weidmueller-article-2017750000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2017750000.json"
+    },
+    {
+      "id": "weidmueller-article-2584090000",
+      "name": "CABTITE LNS M25 BK — Additional components cable gland / Plastic locknut (Cable entries system) Cabtite (cable entry system) Polyamide, glass fibre-reinforced, Deep black, Height: 33 mm, Width: 33 mm, Depth: 7 mm, -40 °C...120 °C",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2584090000",
+      "recordPath": "equipment/weidmueller-article-2584090000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2584090000.json"
+    },
+    {
+      "id": "weidmueller-article-1719450000",
+      "name": "GWDR PG9-PO — Sealing ring (electric) / Sealing ring (Cable gland) PG 9, Polyethylene",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1719450000",
+      "recordPath": "equipment/weidmueller-article-1719450000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1719450000.json"
+    },
+    {
+      "id": "weidmueller-article-1719440000",
+      "name": "GWDR PG7-PO — Sealing ring (electric) / Sealing ring (Cable gland) PG 7, Polyethylene",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1719440000",
+      "recordPath": "equipment/weidmueller-article-1719440000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1719440000.json"
+    },
+    {
+      "id": "weidmueller-article-1525530000",
+      "name": "VG 16 HQ K68 2X7 SW — Cable gland (electrical installation) / Cable gland (plastic) Accessories, straight, PG 16, OD min. 7 - OD max. 7 mm, Polycarbonate",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1525530000",
+      "recordPath": "equipment/weidmueller-article-1525530000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1525530000.json"
+    },
+    {
+      "id": "weidmueller-article-1697480000",
+      "name": "SKMU PG16-K GR — Additional components cable gland / Locknut for cable gland (plastic) SKMU PA (plastic locknut) PG 16, 6 mm, Polyamid 6 (PA6 - GF30)",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1697480000",
+      "recordPath": "equipment/weidmueller-article-1697480000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1697480000.json"
+    },
+    {
+      "id": "weidmueller-article-1461070000",
+      "name": "VG M25 EXI BL — Cable gland Ex (electrical installation) / Ex cable gland (plastic) VG Exi 4J (Ex plastic cable gland 4J Exi) straight, M 25, 10 mm, OD min. 13 - OD max. 18 mm, IP54, IP66, IP67, IP68 - 5 bar (30 min.) Polyamide 6",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1461070000",
+      "recordPath": "equipment/weidmueller-article-1461070000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1461070000.json"
+    },
+    {
+      "id": "weidmueller-article-1698250000",
+      "name": "SKMU PG42-K GR — Additional components cable gland / Locknut for cable gland (plastic) SKMU PA (plastic locknut) PG 42, 8 mm, Polyamid 6 (PA6 - GF30)",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1698250000",
+      "recordPath": "equipment/weidmueller-article-1698250000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1698250000.json"
+    },
+    {
+      "id": "weidmueller-article-1698240000",
+      "name": "SKMU PG36-K GR — Additional components cable gland / Locknut for cable gland (plastic) SKMU PA (plastic locknut) PG 36, 8 mm, Polyamid 6 (PA6 - GF30)",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1698240000",
+      "recordPath": "equipment/weidmueller-article-1698240000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1698240000.json"
+    },
+    {
+      "id": "weidmueller-article-1909670000",
+      "name": "VG M16-K67 4-8 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, M 16, 8 mm, OD min. 4 - OD max. 8 mm, Polyamide 6",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1909670000",
+      "recordPath": "equipment/weidmueller-article-1909670000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1909670000.json"
+    },
+    {
+      "id": "weidmueller-article-2584150000",
+      "name": "CABTITE CGS M40 BK — Cable gland (electrical installation) / Split cable gland (Cable entries system) Cabtite (cable entry system) Polyamide, glass fibre-reinforced, Deep black, Height: 24.7 mm, M 40, -40 °C...120 °C, IP66",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2584150000",
+      "recordPath": "equipment/weidmueller-article-2584150000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2584150000.json"
+    },
+    {
+      "id": "weidmueller-article-1909660000",
+      "name": "VG M12-K67 — Cable gland (electrical installation) / Cable gland (plastic) VG K (standard plastic cable gland) straight, M 12, 8 mm, OD min. 3 - OD max. 6.5 mm, Polyamide 6",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1909660000",
+      "recordPath": "equipment/weidmueller-article-1909660000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1909660000.json"
+    },
+    {
+      "id": "weidmueller-article-2017680000",
+      "name": "VG M16 EXI 5-8 CR 7J — Ex cable gland (plastic) / Ex cable gland (plastic), VG Exi 7J (Ex plastic cable gland 7J Exi), M 16, 10 mm, OD min. 5 - OD max. 8 mm, IP54, IP66, IP67, IP68 - 5 bar (30 min.), Polyamide 6",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2017680000",
+      "recordPath": "equipment/weidmueller-article-2017680000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2017680000.json"
+    },
+    {
+      "id": "weidmueller-article-1772460000",
+      "name": "SKMU M20 - K GR — Additional components cable gland / Locknut for cable gland (plastic) SKMU PA (plastic locknut) M 20, 6 mm, Polyamid 6 (PA6 - GF30)",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1772460000",
+      "recordPath": "equipment/weidmueller-article-1772460000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1772460000.json"
+    },
+    {
+      "id": "weidmueller-article-1772470000",
+      "name": "SKMU M25 - K GR — Additional components cable gland / Locknut for cable gland (plastic) SKMU PA (plastic locknut) M 25, 6 mm, Polyamid 6 (PA6 - GF30)",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1772470000",
+      "recordPath": "equipment/weidmueller-article-1772470000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-1772470000.json"
+    },
+    {
+      "id": "weidmueller-article-2652350000",
+      "name": "CABTITE BP 7MM PA — Additional components cable gland / Slotted cable grommet (Cable entries system) 7 mm, 7 mm, -40 °C, 120 °C, Polyamide, white",
+      "manufacturer": "Weidmüller",
+      "formats": [
+        "DWG",
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2652350000",
+      "recordPath": "equipment/weidmueller-article-2652350000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2652350000.json"
+    },
+    {
       "id": "weidmueller-article-2652340000",
       "name": "CABTITE BP 6MM PA — Additional components cable gland / Slotted cable grommet (Cable entries system) 6 mm, 6 mm, -40 °C, 120 °C, Polyamide, white",
       "manufacturer": "Weidmüller",
@@ -1278,100 +2629,161 @@
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weidmueller-article-2584010000.json"
     },
     {
-      "id": "se-article-la9lb920",
-      "name": "LA9LB920 — Current limiter, TeSys U / TeSys GV2, 32A/690V, activation 1kA, Iq 100kA@440V, DIN rail mounting",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-xt3-3p-fixed-din-rail-6161605840",
+      "name": "XT3 3p FIXED DIN RAIL",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "STEP",
+        "DXF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-la9lb920",
-      "recordPath": "equipment/se-article-la9lb920.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-la9lb920.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-xt3-3p-fixed-din-rail-6161605840",
+      "recordPath": "equipment/mfr-abb-xt3-3p-fixed-din-rail-6161605840.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-xt3-3p-fixed-din-rail-6161605840.json"
     },
     {
-      "id": "se-article-bmxxbp0800h",
-      "name": "BMXXBP0800H — Backplane, Modicon X80, 8 slots, panel, mounting plate or DIN rail mounting, ruggedized",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-xt4-3p-fixed-din-rail-b40b93ae6a",
+      "name": "XT4 3p FIXED DIN RAIL",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "STEP",
+        "DXF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmxxbp0800h",
-      "recordPath": "equipment/se-article-bmxxbp0800h.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmxxbp0800h.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-xt4-3p-fixed-din-rail-b40b93ae6a",
+      "recordPath": "equipment/mfr-abb-xt4-3p-fixed-din-rail-b40b93ae6a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-xt4-3p-fixed-din-rail-b40b93ae6a.json"
     },
     {
-      "id": "se-article-gv2afam",
-      "name": "GV2AFAM — TeSys - Snap In BLOC DE MONTAGE GV2 MS SNAP-IN",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-xt4-4p-fixed-din-rail-45d9e57c69",
+      "name": "XT4 4p FIXED DIN RAIL",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "STEP",
+        "DXF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-gv2afam",
-      "recordPath": "equipment/se-article-gv2afam.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-gv2afam.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-xt4-4p-fixed-din-rail-45d9e57c69",
+      "recordPath": "equipment/mfr-abb-xt4-4p-fixed-din-rail-45d9e57c69.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-xt4-4p-fixed-din-rail-45d9e57c69.json"
     },
     {
-      "id": "se-article-bmxxbp0400h",
-      "name": "BMXXBP0400H — Backplane, Modicon X80, 4 slots, panel, mounitng plate or DIN rail mounting, ruggedized",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-3-4pole-low-voltage-mccb-series-isomax-fixed-version-din-rail-assembly-s3-497813b760",
+      "name": "3/4Pole low voltage MCCB series Isomax - Fixed version DIN rail assembly S3",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "DXF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmxxbp0400h",
-      "recordPath": "equipment/se-article-bmxxbp0400h.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmxxbp0400h.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-3-4pole-low-voltage-mccb-series-isomax-fixed-version-din-rail-assembly-s3-497813b760",
+      "recordPath": "equipment/mfr-abb-3-4pole-low-voltage-mccb-series-isomax-fixed-version-din-rail-assembly-s3-497813b760.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-3-4pole-low-voltage-mccb-series-isomax-fixed-version-din-rail-assembly-s3-497813b760.json"
     },
     {
-      "id": "se-article-bmxxbp0400",
-      "name": "BMXXBP0400 — Backplane, Modicon X80 automation platform, 4 slots, panel, plate or DIN rail mounting",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-3-4pole-low-voltage-mccb-series-isomax-fixed-version-din-rail-assembly-s4-2c0fdea229",
+      "name": "3/4Pole low voltage MCCB series Isomax - Fixed version DIN rail assembly S4",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "DXF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmxxbp0400",
-      "recordPath": "equipment/se-article-bmxxbp0400.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmxxbp0400.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-3-4pole-low-voltage-mccb-series-isomax-fixed-version-din-rail-assembly-s4-2c0fdea229",
+      "recordPath": "equipment/mfr-abb-3-4pole-low-voltage-mccb-series-isomax-fixed-version-din-rail-assembly-s4-2c0fdea229.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-3-4pole-low-voltage-mccb-series-isomax-fixed-version-din-rail-assembly-s4-2c0fdea229.json"
     },
     {
-      "id": "se-article-bmxxbp0600h",
-      "name": "BMXXBP0600H — Backplane, Modicon X80, 6 slots, panel, mounitng plate or DIN rail mounting, ruggedized",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-3-4pole-low-voltage-mccb-series-isomax-fixed-version-din-rail-assembly-s5-b781d3e9db",
+      "name": "3/4Pole low voltage MCCB series Isomax - Fixed version DIN rail assembly S5",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "DXF"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmxxbp0600h",
-      "recordPath": "equipment/se-article-bmxxbp0600h.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmxxbp0600h.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-3-4pole-low-voltage-mccb-series-isomax-fixed-version-din-rail-assembly-s5-b781d3e9db",
+      "recordPath": "equipment/mfr-abb-3-4pole-low-voltage-mccb-series-isomax-fixed-version-din-rail-assembly-s5-b781d3e9db.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-3-4pole-low-voltage-mccb-series-isomax-fixed-version-din-rail-assembly-s5-b781d3e9db.json"
     },
     {
-      "id": "se-article-bmxxbp0800",
-      "name": "BMXXBP0800 — Backplane, Modicon X80, 8 slots, panel, mounting plate or DIN rail mounting",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-din-rail-1mw-3c675453af",
+      "name": "DIN Rail 1MW",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
-        "STEP"
+        "SVG"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmxxbp0800",
-      "recordPath": "equipment/se-article-bmxxbp0800.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmxxbp0800.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-din-rail-1mw-3c675453af",
+      "recordPath": "equipment/mfr-abb-din-rail-1mw-3c675453af.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-din-rail-1mw-3c675453af.json"
     },
     {
-      "id": "se-article-bmxxbp0600",
-      "name": "BMXXBP0600 — Backplane, Modicon X80, 6 slots, panel, mounting plate or DIN rail mounting",
-      "manufacturer": "Schneider Electric",
+      "id": "mfr-abb-m-clamp16-4899daaa35",
+      "name": "M-clamp16",
+      "manufacturer": "ABB",
       "formats": [
-        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-m-clamp16-4899daaa35",
+      "recordPath": "equipment/mfr-abb-m-clamp16-4899daaa35.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-m-clamp16-4899daaa35.json"
+    },
+    {
+      "id": "mfr-abb-m-clamp22-a7057a881a",
+      "name": "M-clamp22",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-m-clamp22-a7057a881a",
+      "recordPath": "equipment/mfr-abb-m-clamp22-a7057a881a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-m-clamp22-a7057a881a.json"
+    },
+    {
+      "id": "mfr-abb-m-clamp28-f4942f997e",
+      "name": "M-clamp28",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-m-clamp28-f4942f997e",
+      "recordPath": "equipment/mfr-abb-m-clamp28-f4942f997e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-m-clamp28-f4942f997e.json"
+    },
+    {
+      "id": "mfr-abb-m-clamp34-6740c5d8cb",
+      "name": "M-clamp34",
+      "manufacturer": "ABB",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-m-clamp34-6740c5d8cb",
+      "recordPath": "equipment/mfr-abb-m-clamp34-6740c5d8cb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-m-clamp34-6740c5d8cb.json"
+    },
+    {
+      "id": "mfr-abb-mg-s-11-100-1-1-fast-installation-with-screwdriver-attach-to-din-rail-horizontal-svg-a6a6d11c7d",
+      "name": "MG/S 11.100.1.1, Fast Installation (with Screwdriver), Attach to DIN rail horizontal - .svg",
+      "manufacturer": "ABB",
+      "formats": [
+        "SVG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-mg-s-11-100-1-1-fast-installation-with-screwdriver-attach-to-din-rail-horizontal-svg-a6a6d11c7d",
+      "recordPath": "equipment/mfr-abb-mg-s-11-100-1-1-fast-installation-with-screwdriver-attach-to-din-rail-horizontal-svg-a6a6d11c7d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-mg-s-11-100-1-1-fast-installation-with-screwdriver-attach-to-din-rail-horizontal-svg-a6a6d11c7d.json"
+    },
+    {
+      "id": "mfr-abb-mg-s-11-100-1-1-fast-installation-with-screwdriver-loosen-from-din-rail-horizontal-svg-44bd32f958",
+      "name": "MG/S 11.100.1.1, Fast Installation (with Screwdriver), Loosen from DIN rail horizontal - .svg",
+      "manufacturer": "ABB",
+      "formats": [
+        "SVG"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-mg-s-11-100-1-1-fast-installation-with-screwdriver-loosen-from-din-rail-horizontal-svg-44bd32f958",
+      "recordPath": "equipment/mfr-abb-mg-s-11-100-1-1-fast-installation-with-screwdriver-loosen-from-din-rail-horizontal-svg-44bd32f958.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-mg-s-11-100-1-1-fast-installation-with-screwdriver-loosen-from-din-rail-horizontal-svg-44bd32f958.json"
+    },
+    {
+      "id": "mfr-abb-din-rail-spee-9cc6adec3d",
+      "name": "Din rail - SpEe",
+      "manufacturer": "ABB",
+      "formats": [
         "STEP"
       ],
-      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/se-article-bmxxbp0600",
-      "recordPath": "equipment/se-article-bmxxbp0600.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/se-article-bmxxbp0600.json"
+      "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-din-rail-spee-9cc6adec3d",
+      "recordPath": "equipment/mfr-abb-din-rail-spee-9cc6adec3d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-din-rail-spee-9cc6adec3d.json"
     },
     {
       "id": "eaton-article-101452",
@@ -1624,1248 +3036,6 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199468",
       "recordPath": "equipment/eaton-article-199468.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199468.json"
-    },
-    {
-      "id": "obo-bettermann-article-6000062",
-      "name": "6000062 — Mesh cable tray GR-Magic® 35 G",
-      "manufacturer": "OBO Bettermann",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6000062",
-      "recordPath": "equipment/obo-bettermann-article-6000062.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6000062.json"
-    },
-    {
-      "id": "obo-bettermann-article-6000063",
-      "name": "6000063 — Mesh cable tray GR-Magic® 35 G",
-      "manufacturer": "OBO Bettermann",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6000063",
-      "recordPath": "equipment/obo-bettermann-article-6000063.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6000063.json"
-    },
-    {
-      "id": "obo-bettermann-article-6000064",
-      "name": "6000064 — Mesh cable tray GR-Magic® 35 G",
-      "manufacturer": "OBO Bettermann",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6000064",
-      "recordPath": "equipment/obo-bettermann-article-6000064.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6000064.json"
-    },
-    {
-      "id": "obo-bettermann-article-6000060",
-      "name": "6000060 — Mesh cable tray GR-Magic® 35 G",
-      "manufacturer": "OBO Bettermann",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6000060",
-      "recordPath": "equipment/obo-bettermann-article-6000060.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6000060.json"
-    },
-    {
-      "id": "obo-bettermann-article-6001840",
-      "name": "6001840 — Cover for mesh cable tray, latchable FS",
-      "manufacturer": "OBO Bettermann",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6001840",
-      "recordPath": "equipment/obo-bettermann-article-6001840.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6001840.json"
-    },
-    {
-      "id": "obo-bettermann-article-6000066",
-      "name": "6000066 — Mesh cable tray GR-Magic® 35 G",
-      "manufacturer": "OBO Bettermann",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6000066",
-      "recordPath": "equipment/obo-bettermann-article-6000066.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6000066.json"
-    },
-    {
-      "id": "obo-bettermann-article-6016715",
-      "name": "6016715 — Corner connector G",
-      "manufacturer": "OBO Bettermann",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6016715",
-      "recordPath": "equipment/obo-bettermann-article-6016715.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6016715.json"
-    },
-    {
-      "id": "obo-bettermann-article-6036010",
-      "name": "6036010 — 45° bend 35 FT",
-      "manufacturer": "OBO Bettermann",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6036010",
-      "recordPath": "equipment/obo-bettermann-article-6036010.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6036010.json"
-    },
-    {
-      "id": "obo-bettermann-article-6036510",
-      "name": "6036510 — 90° bend 35 FT",
-      "manufacturer": "OBO Bettermann",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6036510",
-      "recordPath": "equipment/obo-bettermann-article-6036510.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6036510.json"
-    },
-    {
-      "id": "obo-bettermann-article-6038010",
-      "name": "6038010 — T piece 35 FT",
-      "manufacturer": "OBO Bettermann",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6038010",
-      "recordPath": "equipment/obo-bettermann-article-6038010.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6038010.json"
-    },
-    {
-      "id": "obo-bettermann-article-6042201",
-      "name": "6042201 — Add-on tee 35 FT",
-      "manufacturer": "OBO Bettermann",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6042201",
-      "recordPath": "equipment/obo-bettermann-article-6042201.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6042201.json"
-    },
-    {
-      "id": "obo-bettermann-article-6051340",
-      "name": "6051340 — Cover with turn buckle FT (DRL 100 FT)",
-      "manufacturer": "OBO Bettermann",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6051340",
-      "recordPath": "equipment/obo-bettermann-article-6051340.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6051340.json"
-    },
-    {
-      "id": "obo-bettermann-article-6053106",
-      "name": "6053106 — Cable tray MKS 35 FT (MKS 310 FT)",
-      "manufacturer": "OBO Bettermann",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6053106",
-      "recordPath": "equipment/obo-bettermann-article-6053106.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6053106.json"
-    },
-    {
-      "id": "obo-bettermann-article-6053203",
-      "name": "6053203 — Cable tray MKS 35 FT (MKS 320 FT)",
-      "manufacturer": "OBO Bettermann",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6053203",
-      "recordPath": "equipment/obo-bettermann-article-6053203.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6053203.json"
-    },
-    {
-      "id": "obo-bettermann-article-6053300",
-      "name": "6053300 — Cable tray MKS 35 FT (MKS 330 FT)",
-      "manufacturer": "OBO Bettermann",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6053300",
-      "recordPath": "equipment/obo-bettermann-article-6053300.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6053300.json"
-    },
-    {
-      "id": "schneider-electric-article-eva1fwhs12",
-      "name": "EVA1FWHS12 — EVlink Pro AC Metal Cable Holder Installed on Side of Metal Kit Enclosure",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-eva1fwhs12",
-      "recordPath": "equipment/schneider-electric-article-eva1fwhs12.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-eva1fwhs12.json"
-    },
-    {
-      "id": "legrand-article-0-201-23",
-      "name": "0 201 23 — Gaine à câbles externe XL³400 - 600x310x175mm",
-      "manufacturer": "Legrand",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-23",
-      "recordPath": "equipment/legrand-article-0-201-23.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-23.json"
-    },
-    {
-      "id": "legrand-article-0-201-27",
-      "name": "0 201 27 — Gaine à câbles externe XL³400 - 1200x310x175mm",
-      "manufacturer": "Legrand",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-27",
-      "recordPath": "equipment/legrand-article-0-201-27.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-27.json"
-    },
-    {
-      "id": "legrand-article-0-201-28",
-      "name": "0 201 28 — Gaine à câbles externe XL³400 - 1500x310x175mm",
-      "manufacturer": "Legrand",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-28",
-      "recordPath": "equipment/legrand-article-0-201-28.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-28.json"
-    },
-    {
-      "id": "legrand-article-0-201-38",
-      "name": "0 201 38 — Gaine à câbles externe XL³400 - 1600x310x175mm",
-      "manufacturer": "Legrand",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-38",
-      "recordPath": "equipment/legrand-article-0-201-38.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-38.json"
-    },
-    {
-      "id": "legrand-article-0-201-39",
-      "name": "0 201 39 — Gaine à câbles externe XL³400 - 1900x310x175mm",
-      "manufacturer": "Legrand",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-39",
-      "recordPath": "equipment/legrand-article-0-201-39.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-39.json"
-    },
-    {
-      "id": "niedax-article-rlvc-60-100",
-      "name": "RLVC 60.100 — Niedax perforated cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rlvc-60-100",
-      "recordPath": "equipment/niedax-article-rlvc-60-100.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rlvc-60-100.json"
-    },
-    {
-      "id": "niedax-article-rlvc-60-300",
-      "name": "RLVC 60.300 — Niedax cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rlvc-60-300",
-      "recordPath": "equipment/niedax-article-rlvc-60-300.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rlvc-60-300.json"
-    },
-    {
-      "id": "niedax-article-mtc-54-300-f",
-      "name": "MTC 54.300 F — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-54-300-f",
-      "recordPath": "equipment/niedax-article-mtc-54-300-f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-54-300-f.json"
-    },
-    {
-      "id": "niedax-article-grmb-50",
-      "name": "GRMB 50 — Mesh Tray Mounting Bracket",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-grmb-50",
-      "recordPath": "equipment/niedax-article-grmb-50.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-grmb-50.json"
-    },
-    {
-      "id": "niedax-article-gtka-50-s",
-      "name": "GTKA 50 S — Niedax wire mesh tray cable outlet plate",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF",
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-gtka-50-s",
-      "recordPath": "equipment/niedax-article-gtka-50-s.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-gtka-50-s.json"
-    },
-    {
-      "id": "schneider-electric-article-lvs08776",
-      "name": "LVS08776 — Cable-tie support, PrismaSeT P, for enclosure W650, Set of 4",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08776",
-      "recordPath": "equipment/schneider-electric-article-lvs08776.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08776.json"
-    },
-    {
-      "id": "schneider-electric-article-lvs08778",
-      "name": "LVS08778 — Cable-tie support, PrismaSeT P, for enclosure W800, Set of 4",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08778",
-      "recordPath": "equipment/schneider-electric-article-lvs08778.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08778.json"
-    },
-    {
-      "id": "schneider-electric-article-knb160zfg100",
-      "name": "KNB160ZFG100 — Canalis KN - Kabelverloopsteun - 100mm",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-knb160zfg100",
-      "recordPath": "equipment/schneider-electric-article-knb160zfg100.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-knb160zfg100.json"
-    },
-    {
-      "id": "obo-bettermann-article-6067301",
-      "name": "6067301 — Straight connector FT (RLVK 35 FT)",
-      "manufacturer": "OBO Bettermann",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-6067301",
-      "recordPath": "equipment/obo-bettermann-article-6067301.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-6067301.json"
-    },
-    {
-      "id": "niedax-article-mtce-54-300-v",
-      "name": "MTCE 54.300 V — Niedax wire mesh cable tray elbow",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtce-54-300-v",
-      "recordPath": "equipment/niedax-article-mtce-54-300-v.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtce-54-300-v.json"
-    },
-    {
-      "id": "legrand-article-0-204-26",
-      "name": "0 204 26 — Kit gaine à câbles interne pour coffret XL³800 hauteur 1050mm ou 1095mm",
-      "manufacturer": "Legrand",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-26",
-      "recordPath": "equipment/legrand-article-0-204-26.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-26.json"
-    },
-    {
-      "id": "legrand-article-0-204-27",
-      "name": "0 204 27 — Kit gaine à câbles interne pour coffret XL³800 hauteur 1250mm ou 1295mm",
-      "manufacturer": "Legrand",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-27",
-      "recordPath": "equipment/legrand-article-0-204-27.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-27.json"
-    },
-    {
-      "id": "legrand-article-0-204-28",
-      "name": "0 204 28 — Kit gaine à câbles interne pour armoire XL³800 hauteur 1550mm",
-      "manufacturer": "Legrand",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-28",
-      "recordPath": "equipment/legrand-article-0-204-28.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-28.json"
-    },
-    {
-      "id": "legrand-article-020423",
-      "name": "020423 — Gaine à câbles externe latérale pour XL³800 - largeur 460mm et hauteur 1550mm",
-      "manufacturer": "Legrand",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020423",
-      "recordPath": "equipment/legrand-article-020423.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020423.json"
-    },
-    {
-      "id": "niedax-article-mtc-30-050-e4",
-      "name": "MTC 30.050 E4 — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-30-050-e4",
-      "recordPath": "equipment/niedax-article-mtc-30-050-e4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-30-050-e4.json"
-    },
-    {
-      "id": "niedax-article-mtc-30-050-f",
-      "name": "MTC 30.050 F — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-30-050-f",
-      "recordPath": "equipment/niedax-article-mtc-30-050-f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-30-050-f.json"
-    },
-    {
-      "id": "niedax-article-mtc-30-050-v",
-      "name": "MTC 30.050 V — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-30-050-v",
-      "recordPath": "equipment/niedax-article-mtc-30-050-v.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-30-050-v.json"
-    },
-    {
-      "id": "niedax-article-mtc-30-100-e3",
-      "name": "MTC 30.100 E3 — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-30-100-e3",
-      "recordPath": "equipment/niedax-article-mtc-30-100-e3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-30-100-e3.json"
-    },
-    {
-      "id": "niedax-article-mtc-30-100-e4",
-      "name": "MTC 30.100 E4 — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-30-100-e4",
-      "recordPath": "equipment/niedax-article-mtc-30-100-e4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-30-100-e4.json"
-    },
-    {
-      "id": "niedax-article-mtc-30-100-f",
-      "name": "MTC 30.100 F — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-30-100-f",
-      "recordPath": "equipment/niedax-article-mtc-30-100-f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-30-100-f.json"
-    },
-    {
-      "id": "niedax-article-rl-35-050",
-      "name": "RL 35.050 KABELGOOT +KOPP. L=3",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rl-35-050",
-      "recordPath": "equipment/niedax-article-rl-35-050.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rl-35-050.json"
-    },
-    {
-      "id": "niedax-article-mtc-54-600-f",
-      "name": "MTC 54.600 F — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-54-600-f",
-      "recordPath": "equipment/niedax-article-mtc-54-600-f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-54-600-f.json"
-    },
-    {
-      "id": "niedax-article-mts-54-100-e3",
-      "name": "MTS 54.100 E3 — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mts-54-100-e3",
-      "recordPath": "equipment/niedax-article-mts-54-100-e3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mts-54-100-e3.json"
-    },
-    {
-      "id": "niedax-article-mts-54-150-f",
-      "name": "MTS 54.150 F — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mts-54-150-f",
-      "recordPath": "equipment/niedax-article-mts-54-150-f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mts-54-150-f.json"
-    },
-    {
-      "id": "schneider-electric-article-eva5gh",
-      "name": "EVA5GH — Soporte para cables, Schneider Charge, fijado a la pared con 2 tornillos.",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-eva5gh",
-      "recordPath": "equipment/schneider-electric-article-eva5gh.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-eva5gh.json"
-    },
-    {
-      "id": "schneider-electric-article-evp1ph",
-      "name": "EVP1PH — EVlink parking - accessoire - support de câble",
-      "manufacturer": "Schneider Electric",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-evp1ph",
-      "recordPath": "equipment/schneider-electric-article-evp1ph.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-evp1ph.json"
-    },
-    {
-      "id": "niedax-article-ksl-60-603-3-f",
-      "name": "KSL 60.603/3 F KABELLADDER L=3",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-ksl-60-603-3-f",
-      "recordPath": "equipment/niedax-article-ksl-60-603-3-f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-ksl-60-603-3-f.json"
-    },
-    {
-      "id": "niedax-article-wwu-150-8",
-      "name": "WWU 150/8 MONTAGEHOEK",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-wwu-150-8",
-      "recordPath": "equipment/niedax-article-wwu-150-8.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-wwu-150-8.json"
-    },
-    {
-      "id": "niedax-article-mtce-54-300-f",
-      "name": "MTCE 54.300 F — Niedax wire mesh cable tray elbow",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtce-54-300-f",
-      "recordPath": "equipment/niedax-article-mtce-54-300-f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtce-54-300-f.json"
-    },
-    {
-      "id": "niedax-article-2996z-2-0-3-fl",
-      "name": "2996Z-2.0/3 FL — Niedax strut mounting channel",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-2996z-2-0-3-fl",
-      "recordPath": "equipment/niedax-article-2996z-2-0-3-fl.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-2996z-2-0-3-fl.json"
-    },
-    {
-      "id": "niedax-article-2996z-2-0-3-sl",
-      "name": "2996Z-2.0/3 SL — Niedax strut mounting channel",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-2996z-2-0-3-sl",
-      "recordPath": "equipment/niedax-article-2996z-2-0-3-sl.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-2996z-2-0-3-sl.json"
-    },
-    {
-      "id": "niedax-article-2996z-2-0-6-sl",
-      "name": "2996Z-2.0/6 SL — Niedax strut mounting channel",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-2996z-2-0-6-sl",
-      "recordPath": "equipment/niedax-article-2996z-2-0-6-sl.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-2996z-2-0-6-sl.json"
-    },
-    {
-      "id": "niedax-article-2996z-3-fl",
-      "name": "2996Z/3 FL — Niedax strut mounting channel",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-2996z-3-fl",
-      "recordPath": "equipment/niedax-article-2996z-3-fl.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-2996z-3-fl.json"
-    },
-    {
-      "id": "niedax-article-kltb-6",
-      "name": "KLTB 6 PROFIELKLEM",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-kltb-6",
-      "recordPath": "equipment/niedax-article-kltb-6.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-kltb-6.json"
-    },
-    {
-      "id": "niedax-article-rbav-60-120",
-      "name": "RBAV 60.120 HOEKSTUK INSTELBAAR",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rbav-60-120",
-      "recordPath": "equipment/niedax-article-rbav-60-120.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rbav-60-120.json"
-    },
-    {
-      "id": "niedax-article-rl-35-100",
-      "name": "RL 35.100 KABELGOOT +KOPP. L=3",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rl-35-100",
-      "recordPath": "equipment/niedax-article-rl-35-100.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rl-35-100.json"
-    },
-    {
-      "id": "niedax-article-rl-35-200",
-      "name": "RL 35.200 — Niedax perforated cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rl-35-200",
-      "recordPath": "equipment/niedax-article-rl-35-200.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rl-35-200.json"
-    },
-    {
-      "id": "niedax-article-rl-35-250-f",
-      "name": "RL 35.250 F — Niedax perforated cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rl-35-250-f",
-      "recordPath": "equipment/niedax-article-rl-35-250-f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rl-35-250-f.json"
-    },
-    {
-      "id": "niedax-article-rl-35-400",
-      "name": "RL 35.400 — Niedax perforated cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rl-35-400",
-      "recordPath": "equipment/niedax-article-rl-35-400.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rl-35-400.json"
-    },
-    {
-      "id": "niedax-article-rl-85-500",
-      "name": "RL 85.500 KABELGOOT +KOPP. L=3",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rl-85-500",
-      "recordPath": "equipment/niedax-article-rl-85-500.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rl-85-500.json"
-    },
-    {
-      "id": "niedax-article-rl-110-500",
-      "name": "RL 110.500 KABELGOOT +KOPP. L=3",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rl-110-500",
-      "recordPath": "equipment/niedax-article-rl-110-500.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rl-110-500.json"
-    },
-    {
-      "id": "niedax-article-rl-110-550",
-      "name": "RL 110.550 KABELGOOT +KOPP. L=3",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rl-110-550",
-      "recordPath": "equipment/niedax-article-rl-110-550.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rl-110-550.json"
-    },
-    {
-      "id": "niedax-article-mtc-30-050-e3",
-      "name": "MTC 30.050 E3 — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-30-050-e3",
-      "recordPath": "equipment/niedax-article-mtc-30-050-e3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-30-050-e3.json"
-    },
-    {
-      "id": "niedax-article-mtc-30-150-f",
-      "name": "MTC 30.150 F STAALDRAADGOOT +KOPP. L=3",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-30-150-f",
-      "recordPath": "equipment/niedax-article-mtc-30-150-f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-30-150-f.json"
-    },
-    {
-      "id": "niedax-article-mtc-30-300-v",
-      "name": "MTC 30.300 V — Niedax wire mesh tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-30-300-v",
-      "recordPath": "equipment/niedax-article-mtc-30-300-v.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-30-300-v.json"
-    },
-    {
-      "id": "niedax-article-llk-40-040-c",
-      "name": "LLK 40.040 C KABELKAN.+DEKS L=2",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-llk-40-040-c",
-      "recordPath": "equipment/niedax-article-llk-40-040-c.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-llk-40-040-c.json"
-    },
-    {
-      "id": "niedax-article-llk-60-100",
-      "name": "LLK 60.100 KABELKANAAL +DEKSEL L=2",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-llk-60-100",
-      "recordPath": "equipment/niedax-article-llk-60-100.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-llk-60-100.json"
-    },
-    {
-      "id": "niedax-article-rtsk-50-100",
-      "name": "RTSK 50.100 T-STUK",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rtsk-50-100",
-      "recordPath": "equipment/niedax-article-rtsk-50-100.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rtsk-50-100.json"
-    },
-    {
-      "id": "niedax-article-mtc-105-200-f",
-      "name": "MTC 105.200 F STAALDRAADGOOT +KOPP. L=3",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-105-200-f",
-      "recordPath": "equipment/niedax-article-mtc-105-200-f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-105-200-f.json"
-    },
-    {
-      "id": "niedax-article-mts-105-500-f",
-      "name": "MTS 105.500 F — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mts-105-500-f",
-      "recordPath": "equipment/niedax-article-mts-105-500-f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mts-105-500-f.json"
-    },
-    {
-      "id": "niedax-article-mts-105-600-v",
-      "name": "MTS 105.600 V — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mts-105-600-v",
-      "recordPath": "equipment/niedax-article-mts-105-600-v.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mts-105-600-v.json"
-    },
-    {
-      "id": "niedax-article-mtsco-6-e3",
-      "name": "MTSCO 6 E3 — Niedax wire mesh cable tray connector",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtsco-6-e3",
-      "recordPath": "equipment/niedax-article-mtsco-6-e3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtsco-6-e3.json"
-    },
-    {
-      "id": "niedax-article-grc-60-200-e3",
-      "name": "GRC 60.200 E3 — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-grc-60-200-e3",
-      "recordPath": "equipment/niedax-article-grc-60-200-e3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-grc-60-200-e3.json"
-    },
-    {
-      "id": "niedax-article-grc-60-300-e3",
-      "name": "GRC 60.300 E3 — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-grc-60-300-e3",
-      "recordPath": "equipment/niedax-article-grc-60-300-e3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-grc-60-300-e3.json"
-    },
-    {
-      "id": "niedax-article-grc-60-500-e3",
-      "name": "GRC 60.500 E3 — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-grc-60-500-e3",
-      "recordPath": "equipment/niedax-article-grc-60-500-e3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-grc-60-500-e3.json"
-    },
-    {
-      "id": "niedax-article-mtc-54-600-v",
-      "name": "MTC 54.600 V — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-54-600-v",
-      "recordPath": "equipment/niedax-article-mtc-54-600-v.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-54-600-v.json"
-    },
-    {
-      "id": "niedax-article-mts-54-100-f",
-      "name": "MTS 54.100 F — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mts-54-100-f",
-      "recordPath": "equipment/niedax-article-mts-54-100-f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mts-54-100-f.json"
-    },
-    {
-      "id": "niedax-article-mts-54-100-v",
-      "name": "MTS 54.100 V — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mts-54-100-v",
-      "recordPath": "equipment/niedax-article-mts-54-100-v.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mts-54-100-v.json"
-    },
-    {
-      "id": "niedax-article-mts-54-150-e3",
-      "name": "MTS 54.150 E3 — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mts-54-150-e3",
-      "recordPath": "equipment/niedax-article-mts-54-150-e3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mts-54-150-e3.json"
-    },
-    {
-      "id": "niedax-article-mts-54-150-v",
-      "name": "MTS 54.150 V — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mts-54-150-v",
-      "recordPath": "equipment/niedax-article-mts-54-150-v.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mts-54-150-v.json"
-    },
-    {
-      "id": "niedax-article-grbp-6-f",
-      "name": "GRBP 6 F DRAADGOOTBEVESTIGING",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-grbp-6-f",
-      "recordPath": "equipment/niedax-article-grbp-6-f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-grbp-6-f.json"
-    },
-    {
-      "id": "niedax-article-grbp-6-s",
-      "name": "GRBP 6 S DRAADGOOTBEVESTIGING",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-grbp-6-s",
-      "recordPath": "equipment/niedax-article-grbp-6-s.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-grbp-6-s.json"
-    },
-    {
-      "id": "niedax-article-grhs-30-200-f",
-      "name": "GRHS 30/200 F OPHANGBEUGEL",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-grhs-30-200-f",
-      "recordPath": "equipment/niedax-article-grhs-30-200-f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-grhs-30-200-f.json"
-    },
-    {
-      "id": "niedax-article-grc-60-300",
-      "name": "GRC 60.300 — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "STEP"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-grc-60-300",
-      "recordPath": "equipment/niedax-article-grc-60-300.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-grc-60-300.json"
-    },
-    {
-      "id": "niedax-article-grv-6",
-      "name": "GRV 6 KOPPELING UNIVERSEEL",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-grv-6",
-      "recordPath": "equipment/niedax-article-grv-6.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-grv-6.json"
-    },
-    {
-      "id": "niedax-article-gtekm-6x25",
-      "name": "GTEKM 6x25 AARDINGSKLEM",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-gtekm-6x25",
-      "recordPath": "equipment/niedax-article-gtekm-6x25.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-gtekm-6x25.json"
-    },
-    {
-      "id": "niedax-article-kslgs-60-203-s",
-      "name": "KSLGS 60.203 S — KSLGS 60.203 STIJG/VERVALSTUK",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-kslgs-60-203-s",
-      "recordPath": "equipment/niedax-article-kslgs-60-203-s.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-kslgs-60-203-s.json"
-    },
-    {
-      "id": "niedax-article-klwc-11",
-      "name": "KLWC 11 SCHEIDINGSSCHOTHOUDER",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-klwc-11",
-      "recordPath": "equipment/niedax-article-klwc-11.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-klwc-11.json"
-    },
-    {
-      "id": "niedax-article-rw-35",
-      "name": "RW 35 SCHEIDINGSSCHOT L=3",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rw-35",
-      "recordPath": "equipment/niedax-article-rw-35.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rw-35.json"
-    },
-    {
-      "id": "niedax-article-rl-60-100-f",
-      "name": "RL 60.100 F KABELGOOT +KOPP. L=3",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rl-60-100-f",
-      "recordPath": "equipment/niedax-article-rl-60-100-f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rl-60-100-f.json"
-    },
-    {
-      "id": "niedax-article-rl-60-150",
-      "name": "RL 60.150 KABELGOOT +KOPP. L=3",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-rl-60-150",
-      "recordPath": "equipment/niedax-article-rl-60-150.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-rl-60-150.json"
-    },
-    {
-      "id": "niedax-article-llk-60-100-w",
-      "name": "LLK 60.100 W KABELKAN. +DEKSEL L=2",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-llk-60-100-w",
-      "recordPath": "equipment/niedax-article-llk-60-100-w.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-llk-60-100-w.json"
-    },
-    {
-      "id": "niedax-article-lst-60",
-      "name": "LST 60 KOPPELING",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-lst-60",
-      "recordPath": "equipment/niedax-article-lst-60.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-lst-60.json"
-    },
-    {
-      "id": "niedax-article-luk-60-100",
-      "name": "LUK 60.100 KABELKANAAL +DEKSEL L=2",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-luk-60-100",
-      "recordPath": "equipment/niedax-article-luk-60-100.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-luk-60-100.json"
-    },
-    {
-      "id": "niedax-article-gr-60-100-e3",
-      "name": "GR 60.100 E3 — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-gr-60-100-e3",
-      "recordPath": "equipment/niedax-article-gr-60-100-e3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-gr-60-100-e3.json"
-    },
-    {
-      "id": "niedax-article-gr-60-150-e3",
-      "name": "GR 60.150 E3 — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-gr-60-150-e3",
-      "recordPath": "equipment/niedax-article-gr-60-150-e3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-gr-60-150-e3.json"
-    },
-    {
-      "id": "niedax-article-gr-60-200-e3",
-      "name": "GR 60.200 E3 — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-gr-60-200-e3",
-      "recordPath": "equipment/niedax-article-gr-60-200-e3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-gr-60-200-e3.json"
-    },
-    {
-      "id": "niedax-article-gr-60-300-e3",
-      "name": "GR 60.300 E3 — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-gr-60-300-e3",
-      "recordPath": "equipment/niedax-article-gr-60-300-e3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-gr-60-300-e3.json"
-    },
-    {
-      "id": "niedax-article-gr-60-400-e3",
-      "name": "GR 60.400 E3 — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-gr-60-400-e3",
-      "recordPath": "equipment/niedax-article-gr-60-400-e3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-gr-60-400-e3.json"
-    },
-    {
-      "id": "niedax-article-grc-60-060-e3",
-      "name": "GRC 60.060 E3 — Niedax C-shaped wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-grc-60-060-e3",
-      "recordPath": "equipment/niedax-article-grc-60-060-e3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-grc-60-060-e3.json"
-    },
-    {
-      "id": "niedax-article-grc-60-100",
-      "name": "GRC 60.100 — Niedax C-shaped wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-grc-60-100",
-      "recordPath": "equipment/niedax-article-grc-60-100.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-grc-60-100.json"
-    },
-    {
-      "id": "niedax-article-mtc-54-050-e4",
-      "name": "MTC 54.050 E4 — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-54-050-e4",
-      "recordPath": "equipment/niedax-article-mtc-54-050-e4.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-54-050-e4.json"
-    },
-    {
-      "id": "niedax-article-mtc-54-050-f",
-      "name": "MTC 54.050 F — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-54-050-f",
-      "recordPath": "equipment/niedax-article-mtc-54-050-f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-54-050-f.json"
-    },
-    {
-      "id": "niedax-article-mtc-54-050-v",
-      "name": "MTC 54.050 V — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-54-050-v",
-      "recordPath": "equipment/niedax-article-mtc-54-050-v.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-54-050-v.json"
-    },
-    {
-      "id": "niedax-article-mtc-54-100-e3",
-      "name": "MTC 54.100 E3 — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-54-100-e3",
-      "recordPath": "equipment/niedax-article-mtc-54-100-e3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-54-100-e3.json"
-    },
-    {
-      "id": "niedax-article-mtc-54-100-f",
-      "name": "MTC 54.100 F — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-54-100-f",
-      "recordPath": "equipment/niedax-article-mtc-54-100-f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-54-100-f.json"
-    },
-    {
-      "id": "niedax-article-mtc-54-100-v",
-      "name": "MTC 54.100 V — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-54-100-v",
-      "recordPath": "equipment/niedax-article-mtc-54-100-v.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-54-100-v.json"
-    },
-    {
-      "id": "niedax-article-mtc-54-150-e3",
-      "name": "MTC 54.150 E3 — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-54-150-e3",
-      "recordPath": "equipment/niedax-article-mtc-54-150-e3.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-54-150-e3.json"
-    },
-    {
-      "id": "niedax-article-mtc-54-150-f",
-      "name": "MTC 54.150 F — Niedax wire mesh cable tray",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtc-54-150-f",
-      "recordPath": "equipment/niedax-article-mtc-54-150-f.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtc-54-150-f.json"
-    },
-    {
-      "id": "niedax-article-mtce-105-300-v",
-      "name": "MTCE 105.300 V — Niedax wire mesh cable tray elbow",
-      "manufacturer": "Niedax",
-      "formats": [
-        "PDF"
-      ],
-      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/niedax-article-mtce-105-300-v",
-      "recordPath": "equipment/niedax-article-mtce-105-300-v.md",
-      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/niedax-article-mtce-105-300-v.json"
     }
   ]
 }

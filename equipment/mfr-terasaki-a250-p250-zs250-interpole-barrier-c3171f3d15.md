@@ -29,7 +29,7 @@ Use the manufacturer configuration named A250 P250 ZS250 Interpole Barrier.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -41,7 +41,7 @@ A terminal provides an identified point for joining wires to equipment or to oth
 
 Use Terasaki-A250-P250-ZS250-Interpole-Barrier-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use Terasaki-A250-P250-ZS250-Interpole-Barrier-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use Terasaki-A250-P250-ZS250-Interpole-Barrier-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Terasaki-A250-P250-ZS250-Interpole-Barrier-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -51,7 +51,7 @@ Use Terasaki-A250-P250-ZS250-Interpole-Barrier-2D-CAD-Block.dwg to insert the su
 
 ### Which original files are supplied for A250 P250 ZS250 Interpole Barrier?
 
-1 inspected original for Terasaki A250 P250 ZS250 Interpole Barrier: Terasaki-A250-P250-ZS250-Interpole-Barrier-2D-CAD-Block.dwg (DWG).
+2 inspected originals for Terasaki A250 P250 ZS250 Interpole Barrier: Terasaki-A250-P250-ZS250-Interpole-Barrier-2D-CAD-Block.dwg (DWG); Terasaki-A250-P250-ZS250-Interpole-Barrier-2D-CAD-Block.dxf (DXF).
 
 ### Where did these Terasaki files come from?
 
@@ -61,11 +61,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use Terasaki-A250-P250-ZS250-Interpole-Barrier-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use Terasaki-A250-P250-ZS250-Interpole-Barrier-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Terasaki-A250-P250-ZS250-Interpole-Barrier-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![Terasaki A250 P250 ZS250 Interpole Barrier: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-terasaki-a250-p250-zs250-interpole-barrier-c3171f3d15/nhp-183183?asset=2282668365a5f6bde8d879bad954c37506b26c432ef4b05b6563e66a7652f35a&view=thumb&v=828d829a44a941ab)
+![Terasaki A250 P250 ZS250 Interpole Barrier: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b6/b6ba50147af453cebc1a66794d082eb585fb40643e52a94c3b40e45f1bc5ea10.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-terasaki-a250-p250-zs250-interpole-barrier-c3171f3d15). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Terasaki-A250-P250-ZS250-Interpole-Barrier-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - Terasaki-A250-P250-ZS250-Interpole-Barrier-2D-CAD-Block.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

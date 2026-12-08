@@ -30,7 +30,7 @@ OEM AEL / AQL / ASL panel interior with XT5 main breaker PDF drawing
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Use 1SQC173019D0201.pdf (revision A) to read the original sheet, including its a
 
 ## Preview
 
-![ABB OEM Type L - AE, AQ & AS, MAIN BREAKER - XT5 BREAKER: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-oem-type-l-ae-aq-as-main-breaker-xt5-breaker-24b80da3a0/abb-2213a948f6c057044be2?asset=0c04958385eec817c8c52a44107b980ea2c6076f912a5281f4ba304edb9d9ecc)
+![ABB OEM Type L - AE, AQ & AS, MAIN BREAKER - XT5 BREAKER: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/af/afa07e77bfa8d57af88c3af5bdba6110f18b5fa377825d3d0871c2ec879a6e20.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-oem-type-l-ae-aq-as-main-breaker-xt5-breaker-24b80da3a0). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-oem-type-l-ae-aq-as-main-breaker-xt5-breaker-24b80da3a0)
 
 - 1SQC173019D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

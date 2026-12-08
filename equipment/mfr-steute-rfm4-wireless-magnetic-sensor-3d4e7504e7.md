@@ -31,7 +31,7 @@ Use the manufacturer configuration named RFM4 Wireless Magnetic Sensor.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Steute-RFM4-Wireless-Magnetic-Sensor-STEP-3D-CAD-Block.zip is the original NHP E
 
 ## Preview
 
-![Steute RFM4 Wireless Magnetic Sensor: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-steute-rfm4-wireless-magnetic-sensor-3d4e7504e7/nhp-186069?asset=eca6c472d73b8d746414e1200390d1f6772046348a320110fcdceb2ce25650ee&view=thumb&v=ee4a24856d008b37)
+![Steute RFM4 Wireless Magnetic Sensor: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/4b/4b1f24c13ac1ab34bcd168b4f27c03a84990a2f52624df0bf2645a3f8d43ee69.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-steute-rfm4-wireless-magnetic-sensor-3d4e7504e7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-steute-rfm4-wireless-magnetic-sensor-3d4e7504e7)
 
 - Steute-RFM4-Wireless-Magnetic-Sensor-STEP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,38 +30,40 @@ Keep the terminal-box side, mounting code and accessories stated in “M3BN 5012
 - Available previews: No browser preview; original files are downloadable
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 3GZF500795-88 ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500795-88&LanguageCode=en&DocumentPartId=3D&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500795-88&LanguageCode=en&DocumentPartId=3D&Action=Launch&DocumentRevisionId=A))
 
-## Using the M3BN 5012LG4 B3, B6, B7, B8, V5, V6, Option 566 - terminal box adapter LHS reference
+## What the equipment does
 
-ABB M3BN 5012LG4 B3, B6, B7, B8, V5, V6, Option 566 - terminal box adapter LHS: motor configuration or accessory outline for motor footprint and drive-end arrangement. Manufacturer reference 3GZF500795-88.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-3GZF500795-88.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+3GZF500795-88.zip (revision A) is the original ABB archive. Open 3GZF500795-88\_STEP.stp inside it to place the original solid geometry in your 3D assembly.
 
-3GZF500795-88.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+3GZF500795-88.zip (revision A) is the original ABB archive. Open 3GZF500795-88\_STEP.stp inside it to place the original solid geometry in your 3D assembly.
 
-- Keep the terminal-box side, mounting code and accessories stated in “M3BN 5012LG4 B3, B6, B7, B8, V5, V6, Option 566 - terminal box adapter LHS” with this outline. Another arrangement of the same motor frame may occupy different space.
-- The supplied configuration is “M3BN 5012LG4 B3, B6, B7, B8, V5, V6, Option 566 - terminal box adapter LHS”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the M3BN 5012LG4 B3, B6, B7, B8, V5, V6, Option 566 - terminal box adapter LHS reference for?
+- Match ABB M3BN 5012LG4 B3, B6, B7, B8, V5, V6, Option 566 - terminal box adapter LHS and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 3GZF500795-88.zip — A. Use Documentation & sources to check for a newer issue.
 
-Use this motor configuration or accessory outline for motor footprint and drive-end arrangement. Keep the terminal-box side, mounting code and accessories stated in “M3BN 5012LG4 B3, B6, B7, B8, V5, V6, Option 566 - terminal box adapter LHS” with this outline. Another arrangement of the same motor frame may occupy different space.
+### Which original files are supplied for M3BN 5012LG4 B3, B6, B7, B8, V5, V6, Option 566 - terminal box adapter LHS?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB M3BN 5012LG4 B3, B6, B7, B8, V5, V6, Option 566 - terminal box adapter LHS: 3GZF500795-88.zip (ZIP).
 
-ABB reference 3GZF500795-88. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500795-88&LanguageCode=en&DocumentPartId=3D&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=3GZF500795-88&LanguageCode=en&DocumentPartId=3D&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=3GZF500795-88&LanguageCode=en&DocumentPartId=3D&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-3GZF500795-88.zip is a manufacturer archive. Select the exact named member after checking its inventory. The full ZIP is one source package.
+3GZF500795-88.zip (revision A) is the original ABB archive. Open 3GZF500795-88\_STEP.stp inside it to place the original solid geometry in your 3D assembly.
 
 ## Equipment references and drawing guides
 
@@ -76,7 +78,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-3d-cad-m3bn-5012lg4-b3-b6-b7-b8-v5-v6-option-566-terminal-box-adapter-lhs-5b4abca697)
 
 - 3GZF500795-88.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

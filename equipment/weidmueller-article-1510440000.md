@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 An analogue output module turns a controller's requested value into a changing electrical signal for another device.
 
-In a switchroom cooling system, it can send an adjustable speed request to a fan drive.
+Use 1510440000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1510440000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 1510440000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1510440000.stp. 1510440000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1510440000\_back.DWG, 1510440000\_bottom.DWG, 1510440000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to ACT20P-CMT-60-AO-RC-S — Current value transformer / Current-measuring transducer, Analogue output, Relay output, Input: 0...40/50/60 A, Output: 0(4)-20 mA, Relay before placing it. 1510440000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1510440000\_back.DXF, 1510440000\_bottom.DXF, 1510440000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to ACT20P-CMT-60-AO-RC-S — Current value transformer / Current-measuring transducer, Analogue output, Relay output, Input: 0...40/50/60 A, Output: 0(4)-20 mA, Relay before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1510440000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for ACT20P-CMT-60-AO-RC-S — Current value transformer / Current-measuring transducer, Analogue output, Relay output, Input: 0...40/50/60 A, Output: 0(4)-20 mA, Relay?
+
+3 inspected originals for Weidmüller ACT20P-CMT-60-AO-RC-S — Current value transformer / Current-measuring transducer, Analogue output, Relay output, Input: 0...40/50/60 A, Output: 0(4)-20 mA, Relay: 1510440000.stp (STEP); 1510440000\_DWG.zip (ZIP); 1510440000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/act20p-cmt-60-ao-rc-s/p/1510440000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/act20p-cmt-60-ao-rc-s/p/1510440000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1510440000. The files above belong to Weidmüller's ACT20P-CMT-60-AO-RC-S — Current value transformer / Current-measuring transducer, Analogue output, Relay output, Input: 0...40/50/60 A, Output: 0(4)-20 mA, Relay resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 1510440000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1510440000.stp. 1510440000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1510440000\_back.DWG, 1510440000\_bottom.DWG, 1510440000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to ACT20P-CMT-60-AO-RC-S — Current value transformer / Current-measuring transducer, Analogue output, Relay output, Input: 0...40/50/60 A, Output: 0(4)-20 mA, Relay before placing it. 1510440000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1510440000\_back.DXF, 1510440000\_bottom.DXF, 1510440000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to ACT20P-CMT-60-AO-RC-S — Current value transformer / Current-measuring transducer, Analogue output, Relay output, Input: 0...40/50/60 A, Output: 0(4)-20 mA, Relay before placing it.
 
 ## Preview
 
-![Weidmüller ACT20P-CMT-60-AO-RC-S — Current value transformer / Current-measuring transducer, Analogue output, Relay output, Input: 0...40/50/60 A, Output: 0(4)-20 mA, Relay: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1510440000/native-288eeb4be0e6520da340852a-zip?asset=5e1df1d993e294bf45197b32c2812a07facc199e2b37d696d54dfa2068d96a04)
+![Weidmüller ACT20P-CMT-60-AO-RC-S — Current value transformer / Current-measuring transducer, Analogue output, Relay output, Input: 0...40/50/60 A, Output: 0(4)-20 mA, Relay: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d5/d5ec871c78cb171474d120c42473ec6a932de5752fd29b5269df2ac95dc8b6c5.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1510440000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1510440000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1510440000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1510440000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

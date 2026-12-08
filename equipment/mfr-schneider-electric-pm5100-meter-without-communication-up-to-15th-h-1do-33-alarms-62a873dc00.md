@@ -32,7 +32,7 @@ Use the manufacturer configuration named PM5100 Meter, without communication, up
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use METSEPM5100\_3D-Simplified.stp (revision 1.0) to place the original solid ge
 
 ## Preview
 
-![Schneider Electric PM5100 Meter, without communication, up to 15th H, 1DO 33 alarms: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-pm5100-meter-without-communication-up-to-15th-h-1do-33-alarms-62a873dc00/se-34c48d5c47235a20676e?asset=acccec4bef7db09a7cc59593ecbe356f120764237632e54c039eca1fc7f7b02f&view=thumb&v=2be40f7611addbaf)
+![Schneider Electric PM5100 Meter, without communication, up to 15th H, 1DO 33 alarms: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/36/36ed3b4570e6f3dbb087946bed2d08d6b3a504ae4bac69ef8e21d10379368476.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-pm5100-meter-without-communication-up-to-15th-h-1do-33-alarms-62a873dc00). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-schneider-electric-pm5100-meter-without-communication-up-to-15th-h-1do-33-alarms-62a873dc00)
 
 - METSEPM5100\_3D-Simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

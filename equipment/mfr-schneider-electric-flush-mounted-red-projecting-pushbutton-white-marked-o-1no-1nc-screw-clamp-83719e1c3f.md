@@ -31,7 +31,7 @@ Use the manufacturer configuration named Flush mounted red projecting pushbutton
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADID0002152\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Flush mounted red projecting pushbutton white "marked O" 1NO 1NC screw clamp: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-white-marked-o-1no-1nc-screw-clamp-83719e1c3f/se-f3513978e3340e80fb17?asset=383b32ce5c2d4edef29d278f9f62077366cbc1d989ee0ab21a92cc103fbb9dde&view=thumb&v=2f8ed80d82d2d42d)
+![Schneider Electric Flush mounted red projecting pushbutton white "marked O" 1NO 1NC screw clamp: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c9/c9f75789ea278017326a5ff45ce922959fd8a6332f43a605fa0921c831ee1a17.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-flush-mounted-red-projecting-pushbutton-white-marked-o-1no-1nc-screw-clamp-83719e1c3f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0002152\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - MCADID0002152\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

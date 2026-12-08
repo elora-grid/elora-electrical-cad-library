@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-In a substation relay panel, numbered terminals connect the switchyard cables to the protection and control equipment.
+2786900000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2786900000\_back.DXF, 2786900000\_bottom.DXF, 2786900000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to ZQV 6N/7 BL — Cross-connector for terminal block / Cross-connector (terminal) Plugged, Number of poles: 7, Pitch in mm: 8.00, Insulated: Yes, 41 A, blue before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2786900000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2786900000\_back.DXF, 2786900000\_bottom.DXF, 2786900000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to ZQV 6N/7 BL — Cross-connector for terminal block / Cross-connector (terminal) Plugged, Number of poles: 7, Pitch in mm: 8.00, Insulated: Yes, 41 A, blue before placing it. 2786900000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2786900000\_back.DWG, 2786900000\_bottom.DWG, 2786900000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to ZQV 6N/7 BL — Cross-connector for terminal block / Cross-connector (terminal) Plugged, Number of poles: 7, Pitch in mm: 8.00, Insulated: Yes, 41 A, blue before placing it. Use 2786900000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2786900000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2786900000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for ZQV 6N/7 BL — Cross-connector for terminal block / Cross-connector (terminal) Plugged, Number of poles: 7, Pitch in mm: 8.00, Insulated: Yes, 41 A, blue?
+
+3 inspected originals for Weidmüller ZQV 6N/7 BL — Cross-connector for terminal block / Cross-connector (terminal) Plugged, Number of poles: 7, Pitch in mm: 8.00, Insulated: Yes, 41 A, blue: 2786900000\_DXF.zip (ZIP); 2786900000\_DWG.zip (ZIP); 2786900000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/zqv-6n7-bl/p/2786900000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/zqv-6n7-bl/p/2786900000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2786900000. The files above belong to Weidmüller's ZQV 6N/7 BL — Cross-connector for terminal block / Cross-connector (terminal) Plugged, Number of poles: 7, Pitch in mm: 8.00, Insulated: Yes, 41 A, blue resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2786900000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2786900000\_back.DXF, 2786900000\_bottom.DXF, 2786900000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to ZQV 6N/7 BL — Cross-connector for terminal block / Cross-connector (terminal) Plugged, Number of poles: 7, Pitch in mm: 8.00, Insulated: Yes, 41 A, blue before placing it. 2786900000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2786900000\_back.DWG, 2786900000\_bottom.DWG, 2786900000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to ZQV 6N/7 BL — Cross-connector for terminal block / Cross-connector (terminal) Plugged, Number of poles: 7, Pitch in mm: 8.00, Insulated: Yes, 41 A, blue before placing it. Use 2786900000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2786900000.stp.
 
 ## Preview
 
-![Weidmüller ZQV 6N/7 BL — Cross-connector for terminal block / Cross-connector (terminal) Plugged, Number of poles: 7, Pitch in mm: 8.00, Insulated: Yes, 41 A, blue: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2786900000/native-fc345280845feeccfb15b9fd-zip?asset=e0dffa5d33676e3f4a4c3b1b573a208a70a4f2cc21b4b08d9ed88c87f597c80a)
+![Weidmüller ZQV 6N/7 BL — Cross-connector for terminal block / Cross-connector (terminal) Plugged, Number of poles: 7, Pitch in mm: 8.00, Insulated: Yes, 41 A, blue: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8c/8c4c0872caa31d74bb2dd0bf0553e16cbf766e7de688a0e76de984fca97db8c8.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2786900000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2786900000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2786900000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2786900000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,7 +31,7 @@ Use the manufacturer configuration named Plastic Terminal Box 241911.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Use NHP-NLINE-Plastic-Terminal-Box-241911-STEP-3D-CAD-Block.step to place the or
 
 ## Preview
 
-![NHP NLINE Plastic Terminal Box 241911: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nhp-nline-plastic-terminal-box-241911-b04768638e/nhp-198123?asset=c11ceaa11fce74d4576580ca4d5d1fe39e06ef56997d0627e877238ccbc448d4&view=thumb&v=365edef5f4a45908)
+![NHP NLINE Plastic Terminal Box 241911: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/10/10301b4e08df126b1774123af5961d9c08b125d7d3613ba63f08db53f6939963.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nhp-nline-plastic-terminal-box-241911-b04768638e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nhp-nline-plastic-terminal-box-241911-b04768638e)
 
 - NHP-NLINE-Plastic-Terminal-Box-241911-STEP-3D-CAD-Block.step: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

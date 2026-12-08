@@ -30,41 +30,44 @@ The supplied configuration is “Drawing 10106028SH1 - Outline 1 Pole TEYD/H/L�
 - Available previews: 1 drawing previews
 - Recorded revisions: B
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SQC930076D0201 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC930076D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 - Document revision: B ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC930076D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B))
 
-## Using the Drawing 10106028SH1 - Outline 1 Pole TEYD/H/L reference
+## What the equipment does
 
-ABB Drawing 10106028SH1 - Outline 1 Pole TEYD/H/L: breaker or breaker-accessory reference for breaker compartment and mounting interfaces. Manufacturer reference 1SQC930076D0201.
+A compartment divides an equipment assembly into areas for particular connections or devices. Its name identifies the part of the assembly housed there.
 
-Use 1SQC930076D0201.pdf revision B to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1SQC930076D0201.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 1SQC930076D0201.pdf revision B to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1SQC930076D0201.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “Drawing 10106028SH1 - Outline 1 Pole TEYD/H/L”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Use the exact frame, pole and mounting configuration named by this reference. Door drilling, connection and accessory drawings describe those interfaces rather than a complete switchboard.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Drawing 10106028SH1 - Outline 1 Pole TEYD/H/L reference for?
+- Match ABB Drawing 10106028SH1 - Outline 1 Pole TEYD/H/L and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 1SQC930076D0201.pdf — B. Use Documentation & sources to check for a newer issue.
 
-Use this breaker or breaker-accessory reference for breaker compartment and mounting interfaces. The supplied configuration is “Drawing 10106028SH1 - Outline 1 Pole TEYD/H/L”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for Drawing 10106028SH1 - Outline 1 Pole TEYD/H/L?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Drawing 10106028SH1 - Outline 1 Pole TEYD/H/L: 1SQC930076D0201.pdf (PDF).
 
-ABB reference 1SQC930076D0201. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC930076D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SQC930076D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SQC930076D0201&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=B)
 
 ## Choosing a file
 
-Use 1SQC930076D0201.pdf revision B to read the original manufacturer sheet and its annotations. Start with page 1 for the dimension or mounting references identified in the document.
+Use 1SQC930076D0201.pdf (revision B) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Drawing 10106028SH1 - Outline 1 Pole TEYD/H/L: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-drawing-10106028sh1-outline-1-pole-teyd-h-l-3e7ef33e56/6f079780e4e0b1690b87?asset=9bf29dce6698d458e10680e9d58431bcb9464c9f3d04984bf702c64023df111e)
+![ABB Drawing 10106028SH1 - Outline 1 Pole TEYD/H/L: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/41/41a301f28c3a8e9c8f874b6cbf380018fa751e25b83f9892ce436bf555db663a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-drawing-10106028sh1-outline-1-pole-teyd-h-l-3e7ef33e56). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-drawing-10106028sh1-outline-1-pole-teyd-h-l-3e7ef33e56)
 
 - 1SQC930076D0201.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

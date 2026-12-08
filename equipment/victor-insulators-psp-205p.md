@@ -34,7 +34,7 @@ Use the row for PSP-205P on PDF page 14. The download is the complete catalogue,
 - Available previews: 1 catalogue page previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,35 +48,33 @@ Use the row for PSP-205P on PDF page 14. The download is the complete catalogue,
 
 A station-post insulator supports an energised conductor while separating it electrically from its grounded support. Its end fittings, height and mechanical strength determine how it can be mounted.
 
-When positioning PSP-205P on a substation support, use PDF page 14 to compare its mounting interfaces with the structure and conductor connection. The listed Height (in.) is 10.
+Use Victor-Insulators-2026-Catalog\_full-Substation.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 14.
 
-Download Victor-Insulators-2026-Catalog\_full-Substation.pdf and open PDF page 14. Find the row for PSP-205P; other tables and model rows or columns describe different insulators. This source is a catalogue PDF. A native DWG or STEP file is not included; use Request CAD for an editable model.
+Use Victor-Insulators-2026-Catalog\_full-Substation.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 14.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- For PSP-205P, the source records Height (in.): 10. Match that value to the conductor-support arrangement.
-- Compare the row for PSP-205P on PDF page 14 with the exact fixing or stud arrangement shown in the catalogue; use the dimensions for this exact reference.
-- The source also lists ANSI TR reference: 205. Check the project requirement against the manufacturer’s specified units and conditions.
-- BIL or impulse withstand describes a short impulse test value. It is not the continuous operating-voltage rating.
+- Match Victor Insulators PSP-205P and the exact source filename shown above.
+- The source was checked on 2026-11-03. Use Documentation & sources to check for a newer issue.
 
-### Where is the PSP-205P information in this download?
+### Which original files are supplied for PSP-205P silicone station-post insulator?
 
-Open PDF page 14 of Victor-Insulators-2026-Catalog\_full-Substation.pdf and find the row for PSP-205P. The page preview preserves the manufacturer table; the download contains the complete catalogue.
+1 inspected original for Victor Insulators PSP-205P silicone station-post insulator: Victor-Insulators-2026-Catalog\_full-Substation.pdf (PDF).
 
-### Is an editable CAD model included for PSP-205P?
+### Where did these Victor Insulators files come from?
 
-This entry provides the manufacturer PDF reference and its model-specific values. A DWG, DXF or STEP model is not attached; request the exact model and preferred format here.
+Victor Insulators supplied the original files through https://www.victorinsulators.com/products/substation-products/station-posts/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Victor Insulators official source](https://www.victorinsulators.com/wp-content/uploads/2026/04/Victor-Insulators-2026-Catalog_full-Substation.pdf#page=14)
 
 ## Choosing a file
 
-Download Victor-Insulators-2026-Catalog\_full-Substation.pdf and open PDF page 14. Find the row for PSP-205P; other tables and model rows or columns describe different insulators. This source is a catalogue PDF. A native DWG or STEP file is not included; use Request CAD for an editable model.
+Use Victor-Insulators-2026-Catalog\_full-Substation.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 14.
 
 ## Preview
 
-![Victor Insulators PSP-205P silicone station-post insulator: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/victor-insulators-psp-205p/catalogue?asset=400419dd4c1cbbc79b6c92f714385cff329566f222abde5a6a365d13c8713b91)
+![Victor Insulators PSP-205P silicone station-post insulator: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5d/5d9db9ff4a79326cfc1f921ea530b970f65574b756c819419adeaea88a8c2836.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/victor-insulators-psp-205p). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/victor-insulators-psp-205p)
 
 - Victor-Insulators-2026-Catalog\_full-Substation.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

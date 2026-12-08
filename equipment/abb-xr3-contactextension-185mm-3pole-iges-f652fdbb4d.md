@@ -30,41 +30,44 @@ The supplied configuration is “XR3 Contactextension 185mm 3pole”. Keep those
 - Available previews: 1 interactive model variants
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 1SEC311176D0001 ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SEC311176D0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=1SEC311176D0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the XR3 Contactextension 185mm 3pole reference
+## What the equipment does
 
-ABB XR3 Contactextension 185mm 3pole: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference 1SEC311176D0001.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-XR\_622.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use XR\_622.igs (revision -) to place the original solid geometry in your 3D assembly.
 
-XR\_622.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use XR\_622.igs (revision -) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “XR3 Contactextension 185mm 3pole”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the XR3 Contactextension 185mm 3pole reference for?
+- Match ABB XR3 Contactextension 185mm 3pole and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: XR\_622.igs — -. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “XR3 Contactextension 185mm 3pole”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for XR3 Contactextension 185mm 3pole?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB XR3 Contactextension 185mm 3pole: XR\_622.igs (IGS).
 
-ABB reference 1SEC311176D0001. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=1SEC311176D0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=1SEC311176D0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=1SEC311176D0001&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-XR\_622.igs is advertised as IGS. Its native format needs separate software validation before a browser model can be offered.
+Use XR\_622.igs (revision -) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB XR3 Contactextension 185mm 3pole: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-xr3-contactextension-185mm-3pole-iges-f652fdbb4d/b8e3264276f130255960?asset=b8e3264276f1302559604c23342cda76a8590ea856a9898c4e0faba6e69df07a&view=thumb&v=7dbe8e6d58a274b8)
+![ABB XR3 Contactextension 185mm 3pole: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/f5/f5f898ab80d04592531d2e84c4286616f6489161797c42db6929df0a75b5434a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-xr3-contactextension-185mm-3pole-iges-f652fdbb4d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-xr3-contactextension-185mm-3pole-iges-f652fdbb4d)
 
 - XR\_622.igs: public (public\_original); delivered format IGS, contained formats IGES.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

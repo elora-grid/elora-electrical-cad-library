@@ -32,7 +32,7 @@ Use the manufacturer configuration named Masterpact MTZ - Circuit breaker Master
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use MCADPD0005132\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Masterpact MTZ - Circuit breaker Masterpact MTZ2 08...40 - 3P drawout - without Micrologic: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-masterpact-mtz-circuit-breaker-masterpact-mtz2-08-40-3p-drawout-without-micrologic-7646a26b9e/se-e180c6c4a399d0c19b26?asset=2668a76ed687b32ac071a3de078a093704595f21ad2403b16bad353290a9252d&view=thumb&v=c3264899729fd8a6)
+![Schneider Electric Masterpact MTZ - Circuit breaker Masterpact MTZ2 08...40 - 3P drawout - without Micrologic: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/d8/d88957c88826ec9589fc3e7313f270f6d5576197e463a4e9b0af6988da117d75.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-masterpact-mtz-circuit-breaker-masterpact-mtz2-08-40-3p-drawout-without-micrologic-7646a26b9e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0005132\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0005132\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

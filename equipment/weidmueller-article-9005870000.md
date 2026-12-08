@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 Conductors carry electrical power or signals between equipment. The drawing marks show which paths connect and which simply pass one another.
 
-In a substation control panel, the wiring diagram lets a technician trace a trip signal from a relay through terminals to the breaker circuit.
+9005870000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9005870000\_back.DWG, 9005870000\_bottom.DWG, 9005870000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to H0,75/14D GR BD GSP — Cable end sleeve / Wire end ferrule, Standard, 0.75 mm², Stripping length: 10 mm, grey before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+9005870000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9005870000\_back.DWG, 9005870000\_bottom.DWG, 9005870000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to H0,75/14D GR BD GSP — Cable end sleeve / Wire end ferrule, Standard, 0.75 mm², Stripping length: 10 mm, grey before placing it. 9005870000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9005870000\_back.DXF, 9005870000\_bottom.DXF, 9005870000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to H0,75/14D GR BD GSP — Cable end sleeve / Wire end ferrule, Standard, 0.75 mm², Stripping length: 10 mm, grey before placing it. Use 9005870000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 9005870000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 9005870000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for H0,75/14D GR BD GSP — Cable end sleeve / Wire end ferrule, Standard, 0.75 mm², Stripping length: 10 mm, grey?
+
+3 inspected originals for Weidmüller H0,75/14D GR BD GSP — Cable end sleeve / Wire end ferrule, Standard, 0.75 mm², Stripping length: 10 mm, grey: 9005870000\_DWG.zip (ZIP); 9005870000\_DXF.zip (ZIP); 9005870000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/h07514d-gr-bd-gsp/p/9005870000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/h07514d-gr-bd-gsp/p/9005870000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 9005870000. The files above belong to Weidmüller's H0,75/14D GR BD GSP — Cable end sleeve / Wire end ferrule, Standard, 0.75 mm², Stripping length: 10 mm, grey resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+9005870000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9005870000\_back.DWG, 9005870000\_bottom.DWG, 9005870000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to H0,75/14D GR BD GSP — Cable end sleeve / Wire end ferrule, Standard, 0.75 mm², Stripping length: 10 mm, grey before placing it. 9005870000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 9005870000\_back.DXF, 9005870000\_bottom.DXF, 9005870000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to H0,75/14D GR BD GSP — Cable end sleeve / Wire end ferrule, Standard, 0.75 mm², Stripping length: 10 mm, grey before placing it. Use 9005870000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 9005870000.stp.
 
 ## Preview
 
-![Weidmüller H0,75/14D GR BD GSP — Cable end sleeve / Wire end ferrule, Standard, 0.75 mm², Stripping length: 10 mm, grey: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-9005870000/native-31186785b939bbb68757f024-zip?asset=c9bccdfecfe4561cbe18f2ccd50c6f70b6d59ee3b0d38e965f3c477324f848dd)
+![Weidmüller H0,75/14D GR BD GSP — Cable end sleeve / Wire end ferrule, Standard, 0.75 mm², Stripping length: 10 mm, grey: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/73/73ba31809bed5cdb21c5b39f6da9a51d82abcddc610b3161a88bb46053863cd8.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-9005870000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 9005870000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 9005870000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 9005870000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

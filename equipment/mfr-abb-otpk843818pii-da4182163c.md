@@ -33,7 +33,7 @@ SAFETY SWITCH, STP-FILE, OTPK843818PII.stp OT400DFCC3A, 1SCA022278R3120, OT400DF
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: B
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use OTPK843818PII.STP.stp (revision B) to place the original solid geometry in y
 
 ## Preview
 
-![ABB OTPK843818PII: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-otpk843818pii-da4182163c/abb-ad1ae98cc488cd534456?asset=fa33da13a9a9d3a9bb6b00e8a106a633c3815fb744981630d32ae8454c1a4cbc&view=thumb&v=b1f543c6deaaa4de)
+![ABB OTPK843818PII: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e6/e6a70c0de9fcf0f539b5b36056354746b4b71a6397817f498733acaae1a9052d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-otpk843818pii-da4182163c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-otpk843818pii-da4182163c)
 
 - OTPK843818PII.STP.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

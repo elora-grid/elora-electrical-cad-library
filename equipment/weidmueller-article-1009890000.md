@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A cable gland or entry system secures and seals the place where cables enter an enclosure, according to the selected product's design.
 
-In a substation marshalling cabinet, it provides an organised cable entry through the enclosure wall or gland plate.
+1009890000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1009890000\_back.DWG, 1009890000\_bottom.DWG, 1009890000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VGM40-SS 68 KB 18-25 — Cable gland (electrical installation) / Cable gland (metal) VG S (standard stainless steel cable gland) M 40, 9 mm, OD min. 18 - OD max. 25 mm before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1009890000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1009890000\_back.DWG, 1009890000\_bottom.DWG, 1009890000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VGM40-SS 68 KB 18-25 — Cable gland (electrical installation) / Cable gland (metal) VG S (standard stainless steel cable gland) M 40, 9 mm, OD min. 18 - OD max. 25 mm before placing it. 1009890000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1009890000\_back.DXF, 1009890000\_bottom.DXF, 1009890000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VGM40-SS 68 KB 18-25 — Cable gland (electrical installation) / Cable gland (metal) VG S (standard stainless steel cable gland) M 40, 9 mm, OD min. 18 - OD max. 25 mm before placing it. Use 1009890000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1009890000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1009890000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for VGM40-SS 68 KB 18-25 — Cable gland (electrical installation) / Cable gland (metal) VG S (standard stainless steel cable gland) M 40, 9 mm, OD min. 18 - OD max. 25 mm?
+
+3 inspected originals for Weidmüller VGM40-SS 68 KB 18-25 — Cable gland (electrical installation) / Cable gland (metal) VG S (standard stainless steel cable gland) M 40, 9 mm, OD min. 18 - OD max. 25 mm: 1009890000\_DWG.zip (ZIP); 1009890000\_DXF.zip (ZIP); 1009890000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/vgm40-ss-68-kb-18-25/p/1009890000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/vgm40-ss-68-kb-18-25/p/1009890000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1009890000. The files above belong to Weidmüller's VGM40-SS 68 KB 18-25 — Cable gland (electrical installation) / Cable gland (metal) VG S (standard stainless steel cable gland) M 40, 9 mm, OD min. 18 - OD max. 25 mm resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1009890000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1009890000\_back.DWG, 1009890000\_bottom.DWG, 1009890000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VGM40-SS 68 KB 18-25 — Cable gland (electrical installation) / Cable gland (metal) VG S (standard stainless steel cable gland) M 40, 9 mm, OD min. 18 - OD max. 25 mm before placing it. 1009890000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1009890000\_back.DXF, 1009890000\_bottom.DXF, 1009890000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VGM40-SS 68 KB 18-25 — Cable gland (electrical installation) / Cable gland (metal) VG S (standard stainless steel cable gland) M 40, 9 mm, OD min. 18 - OD max. 25 mm before placing it. Use 1009890000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1009890000.stp.
 
 ## Preview
 
-![Weidmüller VGM40-SS 68 KB 18-25 — Cable gland (electrical installation) / Cable gland (metal) VG S (standard stainless steel cable gland) M 40, 9 mm, OD min. 18 - OD max. 25 mm: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1009890000/native-a21350d0f1d8be0a5c98e088-zip?asset=92785ffbe31e5e2c46f06fbdc254348a3ccc806874bd3761ead5bdedc579bf5d)
+![Weidmüller VGM40-SS 68 KB 18-25 — Cable gland (electrical installation) / Cable gland (metal) VG S (standard stainless steel cable gland) M 40, 9 mm, OD min. 18 - OD max. 25 mm: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/eb/eb141924b7ab32e2c947ffbc7974739e24d9139ee3ee541b3b2292a7cb6d9bf8.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1009890000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1009890000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1009890000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1009890000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

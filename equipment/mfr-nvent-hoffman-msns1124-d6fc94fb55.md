@@ -31,7 +31,7 @@ Use the manufacturer configuration named MSNS1124.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Use NVENT-MSNS1124-2D-CAD-Block.dxf to insert the supplied editable drawing into
 
 ## Preview
 
-![nVent HOFFMAN MSNS1124: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-hoffman-msns1124-d6fc94fb55/nhp-204867?asset=26dc36ccf10628b85b8448ce0296a3d8693e850a47aae84f6efcc06f6b8be7f5&view=thumb&v=622689362186ca7e)
+![nVent HOFFMAN MSNS1124: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b1/b1661cfb16e814020f1391485ab15fc83eeece69c5d2bd6f512d309e5c7fb3f1.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-msns1124-d6fc94fb55). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NVENT-MSNS1124-2D-CAD-Block.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - nVent-HOFFMAN-MSNS1124-3D-CAD-Block.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

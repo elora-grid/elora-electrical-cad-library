@@ -29,7 +29,7 @@ Use the manufacturer configuration named ALT560.
 - Available previews: 1 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Use NVENT-ALT560-2D-CAD-Block.dxf to insert the supplied editable drawing into y
 
 ## Preview
 
-![nVent HOFFMAN ALT560: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-nvent-hoffman-alt560-8d84d60474/nhp-178648?asset=d7c1352f422c72ee63fb506eb451ae4f8fa6461ec16a18ef5093b1825677567f&view=thumb&v=17bd26585af23a22)
+![nVent HOFFMAN ALT560: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/94/9479087e6f2cbddfa5ea89880cc7ca2060c052841a4a6d9c6763bdcfe30ec6ad.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-hoffman-alt560-8d84d60474). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -83,7 +83,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-nvent-hoffman-alt560-8d84d60474)
 
 - NVENT-ALT560-2D-CAD-Block.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

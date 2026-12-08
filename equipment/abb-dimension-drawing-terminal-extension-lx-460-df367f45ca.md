@@ -30,40 +30,44 @@ Manufacturer reference 53540919-51.PDF identifies this connection-hardware refer
 - Available previews: 1 drawing previews
 - Recorded revisions: -
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 53540919-51.PDF ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-51.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 - Document revision: - ([source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-51.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-))
 
-## Using the Dimension Drawing, Terminal Extension, LX 460 reference
+## What the equipment does
 
-ABB Dimension Drawing, Terminal Extension, LX 460: connection-hardware reference for terminal and conductor routing. Manufacturer reference 53540919-51.PDF.
+A terminal provides an identified point for joining wires to equipment or to other wires. Terminal strips organise those connections so they can be wired and checked.
 
-Use 53540919-51.PDF.pdf revision - to read the original manufacturer sheet and its annotations.
+Use 53540919-51.PDF (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 53540919-51.PDF.pdf revision - to read the original manufacturer sheet and its annotations.
+Use 53540919-51.PDF (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
-- Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the Dimension Drawing, Terminal Extension, LX 460 reference for?
+- Match ABB Dimension Drawing, Terminal Extension, LX 460 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 53540919-51.PDF — -. Use Documentation & sources to check for a newer issue.
 
-Use this connection-hardware reference for terminal and conductor routing. Check the named connection size and mounting arrangement. Geometric fit alone does not establish conductor range, tightening torque or electrical rating.
+### Which original files are supplied for Dimension Drawing, Terminal Extension, LX 460?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB Dimension Drawing, Terminal Extension, LX 460: 53540919-51.PDF (PDF).
 
-ABB reference 53540919-51.PDF. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-51.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=53540919-51.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=53540919-51.PDF&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=-)
 
 ## Choosing a file
 
-Use 53540919-51.PDF.pdf revision - to read the original manufacturer sheet and its annotations.
+Use 53540919-51.PDF (revision -) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB Dimension Drawing, Terminal Extension, LX 460: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-dimension-drawing-terminal-extension-lx-460-df367f45ca/0d873e1670e46b65f30e?asset=7822e265d5530872ae4482cb3c0b4ac9a7e73482f1771710a2340c6c4cc29d57)
+![ABB Dimension Drawing, Terminal Extension, LX 460: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/31/3126ceba69653c24526c3a56b894043559cbc8ad6544c967d3ef729d208f7ed8.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-dimension-drawing-terminal-extension-lx-460-df367f45ca). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-dimension-drawing-terminal-extension-lx-460-df367f45ca)
 
 - 53540919-51.PDF: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

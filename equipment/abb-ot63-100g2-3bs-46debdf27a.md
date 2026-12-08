@@ -32,41 +32,44 @@ The supplied configuration is “OT63...100G2-3BS”. Keep those frame, mounting
 - Available previews: 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: OT63\_100G2\_3BS.STP ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT63_100G2_3BS.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OT63_100G2_3BS.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OT63...100G2-3BS reference
+## What the equipment does
 
-ABB OT63...100G2-3BS: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OT63\_100G2\_3BS.STP.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OT63\_100G2\_3BS.stp revision A for the supplied solid assembly in your 3D layout. Match the OT63...100G2-3BS configuration named by ABB.
+Use OT63\_100G2\_3BS.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OT63\_100G2\_3BS.stp revision A for the supplied solid assembly in your 3D layout.
+Use OT63\_100G2\_3BS.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OT63...100G2-3BS”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OT63...100G2-3BS reference for?
+- Match ABB 1SCA162548R1001, 1SCA162549R1001, 1SCA163841R1001 and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: OT63\_100G2\_3BS.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OT63...100G2-3BS”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OT63...100G2-3BS?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB OT63...100G2-3BS: OT63\_100G2\_3BS.stp (STEP).
 
-ABB reference OT63\_100G2\_3BS.STP. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OT63_100G2_3BS.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OT63\_100G2\_3BS.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OT63_100G2_3BS.STP&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OT63\_100G2\_3BS.stp revision A for the supplied solid assembly in your 3D layout.
+Use OT63\_100G2\_3BS.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OT63...100G2-3BS: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ot63-100g2-3bs-46debdf27a/77ad3de9c8530bb3a4de?asset=77ad3de9c8530bb3a4de006d44d16441a3ee5623496990bff01e00a788012c68&view=thumb&v=c53b56baaa1d750f)
+![ABB OT63...100G2-3BS: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/fc/fc974b026c6b5c96d391922e0cc2b7e25b8814c280abf1370e086e59475a9d50.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ot63-100g2-3bs-46debdf27a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-ot63-100g2-3bs-46debdf27a)
 
 - OT63\_100G2\_3BS.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

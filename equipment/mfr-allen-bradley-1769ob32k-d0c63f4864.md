@@ -31,7 +31,7 @@ Use the manufacturer configuration named 1769OB32K.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -71,7 +71,7 @@ Use Allen-Bradley-1769OB32K-3D-CAD-Block.stp to place the original solid geometr
 
 ## Preview
 
-![Allen-Bradley 1769OB32K: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-1769ob32k-d0c63f4864/nhp-178162?asset=e3947289fa317a2ef0a3d20e29f6c3f480b3f61daf83161729579fa125bd8840&view=thumb&v=bd5d7026b04467ed)
+![Allen-Bradley 1769OB32K: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9d/9d4e53d1885d8fa6ecb30b802f521717f5ed7ccb607f9f67dfad6c7d89bc00db.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1769ob32k-d0c63f4864). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -88,7 +88,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-allen-bradley-1769ob32k-d0c63f4864)
 
 - Allen-Bradley-1769OB32K-3D-CAD-Block.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

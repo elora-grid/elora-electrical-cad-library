@@ -36,7 +36,7 @@ Use the 315267-70 column on PDF page 1. The download is the complete catalogue, 
 - Available previews: 1 catalogue page previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -53,35 +53,33 @@ Use the 315267-70 column on PDF page 1. The download is the complete catalogue, 
 
 A station-post insulator supports an energised conductor while separating it electrically from its grounded support. Its end fittings, height and mechanical strength determine how it can be mounted.
 
-When positioning 315267-70 on a substation support, use PDF page 1 to compare its mounting interfaces with the structure and conductor connection. The listed Leakage Distance, Reference Standard, in. \[mm\] is 43 \[1092\].
+Use 250-350kV.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
-Download 250-350kV.pdf and open PDF page 1. Find the 315267-70 column; other tables and model rows or columns describe different insulators. This source is a catalogue PDF. A native DWG or STEP file is not included; use Request CAD for an editable model.
+Use 250-350kV.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- For 315267-70, the source records Leakage Distance, Reference Standard, in. \[mm\]: 43 \[1092\]. Match that value to the conductor-support arrangement.
-- Compare the 315267-70 column on PDF page 1 with the exact fixing or stud arrangement shown in the catalogue; use the dimensions for this exact reference.
-- The source also lists Leakage Distance, High Leak, in. \[mm\]: 60 \[1524\]. Check the project requirement against the manufacturer’s specified units and conditions.
-- Leakage distance follows the insulating surface. It is different from the overall height; use the height value for the physical layout.
+- Match LAPP Insulators 315267-70 and the exact source filename shown above.
+- The source was checked on 2026-11-03. Use Documentation & sources to check for a newer issue.
 
-### Where is the 315267-70 information in this download?
+### Which original files are supplied for 315267-70 porcelain station-post insulator?
 
-Open PDF page 1 of 250-350kV.pdf and find the 315267-70 column. The page preview preserves the manufacturer table; the download contains the complete catalogue.
+1 inspected original for LAPP Insulators 315267-70 porcelain station-post insulator: 250-350kV.pdf (PDF).
 
-### Is an editable CAD model included for 315267-70?
+### Where did these LAPP Insulators files come from?
 
-This entry provides the manufacturer PDF reference and its model-specific values. A DWG, DXF or STEP model is not attached; request the exact model and preferred format here.
+LAPP Insulators supplied the original files through https://us.lappinsulators.com/documentation/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [LAPP Insulators official source](https://us.lappinsulators.com/wp-content/uploads/2026/07/250-350kV.pdf#page=1)
 
 ## Choosing a file
 
-Download 250-350kV.pdf and open PDF page 1. Find the 315267-70 column; other tables and model rows or columns describe different insulators. This source is a catalogue PDF. A native DWG or STEP file is not included; use Request CAD for an editable model.
+Use 250-350kV.pdf to read the original sheet, including its annotations and any marked dimensions. The selected drawing sheet is page 1.
 
 ## Preview
 
-![LAPP Insulators 315267-70 porcelain station-post insulator: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lapp-insulators-315267-70/catalogue?asset=9ba4e3b99315d165df70e3d9b59fe1c9ae5c763d5f67f44d6f07cd29e52caf5a)
+![LAPP Insulators 315267-70 porcelain station-post insulator: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b2/b2f88d383a605b0cdca569b46097755dacee66315b2f1129f03f70b2f2a68a02.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lapp-insulators-315267-70). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -99,7 +97,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/lapp-insulators-315267-70)
 
 - 250-350kV.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

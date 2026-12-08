@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use MCADID0001740\_2D-front.dxf to insert the supplied editable drawing into you
 
 ## Preview
 
-![Schneider Electric Asymmetrical flashing relay - 0.1/1s..100h - 24..240 VAC - spring terminal: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-asymmetrical-flashing-relay-0-1-1s-100h-24-240-vac-spring-terminal-ce28542af4/native-7ee9fe3d389b403ff62daf39-dxf?asset=7ee9fe3d389b403ff62daf3993e682c037449039ff681be90d670b1b5f10e14b)
+![Schneider Electric Asymmetrical flashing relay - 0.1/1s..100h - 24..240 VAC - spring terminal: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/e2/e2884d13cc929b4182f21e6397b59228482a5a5f8e6118f307c641084a2be90c.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-asymmetrical-flashing-relay-0-1-1s-100h-24-240-vac-spring-terminal-ce28542af4). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +81,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADID0001740\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - MCADID0001740\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

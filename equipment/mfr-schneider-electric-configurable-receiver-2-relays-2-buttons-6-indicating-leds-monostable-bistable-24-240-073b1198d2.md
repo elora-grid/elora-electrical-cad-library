@@ -31,7 +31,7 @@ Use the manufacturer configuration named Configurable receiver, 2 relays, 2 butt
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use zbrrd-3d\_2D-front.DXF (revision 1.0) to insert the supplied editable drawin
 
 ## Preview
 
-![Schneider Electric Configurable receiver, 2 relays, 2 buttons, 6 indicating LEDs, monostable,bistable, 24..240 V AC/DC: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-configurable-receiver-2-relays-2-buttons-6-indicating-leds-monostable-bistable-24-240-073b1198d2/se-ee38055d0536a0fa593c?asset=e8906df49954cdc264d711f7c1260a6561a9cc2abe179f4c55cb805fc1af0cf6&view=thumb&v=2b31f26d2968152b)
+![Schneider Electric Configurable receiver, 2 relays, 2 buttons, 6 indicating LEDs, monostable,bistable, 24..240 V AC/DC: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ea/ea511d9f794535a1e6be5cbdc9fc57978b4c513c10aa1142af5a25236054b4fc.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-configurable-receiver-2-relays-2-buttons-6-indicating-leds-monostable-bistable-24-240-073b1198d2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - zbrrd-3d\_2D-front.DXF: public (public\_original); delivered format ZIP, contained formats DXF.
 - zbrrd-3d.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

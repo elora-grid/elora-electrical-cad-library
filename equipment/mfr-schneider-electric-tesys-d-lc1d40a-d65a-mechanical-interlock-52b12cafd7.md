@@ -31,7 +31,7 @@ Use the manufacturer configuration named TeSys D - LC1D40A-D65A MECHANICAL INTER
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0004338\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys D - LC1D40A-D65A MECHANICAL INTERLOCK: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-d-lc1d40a-d65a-mechanical-interlock-52b12cafd7/se-cb313b0f082e601feda9?asset=cdb4a7a60e7c47f5744ba2a52adf8d724c93039906f4fa60eabdf6d4d1418961&view=thumb&v=ef77f691cac5a39d)
+![Schneider Electric TeSys D - LC1D40A-D65A MECHANICAL INTERLOCK: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c3/c362440018c47fef020d1710ec2038b476e78f8917831ab94d08a6a7666b1085.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-d-lc1d40a-d65a-mechanical-interlock-52b12cafd7). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0004338\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0004338\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

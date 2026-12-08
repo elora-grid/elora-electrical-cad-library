@@ -27,7 +27,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -63,7 +63,7 @@ Use NSYCRN33150P\_2D-front.dxf to insert the supplied editable drawing into your
 
 ## Preview
 
-![Schneider Electric PanelSeT CRN - NSYCRN33150P - CRN 300x300x150 one pl door w ch: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-schneider-electric-panelset-crn-nsycrn33150p-crn-300x300x150-one-pl-door-w-ch-b45b8ef44c/native-6d8738c253ac2066a7b52cdc-dxf?asset=6d8738c253ac2066a7b52cdcc25362251234c87b35d7b2ed377bb07b1ebb8fc1)
+![Schneider Electric PanelSeT CRN - NSYCRN33150P - CRN 300x300x150 one pl door w ch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/52/5218bcc11c3cd4aa97da7629f8585cef9dfb1d7e9ef6954021e523671368c75f.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-panelset-crn-nsycrn33150p-crn-300x300x150-one-pl-door-w-ch-b45b8ef44c). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYCRN33150P\_2D-front.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
 - NSYCRN33150P\_3D-Simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Use the manufacturer configuration named XT4 4p Plug-in Side connector for Ekip 
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: C
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -48,7 +48,7 @@ A terminal provides an identified point for joining wires to equipment or to oth
 
 Use 1SDH001295R0913.stp (revision C) to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1SDH001295R0913.stp.
 
-Use 1SDH001295R0913.stp (revision C) to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1SDH001295R0913.stp.
+Use 1SDH001295R0913.stp (revision C) to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1SDH001295R0913.stp. Use 1SDH001295R0913.dxf (revision C) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -57,11 +57,11 @@ Use 1SDH001295R0913.stp (revision C) to place the original solid geometry in you
 - Named pole configuration: 4p
 - The supplied model has approximate X × Y × Z bounds of 10 × 37.5 × 14.9 mm. These are source-model axes; mounting holes and installation clearances must come from the matching manufacturer sheet.
 - The orthographic views are projected from the manufacturer 3D geometry. They are labelled separately from original dimensioned sheets and do not add manufacturer dimensions.
-- The source was checked on 2026-11-11; recorded file revisions: 1SDH001295R0913.stp — C. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-11-11; recorded file revisions: 1SDH001295R0913.stp — C; 1SDH001295R0913.dxf — C. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for XT4 4p Plug-in Side connector for Ekip Touch/Hi-Touch?
 
-1 inspected original for ABB XT4 4p Plug-in Side connector for Ekip Touch/Hi-Touch: 1SDH001295R0913.stp (STEP).
+2 inspected originals for ABB XT4 4p Plug-in Side connector for Ekip Touch/Hi-Touch: 1SDH001295R0913.stp (STEP); 1SDH001295R0913.dxf (DXF).
 
 ### Where did these ABB files come from?
 
@@ -71,11 +71,11 @@ ABB supplied the original files through https://search.abb.com/library/Download.
 
 ## Choosing a file
 
-Use 1SDH001295R0913.stp (revision C) to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1SDH001295R0913.stp.
+Use 1SDH001295R0913.stp (revision C) to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1SDH001295R0913.stp. Use 1SDH001295R0913.dxf (revision C) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB XT4 4p Plug-in Side connector for Ekip Touch/Hi-Touch: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-xt4-4p-plug-in-side-connector-for-ekip-touch-hi-touch-a00f941dad/abb-040f5dc41249431ec7e5?asset=982c4adaf6a237c38083a8e5f7e139fbc55fae15a358895c88a3509f5950fa8f&view=thumb&v=8309f28f31b9ff70)
+![ABB XT4 4p Plug-in Side connector for Ekip Touch/Hi-Touch: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/3c/3cd571e64a8ad9e090ac810de439f12682aafa53936b5b27ed38ed8478591092.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-xt4-4p-plug-in-side-connector-for-ekip-touch-hi-touch-a00f941dad). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -93,7 +93,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 1SDH001295R0913.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1SDH001295R0913.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

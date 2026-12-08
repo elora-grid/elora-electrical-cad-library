@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2D\_ROZR\_003.dxf to insert the supplied editable drawing into your layout. 
 
 ## Preview
 
-![LOVATO Electric M2P03210110 — Dol starter without thermal overload relay in insulated enclosure, with Start - Stop/Reset buttons, 32A max. (?440V), IP65: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-88b500ef1b392f284c8a949e/native-bc82150e9c2cc442815c8f4e-dxf?asset=bc82150e9c2cc442815c8f4ecb4142f53a5beef08a8607be4eed65660862155b)
+![LOVATO Electric M2P03210110 — Dol starter without thermal overload relay in insulated enclosure, with Start - Stop/Reset buttons, 32A max. (?440V), IP65: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/20/204e6032a7b94428d9b8379f5cc3909879e65c59f38d6ba98d08442cbb42e3be.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-88b500ef1b392f284c8a949e). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/lovato-order-88b500ef1b392f284c8a949e)
 
 - 2D\_ROZR\_003.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

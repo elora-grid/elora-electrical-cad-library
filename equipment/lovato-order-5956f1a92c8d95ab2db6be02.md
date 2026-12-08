@@ -29,7 +29,7 @@ Use the exact manufacturer reference and configuration named on this page; alter
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -66,7 +66,7 @@ Use 2d\_DM3T0400.dwg to insert the supplied editable drawing into your layout. T
 
 ## Preview
 
-![LOVATO Electric DM3T0400 — Current transformer, solid core, for 40x10mm, 30x20mm, 25x25mm busbars, primary current 400A: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/lovato-order-5956f1a92c8d95ab2db6be02/native-4e77bd7d6e31b730f31205df-dxf?asset=4e77bd7d6e31b730f31205df80e5b449b58b3e0eb9f6b532ee4213fe83288d86)
+![LOVATO Electric DM3T0400 — Current transformer, solid core, for 40x10mm, 30x20mm, 25x25mm busbars, primary current 400A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/5a/5a2c973f08e141dcfaa2344669593740d6ede69b798a3c717182a64a2211e813.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/lovato-order-5956f1a92c8d95ab2db6be02). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 - 2d\_DM3T0400.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - 3d\_DM3T0400.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 2D\_UPPP\_019.dxf: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -32,7 +32,7 @@ Use the manufacturer configuration named SMISSLINE UL MCB 1P SU401.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -75,7 +75,7 @@ Use SMISSLINE SU401 UL MCB.step (revision A) to place the original solid geometr
 
 ## Preview
 
-![ABB SMISSLINE UL MCB 1P SU401: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-smissline-ul-mcb-1p-su401-6be1f26f97/abb-fa2694abf5b7d06e6064?asset=1e9af7e8e1f3fdcd24c5caf4eb97cb298a02dc23f7c9eaf4fa9b90bcbcfbbfec&view=thumb&v=de3ecbde6f1cf63b)
+![ABB SMISSLINE UL MCB 1P SU401: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/aa/aa82cb3dace8ee2bfa8b5c8e7702f8cbc5c5df97a0d6cb6349b514a0f233f4ea.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-smissline-ul-mcb-1p-su401-6be1f26f97). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-smissline-ul-mcb-1p-su401-6be1f26f97)
 
 - SMISSLINE SU401 UL MCB.step: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

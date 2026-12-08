@@ -32,7 +32,7 @@ Use the manufacturer configuration named Cover 3P for terminals - width 84 mm - 
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -76,7 +76,7 @@ Use MCADPE0011832\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Cover 3P for terminals - width 84 mm - 10 parts: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-cover-3p-for-terminals-width-84-mm-10-parts-401adaf5d2/se-0b08d96dccee57f12f72?asset=df4f361d1546e1eee486c965e111e4c4b3c6dbd4e4b7cd3ac25485bfc2cab825&view=thumb&v=98238d5a37952ea2)
+![Schneider Electric Cover 3P for terminals - width 84 mm - 10 parts: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/84/84094e9a8a855dd9352879b8940a8e08a781957c6d193417a870ccdfead2ad40.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-cover-3p-for-terminals-width-84-mm-10-parts-401adaf5d2). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -94,7 +94,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPE0011832\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPE0011832\_3D-simplified.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

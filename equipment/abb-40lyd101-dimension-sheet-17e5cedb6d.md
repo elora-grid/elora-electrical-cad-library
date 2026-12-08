@@ -30,41 +30,44 @@ The supplied configuration is “40LYD101: Dimension Sheet”. Keep those frame,
 - Available previews: 1 drawing previews
 - Recorded revisions: H
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: 40LYD101 ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYD101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=H))
 - Document revision: H ([source](https://search.abb.com/library/Download.aspx?DocumentID=40LYD101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=H))
 
-## Using the 40LYD101 motor dimension drawing reference
+## What the equipment does
 
-ABB 40LYD101 motor dimension drawing: motor outline for motor footprint and drive-end arrangement. Manufacturer reference 40LYD101.
+A motor turns electrical energy into movement, usually rotation of a shaft.
 
-Use 40LYD101.pdf revision H to read the original manufacturer sheet and its annotations.
+Use 40LYD101.pdf (revision H) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 40LYD101.pdf revision H to read the original manufacturer sheet and its annotations.
+Use 40LYD101.pdf (revision H) to read the original sheet, including its annotations and any marked dimensions.
 
-- The supplied configuration is “40LYD101: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check the shaft, foot or flange fixing pattern and terminal-box position. An outline does not specify the motor starter, overload setting or cable size.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the 40LYD101 motor dimension drawing reference for?
+- Match ABB 40LYD101 motor dimension drawing and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: 40LYD101.pdf — H. Use Documentation & sources to check for a newer issue.
 
-Use this motor outline for motor footprint and drive-end arrangement. The supplied configuration is “40LYD101: Dimension Sheet”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for 40LYD101 motor dimension drawing?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB 40LYD101 motor dimension drawing: 40LYD101.pdf (PDF).
 
-ABB reference 40LYD101. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=40LYD101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=H)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=40LYD101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=H. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=40LYD101&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=H)
 
 ## Choosing a file
 
-Use 40LYD101.pdf revision H to read the original manufacturer sheet and its annotations.
+Use 40LYD101.pdf (revision H) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB 40LYD101 motor dimension drawing: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-40lyd101-dimension-sheet-17e5cedb6d/dadc2b8d80dae08157c7?asset=44931ef23c05a57d0d8c7dee2bd0c6dcd87d9ef4ecfbbee4367b9de3929a906f)
+![ABB 40LYD101 motor dimension drawing: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/26/26827f7056f39e994241ac5a32bb4bf1636cafa651d55771a836f8b2b195b0b8.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-40lyd101-dimension-sheet-17e5cedb6d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-40lyd101-dimension-sheet-17e5cedb6d)
 
 - 40LYD101.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

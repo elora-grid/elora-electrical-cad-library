@@ -31,7 +31,7 @@ Use the manufacturer configuration named Spacial SF - NSYSDCR4 - 2 door cross ra
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: V1
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use NSYSDCR4\_2D-front.dxf (revision V1) to insert the supplied editable drawing
 
 ## Preview
 
-![Schneider Electric Spacial SF - NSYSDCR4 - 2 door cross rails for door 400: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-spacial-sf-nsysdcr4-2-door-cross-rails-for-door-400-300ffb1eb9/se-b5c2a5743220ac52a3a5?asset=e19ffe5b6d6bfa96c0cf3b564de9a343f6cccedceab24e0f0dbcf7662766689d&view=thumb&v=59be3494f7674029)
+![Schneider Electric Spacial SF - NSYSDCR4 - 2 door cross rails for door 400: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/08/08b2c927a818780b3fcfccacdc466610594c3b8bb73b4fa453a172d376d8fa85.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-spacial-sf-nsysdcr4-2-door-cross-rails-for-door-400-300ffb1eb9). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - NSYSDCR4\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - NSYSDCR4\_3D-Simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

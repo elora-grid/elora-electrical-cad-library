@@ -31,7 +31,7 @@ Use the manufacturer configuration named TeSys GS - blown fuse signalling contac
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADPD0003850\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric TeSys GS - blown fuse signalling contact - 1st C/O - 3 poles - 630 A: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-tesys-gs-blown-fuse-signalling-contact-1st-c-o-3-poles-630-a-3676e50161/se-263fe335c52344276db6?asset=439be0530349fdd53d82063e66575c9a7074832868314aa00507b740c6a4663e&view=thumb&v=ff4eb529cc266c0e)
+![Schneider Electric TeSys GS - blown fuse signalling contact - 1st C/O - 3 poles - 630 A: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/85/85d57970b16a5f7dacef6a82e1008e5d1081dfa55ecfa128286301747279f754.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-tesys-gs-blown-fuse-signalling-contact-1st-c-o-3-poles-630-a-3676e50161). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -92,7 +92,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADPD0003850\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADPD0003850\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

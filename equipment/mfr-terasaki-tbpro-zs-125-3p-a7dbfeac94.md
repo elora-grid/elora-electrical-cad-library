@@ -30,7 +30,7 @@ Use the manufacturer configuration named TBPRO ZS 125 3P.
 - Available previews: 4 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -68,7 +68,7 @@ Terasaki-TBPRO-ZS-125-3P-2D-DWG-CAD-Block.zip is the original NHP Electrical Eng
 
 ## Preview
 
-![Terasaki TBPRO ZS 125 3P: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-terasaki-tbpro-zs-125-3p-a7dbfeac94/nhp-154625?asset=95ecbf6caf13fbfe47fa94ac1454509b20c684de7cccb4f7c4e50308e97aed8b)
+![Terasaki TBPRO ZS 125 3P: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6b/6bd709b9c30bb3b7151a8a99af4e3eb079455cc4f89b4ea0f2cf0c08a22ca2b4.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-terasaki-tbpro-zs-125-3p-a7dbfeac94). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -85,7 +85,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-terasaki-tbpro-zs-125-3p-a7dbfeac94)
 
 - Terasaki-TBPRO-ZS-125-3P-2D-DWG-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

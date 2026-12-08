@@ -28,7 +28,7 @@ Use the manufacturer configuration named ACS180 R0&R1 MOUNTING TEMPLATE.
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -65,7 +65,7 @@ Use 3AXD10001323624.pdf (revision A) to read the original sheet, including its a
 
 ## Preview
 
-![ABB ACS180 R0&R1 MOUNTING TEMPLATE: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-abb-acs180-r0-r1-mounting-template-ebee79ac6f/abb-6c3d28d6550e860ac3ca?asset=c897a57ee94396e5222d97556f9db9319684b285e2163ecf95ed8a6c82df4087)
+![ABB ACS180 R0&R1 MOUNTING TEMPLATE: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/da/da698f75b77fa12fab7f724fa95aa8cb1a021427a938c13d484b5051db953fb1.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-acs180-r0-r1-mounting-template-ebee79ac6f). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-acs180-r0-r1-mounting-template-ebee79ac6f)
 
 - 3AXD10001323624.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

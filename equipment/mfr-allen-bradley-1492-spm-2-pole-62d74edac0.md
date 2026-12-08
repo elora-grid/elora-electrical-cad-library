@@ -31,7 +31,7 @@ Use the manufacturer configuration named 1492 SPM 2 POLE.
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -45,7 +45,7 @@ A terminal provides an identified point for joining wires to equipment or to oth
 
 Use Allen-Bradley-1492-SPM-2-POLE-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use Allen-Bradley-1492-SPM-2-POLE-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Allen-Bradley-1492-SPM-2-Pole-STP-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open 1492-SPM\_2pole.stp inside it to place the original solid geometry in your 3D assembly.
+Use Allen-Bradley-1492-SPM-2-POLE-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Allen-Bradley-1492-SPM-2-POLE-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Allen-Bradley-1492-SPM-2-Pole-STP-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open 1492-SPM\_2pole.stp inside it to place the original solid geometry in your 3D assembly.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -57,7 +57,7 @@ Use Allen-Bradley-1492-SPM-2-POLE-DWG-2D-CAD-Block.dwg to insert the supplied ed
 
 ### Which original files are supplied for 1492 SPM 2 POLE?
 
-2 inspected originals for Allen-Bradley 1492 SPM 2 POLE: Allen-Bradley-1492-SPM-2-POLE-DWG-2D-CAD-Block.dwg (DWG); Allen-Bradley-1492-SPM-2-Pole-STP-3D-CAD-Block.zip (ZIP).
+3 inspected originals for Allen-Bradley 1492 SPM 2 POLE: Allen-Bradley-1492-SPM-2-POLE-DWG-2D-CAD-Block.dwg (DWG); Allen-Bradley-1492-SPM-2-POLE-DWG-2D-CAD-Block.dxf (DXF); Allen-Bradley-1492-SPM-2-Pole-STP-3D-CAD-Block.zip (ZIP).
 
 ### Where did these Allen-Bradley files come from?
 
@@ -67,11 +67,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use Allen-Bradley-1492-SPM-2-POLE-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Allen-Bradley-1492-SPM-2-Pole-STP-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open 1492-SPM\_2pole.stp inside it to place the original solid geometry in your 3D assembly.
+Use Allen-Bradley-1492-SPM-2-POLE-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use Allen-Bradley-1492-SPM-2-POLE-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout. Allen-Bradley-1492-SPM-2-Pole-STP-3D-CAD-Block.zip is the original NHP Electrical Engineering Products archive. Open 1492-SPM\_2pole.stp inside it to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![Allen-Bradley 1492 SPM 2 POLE: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-1492-spm-2-pole-62d74edac0/nhp-197549?asset=342fa081f6558eebcf621f8e75a9904d0a79d39236ccbfd5ea23cd9e28a0a24b&view=thumb&v=45aca1e840de0382)
+![Allen-Bradley 1492 SPM 2 POLE: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/54/54e29835e79451447c1cd22428d933d20f0b466c070d2aca13cce25a26c47e6b.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-1492-spm-2-pole-62d74edac0). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -90,7 +90,7 @@ Related GA references provide equipment context; a related category does not est
 - Allen-Bradley-1492-SPM-2-POLE-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - Allen-Bradley-1492-SPM-2-POLE-DWG-2D-CAD-Block.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
 - Allen-Bradley-1492-SPM-2-Pole-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -27,32 +27,35 @@ Use BX-04AD-2B.dwg for the identified module. The voltage-input function disting
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-10-13
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 An analogue circuit processes a continuously changing electrical signal. Its particular function may select, hold, compare or convert that signal.
 
-A process panel can bring a compatible voltage-output instrument to this module while using its physical drawing to coordinate the panel space and terminal access.
+brx.zip is the original AutomationDirect archive. Open PLC Families/BRX/BX-04AD-2B.dwg inside it to insert the supplied editable drawing into your layout.
 
-Use BX-04AD-2B.dwg for the identified module. The voltage-input function distinguishes it from the BX-04AD-1 current-input module and the BX-04AD-3 universal-input module. Check the matching terminal block, wiring and supported signal configuration separately.
+brx.zip is the original AutomationDirect archive. Open PLC Families/BRX/BX-04AD-2B.dwg inside it to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the complete 2B model code.
-- Confirm the required terminal block and signal types.
-- Check the input configuration and voltage-signal reference.
+- Match AutomationDirect BX-04AD-2B and the exact source filename shown above.
+- The source was checked on 2026-10-13. Use Documentation & sources to check for a newer issue.
 
-### Can a current-loop signal be assumed compatible with this voltage-input variant?
+### Which original files are supplied for BRX BX-04AD-2B voltage-input module DWG?
 
-No. Signal compatibility must follow the selected module’s instructions and any intentionally designed interface. Do not infer it from the shared BRX housing.
+1 inspected original for AutomationDirect BRX BX-04AD-2B voltage-input module DWG: brx.zip (ZIP).
+
+### Where did these AutomationDirect files come from?
+
+AutomationDirect supplied the original files through https://support.automationdirect.com/docs/drawings.html. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [AutomationDirect official source](https://support.automationdirect.com/docs/drawings.html)
 
 ## Choosing a file
 
-Use BX-04AD-2B.dwg for the identified module. The voltage-input function distinguishes it from the BX-04AD-1 current-input module and the BX-04AD-3 universal-input module. Check the matching terminal block, wiring and supported signal configuration separately.
+brx.zip is the original AutomationDirect archive. Open PLC Families/BRX/BX-04AD-2B.dwg inside it to insert the supplied editable drawing into your layout.
 
 ## Drawing family
 
@@ -74,7 +77,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/drawing-bx-04ad-2b-cef7536b6c21)
 
 - brx.zip: public (official\_source); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

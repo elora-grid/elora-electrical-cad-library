@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A cable gland or entry system secures and seals the place where cables enter an enclosure, according to the selected product's design.
 
-In a substation marshalling cabinet, it provides an organised cable entry through the enclosure wall or gland plate.
+Use 1477790000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1477790000.stp.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use 1477790000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1477790000.stp. 1477790000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1477790000\_back.DXF, 1477790000\_bottom.DXF, 1477790000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to KSPMH M40 BSC — Closure element cable gland / Ex sealing plugs (metal) M 40, 16 mm, Brass before placing it. 1477790000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1477790000\_back.DWG, 1477790000\_bottom.DWG, 1477790000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to KSPMH M40 BSC — Closure element cable gland / Ex sealing plugs (metal) M 40, 16 mm, Brass before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1477790000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for KSPMH M40 BSC — Closure element cable gland / Ex sealing plugs (metal) M 40, 16 mm, Brass?
+
+3 inspected originals for Weidmüller KSPMH M40 BSC — Closure element cable gland / Ex sealing plugs (metal) M 40, 16 mm, Brass: 1477790000.stp (STEP); 1477790000\_DXF.zip (ZIP); 1477790000\_DWG.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/kspmh-m40-bsc/p/1477790000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/kspmh-m40-bsc/p/1477790000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1477790000. The files above belong to Weidmüller's KSPMH M40 BSC — Closure element cable gland / Ex sealing plugs (metal) M 40, 16 mm, Brass resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, ZIP. The individual filenames above distinguish the supplied variants.
+Use 1477790000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1477790000.stp. 1477790000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1477790000\_back.DXF, 1477790000\_bottom.DXF, 1477790000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to KSPMH M40 BSC — Closure element cable gland / Ex sealing plugs (metal) M 40, 16 mm, Brass before placing it. 1477790000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1477790000\_back.DWG, 1477790000\_bottom.DWG, 1477790000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to KSPMH M40 BSC — Closure element cable gland / Ex sealing plugs (metal) M 40, 16 mm, Brass before placing it.
 
 ## Preview
 
-![Weidmüller KSPMH M40 BSC — Closure element cable gland / Ex sealing plugs (metal) M 40, 16 mm, Brass: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1477790000/native-8f1e4d89329cf8a6f6d6c071-zip?asset=d955395b273c3950d7ce3ac68341befd49492ad441ddeb68a6b4ac06cc69837c)
+![Weidmüller KSPMH M40 BSC — Closure element cable gland / Ex sealing plugs (metal) M 40, 16 mm, Brass: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6b/6b4e80bae9b13ac864e3c6370ba581aab338510a46466ee5045ca76cd36b0644.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1477790000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1477790000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1477790000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 1477790000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

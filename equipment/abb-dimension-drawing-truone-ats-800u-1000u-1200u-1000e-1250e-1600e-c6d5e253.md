@@ -29,40 +29,39 @@ Original PDF drawing for Dimension drawing TruONE ATS 800U, 1000U, 1200U, 1000E,
 - Available previews: 6 drawing previews; approximate 3D model built from the drawing
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 Switchgear groups the devices that connect, disconnect and protect power circuits. A switchboard takes an incoming supply and distributes it to outgoing circuits.
 
-When coordinating Dimension drawing TruONE ATS 800U, 1000U, 1200U, 1000E, 1250E, 1600E in switchgear, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use 9AKK107492A7282.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions.
 
-Use 9AKK107492A7282.pdf for Dimension drawing TruONE ATS 800U, 1000U, 1200U, 1000E, 1250E, 1600E. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 9AKK107492A7282 revision A when checking a replacement.
+Use 9AKK107492A7282.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. Use OX\_800U-1600E\_3B 1SCC308181F0001.dwg to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_3B\_HMI 1SCC308269F0001.dwg to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_3T 1SCC308271F0001.dwg to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_3T\_HMI 1SCC308273F0001.dwg to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_4B 1SCC308183F0001.dwg to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_4B\_HMI 1SCC308275F0001.dwg to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_4T 1SCC308277F0001.dwg to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_4T\_HMI 1SCC308279F0001.dwg to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_3B\_1SCC308181F0001.dxf to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_3B\_HMI\_1SCC308269F0001.dxf to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_3T\_1SCC308271F0001.dxf to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_3T\_HMI\_1SCC308273F0001.dxf to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_4B\_1SCC308183F0001.dxf to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_4B\_HMI\_1SCC308275F0001.dxf to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_4T\_1SCC308277F0001.dxf to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_4T\_HMI\_1SCC308279F0001.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “Dimension drawing TruONE ATS 800U, 1000U, 1200U, 1000E, 1250E, 1600E”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 9AKK107492A7282, revision A, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in 9AKK107492A7282.pdf; a 2D outline does not provide a complete 3D assembly.
+- Match ABB Dimension drawing TruONE ATS 800U, 1000U, 1200U, 1000E, 1250E, 1600E and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: 9AKK107492A7282.pdf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies Dimension drawing TruONE ATS 800U, 1000U, 1200U, 1000E, 1250E, 1600E?
+### Which original files are supplied for Dimension drawing TruONE ATS 800U, 1000U, 1200U, 1000E, 1250E, 1600E?
 
-The acquired file is 9AKK107492A7282.pdf, document 9AKK107492A7282, revision A. The manufacturer source and pinned original link appear below.
+17 inspected originals for ABB Dimension drawing TruONE ATS 800U, 1000U, 1200U, 1000E, 1250E, 1600E: 9AKK107492A7282.pdf (PDF); OX\_800U-1600E\_3B 1SCC308181F0001.dwg (DWG); OX\_800U-1600E\_3B\_HMI 1SCC308269F0001.dwg (DWG); OX\_800U-1600E\_3T 1SCC308271F0001.dwg (DWG); OX\_800U-1600E\_3T\_HMI 1SCC308273F0001.dwg (DWG); OX\_800U-1600E\_4B 1SCC308183F0001.dwg (DWG); OX\_800U-1600E\_4B\_HMI 1SCC308275F0001.dwg (DWG); OX\_800U-1600E\_4T 1SCC308277F0001.dwg (DWG); OX\_800U-1600E\_4T\_HMI 1SCC308279F0001.dwg (DWG); OX\_800U-1600E\_3B\_1SCC308181F0001.dxf (DXF); OX\_800U-1600E\_3B\_HMI\_1SCC308269F0001.dxf (DXF); OX\_800U-1600E\_3T\_1SCC308271F0001.dxf (DXF); OX\_800U-1600E\_3T\_HMI\_1SCC308273F0001.dxf (DXF); OX\_800U-1600E\_4B\_1SCC308183F0001.dxf (DXF); OX\_800U-1600E\_4B\_HMI\_1SCC308275F0001.dxf (DXF); OX\_800U-1600E\_4T\_1SCC308277F0001.dxf (DXF); OX\_800U-1600E\_4T\_HMI\_1SCC308279F0001.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for Dimension drawing TruONE ATS 800U, 1000U, 1200U, 1000E, 1250E, 1600E and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK107492A7282&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use 9AKK107492A7282.pdf for Dimension drawing TruONE ATS 800U, 1000U, 1200U, 1000E, 1250E, 1600E. PDF is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 9AKK107492A7282 revision A when checking a replacement.
+Use 9AKK107492A7282.pdf (revision A) to read the original sheet, including its annotations and any marked dimensions. Use OX\_800U-1600E\_3B 1SCC308181F0001.dwg to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_3B\_HMI 1SCC308269F0001.dwg to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_3T 1SCC308271F0001.dwg to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_3T\_HMI 1SCC308273F0001.dwg to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_4B 1SCC308183F0001.dwg to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_4B\_HMI 1SCC308275F0001.dwg to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_4T 1SCC308277F0001.dwg to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_4T\_HMI 1SCC308279F0001.dwg to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_3B\_1SCC308181F0001.dxf to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_3B\_HMI\_1SCC308269F0001.dxf to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_3T\_1SCC308271F0001.dxf to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_3T\_HMI\_1SCC308273F0001.dxf to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_4B\_1SCC308183F0001.dxf to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_4B\_HMI\_1SCC308275F0001.dxf to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_4T\_1SCC308277F0001.dxf to insert the supplied editable drawing into your layout. Use OX\_800U-1600E\_4T\_HMI\_1SCC308279F0001.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB Dimension drawing TruONE ATS 800U, 1000U, 1200U, 1000E, 1250E, 1600E: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253/native-666de6b46d9412f939cbe3a7-dwg?asset=666de6b46d9412f939cbe3a7e32c20163c4a01bf1fe4c420d828604ecfd1ce30&view=thumb&v=1571ad3851f186c4)
+![ABB Dimension drawing TruONE ATS 800U, 1000U, 1200U, 1000E, 1250E, 1600E: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9c/9c84f745032dd0bbc5f1a396cdb2b75d3d5bdb56c50fe3ee5787e296ae530c85.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-dimension-drawing-truone-ats-800u-1000u-1200u-1000e-1250e-1600e-c6d5e253). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -96,7 +95,7 @@ Related GA references provide equipment context; a related category does not est
 - OX\_800U-1600E\_4B\_HMI\_1SCC308275F0001.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - OX\_800U-1600E\_4T\_1SCC308277F0001.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
 - OX\_800U-1600E\_4T\_HMI\_1SCC308279F0001.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

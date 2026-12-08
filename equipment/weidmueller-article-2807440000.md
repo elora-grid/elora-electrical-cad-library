@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A surge protective device limits brief voltage spikes by providing a path for surge current under its designed conditions.
 
-At a substation cable interface, it can help limit a transient voltage reaching connected equipment.
+2807440000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2807440000\_back.DWG, 2807440000\_bottom.DWG, 2807440000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VPU AC II F 3+1 R 300/40 — Surge arrester power engineering AC (type 2) / Surge voltage arrester (power supply systems) Surge protection, with remote contact, Type II, Type III, Low voltage network: TN-S, TT, IT with N, IT without N, AC, 230 V before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+2807440000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2807440000\_back.DWG, 2807440000\_bottom.DWG, 2807440000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VPU AC II F 3+1 R 300/40 — Surge arrester power engineering AC (type 2) / Surge voltage arrester (power supply systems) Surge protection, with remote contact, Type II, Type III, Low voltage network: TN-S, TT, IT with N, IT without N, AC, 230 V before placing it. 2807440000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2807440000\_back.DXF, 2807440000\_bottom.DXF, 2807440000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VPU AC II F 3+1 R 300/40 — Surge arrester power engineering AC (type 2) / Surge voltage arrester (power supply systems) Surge protection, with remote contact, Type II, Type III, Low voltage network: TN-S, TT, IT with N, IT without N, AC, 230 V before placing it. Use 2637060000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2637060000.stp.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 2807440000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for VPU AC II F 3+1 R 300/40 — Surge arrester power engineering AC (type 2) / Surge voltage arrester (power supply systems) Surge protection, with remote contact, Type II, Type III, Low voltage network: TN-S, TT, IT with N, IT without N, AC, 230 V?
+
+3 inspected originals for Weidmüller VPU AC II F 3+1 R 300/40 — Surge arrester power engineering AC (type 2) / Surge voltage arrester (power supply systems) Surge protection, with remote contact, Type II, Type III, Low voltage network: TN-S, TT, IT with N, IT without N, AC, 230 V: 2807440000\_DWG.zip (ZIP); 2807440000\_DXF.zip (ZIP); 2637060000.stp (STEP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/vpu-ac-ii-f-31-r-30040/p/2807440000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/vpu-ac-ii-f-31-r-30040/p/2807440000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 2807440000. The files above belong to Weidmüller's VPU AC II F 3+1 R 300/40 — Surge arrester power engineering AC (type 2) / Surge voltage arrester (power supply systems) Surge protection, with remote contact, Type II, Type III, Low voltage network: TN-S, TT, IT with N, IT without N, AC, 230 V resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+2807440000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2807440000\_back.DWG, 2807440000\_bottom.DWG, 2807440000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to VPU AC II F 3+1 R 300/40 — Surge arrester power engineering AC (type 2) / Surge voltage arrester (power supply systems) Surge protection, with remote contact, Type II, Type III, Low voltage network: TN-S, TT, IT with N, IT without N, AC, 230 V before placing it. 2807440000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 2807440000\_back.DXF, 2807440000\_bottom.DXF, 2807440000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to VPU AC II F 3+1 R 300/40 — Surge arrester power engineering AC (type 2) / Surge voltage arrester (power supply systems) Surge protection, with remote contact, Type II, Type III, Low voltage network: TN-S, TT, IT with N, IT without N, AC, 230 V before placing it. Use 2637060000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 2637060000.stp.
 
 ## Preview
 
-![Weidmüller VPU AC II F 3+1 R 300/40 — Surge arrester power engineering AC (type 2) / Surge voltage arrester (power supply systems) Surge protection, with remote contact, Type II, Type III, Low voltage network: TN-S, TT, IT with N, IT without N, AC, 230 V: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-2807440000/native-061fd2d62ee2fc69698673dc-zip?asset=7e7ce13e850f9d7652699515a1e89da07b861b70e90eacce41287122426ab6ec)
+![Weidmüller VPU AC II F 3+1 R 300/40 — Surge arrester power engineering AC (type 2) / Surge voltage arrester (power supply systems) Surge protection, with remote contact, Type II, Type III, Low voltage network: TN-S, TT, IT with N, IT without N, AC, 230 V: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c4/c40c10116d3cf50d31090526d2fc5fd37afb4f98554a299a296cb01dde06f44a.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-2807440000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 2807440000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 2807440000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
 - 2637060000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -28,7 +28,7 @@ Use the manufacturer configuration named CA9 116 146 nolug.
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -40,7 +40,7 @@ A motor turns electrical energy into movement, usually rotation of a shaft.
 
 Use Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dwg.
 
-Use Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dwg.
+Use Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dwg. Use Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -50,7 +50,7 @@ Use Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dwg to insert the supplied edi
 
 ### Which original files are supplied for CA9 116 146 nolug?
 
-1 inspected original for Sprecher + Schuh CA9 116 146 nolug: Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dwg (DWG).
+2 inspected originals for Sprecher + Schuh CA9 116 146 nolug: Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dwg (DWG); Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dxf (DXF).
 
 ### Where did these Sprecher + Schuh files come from?
 
@@ -60,11 +60,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dwg.
+Use Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dwg to insert the supplied editable drawing into your layout. The ZIP contains the unmodified Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dwg. Use Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![Sprecher + Schuh CA9 116 146 nolug: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-sprecher-schuh-ca9-116-146-nolug-bd4c654237/nhp-185561?asset=2a52bedfe3da6f2c150c810818d70920dcb3fb1e6e2f103c43664e57f3e30681)
+![Sprecher + Schuh CA9 116 146 nolug: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6f/6f20b3c0811f29cbe0c10f5e59956542133344c7be5d7703ffcf4071e60598ac.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-sprecher-schuh-ca9-116-146-nolug-bd4c654237). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -82,7 +82,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dwg: public (public\_original); delivered format ZIP, contained formats DWG.
 - Sprecher-Schuh-CA9-116-146-nolug-3D-CAD-Block.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

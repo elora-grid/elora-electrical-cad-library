@@ -36,7 +36,7 @@ The supplied configuration is “OX\_30U-250\_2O4\_B”. Keep those frame, mount
 - Available previews: 3 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -51,40 +51,37 @@ The supplied configuration is “OX\_30U-250\_2O4\_B”. Keep those frame, mount
 - Document revision: A ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_3X4_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 - Model envelope: OX\_30U\_250\_3X4\_B\_LIGHT.stp: 304.5 × 181.2 × 329.7 mm (approximate X × Y × Z bounds of the tessellated source model) ([source](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_3X4_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A))
 
-## Using the OX\_30U-250\_2O4\_B reference
+## What the equipment does
 
-ABB OX\_30U-250\_2O4\_B: switching-equipment reference for switch installation and operating arrangement. Manufacturer reference OX\_30U-250\_2O4\_B\_.
+A switch changes an electrical connection when a person or mechanism operates it. Its contacts determine which control paths are made or broken.
 
-Use OX\_30U\_250\_2O4\_B\_LIGHT.stp revision A for the supplied solid assembly in your 3D layout. Match the OX\_30U-250\_2O4\_B\_ configuration named by ABB.
+Use OX\_30U\_250\_2O4\_B\_LIGHT.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-Use OX\_30U\_250\_2O4\_B\_LIGHT.stp revision A for the supplied solid assembly in your 3D layout. Use OX\_30U\_250\_2S4\_B\_LIGHT.stp revision A for the supplied solid assembly in your 3D layout. Match the OX\_30U-250\_2S4\_B\_ configuration named by ABB. Use OX\_30U\_250\_3X4\_B\_LIGHT.stp revision A for the supplied solid assembly in your 3D layout. Match the OX\_30U-250\_3X4\_B\_ configuration named by ABB.
+Use OX\_30U\_250\_2O4\_B\_LIGHT.stp (revision A) to place the original solid geometry in your 3D assembly. Use OX\_30U\_250\_2S4\_B\_LIGHT.stp (revision A) to place the original solid geometry in your 3D assembly. Use OX\_30U\_250\_3X4\_B\_LIGHT.stp (revision A) to place the original solid geometry in your 3D assembly.
 
-- The supplied configuration is “OX\_30U-250\_2O4\_B”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- Check whether this reference is the switch body, an operating handle or another accessory. Handle and shaft references do not give the complete switch envelope or terminal clearances.
-- OX\_30U\_250\_2O4\_B\_LIGHT.stp has approximate model bounds of 304.5 × 181.2 × 329.7 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “OX\_30U-250\_2S4\_B”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- OX\_30U\_250\_2S4\_B\_LIGHT.stp has approximate model bounds of 304.5 × 181.2 × 329.7 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- The supplied configuration is “OX\_30U-250\_3X4\_B”. Keep those frame, mounting and accessory codes with the inserted drawing.
-- OX\_30U\_250\_3X4\_B\_LIGHT.stp has approximate model bounds of 304.5 × 181.2 × 329.7 mm (approximate X × Y × Z bounds of the tessellated source model). Compare these model axes with the installation orientation; mounting and service clearances are separate requirements.
-- This page groups 3 source references for the same configuration or model geometry. The file list retains the separate formats and source revisions.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the OX\_30U-250\_2O4\_B reference for?
+- Match ABB OX\_30U-250\_2O4\_B and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: OX\_30U\_250\_2O4\_B\_LIGHT.stp — A; OX\_30U\_250\_2S4\_B\_LIGHT.stp — A; OX\_30U\_250\_3X4\_B\_LIGHT.stp — A. Use Documentation & sources to check for a newer issue.
 
-Use this switching-equipment reference for switch installation and operating arrangement. The supplied configuration is “OX\_30U-250\_2O4\_B”. Keep those frame, mounting and accessory codes with the inserted drawing.
+### Which original files are supplied for OX\_30U-250\_2O4\_B?
 
-### Which manufacturer reference identifies this drawing?
+3 inspected originals for ABB OX\_30U-250\_2O4\_B: OX\_30U\_250\_2O4\_B\_LIGHT.stp (STEP); OX\_30U\_250\_2S4\_B\_LIGHT.stp (STEP); OX\_30U\_250\_3X4\_B\_LIGHT.stp (STEP).
 
-ABB reference OX\_30U-250\_2O4\_B\_. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_2O4_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=OX\_30U-250\_2O4\_B\_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=OX_30U-250_2O4_B_&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use OX\_30U\_250\_2O4\_B\_LIGHT.stp revision A for the supplied solid assembly in your 3D layout. Use OX\_30U\_250\_2S4\_B\_LIGHT.stp revision A for the supplied solid assembly in your 3D layout. Match the OX\_30U-250\_2S4\_B\_ configuration named by ABB. Use OX\_30U\_250\_3X4\_B\_LIGHT.stp revision A for the supplied solid assembly in your 3D layout. Match the OX\_30U-250\_3X4\_B\_ configuration named by ABB.
+Use OX\_30U\_250\_2O4\_B\_LIGHT.stp (revision A) to place the original solid geometry in your 3D assembly. Use OX\_30U\_250\_2S4\_B\_LIGHT.stp (revision A) to place the original solid geometry in your 3D assembly. Use OX\_30U\_250\_3X4\_B\_LIGHT.stp (revision A) to place the original solid geometry in your 3D assembly.
 
 ## Preview
 
-![ABB OX\_30U-250\_2O4\_B: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/abb-ox-30u-250-2o4-b-ec2cebbda8/70c594ae9472c7b8bb0a?asset=70c594ae9472c7b8bb0abcddda58d9be3b3c59ebd2e9abfd12eadbb502728263&view=thumb&v=e551b0acddf0fc81)
+![ABB OX\_30U-250\_2O4\_B: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/c1/c19a42e6d845cb3ad5fa5fd2aa8aa1bf866a9645630b4ca80c13be35e15fca9a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-ox-30u-250-2o4-b-ec2cebbda8). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -104,7 +101,7 @@ Related GA references provide equipment context; a related category does not est
 - OX\_30U\_250\_2O4\_B\_LIGHT.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - OX\_30U\_250\_2S4\_B\_LIGHT.stp: public (public\_original); delivered format STEP, contained formats STEP.
 - OX\_30U\_250\_3X4\_B\_LIGHT.stp: public (public\_original); delivered format STEP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

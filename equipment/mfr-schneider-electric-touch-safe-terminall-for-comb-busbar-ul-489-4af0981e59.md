@@ -31,7 +31,7 @@ Use the manufacturer configuration named Touch safe terminall for comb busbar UL
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: 1.0
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -73,7 +73,7 @@ Use MCADFD0002530\_2D-front.dxf (revision 1.0) to insert the supplied editable d
 
 ## Preview
 
-![Schneider Electric Touch safe terminall for comb busbar UL 489: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-schneider-electric-touch-safe-terminall-for-comb-busbar-ul-489-4af0981e59/se-8efbbdb7eaf002130cb7?asset=66c9fab8ec0adf863ab5691e384843f281963b1db46ca8433838de7cd6c8546f&view=thumb&v=a18041da68f03178)
+![Schneider Electric Touch safe terminall for comb busbar UL 489: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/7f/7f94371cf234e007b755b41fa739fbb1211e4b038090dc65cf74e3684791634d.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-schneider-electric-touch-safe-terminall-for-comb-busbar-ul-489-4af0981e59). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -91,7 +91,7 @@ Related GA references provide equipment context; a related category does not est
 
 - MCADFD0002530\_2D-front.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - MCADFD0002530\_3D-simplified.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

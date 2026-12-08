@@ -29,40 +29,39 @@ Original DWG drawing for Power Supply FLX-PS24 CAD Drawing (.DWG); ABB document 
 - Available previews: 1 drawing previews
 - Recorded revisions: A
 - Source checked: 2026-11-03
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
 
 A power supply turns incoming electrical power into the voltage and form needed by connected equipment.
 
-When coordinating Power Supply FLX-PS24 CAD Drawing (.DWG) in switchrooms, place the documented arrangement beside the adjacent equipment and compare its fixing and connection access with the source drawing.
+Use Power\_Supply\_FLX\_PS24\_CAD\_Drawing\_\_.DWG\_.dwg (revision A) to insert the supplied editable drawing into your layout.
 
-Use Power\_Supply\_FLX\_PS24\_CAD\_Drawing\_\_.DWG\_.dwg for Power Supply FLX-PS24 CAD Drawing (.DWG). DWG is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 9AKK108471A3775 revision A when checking a replacement.
+Use Power\_Supply\_FLX\_PS24\_CAD\_Drawing\_\_.DWG\_.dwg (revision A) to insert the supplied editable drawing into your layout. Use Power\_Supply\_FLX\_PS24\_CAD\_Drawing\_\_.DWG\_.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
 
-- Match the configuration named “Power Supply FLX-PS24 CAD Drawing (.DWG)”; terminal direction, mounting version and pole options can change the outline.
-- Use ABB document 9AKK108471A3775, revision A, to check the mounting and connection details before placing this item in the assembly.
-- Read the actual dimensions and notes in Power\_Supply\_FLX\_PS24\_CAD\_Drawing\_\_.DWG\_.dwg; a 2D outline does not provide a complete 3D assembly.
+- Match ABB Power Supply FLX-PS24 CAD Drawing (.DWG) and the exact source filename shown above.
+- The source was checked on 2026-11-03; recorded file revisions: Power\_Supply\_FLX\_PS24\_CAD\_Drawing\_\_.DWG\_.dwg — A; Power\_Supply\_FLX\_PS24\_CAD\_Drawing\_\_.DWG\_.dxf — A. Use Documentation & sources to check for a newer issue.
 
-### Which ABB source identifies Power Supply FLX-PS24 CAD Drawing (.DWG)?
+### Which original files are supplied for Power Supply FLX-PS24 CAD Drawing (.DWG)?
 
-The acquired file is Power\_Supply\_FLX\_PS24\_CAD\_Drawing\_\_.DWG\_.dwg, document 9AKK108471A3775, revision A. The manufacturer source and pinned original link appear below.
+2 inspected originals for ABB Power Supply FLX-PS24 CAD Drawing (.DWG): Power\_Supply\_FLX\_PS24\_CAD\_Drawing\_\_.DWG\_.dwg (DWG); Power\_Supply\_FLX\_PS24\_CAD\_Drawing\_\_.DWG\_.dxf (DXF).
 
-### Does the preview establish installation clearances?
+### Where did these ABB files come from?
 
-No. Use the installation requirements for Power Supply FLX-PS24 CAD Drawing (.DWG) and the selected assembly to reserve cable and service access.
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3775&LanguageCode=it&DocumentPartId=&Action=Launch. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A3775&LanguageCode=it&DocumentPartId=&Action=Launch&DocumentRevisionId=A)
 
 ## Choosing a file
 
-Use Power\_Supply\_FLX\_PS24\_CAD\_Drawing\_\_.DWG\_.dwg for Power Supply FLX-PS24 CAD Drawing (.DWG). DWG is the supplied drawing format; the preview shows the source sheet. A matching STEP model is not included. Match ABB document 9AKK108471A3775 revision A when checking a replacement.
+Use Power\_Supply\_FLX\_PS24\_CAD\_Drawing\_\_.DWG\_.dwg (revision A) to insert the supplied editable drawing into your layout. Use Power\_Supply\_FLX\_PS24\_CAD\_Drawing\_\_.DWG\_.dxf (revision A) to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![ABB Power Supply FLX-PS24 CAD Drawing (.DWG): drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-power-supply-flx-ps24-cad-drawing-dwg-952c72cc/original?asset=3d15b400e8289952bc51eda6c8729e6237e32d79b2d773d3d01ce5d73cca3478)
+![ABB Power Supply FLX-PS24 CAD Drawing (.DWG): drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/9d/9da9f17594cc7c4ad492cbc772341b5009f10d8988c92b847959e260573ee627.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-power-supply-flx-ps24-cad-drawing-dwg-952c72cc). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -80,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Power\_Supply\_FLX\_PS24\_CAD\_Drawing\_\_.DWG\_.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - Power\_Supply\_FLX\_PS24\_CAD\_Drawing\_\_.DWG\_.dxf: cad_account (exclusive\_conversion); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Use the manufacturer configuration named Load Break Switch 194E E32 NP.
 - Available previews: 2 drawing previews; 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -70,7 +70,7 @@ Use Allen-Bradley-Load-Break-Switch-194E-E32-NP-DXF-2D-CAD-Block.dxf to insert t
 
 ## Preview
 
-![Allen-Bradley Load Break Switch 194E E32 NP: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-allen-bradley-load-break-switch-194e-e32-np-554fbeb6dd/nhp-198445?asset=15ede745978fc703888eada251eb875c734b602fac006273a0d98c7afa049bf4&view=thumb&v=431dae5719199e9c)
+![Allen-Bradley Load Break Switch 194E E32 NP: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/a7/a71120cfd6a8d43d4a3be5aeaa22f8eb9c7430104fcab2c31dc3108682623343.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-allen-bradley-load-break-switch-194e-e32-np-554fbeb6dd). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 
 - Allen-Bradley-Load-Break-Switch-194E-E32-NP-DXF-2D-CAD-Block.dxf: public (public\_original); delivered format DXF, contained formats DXF.
 - Allen-Bradley-Load-Break-Switch-194E-E32-NP-STP-3D-CAD-Block.zip: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

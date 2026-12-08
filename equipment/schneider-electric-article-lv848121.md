@@ -35,7 +35,7 @@ Check the exact manufacturer part number and selected configuration against the 
 - Available previews: 1 interactive model variants
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-25
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -52,23 +52,34 @@ Check the exact manufacturer part number and selected configuration against the 
 
 A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
 
-In a substation, the feeder breaker opens when the protection system detects a fault on the outgoing circuit.
+Use MCADPD0005097 simplified 3D model to place the original solid geometry in your 3D assembly.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+Use MCADPD0005097 simplified 3D model to place the original solid geometry in your 3D assembly. Use MCADPD0005097 front view to insert the supplied editable drawing into your layout. Use MCADPD0005097 left view to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Schneider Electric LV848121 and the exact source filename shown above.
+- Poles: 4
+- The source was checked on 2026-11-25. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for LV848121 — Circuit breaker frame, MasterPact MTZ3 63H1 fixed for MicroLogic X, 6300A, 100kA/415VAC (Icu), 4P?
+
+3 inspected originals for Schneider Electric LV848121 — Circuit breaker frame, MasterPact MTZ3 63H1 fixed for MicroLogic X, 6300A, 100kA/415VAC (Icu), 4P: MCADPD0005097 simplified 3D model (STEP); MCADPD0005097 front view (DWG); MCADPD0005097 left view (DWG).
+
+### Where did these Schneider Electric files come from?
+
+Schneider Electric supplied the original files through https://www.se.com/us/en/product/LV848121/circuit-breaker-frame-masterpact-mtz3-63h1-fixed-for-micrologic-x-6300a-100ka-415vac-icu-4p/. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Schneider Electric official source](https://www.se.com/us/en/product/LV848121/circuit-breaker-frame-masterpact-mtz3-63h1-fixed-for-micrologic-x-6300a-100ka-415vac-icu-4p/)
 
 ## Choosing a file
 
-Start with LV848121. The files above belong to Schneider Electric's LV848121 — Circuit breaker frame, MasterPact MTZ3 63H1 fixed for MicroLogic X, 6300A, 100kA/415VAC (Icu), 4P resource; match any model or option suffix in the filename to your selected unit.
-Available here: STEP, DWG. The individual filenames above distinguish the supplied variants.
+Use MCADPD0005097 simplified 3D model to place the original solid geometry in your 3D assembly. Use MCADPD0005097 front view to insert the supplied editable drawing into your layout. Use MCADPD0005097 left view to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![Schneider Electric LV848121 — Circuit breaker frame, MasterPact MTZ3 63H1 fixed for MicroLogic X, 6300A, 100kA/415VAC (Icu), 4P: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/schneider-electric-article-lv848121/native-ba79651e704c892fac0850d3-step?asset=ba79651e704c892fac0850d3a55d7d930f6c5f25d0b977cf95ba368b12811d08&view=thumb&v=0ebd3c9bc61576de)
+![Schneider Electric LV848121 — Circuit breaker frame, MasterPact MTZ3 63H1 fixed for MicroLogic X, 6300A, 100kA/415VAC (Icu), 4P: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/8e/8e1ee0a87ee3dcbc3023e501e0be75ff2b51114432a517a950df5b9208a070d2.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848121). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -87,7 +98,7 @@ Related GA references provide equipment context; a related category does not est
 - MCADPD0005097 simplified 3D model: public (public\_original); delivered format STEP, contained formats STEP.
 - MCADPD0005097 front view: public (public\_original); delivered format DWG, contained formats DWG.
 - MCADPD0005097 left view: public (public\_original); delivered format DWG, contained formats DWG.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

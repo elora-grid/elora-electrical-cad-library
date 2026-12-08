@@ -30,7 +30,7 @@ Use the manufacturer configuration named 556930 Earth Braid.
 - Available previews: 1 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,7 +42,7 @@ A busbar is a common electrical connection that distributes power to several cir
 
 Use 556930-Earth-Braid-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
 
-Use 556930-Earth-Braid-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use 556930-Earth-Braid-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use 556930-Earth-Braid-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
@@ -52,7 +52,7 @@ Use 556930-Earth-Braid-DWG-2D-CAD-Block.dwg to insert the supplied editable draw
 
 ### Which original files are supplied for 556930 Earth Braid?
 
-1 inspected original for nVent ERIFLEX 556930 Earth Braid: 556930-Earth-Braid-DWG-2D-CAD-Block.dwg (DWG).
+2 inspected originals for nVent ERIFLEX 556930 Earth Braid: 556930-Earth-Braid-DWG-2D-CAD-Block.dwg (DWG); 556930-Earth-Braid-DWG-2D-CAD-Block.dxf (DXF).
 
 ### Where did these nVent ERIFLEX files come from?
 
@@ -62,11 +62,11 @@ NHP Electrical Engineering Products supplied the original files through https://
 
 ## Choosing a file
 
-Use 556930-Earth-Braid-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout.
+Use 556930-Earth-Braid-DWG-2D-CAD-Block.dwg to insert the supplied editable drawing into your layout. Use 556930-Earth-Braid-DWG-2D-CAD-Block.dxf to insert the supplied editable drawing into your layout.
 
 ## Preview
 
-![nVent ERIFLEX 556930 Earth Braid: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/mfr-nvent-eriflex-556930-earth-braid-ff27f3796a/nhp-198875?asset=ea2f68d2bb844509f843bc58ef3abaae318b2063ae63b6d2d017f62fb4629318)
+![nVent ERIFLEX 556930 Earth Braid: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/b5/b579c762f5d1ac23c6a713969995b96787adec644d9a7209710ce829d30ebd1e.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-nvent-eriflex-556930-earth-braid-ff27f3796a). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -84,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 
 - 556930-Earth-Braid-DWG-2D-CAD-Block.dwg: public (public\_original); delivered format DWG, contained formats DWG.
 - 556930-Earth-Braid-DWG-2D-CAD-Block.dxf: review_required (conversion\_reader\_review\_required); delivered format DXF, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -31,36 +31,40 @@ Manufacturer reference tas-321dg-installation-instructions-4189300014-uk.pdf ide
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: tas-321dg-installation-instructions-4189300014-uk.pdf ([source](https://www.deif.com/documentation/tas-321dg/))
 - Manufacturer lifecycle: Active ([source](https://www.deif.com/documentation/))
 
-## Using the TAS-321DG reference
+## What the equipment does
 
-DEIF TAS-321DG: instrumentation or control-connection reference for instrument and control-system connections. Manufacturer reference tas-321dg-installation-instructions-4189300014-uk.pdf.
+A protection relay watches electrical measurements for faults or abnormal conditions. When its configured rules are met, it can send a command to open a circuit breaker.
 
-Use tas-321dg-installation-instructions-4189300014-uk.pdf to read the original manufacturer sheet and its annotations. Start with page 1, 3, 4 for the dimension or mounting references identified in the document.
+Use tas-321dg-installation-instructions-4189300014-uk.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-Use tas-321dg-installation-instructions-4189300014-uk.pdf to read the original manufacturer sheet and its annotations. Start with page 1, 3, 4 for the dimension or mounting references identified in the document.
+Use tas-321dg-installation-instructions-4189300014-uk.pdf to read the original sheet, including its annotations and any marked dimensions.
 
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the TAS-321DG reference for?
+- Match DEIF TAS-321DG and the exact source filename shown above.
+- The source was checked on 2026-11-04. Use Documentation & sources to check for a newer issue.
 
-Use this instrumentation or control-connection reference for instrument and control-system connections. Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+### Which original files are supplied for TAS-321DG?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for DEIF TAS-321DG: tas-321dg-installation-instructions-4189300014-uk.pdf (PDF).
 
-DEIF reference tas-321dg-installation-instructions-4189300014-uk.pdf. The file list retains the original source and recorded revision.
+### Where did these DEIF files come from?
 
-- [DEIF source](https://www.deif.com/documentation/tas-321dg/)
+DEIF supplied the original files through https://www.deif.com/documentation/tas-321dg/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [DEIF official source](https://www.deif.com/documentation/tas-321dg/)
 
 ## Choosing a file
 
-Use tas-321dg-installation-instructions-4189300014-uk.pdf to read the original manufacturer sheet and its annotations. Start with page 1, 3, 4 for the dimension or mounting references identified in the document.
+Use tas-321dg-installation-instructions-4189300014-uk.pdf to read the original sheet, including its annotations and any marked dimensions.
 
 ## Equipment references and drawing guides
 
@@ -75,7 +79,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/deif-tas-321dg-455f7f7ead)
 
 - tas-321dg-installation-instructions-4189300014-uk.pdf: public (official\_source); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

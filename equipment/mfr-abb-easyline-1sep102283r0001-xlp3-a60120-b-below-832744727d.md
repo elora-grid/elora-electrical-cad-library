@@ -31,7 +31,7 @@ Use the manufacturer configuration named Easyline 1SEP102283R0001 XLP3-A60120-B-
 - Available previews: 1 drawing previews; 1 interactive model variants
 - Recorded revisions: A
 - Source checked: 2026-11-11
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -72,7 +72,7 @@ Use 9AKK108466A5506.stp (revision A) to place the original solid geometry in you
 
 ## Preview
 
-![ABB Easyline 1SEP102283R0001 XLP3-A60120-B-below: drawing or model preview](https://eloragrid.ai/tools/cad-library/preview/mfr-abb-easyline-1sep102283r0001-xlp3-a60120-b-below-832744727d/abb-dc3c5f05049874eb06c5?asset=5d39c994231a289c6cffe0ce2d404094bcf15b8e5664a7b1827f813b4445a8f5&view=thumb&v=f859fba24a8184ea)
+![ABB Easyline 1SEP102283R0001 XLP3-A60120-B-below: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/6e/6ea114f76d41c3f4d3e8307d8141f003d8e3b930ecb51ddc2ee41a4d729e0f4a.webp)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-easyline-1sep102283r0001-xlp3-a60120-b-below-832744727d). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -89,7 +89,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mfr-abb-easyline-1sep102283r0001-xlp3-a60120-b-below-832744727d)
 
 - 9AKK108466A5506.stp: public (public\_original); delivered format ZIP, contained formats STEP.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

@@ -30,7 +30,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Available previews: 2 drawing previews
 - Recorded revisions: Confirm the revision with the manufacturer
 - Source checked: 2026-11-17
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
@@ -42,23 +42,33 @@ Check the exact manufacturer article and selected configuration against the orig
 
 A connector provides a connection that can be separated without permanently joining the wires. Its matching parts and ratings determine what it can connect.
 
-In a switchroom control panel, a plug-and-socket connection can let a module be removed without undoing every wire individually.
+1208000000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1208000000\_back.DWG, 1208000000\_bottom.DWG, 1208000000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to HDC HE 16 FC — Contact insert (industry plug-in connectors) / Contact insert (industry plug-in connectors), Female, 500 V, 16 A, Number of poles: 16, Crimp connection, Size: 6 before placing it.
 
-Use an outline or mounting drawing to plan where the equipment fits and where it attaches. Use a connection drawing to trace its electrical interfaces. A 3D model helps coordinate space; check the manufacturer's installation requirements separately.
+1208000000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1208000000\_back.DWG, 1208000000\_bottom.DWG, 1208000000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to HDC HE 16 FC — Contact insert (industry plug-in connectors) / Contact insert (industry plug-in connectors), Female, 500 V, 16 A, Number of poles: 16, Crimp connection, Size: 6 before placing it. Use 1208000000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1208000000.stp. 1208000000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1208000000\_back.DXF, 1208000000\_bottom.DXF, 1208000000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to HDC HE 16 FC — Contact insert (industry plug-in connectors) / Contact insert (industry plug-in connectors), Female, 500 V, 16 A, Number of poles: 16, Crimp connection, Size: 6 before placing it.
 
 - **CAD**: Computer-aided design files used to prepare drawings and models.
 - **Revision**: The recorded version of a drawing or model.
+
+- Match Weidmüller 1208000000 and the exact source filename shown above.
+- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for HDC HE 16 FC — Contact insert (industry plug-in connectors) / Contact insert (industry plug-in connectors), Female, 500 V, 16 A, Number of poles: 16, Crimp connection, Size: 6?
+
+3 inspected originals for Weidmüller HDC HE 16 FC — Contact insert (industry plug-in connectors) / Contact insert (industry plug-in connectors), Female, 500 V, 16 A, Number of poles: 16, Crimp connection, Size: 6: 1208000000\_DWG.zip (ZIP); 1208000000.stp (STEP); 1208000000\_DXF.zip (ZIP).
+
+### Where did these Weidmüller files come from?
+
+Weidmüller supplied the original files through https://eshop.weidmueller.com.cn/en/hdc-he-16-fc/p/1208000000/downloads#engineering-support. The source reference, revision, original bytes and checksum are retained with each download.
 
 - [Weidmüller official source](https://eshop.weidmueller.com.cn/en/hdc-he-16-fc/p/1208000000/downloads#engineering-support)
 
 ## Choosing a file
 
-Start with 1208000000. The files above belong to Weidmüller's HDC HE 16 FC — Contact insert (industry plug-in connectors) / Contact insert (industry plug-in connectors), Female, 500 V, 16 A, Number of poles: 16, Crimp connection, Size: 6 resource; match any model or option suffix in the filename to your selected unit.
-Available here: ZIP, STEP. The individual filenames above distinguish the supplied variants.
+1208000000\_DWG.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1208000000\_back.DWG, 1208000000\_bottom.DWG, 1208000000\_front.DWG. Open the unmodified archive for its complete contents. Match the member to HDC HE 16 FC — Contact insert (industry plug-in connectors) / Contact insert (industry plug-in connectors), Female, 500 V, 16 A, Number of poles: 16, Crimp connection, Size: 6 before placing it. Use 1208000000.stp to place the original solid geometry in your 3D assembly. The ZIP contains the unmodified 1208000000.stp. 1208000000\_DXF.zip is the original Weidmüller archive. Its 6 indexed drawing/model members include 1208000000\_back.DXF, 1208000000\_bottom.DXF, 1208000000\_front.DXF. Open the unmodified archive for its complete contents. Match the member to HDC HE 16 FC — Contact insert (industry plug-in connectors) / Contact insert (industry plug-in connectors), Female, 500 V, 16 A, Number of poles: 16, Crimp connection, Size: 6 before placing it.
 
 ## Preview
 
-![Weidmüller HDC HE 16 FC — Contact insert (industry plug-in connectors) / Contact insert (industry plug-in connectors), Female, 500 V, 16 A, Number of poles: 16, Crimp connection, Size: 6: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/weidmueller-article-1208000000/native-09b041457562be8f97e2e02d-zip?asset=06f77c5dcf3c72599a4997406ca651b584e7f2611d5aca5c7a103e7e39f85693)
+![Weidmüller HDC HE 16 FC — Contact insert (industry plug-in connectors) / Contact insert (industry plug-in connectors), Female, 500 V, 16 A, Number of poles: 16, Crimp connection, Size: 6: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/42/429ce1f20c0a10ad703a39b784ff1e1df380e8f9c52f381932763f127767f986.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/weidmueller-article-1208000000). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -77,7 +87,7 @@ Related GA references provide equipment context; a related category does not est
 - 1208000000\_DWG.zip: public (public\_original); delivered format ZIP, contained formats DWG.
 - 1208000000.stp: public (public\_original); delivered format ZIP, contained formats STEP.
 - 1208000000\_DXF.zip: public (public\_original); delivered format ZIP, contained formats DXF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 

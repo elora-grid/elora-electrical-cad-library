@@ -30,41 +30,44 @@ This is an electrical connection reference. Use a separate equipment outline for
 - Available previews: 1 drawing previews
 - Recorded revisions: C
 - Source checked: 2026-11-04
-- Download access: Website downloads require email registration once. API trial: 50 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
 
 - Manufacturer reference: UD/2102379 ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2102379&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
 - Document revision: C ([source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2102379&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C))
 
-## Using the User drawing - 2102379 - TFIO Analog Output Module (2100415) w/ 24V External Power Generic Wiring Guide reference
+## What the equipment does
 
-ABB User drawing - 2102379 - TFIO Analog Output Module (2100415) w/ 24V External Power Generic Wiring Guide: electrical connection diagram for instrument and control-system connections. Use this sheet for circuit connections rather than a physical GA footprint.
+An analogue output module turns a controller's requested value into a changing electrical signal for another device.
 
-Use UD/2102379.pdf revision C to read the original manufacturer sheet and its annotations.
+Use UD/2102379.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-Use UD/2102379.pdf revision C to read the original manufacturer sheet and its annotations.
+Use UD/2102379.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
-- This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
-- Keep the instrument, board and signal configuration named on the sheet. A signal connection drawing does not give an equipment mounting footprint or define a complete control system.
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
 
-### What can I use the User drawing - 2102379 - TFIO Analog Output Module (2100415) w/ 24V External Power Generic Wiring Guide reference for?
+- Match ABB User drawing - 2102379 - TFIO Analog Output Module (2100415) w/ 24V External Power Generic Wiring Guide and the exact source filename shown above.
+- The source was checked on 2026-11-04; recorded file revisions: UD/2102379.pdf — C. Use Documentation & sources to check for a newer issue.
 
-Use this electrical connection diagram for instrument and control-system connections. This is an electrical connection reference. Use a separate equipment outline for physical positioning in the general arrangement.
+### Which original files are supplied for User drawing - 2102379 - TFIO Analog Output Module (2100415) w/ 24V External Power Generic Wiring Guide?
 
-### Which manufacturer reference identifies this drawing?
+1 inspected original for ABB User drawing - 2102379 - TFIO Analog Output Module (2100415) w/ 24V External Power Generic Wiring Guide: UD/2102379.pdf (PDF).
 
-ABB reference UD/2102379. The file list retains the original source and recorded revision.
+### Where did these ABB files come from?
 
-- [ABB source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2102379&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
+ABB supplied the original files through https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2102379&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [ABB official source](https://search.abb.com/library/Download.aspx?DocumentID=UD%2F2102379&LanguageCode=en&DocumentPartId=&Action=Launch&DocumentRevisionId=C)
 
 ## Choosing a file
 
-Use UD/2102379.pdf revision C to read the original manufacturer sheet and its annotations.
+Use UD/2102379.pdf (revision C) to read the original sheet, including its annotations and any marked dimensions.
 
 ## Preview
 
-![ABB User drawing - 2102379 - TFIO Analog Output Module (2100415) w/ 24V External Power Generic Wiring Guide: drawing or model preview](https://eloragrid.ai/tools/cad-library/drawing-preview/abb-user-drawing-2102379-tfio-analog-output-module-2100415-w-24v-external-power-generic-wiring-a6e9885985/84fcdab639fab9cc03f6?asset=f8ea64bd9eb31e53f61f402a82c77c4ea47c929dae74926df2915b04c50886c7)
+![ABB User drawing - 2102379 - TFIO Analog Output Module (2100415) w/ 24V External Power Generic Wiring Guide: drawing or model preview](https://storage.googleapis.com/elora-site-cad-library-public-previews/v1/ef/ef994b2a063558548365cf8a7ef6ac63e91b3de6bafeffa4919cac0e6aea5a93.svg)
 
 [View the preview and available controls on Elora](https://eloragrid.ai/tools/cad-library/equipment/abb-user-drawing-2102379-tfio-analog-output-module-2100415-w-24v-external-power-generic-wiring-a6e9885985). Illustrations and simplified models are for orientation; use the original CAD for dimensions.
 
@@ -81,7 +84,7 @@ Related GA references provide equipment context; a related category does not est
 [Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/abb-user-drawing-2102379-tfio-analog-output-module-2100415-w-24v-external-power-generic-wiring-a6e9885985)
 
 - UD/2102379.pdf: public (public\_original); delivered format PDF, contained formats PDF.
-Public originals and reviewed equivalents need no account. Exclusive conversions require a free verified CAD account and separately scoped consent. Review-required files are not ready downloads.
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
 
 ## Files
 
